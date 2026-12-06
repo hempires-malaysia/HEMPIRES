@@ -10,3 +10,7 @@ migrations_dir = "migrations"
 
 [vars]
 CORS_ORIGIN = "https://YOUR-PAGES-SUBDOMAIN.pages.dev"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
