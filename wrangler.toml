@@ -1,0 +1,12 @@
+name = "hempires-api"
+main = "worker/index.js"
+compatibility_date = "2026-12-06"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "hempires-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+[vars]
+CORS_ORIGIN = "https://YOUR-PAGES-SUBDOMAIN.pages.dev"
