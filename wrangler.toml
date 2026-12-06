@@ -5,7 +5,7 @@ compatibility_date = "2026-12-06"
 [[d1_databases]]
 binding = "DB"
 database_name = "hempires-db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "database_id = "fc2bac69-ec1b-4f4d-ad5e-4900a438b1a7"
 migrations_dir = "migrations"
 
 [vars]
