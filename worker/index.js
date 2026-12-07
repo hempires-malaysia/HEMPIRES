@@ -39,5 +39,8 @@ export default {async fetch(req,env){
   }
   if(req.method==="DELETE"&&id){await env.DB.prepare("DELETE FROM products WHERE id=?").bind(id).run();return json({ok:true},200,h)}
  }
- return json({error:"Not found"},404,h);
+ if (p.startsWith("/api/") || p.startsWith("/go/")) {
+  return json({error:"Not found"},404,h);
+}
+return env.ASSETS.fetch(req);
 },async scheduled(e,env,ctx){if(env.DB)ctx.waitUntil(env.DB.prepare("INSERT INTO sync_logs(marketplace,status,message) VALUES(?,?,?)").bind("shopee-malaysia","skipped","Official Shopee Affiliate API is not connected; prices and products are not auto-synced.").run())}};
