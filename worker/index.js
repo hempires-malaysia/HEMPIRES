@@ -221,7 +221,7 @@ export default {
         ok: true,
         brand: "HEMPIRES",
         marketplace: "Shopee Malaysia",
-        version: "3.0.0"
+        version: "4.0.0"
       }, 200, headers);
     }
 
@@ -296,6 +296,36 @@ export default {
       }, 200, headers);
     }
 
+    // Owner-only theme version history and restore
+    if (path === "/api/admin/theme/history") {
+      if (!(await isAuthorized(request, env))) {
+        return json({ error: "Unauthorized" }, 401, headers);
+      }
+      if (!env.DB) return json({ error: "D1 database is not configured." }, 503, headers);
+      if (request.method === "GET") {
+        const result = await env.DB.prepare(
+          "SELECT id, note, created_at FROM theme_versions ORDER BY id DESC LIMIT 30"
+        ).all();
+        return json({ versions: result.results || [] }, 200, headers);
+      }
+      if (request.method === "POST") {
+        let body;
+        try { body = await request.json(); } catch { return json({ error: "Invalid JSON." }, 400, headers); }
+        const id = Number(body.id);
+        if (!Number.isInteger(id) || id < 1) return json({ error: "Invalid version." }, 400, headers);
+        const version = await env.DB.prepare(
+          "SELECT setting_value FROM theme_versions WHERE id=?"
+        ).bind(id).first();
+        if (!version) return json({ error: "Version not found." }, 404, headers);
+        await env.DB.batch([
+          env.DB.prepare("INSERT INTO theme_versions(setting_value,note) SELECT setting_value,'Before restore' FROM site_settings WHERE setting_key='theme'"),
+          env.DB.prepare("UPDATE site_settings SET setting_value=?,updated_at=CURRENT_TIMESTAMP WHERE setting_key='theme'").bind(version.setting_value)
+        ]);
+        return json({ ok: true, theme: safeJson(version.setting_value, {}) }, 200, headers);
+      }
+      return json({ error: "Method not allowed." }, 405, headers);
+    }
+
     // Owner-only theme publishing
     if (path === "/api/admin/theme") {
       if (!(await isAuthorized(request, env))) {
@@ -333,6 +363,13 @@ export default {
         if (serialized.length > 100000) {
           return json({ error: "Theme data is too large." }, 413, headers);
         }
+
+        await env.DB.prepare(
+          "INSERT INTO theme_versions(setting_value,note) SELECT setting_value,'Previous published version' FROM site_settings WHERE setting_key='theme'"
+        ).run();
+        await env.DB.prepare(
+          "DELETE FROM theme_versions WHERE id NOT IN (SELECT id FROM theme_versions ORDER BY id DESC LIMIT 30)"
+        ).run();
 
         await env.DB.prepare(`
           INSERT INTO site_settings (setting_key, setting_value, updated_at)

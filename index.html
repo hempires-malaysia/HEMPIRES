@@ -1,35 +1,314 @@
+
 <!doctype html>
-<html lang="en-MY"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f5f2ec"><meta name="description" content="Discover curated sport, travel and gadget finds by budget. Explore HEMPIRES — RUN & GO, a Shopee Malaysia product discovery catalogue.">
-<link rel="canonical" href="https://hempires.example/"><title>HEMPIRES — RUN & GO | Discover by Budget</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"></head><body>
-<header class="site-header"><a class="brand" href="/"><span class="brand-name">HEMPIRES</span><span class="brand-tag">RUN & GO</span></a>
-<nav class="main-nav"><a href="#discover">Sport</a><a href="#discover">Travel</a><a href="#discover">Gadgets</a></nav>
-<div class="header-actions"><button class="icon-btn search-toggle" aria-label="Search">⌕</button><a class="header-cta" href="#discover">Discover ↗</a><button class="menu-toggle" aria-label="Menu">☰</button></div></header>
+<html lang="en-MY">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f2ec">
+<meta name="description" content="Discover curated sport, travel and gadget finds by budget. Explore HEMPIRES — RUN & GO, a Shopee Malaysia product discovery catalogue.">
+<link rel="canonical" href="https://hempires.hempiresmalaysia.workers.dev/">
+<title>HEMPIRES — RUN & GO | Discover by Budget</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <a class="brand" href="/">
+    <span class="brand-name">HEMPIRES</span>
+    <span class="brand-tag">RUN & GO</span>
+  </a>
+
+  <nav class="main-nav">
+    <a href="#discover">Sport</a>
+    <a href="#discover">Travel</a>
+    <a href="#discover">Gadgets</a>
+  </nav>
+
+  <div class="header-actions">
+    <button class="icon-btn search-toggle" aria-label="Search">⌕</button>
+    <a class="header-cta" href="#discover">Discover ↗</a>
+    <button class="menu-toggle" aria-label="Menu">☰</button>
+  </div>
+</header>
+
 <main>
-<section class="hero"><div class="hero-copy"><div class="eyebrow"><span class="eyebrow-line"></span> YOUR NEXT ESSENTIAL STARTS HERE</div>
-<h1>Find your next.<br><em>Go beyond.</em></h1><p>Explore useful finds for sport, travel and everyday tech. Choose your budget, pick what you need, and discover products in one place.</p>
-<div class="hero-actions"><a class="btn btn-dark" href="#discover">Explore the catalogue ↗</a><a class="text-link" href="#how-it-works">How it works ↓</a></div>
-<div class="hero-proof"><div class="proof-avatars"><i>H</i><i>+</i><i>G</i></div><span>Curated discovery. Your choice. Your marketplace.</span></div></div>
-<div class="hero-visual"><div class="hero-photo hero-photo-main" role="img" aria-label="Runner on a scenic trail"></div><div class="hero-photo hero-photo-small" role="img" aria-label="Travel landscape"></div><div class="photo-label"><span class="label-dot"></span><span>MOVE WITH PURPOSE<br><b>EXPLORE WITH CURIOSITY</b></span></div><div class="hero-index">01 <span>/</span> 03</div></div>
-<div class="hero-bottom"><span>SPORT / TRAVEL / GADGETS</span><span>SHOPEE MALAYSIA · MYR</span></div></section>
-<section class="intro-strip" id="how-it-works"><span class="strip-mark">H.</span><p>Less searching. <b>More discovering.</b></p><span class="strip-side">CHOOSE YOUR BUDGET. FIND YOUR THING.</span></section>
-<section class="discovery section-wrap" id="discover"><div class="section-heading"><div><div class="eyebrow">A BETTER WAY TO BROWSE</div><h2>Start with your <em>budget.</em></h2></div><p>Pick a price range first.<br>Then choose what you're looking for.</p></div>
-<div class="step-label"><span>01</span><div><b>What's your budget?</b><small>Choose a price range in Malaysian Ringgit</small></div></div>
-<div class="budget-grid" id="budgetGrid"><button class="budget-card active" data-budget="under100"><span>UNDER</span><strong>RM100</strong><small>Everyday finds</small></button><button class="budget-card" data-budget="100to250"><span>RM100 —</span><strong>RM250</strong><small>Mid-range picks</small></button><button class="budget-card" data-budget="above250"><span>ABOVE</span><strong>RM250</strong><small>Premium picks</small></button></div>
-<div class="step-label step-two"><span>02</span><div><b>What are you looking for?</b><small>Choose a category to continue</small></div></div>
-<div class="category-grid discovery-categories"><button class="category-card sport-card" data-category="SPORT"><span class="category-content"><b>SPORT</b><small>Training, running and active essentials.</small><i>Explore sport ↗</i></span></button><button class="category-card travel-card" data-category="TRAVEL"><span class="category-content"><b>TRAVEL</b><small>Pack smarter and explore further.</small><i>Explore travel ↗</i></span></button><button class="category-card gadget-card" data-category="GADGETS"><span class="category-content"><b>GADGETS</b><small>Useful tech for everyday life.</small><i>Explore gadgets ↗</i></span></button></div>
-<div class="subcat-panel" id="subcatPanel" hidden><div class="subcat-heading"><div><div class="eyebrow">03 / REFINE YOUR SEARCH</div><h3 id="subcatTitle">Choose a subcategory</h3></div><button id="changeSelection" class="text-link">Change selection ↗</button></div><div class="subcat-list" id="subcatList"></div></div></section>
-<section class="featured section-wrap" id="results"><div class="section-heading featured-heading"><div><div class="eyebrow" id="resultsEyebrow">THE HEMPIRES EDIT</div><h2 id="resultsTitle">Discover <em>good finds.</em></h2><p id="resultsSummary" class="results-summary">Choose a budget and category to explore the catalogue.</p></div><button class="text-link" id="clearFilters">Clear selection ↗</button></div>
-<div class="filter-bar"><div class="filter-pills"><button class="filter-pill active" data-filter="ALL">All finds</button><button class="filter-pill" data-filter="SPORT">Sport</button><button class="filter-pill" data-filter="TRAVEL">Travel</button><button class="filter-pill" data-filter="GADGETS">Gadgets</button></div>
-<label class="sort-label">SORT <select id="sortSelect"><option value="daily">Most clicked today</option><option value="lifetime">Most clicked overall</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="new">New arrivals</option></select></label></div>
-<div class="product-grid" id="productGrid" aria-live="polite"></div><div class="catalogue-note">Shopee Malaysia catalogue · Prices and availability may change. Check the marketplace listing before purchasing.</div><div class="center-action"><button class="btn btn-outline" id="showMore">Explore more finds ↗</button></div></section>
-<section class="most-clicked-band"><div><div class="eyebrow">WHAT PEOPLE ARE EXPLORING</div><h2>Most clicked <em>today.</em></h2><p>Product-level click counts, refreshed daily. Clicks show interest, not purchases or sales.</p></div><a class="btn btn-light" href="#results" id="viewTrending">Explore trending ↗</a></section>
-<section class="manifesto" id="story"><div class="manifesto-image"></div><div class="manifesto-copy"><div class="eyebrow">THE HEMPIRES MINDSET</div><h2>Life is out there.<br><em>Go meet it.</em></h2><p>From early morning miles to your next boarding call, HEMPIRES brings together practical finds for people who would rather be out there.</p><a href="#discover" class="btn btn-light">Find your next essential ↗</a></div></section>
-<section class="seo-copy section-wrap"><div class="eyebrow">DISCOVER WITH HEMPIRES</div><h2>Find products that fit <em>your budget.</em></h2><p>HEMPIRES is a product discovery catalogue for shoppers in Malaysia. Browse sport accessories, travel essentials and useful gadgets by price range, then visit the marketplace listing to check the latest price, product details and availability. We aim to make product discovery simpler with curated categories and budget-led browsing.</p></section></main>
-<footer class="site-footer"><div class="footer-top"><a class="brand footer-brand" href="/"><span class="brand-name">HEMPIRES</span><span class="brand-tag">RUN & GO</span></a><p>Move more. Explore more.</p><div class="footer-links"><a href="#discover">Discover</a><a href="#story">About</a><a href="admin.html">Admin</a><a href="builder.html">Design Studio</a><a href="privacy.html">Privacy</a></div></div><div class="footer-bottom"><span>© <span id="year"></span> HEMPIRES. All rights reserved.</span><span>Affiliate disclosure: We may earn a commission from qualifying purchases.</span><span>Prices subject to marketplace changes.</span></div></footer>
-<div class="search-panel" id="searchPanel" aria-hidden="true"><div class="search-panel-inner"><input id="searchInput" type="search" placeholder="Search products, sport, travel, gadgets…"><button id="closeSearch" aria-label="Close search">✕</button></div></div>
-<div class="viewer" id="viewer" aria-hidden="true"><button class="viewer-close" id="viewerClose">✕</button><div class="viewer-stage" id="viewerStage"><img id="viewerImage" alt="Product image"></div><div class="viewer-controls"><button id="zoomOut">−</button><button id="zoomIn">+</button><button id="zoomReset">Reset</button><span id="viewerCount"></span></div><div class="viewer-thumbs" id="viewerThumbs"></div></div>
-<script src="theme.js"></script><script src="app.js"></script></body></html>
+
+<section class="hero" id="hero">
+
+  <div class="hero-copy">
+    <div class="eyebrow">
+      <span class="eyebrow-line"></span>
+      YOUR NEXT ESSENTIAL STARTS HERE
+    </div>
+
+    <h1>Find your next.<br><em>Go beyond.</em></h1>
+
+    <p>
+      Explore useful finds for sport, travel and everyday tech.
+      Choose your budget, pick what you need, and discover
+      products in one place.
+    </p>
+
+    <div class="hero-actions">
+      <a class="btn btn-dark" href="#discover">Explore the catalogue ↗</a>
+      <a class="text-link" href="#how-it-works">How it works ↓</a>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="hero-photo hero-photo-main"
+      role="img"
+      aria-label="Runner on a scenic trail">
+    </div>
+
+    <div class="hero-photo hero-photo-small"
+      role="img"
+      aria-label="Travel landscape">
+    </div>
+  </div>
+
+  <div class="hero-bottom">
+    <span>SPORT / TRAVEL / GADGETS</span>
+    <span>SHOPEE MALAYSIA · MYR</span>
+  </div>
+
+</section>
+
+<section class="intro-strip" id="introStrip">
+  <span class="strip-mark">H.</span>
+  <p>Less searching. <b>More discovering.</b></p>
+  <span class="strip-side">CHOOSE YOUR BUDGET. FIND YOUR THING.</span>
+</section>
+
+<section class="discovery section-wrap" id="discovery">
+
+  <div class="section-heading">
+    <div>
+      <div class="eyebrow">A BETTER WAY TO BROWSE</div>
+      <h2>Start with your <em>budget.</em></h2>
+    </div>
+    <p>
+      Pick a price range first.<br>
+      Then choose what you're looking for.
+    </p>
+  </div>
+
+  <div class="step-label">
+    <span>01</span>
+    <div>
+      <b>What's your budget?</b>
+      <small>Choose a price range in Malaysian Ringgit</small>
+    </div>
+  </div>
+
+  <div class="budget-grid" id="budgetGrid">
+    <button class="budget-card active" data-budget="under50">
+      <span>UNDER</span>
+      <strong>RM50</strong>
+      <small>Everyday finds</small>
+    </button>
+
+    <button class="budget-card" data-budget="51to100">
+      <span>RM51 —</span>
+      <strong>RM100</strong>
+      <small>Smart everyday picks</small>
+    </button>
+
+    <button class="budget-card" data-budget="above100">
+      <span>ABOVE</span>
+      <strong>RM100</strong>
+      <small>Premium picks</small>
+    </button>
+  </div>
+
+  <div class="step-label step-two">
+    <span>02</span>
+    <div>
+      <b>What are you looking for?</b>
+      <small>Choose a category to continue</small>
+    </div>
+  </div>
+
+  <div class="category-grid discovery-categories">
+
+    <button class="category-card sport-card" data-category="SPORT">
+      <span class="category-content">
+        <b>SPORT</b>
+        <small>Training, running and active essentials.</small>
+        <i>Explore sport ↗</i>
+      </span>
+    </button>
+
+    <button class="category-card travel-card" data-category="TRAVEL">
+      <span class="category-content">
+        <b>TRAVEL</b>
+        <small>Pack smarter and explore further.</small>
+        <i>Explore travel ↗</i>
+      </span>
+    </button>
+
+    <button class="category-card gadget-card" data-category="GADGETS">
+      <span class="category-content">
+        <b>GADGETS</b>
+        <small>Useful tech for everyday life.</small>
+        <i>Explore gadgets ↗</i>
+      </span>
+    </button>
+
+  </div>
+
+  <div class="subcat-panel" id="subcatPanel" hidden>
+    <div class="subcat-heading">
+      <div>
+        <div class="eyebrow">03 / REFINE YOUR SEARCH</div>
+        <h3 id="subcatTitle">Choose a subcategory</h3>
+      </div>
+      <button id="changeSelection" class="text-link">Change selection ↗</button>
+    </div>
+    <div class="subcat-list" id="subcatList"></div>
+  </div>
+
+</section>
+
+<section class="featured section-wrap" id="featured">
+
+  <div class="section-heading featured-heading">
+    <div>
+      <div class="eyebrow" id="resultsEyebrow">THE HEMPIRES EDIT</div>
+      <h2 id="resultsTitle">Discover <em>good finds.</em></h2>
+      <p id="resultsSummary" class="results-summary">
+        Choose a budget and category to explore the catalogue.
+      </p>
+    </div>
+    <button class="text-link" id="clearFilters">Clear selection ↗</button>
+  </div>
+
+  <div class="filter-bar">
+    <div class="filter-pills">
+      <button class="filter-pill active" data-filter="ALL">All finds</button>
+      <button class="filter-pill" data-filter="SPORT">Sport</button>
+      <button class="filter-pill" data-filter="TRAVEL">Travel</button>
+      <button class="filter-pill" data-filter="GADGETS">Gadgets</button>
+    </div>
+
+    <label class="sort-label">
+      SORT
+      <select id="sortSelect">
+        <option value="daily">Most clicked today</option>
+        <option value="lifetime">Most clicked overall</option>
+        <option value="low">Price: low to high</option>
+        <option value="high">Price: high to low</option>
+        <option value="new">New arrivals</option>
+      </select>
+    </label>
+  </div>
+
+  <div class="product-grid" id="productGrid" aria-live="polite"></div>
+
+  <div class="catalogue-note">
+    Shopee Malaysia catalogue · Prices and availability may change.
+    Check the marketplace listing before purchasing.
+  </div>
+
+  <div class="center-action">
+    <button class="btn btn-outline" id="showMore">Explore more finds ↗</button>
+  </div>
+
+</section>
+
+<section class="most-clicked-band" id="trending">
+  <div>
+    <div class="eyebrow">WHAT PEOPLE ARE EXPLORING</div>
+    <h2>Most clicked <em>today.</em></h2>
+    <p>
+      Product-level click counts, refreshed daily.
+      Clicks show interest, not purchases or sales.
+    </p>
+  </div>
+  <a class="btn btn-light" href="#results" id="viewTrending">Explore trending ↗</a>
+</section>
+
+<section class="manifesto" id="manifesto">
+  <div class="manifesto-image"></div>
+
+  <div class="manifesto-copy">
+    <div class="eyebrow">THE HEMPIRES MINDSET</div>
+    <h2>Life is out there.<br><em>Go meet it.</em></h2>
+    <p>
+      From early morning miles to your next boarding call,
+      HEMPIRES brings together practical finds for people
+      who would rather be out there.
+    </p>
+    <a href="#discover" class="btn btn-light">Find your next essential ↗</a>
+  </div>
+</section>
+
+<section class="seo-copy section-wrap" id="seoCopy">
+  <div class="eyebrow">DISCOVER WITH HEMPIRES</div>
+  <h2>Find products that fit <em>your budget.</em></h2>
+  <p>
+    HEMPIRES is a product discovery catalogue for shoppers in Malaysia.
+    Browse sport accessories, travel essentials and useful gadgets by
+    price range, then visit the marketplace listing to check the latest
+    price, product details and availability. We aim to make product
+    discovery simpler with curated categories and budget-led browsing.
+  </p>
+</section>
+
+</main>
+
+<footer class="site-footer">
+
+  <div class="footer-top">
+    <a class="brand footer-brand" href="/">
+      <span class="brand-name">HEMPIRES</span>
+      <span class="brand-tag">RUN & GO</span>
+    </a>
+
+    <p>Move more. Explore more.</p>
+
+    <div class="footer-links">
+      <a href="#discover">Discover</a>
+      <a href="#story">About</a>
+      <a href="privacy.html">Privacy</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© <span id="year"></span> HEMPIRES. All rights reserved.</span>
+    <span>Affiliate disclosure: We may earn a commission from qualifying purchases.</span>
+    <span>Prices subject to marketplace changes.</span>
+  </div>
+
+</footer>
+
+<div class="search-panel" id="searchPanel" aria-hidden="true">
+  <div class="search-panel-inner">
+    <input id="searchInput" type="search" placeholder="Search products, sport, travel, gadgets…">
+    <button id="closeSearch" aria-label="Close search">✕</button>
+  </div>
+</div>
+
+<div class="viewer" id="viewer" aria-hidden="true">
+  <button class="viewer-close" id="viewerClose">✕</button>
+  <div class="viewer-stage" id="viewerStage">
+    <img id="viewerImage" alt="Product image">
+  </div>
+  <div class="viewer-controls">
+    <button id="zoomOut">−</button>
+    <button id="zoomIn">+</button>
+    <button id="zoomReset">Reset</button>
+    <span id="viewerCount"></span>
+  </div>
+  <div class="viewer-thumbs" id="viewerThumbs"></div>
+</div>
+
+<script src="theme.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
