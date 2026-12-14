@@ -1,34 +1,66 @@
-# HEMPIRES — RUN & GO | MASTER STUDIO
+# HEMPIRES V2.0 — RUN & GO
 
-## What is included
-- Existing Shopee Malaysia catalogue, product management, affiliate redirect and daily/lifetime click tracking retained.
-- Owner-only Admin and Master Studio pages protected by the Worker session cookie.
-- Live theme publishing through `/api/admin/theme` into D1 `site_settings`.
-- Public theme delivery through `/api/theme` and automatic application on the homepage.
-- Master Studio controls for homepage copy, navigation labels, footer copy, colour palette, typography, heading/body sizes, section spacing, content width, card/button radius, borders, image URLs and custom CSS.
-- Section visibility, ordering, adding/removing custom content sections, desktop/mobile responsive preview via the actual homepage iframe.
-- Local draft save, JSON export/import, undo/redo and up to 30 published theme versions with restore.
-- Image assets are URL-based as requested; no R2 binding or upload service is required.
-- Budget bands: RM1–RM50, RM51–RM100, above RM100.
-- Public footer contains Discover, About and Privacy only.
+## Platform structure
+- SHOP: SPORT, TRAVEL and GADGETS product catalogue.
+- EXPLORE: Malaysia travel discovery, organized by state (no district hierarchy).
+- SEASONAL: optional campaign tab. Disabled by default; owner can enable/disable it and set campaign dates from Master Studio.
+- One owner login and one HEMPIRES MASTER STUDIO with Shop Studio, Explore Studio and Seasonal management.
+- Global search across products, destinations, travel guides, booking links and visible seasonal items.
+- English/Bahasa Melayu fields for product, destination and article content.
 
-## Important deployment note
-This package is prepared for the existing Cloudflare Worker + D1 + Assets project. It does not itself deploy to Cloudflare. The currently live Worker version must be replaced with `worker/index.js` from this package, and the new D1 migration must be applied once.
+## Included
+- Existing product catalogue, affiliate redirect and product click counters retained.
+- Additive D1 migration `0005_platform_modules.sql`; no existing products or click history are dropped.
+- Shop Studio: add/edit/delete products, image URL, gallery URLs, optional muted autoplay product video URL, bilingual title/description, MYR price and Shopee affiliate URL.
+- Explore Studio: add/edit/delete destinations, state, bilingual copy, image/gallery/video URLs, travel booking links, article manager and related product IDs that render tracked product recommendations on destination/article pages.
+- Explore page layout manager: reorder and hide sections; drag-and-drop in the section list.
+- Seasonal manager: enable/disable audience tab, campaign title, optional start/end dates, seasonal product manager and Shopee affiliate redirect.
+- Master Studio: existing theme settings, custom sections, draft, publish and theme version history; section rows support drag-and-drop reordering.
+- External media URLs are the primary method. Cloudflare R2 is optional and is not configured as an automatic backup in this version.
+- Existing single-login Worker session is used by the Master Studio; Shop, Explore and Seasonal managers share the same login.
 
-## Deploy tonight
-1. Replace the matching files in the GitHub repository with the contents of this package. Keep the folder paths intact.
-2. In Cloudflare D1, apply the new migration: `npx wrangler d1 migrations apply hempires-db --remote`.
-3. Confirm the `ADMIN_TOKEN` secret already exists. Do not paste it into any frontend file or GitHub.
-4. Commit/push the changes to the connected GitHub repository, or run `npx wrangler deploy` from this project if deploying with Wrangler.
-5. Open the website, then visit `/builder.html`. Sign in using the existing owner access token when prompted.
-6. Make a small test change and click **Publish live**. Open the homepage in a new tab to confirm it appears.
-7. Open `/admin.html` to confirm product management still loads. Test one existing product and its affiliate link before making further changes.
+## Important limitations / manual integrations
+- Travelpayouts is supported as a manually entered partner URL in Explore Studio. This package does not create a Travelpayouts account, approve a partner, generate partner links or connect a live booking API.
+- Shopee affiliate URLs are entered manually. Shopee Affiliate API is not connected.
+- Seasonal products redirect directly to the stored Shopee affiliate URL.
+- External image/video URLs must be publicly accessible and permit embedding/hotlinking. R2 backup is optional future work.
+- Product and travel link clicks are tracked through Worker redirects. Click counts are clicks, not unique visitors or confirmed sales.
+- No cart, checkout, payment, customer account or in-site booking flow.
+- Save Draft for the existing visual theme editor is browser-local. Publish Live saves the shared published theme in D1.
+- Explore content is bilingual when both English and BM fields are filled; the site does not automatically translate missing content.
 
-## Database migration
-`migrations/0004_theme_versions.sql` creates the version-history table. Existing product tables and click counts are not dropped or modified.
+## Deployment overview
+This is a Cloudflare Worker + D1 + Static Assets project.
+- Worker entry: `worker/index.js`
+- Public files: `public/`
+- D1 migrations: `migrations/`
+- Config: `wrangler.toml`
 
-## Notes
-- The Studio saves drafts in the current browser only. Published themes and version history are stored in D1 and shared across visitors/devices.
-- Custom CSS is owner-controlled and capped at 15,000 characters in the Studio.
-- The homepage remains a catalogue only. It has no cart, checkout or payment processing.
-- Shopee Affiliate API is not connected. Product listings and affiliate links remain manually managed.
+### Required database migration
+Apply `migrations/0005_platform_modules.sql` once to the existing `hempires-db` database after migrations 0001–0004 have already been applied.
+
+Using Wrangler CLI:
+```bash
+npx wrangler d1 migrations apply hempires-db --remote
+```
+
+Or use Cloudflare Dashboard → D1 → `hempires-db` → Console and run the SQL from `migrations/0005_platform_modules.sql` once. Do not run it twice because SQLite `ALTER TABLE ADD COLUMN` statements are not repeatable.
+
+### Deploy
+1. Keep the existing Cloudflare D1 database binding and `ADMIN_TOKEN` Worker secret.
+2. Apply migration 0005 before deploying the new Worker code.
+3. Replace the repository files with this package while preserving folder structure.
+4. Commit/push to the GitHub repository connected to Cloudflare, or deploy with Wrangler.
+5. Wait until Cloudflare reports the deployment is Ready.
+6. Open the site and test SHOP, `/explore`, search and the seasonal-disabled state.
+7. Open `/builder.html`, sign in once with the existing owner access token, then use Shop Studio, Explore Studio and Seasonal.
+8. Add a test destination and article, test a booking URL, and test one product affiliate redirect.
+9. Enable Seasonal only when a campaign is ready. It is disabled by default.
+
+## Existing data safety
+Migration 0005 only adds columns/tables/settings. It does not delete or rewrite existing product rows, product affiliate URLs, product total click counts or daily click history. Back up the D1 database before applying migrations as a normal deployment precaution.
+
+## Release notes
+- Version: HEMPIRES V2.0
+- Main tabs: SHOP / EXPLORE / SEASONAL (Seasonal is optional and disabled by default).
+- Explore navigation is by Malaysia state, not districts.
