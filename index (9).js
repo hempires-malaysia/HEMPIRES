@@ -831,7 +831,7 @@ export default {
       return env.ASSETS.fetch(new Request(target,request));
     }
     if (request.method === "GET" && (path === "/shop" || path === "/shop/")) {
-      const target=new URL(request.url);target.pathname="/index.html";
+      const target=new URL(request.url);target.pathname="/shop.html";
       const assetResponse=await env.ASSETS.fetch(new Request(target,request));
       const headers=new Headers(assetResponse.headers);
       headers.set("X-HEMPIRES-Route","shop");
