@@ -817,7 +817,10 @@ export default {
     }
     if (request.method === "GET" && (path === "/shop" || path === "/shop/")) {
       const target=new URL(request.url);target.pathname="/index.html";
-      return env.ASSETS.fetch(new Request(target,request));
+      const assetResponse=await env.ASSETS.fetch(new Request(target,request));
+      const headers=new Headers(assetResponse.headers);
+      headers.set("X-HEMPIRES-Route","shop");
+      return new Response(assetResponse.body,{status:assetResponse.status,statusText:assetResponse.statusText,headers});
     }
 
     // Public website assets

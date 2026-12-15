@@ -34,4 +34,16 @@ function closeViewer(){$("#viewer").classList.remove("open");document.body.style
 $("#viewerClose").addEventListener("click",closeViewer);$("#zoomIn").addEventListener("click",()=>setZoom(zoom+.35));$("#zoomOut").addEventListener("click",()=>setZoom(zoom-.35));$("#zoomReset").addEventListener("click",()=>setZoom(1));$("#viewerThumbs").addEventListener("click",e=>{const b=e.target.closest("[data-thumb]");if(b){imgIndex=+b.dataset.thumb;setZoom(1);}});$("#viewerImage").addEventListener("dblclick",()=>setZoom(zoom===1?2:1));
 const stage=$("#viewerStage");stage.addEventListener("pointerdown",e=>{if(zoom>1){drag=true;last={x:e.clientX,y:e.clientY};stage.setPointerCapture(e.pointerId);}});stage.addEventListener("pointermove",e=>{if(drag&&last){px+=e.clientX-last.x;py+=e.clientY-last.y;last={x:e.clientX,y:e.clientY};$("#viewerImage").style.transform=`translate(${px}px,${py}px) scale(${zoom})`;}});stage.addEventListener("pointerup",()=>{drag=false;last=null;});stage.addEventListener("wheel",e=>{e.preventDefault();setZoom(zoom+(e.deltaY<0?.15:-.15));},{passive:false});stage.addEventListener("touchstart",e=>{if(e.touches.length===2){pinch=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);pinchZoom=zoom;}},{passive:true});stage.addEventListener("touchmove",e=>{if(e.touches.length===2){const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);setZoom(pinchZoom*d/pinch);}},{passive:true});document.addEventListener("keydown",e=>{if(e.key==="Escape"){closeViewer();panel.classList.remove("open");}});
 window.addEventListener("hempires:language",()=>render());
-load();
+// Explicit, reliable header routing: keep SHOP, EXPLORE and DISCOVER distinct.
+document.addEventListener("click",e=>{
+  const link=e.target.closest("a[data-hempires-route]");
+  if(!link)return;
+  const route=link.dataset.hempiresRoute;
+  const target=route==="shop"?"/shop":route==="explore"?"/explore":"/#discover";
+  if(route){e.preventDefault();window.location.assign(target);}
+},true);
+load().then(()=>{
+  if(location.pathname==="/shop"||location.pathname==="/shop/"){
+    requestAnimationFrame(()=>document.querySelector("#featured")?.scrollIntoView({block:"start"}));
+  }
+});

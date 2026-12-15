@@ -80,3 +80,10 @@ For the existing production database, deploy application files only. Do not re-r
 - No new D1 migration is required for the existing V2.0 database. Do not rerun migration 0005.
 
 See `DEPLOYMENT_GUIDE.md` before uploading.
+
+
+## Navigation routes (V2.1.2)
+- `/shop` opens the product catalogue and scrolls to the product results.
+- `/explore` opens Malaysia travel discovery.
+- `/#discover` returns to the homepage Discover section.
+No database migration is required for this navigation fix.
