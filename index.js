@@ -606,9 +606,7 @@ export default {
 
       const category = clean(url.searchParams.get("category"), 20);
       const query = clean(url.searchParams.get("q"), 100);
-      // When a visitor selects a global-search result, load that exact product
-      // even if it is outside the default 200-item catalogue window.
-      const productId = clean(url.searchParams.get("id"), 64);
+      const productId = clean(url.searchParams.get("id"), 80);
       const day = today();
 
       let sql = `
@@ -620,6 +618,7 @@ export default {
       `;
       const values = [day];
 
+      // Search-result deep link: return the exact active product by ID.
       if (productId) {
         sql += " AND p.id=?";
         values.push(productId);

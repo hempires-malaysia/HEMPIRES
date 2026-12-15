@@ -71,7 +71,7 @@ document.addEventListener("click",e=>{
   if(route){e.preventDefault();window.location.assign(target);}
 },true);
 load().then(()=>{
-  // Do not override the selected-product scroll with the default SHOP scroll.
+  // Do not override the product-focus scroll after a search-result click.
   if(!focusProduct && (location.pathname==="/shop"||location.pathname==="/shop/")){
     requestAnimationFrame(()=>document.querySelector("#featured")?.scrollIntoView({block:"start"}));
   }
