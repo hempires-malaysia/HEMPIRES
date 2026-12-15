@@ -66,3 +66,7 @@ If any test fails, stop and report the exact page, action and error message. Do 
 - Repeat for an article/guide to verify its counter is independent from destination counters.
 - Counts are raw detail-page opens, so reopening or refreshing a detail page increments the counter again.
 - This release uses the existing `content_clicks` table. Do not run any migration SQL.
+
+
+## V2.5.1 deployment note
+Upload the complete archive contents to the repository root and preserve the `public/` and `worker/` directories. Cloudflare serves site files from `./public`; the live homepage is `public/index.html`. The Worker entrypoint is `worker/index.js`. Do not upload only loose files. No D1 migration is required.
