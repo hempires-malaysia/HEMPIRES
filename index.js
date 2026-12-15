@@ -229,7 +229,7 @@ export default {
         ok: true,
         brand: "HEMPIRES",
         marketplace: "Shopee Malaysia",
-        version: "2.1.0"
+        version: "2.1.6"
       }, 200, headers);
     }
 
@@ -486,30 +486,45 @@ export default {
       if (!env.DB) return json({destinations:[],articles:[]},200,headers);
       const state=clean(url.searchParams.get("state"),60);
       const like=state?`%${state}%`:null;
+      const day=today();
+      const destinationSql=`SELECT d.*,
+        COALESCE((SELECT SUM(c.clicks) FROM content_clicks c WHERE c.content_type='destination' AND c.content_id=d.id AND c.click_date=?),0) AS daily_clicks,
+        COALESCE((SELECT SUM(c.clicks) FROM content_clicks c WHERE c.content_type='destination' AND c.content_id=d.id),0) AS total_clicks
+        FROM destinations d WHERE d.is_active=1`;
+      const articleSql=`SELECT a.*,
+        COALESCE((SELECT SUM(c.clicks) FROM content_clicks c WHERE c.content_type='article' AND c.content_id=a.id AND c.click_date=?),0) AS daily_clicks,
+        COALESCE((SELECT SUM(c.clicks) FROM content_clicks c WHERE c.content_type='article' AND c.content_id=a.id),0) AS total_clicks
+        FROM articles a WHERE a.is_active=1`;
       const [d,a]=await Promise.all([
-        state?env.DB.prepare("SELECT * FROM destinations WHERE is_active=1 AND state LIKE ? ORDER BY sort_order,title_en").bind(like).all():env.DB.prepare("SELECT * FROM destinations WHERE is_active=1 ORDER BY sort_order,title_en LIMIT 100").all(),
-        state?env.DB.prepare("SELECT * FROM articles WHERE is_active=1 AND state LIKE ? ORDER BY published_at DESC LIMIT 100").bind(like).all():env.DB.prepare("SELECT * FROM articles WHERE is_active=1 ORDER BY published_at DESC LIMIT 100").all()
+        state?env.DB.prepare(destinationSql+" AND d.state LIKE ? ORDER BY d.sort_order,d.title_en").bind(day,like).all():env.DB.prepare(destinationSql+" ORDER BY d.sort_order,d.title_en LIMIT 100").bind(day).all(),
+        state?env.DB.prepare(articleSql+" AND a.state LIKE ? ORDER BY a.published_at DESC LIMIT 100").bind(day,like).all():env.DB.prepare(articleSql+" ORDER BY a.published_at DESC LIMIT 100").bind(day).all()
       ]);
-      return json({destinations:(d.results||[]).map(x=>({...x,gallery:safeJson(x.gallery_json)})),articles:a.results||[]},200,headers);
+      return json({destinations:(d.results||[]).map(x=>({...x,gallery:safeJson(x.gallery_json)})),articles:a.results||[],date:day},200,headers);
     }
     if (path.startsWith("/api/destination/") && request.method === "GET") {
       if (!env.DB) return json({error:"Not found"},404,headers);
       const slug=decodeURIComponent(path.slice("/api/destination/".length));
       const d=await env.DB.prepare("SELECT * FROM destinations WHERE slug=? AND is_active=1").bind(slug).first();
       if (!d) return json({error:"Destination not found"},404,headers);
+      const day=today();
+      await env.DB.prepare("INSERT INTO content_clicks(content_type,content_id,click_date,clicks) VALUES('destination',?,?,1) ON CONFLICT(content_type,content_id,click_date) DO UPDATE SET clicks=clicks+1").bind(d.id,day).run();
+      const clickStats=await env.DB.prepare("SELECT COALESCE(SUM(CASE WHEN click_date=? THEN clicks ELSE 0 END),0) AS daily_clicks,COALESCE(SUM(clicks),0) AS total_clicks FROM content_clicks WHERE content_type='destination' AND content_id=?").bind(day,d.id).first();
       const links=await env.DB.prepare("SELECT * FROM travel_links WHERE destination_id=? AND is_active=1 ORDER BY created_at DESC").bind(d.id).all();
       const ids=safeJson(d.related_product_ids_json,[]).filter(x=>typeof x==="string").slice(0,20);
       const related=ids.length?await env.DB.prepare(`SELECT id,title,title_ms,price,currency,image_url,category FROM products WHERE is_active=1 AND id IN (${ids.map(()=>"?").join(",")})`).bind(...ids).all():{results:[]};
-      return json({destination:{...d,gallery:safeJson(d.gallery_json)},links:links.results||[],relatedProducts:related.results||[]},200,headers);
+      return json({destination:{...d,...clickStats,gallery:safeJson(d.gallery_json)},links:links.results||[],relatedProducts:related.results||[]},200,headers);
     }
     if (path.startsWith("/api/article/") && request.method === "GET") {
       if (!env.DB) return json({error:"Not found"},404,headers);
       const slug=decodeURIComponent(path.slice("/api/article/".length));
       const a=await env.DB.prepare("SELECT * FROM articles WHERE slug=? AND is_active=1").bind(slug).first();
       if(!a)return json({error:"Article not found"},404,headers);
+      const day=today();
+      await env.DB.prepare("INSERT INTO content_clicks(content_type,content_id,click_date,clicks) VALUES('article',?,?,1) ON CONFLICT(content_type,content_id,click_date) DO UPDATE SET clicks=clicks+1").bind(a.id,day).run();
+      const clickStats=await env.DB.prepare("SELECT COALESCE(SUM(CASE WHEN click_date=? THEN clicks ELSE 0 END),0) AS daily_clicks,COALESCE(SUM(clicks),0) AS total_clicks FROM content_clicks WHERE content_type='article' AND content_id=?").bind(day,a.id).first();
       const ids=safeJson(a.related_product_ids_json,[]).filter(x=>typeof x==="string").slice(0,20);
       const related=ids.length?await env.DB.prepare(`SELECT id,title,title_ms,price,currency,image_url,category FROM products WHERE is_active=1 AND id IN (${ids.map(()=>"?").join(",")})`).bind(...ids).all():{results:[]};
-      return json({article:a,relatedProducts:related.results||[]},200,headers);
+      return json({article:{...a,...clickStats},relatedProducts:related.results||[]},200,headers);
     }
     if (path === "/api/seasonal" && request.method === "GET") {
       const frow=env.DB?await env.DB.prepare("SELECT setting_value FROM site_settings WHERE setting_key='features'").first():null;

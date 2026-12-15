@@ -92,3 +92,11 @@ No database migration is required for this navigation fix.
 ## V2.1.5 Budget Label Language Fix
 
 Adds Malay translations for the three budget-card labels (UNDER, middle range, ABOVE). No database migration is required.
+
+
+## V2.1.6 Explore click statistics
+- Explore destination cards and travel-guide/article cards display `Clicks Today` and `Total Clicks` (BM labels when Bahasa Melayu is selected).
+- Opening a destination or article detail page records one content view in the existing `content_clicks` D1 table. Reloading/reopening the detail page is counted again; these are raw views/clicks, not unique visitors.
+- Explore list APIs return daily and lifetime counts; detail pages show the count including the current visit.
+- Existing `/go/travel/:id` booking-link tracking is retained.
+- No D1 migration is required. Existing data and product click tracking are preserved.

@@ -1,4 +1,4 @@
-# HEMPIRES V2.1 — Deployment Guide
+# HEMPIRES V2.1.6 — Deployment Guide
 
 This package is a code update for the existing HEMPIRES V2.0 deployment.
 
@@ -16,7 +16,7 @@ A Time Travel bookmark is useful for restore points, but it is not the same as a
 ## Upload to GitHub
 
 1. Keep a copy of the current GitHub repository ZIP as a code backup.
-2. Download and extract `HEMPIRES_V2.1_COMPLETE.zip`.
+2. Download and extract `HEMPIRES_V2.1.6_COMPLETE.zip`.
 3. Open the extracted `HEMPIRES-main` folder.
 4. Upload the **contents inside** `HEMPIRES-main` to the root of the existing GitHub repository. Do not upload an extra enclosing `HEMPIRES-main` folder.
 5. Preserve the folder structure, especially `public/`, `worker/`, and `migrations/`.
@@ -57,3 +57,12 @@ If any test fails, stop and report the exact page, action and error message. Do 
 - Images and videos use publicly accessible URLs. Cloudflare R2 upload and automatic backup are not included.
 - HEMPIRES is a discovery/catalogue platform; it does not take payment or complete bookings on the site.
 - Click counts measure tracked redirects, not confirmed orders or commission.
+
+
+## V2.1.6 Explore click counter check
+- Open Explore and note the counts shown on a destination and a travel guide card.
+- Open one card using `Explore more` / `Terokai lanjut`. Its detail page should show the updated `Clicks Today` and `Total Clicks` values.
+- Return to the Explore list and refresh; the card should show the updated counts.
+- Repeat for an article/guide to verify its counter is independent from destination counters.
+- Counts are raw detail-page opens, so reopening or refreshing a detail page increments the counter again.
+- This release uses the existing `content_clicks` table. Do not run any migration SQL.
