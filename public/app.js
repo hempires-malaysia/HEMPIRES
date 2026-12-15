@@ -1,3 +1,4 @@
+
 const $=s=>document.querySelector(s), API_BASE="";
 const subcats={SPORT:["Running Shoes","Running Accessories","Gym Equipment","Sportswear","Fitness Technology"],TRAVEL:["Backpacks","Luggage & Organisers","Travel Accessories","Outdoor & Hiking","Travel Gadgets"],GADGETS:["Audio","Mobile Accessories","Smart Wearables","Computer Accessories","Everyday Tech"]};
 const demos=[
@@ -30,6 +31,7 @@ async function load(){
   if(!focusProduct)products=demos;
  }
  render();
+ 
  if(focusProduct){
   requestAnimationFrame(()=>{
    const target=document.querySelector(`[data-product-card="${CSS.escape(focusProduct)}"]`);
@@ -70,8 +72,10 @@ document.addEventListener("click",e=>{
   const target=route==="shop"?"/shop":route==="explore"?"/explore":"/#discover";
   if(route){e.preventDefault();window.location.assign(target);}
 },true);
+
+// FIX: Jangan scroll ke Featured apabila pengguna datang melalui hasil carian.
 load().then(()=>{
-  if(location.pathname==="/shop"||location.pathname==="/shop/"){
+  if(!focusProduct && (location.pathname==="/shop"||location.pathname==="/shop/")){
     requestAnimationFrame(()=>document.querySelector("#featured")?.scrollIntoView({block:"start"}));
   }
 });
