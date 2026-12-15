@@ -1,6 +1,6 @@
 (()=>{
 const states=["Kedah","Kelantan","Terengganu","Pahang","Perlis","Pulau Pinang","Perak","Selangor","Negeri Sembilan","Melaka","Johor","Kuala Lumpur","Putrajaya","Labuan","Sabah","Sarawak"];
-const $=id=>document.getElementById(id);let lang=localStorage.getItem("hempires_lang")||"en",selected="";
+const $=id=>document.getElementById(id);let lang=localStorage.getItem("hempires_lang")==="ms"?"ms":"en",selected="";
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function translate(){const bm=lang==="ms";const toggle=$("langToggle");if(toggle)toggle.textContent=bm?"BM | EN":"EN | BM";const nav=document.querySelector(".main-nav");if(nav){const links=nav.querySelectorAll("a");if(links[0])links[0].textContent="SHOP";if(links[1])links[1].textContent=bm?"TEROKAI":"EXPLORE";}const searchBtn=$("searchBtn");if(searchBtn)searchBtn.textContent=bm?"CARI":"SEARCH";
  const seasonal=document.getElementById("seasonalNav");if(seasonal)seasonal.textContent=bm?"MUSIMAN":"SEASONAL";

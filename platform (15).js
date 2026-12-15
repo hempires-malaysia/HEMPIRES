@@ -1,12 +1,13 @@
 (()=>{
 const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 fetch("/api/features").then(r=>r.json()).then(d=>{const n=$("#seasonalNav");if(n){n.hidden=!d.features?.seasonalEnabled;if(d.features?.seasonalTitle)n.textContent=d.features.seasonalTitle;}});
-let lang=localStorage.getItem("hempires_lang")||"en";
+let lang=(localStorage.getItem("hempires_lang")==="ms"?"ms":"en");
 const input=$("#searchInput"),out=$("#globalSearchResults");
 function applyHomeLanguage(){
+ lang=localStorage.getItem("hempires_lang")==="ms"?"ms":"en";
  const bm=lang==="ms";
- const put=(sel,txt)=>{const el=$(sel);if(el)el.textContent=txt;};
- const html=(sel,txt)=>{const el=$(sel);if(el)el.innerHTML=txt;};
+ const put=(sel,txt)=>{const el=$(sel);if(el&&el.textContent!==txt)el.textContent=txt;};
+ const html=(sel,txt)=>{const el=$(sel);if(el&&el.innerHTML!==txt)el.innerHTML=txt;};
  const map=bm?{
   ".hero-copy .eyebrow":"PILIHAN PENTING ANDA BERMULA DI SINI",
   ".hero-copy h1":"Cari pilihan anda.<br><em>Terokai lebih jauh.</em>",
@@ -22,6 +23,7 @@ function applyHomeLanguage(){
   "#discover .step-label:not(.step-two) b":"Berapakah bajet anda?",
   "#discover .step-label:not(.step-two) small":"Pilih julat harga dalam Ringgit Malaysia",
   "#discover .step-two b":"Apa yang anda cari?", "#discover .step-two small":"Pilih kategori untuk teruskan",
+  ".budget-card:nth-child(1) span":"BAWAH", ".budget-card:nth-child(2) span":"JULAT SEDERHANA", ".budget-card:nth-child(3) span":"MELEBIHI",
   ".budget-card:nth-child(1) small":"Pilihan harian", ".budget-card:nth-child(2) small":"Pilihan bijak harian", ".budget-card:nth-child(3) small":"Pilihan premium",
   ".sport-card b":"SUKAN", ".sport-card small":"Larian, latihan dan keperluan aktif.", ".sport-card i":"Terokai sukan ↗",
   ".travel-card b":"KEMBARA", ".travel-card small":"Kemas dengan bijak dan terokai lebih jauh.", ".travel-card i":"Terokai kembara ↗",
@@ -50,6 +52,7 @@ function applyHomeLanguage(){
   "#sortLabel":"Sort by", "#closeSearch":"Close search", "#viewerClose":"Close viewer", "#zoomReset":"Reset",
   "#discover .section-heading .eyebrow":"A BETTER WAY TO BROWSE", "#discover .section-heading h2":"Start with your <em>budget.</em>",
   "#discover .section-heading>p":"Pick a price range first.<br>Then choose what you're looking for.",
+  ".budget-card:nth-child(1) span":"UNDER", ".budget-card:nth-child(2) span":"MID RANGE", ".budget-card:nth-child(3) span":"ABOVE",
   "#discover .step-label:not(.step-two) b":"What's your budget?", "#discover .step-label:not(.step-two) small":"Choose a price range in Malaysian Ringgit",
   "#discover .step-two b":"What are you looking for?", "#discover .step-two small":"Choose a category to continue",
   ".budget-card:nth-child(1) small":"Everyday finds", ".budget-card:nth-child(2) small":"Smart everyday picks", ".budget-card:nth-child(3) small":"Premium picks",
@@ -86,6 +89,16 @@ function applyHomeLanguage(){
 applyHomeLanguage();
 window.addEventListener("hempires:theme-applied",applyHomeLanguage);
 window.addEventListener("hempires:language",applyHomeLanguage);
+// Theme rendering and dynamic homepage updates can replace translated text.
+// Re-apply the selected language after those updates; setters are idempotent.
+let languageRepairQueued=false;
+const languageRepairObserver=new MutationObserver(()=>{
+ if(languageRepairQueued)return;
+ languageRepairQueued=true;
+ requestAnimationFrame(()=>{languageRepairQueued=false;applyHomeLanguage();});
+});
+if(document.body)languageRepairObserver.observe(document.body,{subtree:true,childList:true,characterData:true});
+
 const langButton=$("#langToggle");if(langButton)langButton.onclick=()=>{lang=lang==="en"?"ms":"en";localStorage.setItem("hempires_lang",lang);applyHomeLanguage();window.dispatchEvent(new Event("hempires:language"));};if(langButton)langButton.textContent="BM / EN";
 if(!input||!out)return;
 let timer=0,last="";

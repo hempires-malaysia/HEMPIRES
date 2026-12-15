@@ -1,10 +1,10 @@
 (()=>{
 const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 fetch("/api/features").then(r=>r.json()).then(d=>{const n=$("#seasonalNav");if(n){n.hidden=!d.features?.seasonalEnabled;if(d.features?.seasonalTitle)n.textContent=d.features.seasonalTitle;}});
-let lang=localStorage.getItem("hempires_lang")||"en";
+let lang=(localStorage.getItem("hempires_lang")==="ms"?"ms":"en");
 const input=$("#searchInput"),out=$("#globalSearchResults");
 function applyHomeLanguage(){
- lang=localStorage.getItem("hempires_lang")||"en";
+ lang=localStorage.getItem("hempires_lang")==="ms"?"ms":"en";
  const bm=lang==="ms";
  const put=(sel,txt)=>{const el=$(sel);if(el&&el.textContent!==txt)el.textContent=txt;};
  const html=(sel,txt)=>{const el=$(sel);if(el&&el.innerHTML!==txt)el.innerHTML=txt;};
@@ -52,6 +52,7 @@ function applyHomeLanguage(){
   "#sortLabel":"Sort by", "#closeSearch":"Close search", "#viewerClose":"Close viewer", "#zoomReset":"Reset",
   "#discover .section-heading .eyebrow":"A BETTER WAY TO BROWSE", "#discover .section-heading h2":"Start with your <em>budget.</em>",
   "#discover .section-heading>p":"Pick a price range first.<br>Then choose what you're looking for.",
+  ".budget-card:nth-child(1) span":"UNDER", ".budget-card:nth-child(2) span":"MID RANGE", ".budget-card:nth-child(3) span":"ABOVE",
   "#discover .step-label:not(.step-two) b":"What's your budget?", "#discover .step-label:not(.step-two) small":"Choose a price range in Malaysian Ringgit",
   "#discover .step-two b":"What are you looking for?", "#discover .step-two small":"Choose a category to continue",
   ".budget-card:nth-child(1) small":"Everyday finds", ".budget-card:nth-child(2) small":"Smart everyday picks", ".budget-card:nth-child(3) small":"Premium picks",
