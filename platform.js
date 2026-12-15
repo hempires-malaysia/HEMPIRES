@@ -139,3 +139,14 @@ input.addEventListener("input",()=>{
 });
 const searchParams=new URLSearchParams(location.search),query=searchParams.get("q"),hasTarget=searchParams.has("focusProduct")||(searchParams.has("focus")&&searchParams.has("slug"));if(query&&input&&!hasTarget){$("#searchPanel")?.classList.add("open");input.value=query;input.dispatchEvent(new Event("input"));}
 })();
+// Reliable shared navigation across Home, Shop and Explore pages.
+document.addEventListener("click",e=>{
+ const link=e.target.closest("a[data-hempires-route]");
+ if(!link)return;
+ const route=link.dataset.hempiresRoute;
+ const target=route==="shop"?"/shop":route==="explore"?"/explore":route==="discover"?"/#discover":null;
+ if(!target)return;
+ e.preventDefault();
+ if(location.pathname+location.hash===target){window.scrollTo({top:0,behavior:"smooth"});return;}
+ window.location.href=target;
+},true);
