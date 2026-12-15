@@ -87,3 +87,8 @@ See `DEPLOYMENT_GUIDE.md` before uploading.
 - `/explore` opens Malaysia travel discovery.
 - `/#discover` returns to the homepage Discover section.
 No database migration is required for this navigation fix.
+
+
+## V2.1.5 Budget Label Language Fix
+
+Adds Malay translations for the three budget-card labels (UNDER, middle range, ABOVE). No database migration is required.

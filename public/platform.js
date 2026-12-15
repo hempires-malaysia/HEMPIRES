@@ -23,6 +23,7 @@ function applyHomeLanguage(){
   "#discover .step-label:not(.step-two) b":"Berapakah bajet anda?",
   "#discover .step-label:not(.step-two) small":"Pilih julat harga dalam Ringgit Malaysia",
   "#discover .step-two b":"Apa yang anda cari?", "#discover .step-two small":"Pilih kategori untuk teruskan",
+  ".budget-card:nth-child(1) span":"BAWAH", ".budget-card:nth-child(2) span":"JULAT SEDERHANA", ".budget-card:nth-child(3) span":"MELEBIHI",
   ".budget-card:nth-child(1) small":"Pilihan harian", ".budget-card:nth-child(2) small":"Pilihan bijak harian", ".budget-card:nth-child(3) small":"Pilihan premium",
   ".sport-card b":"SUKAN", ".sport-card small":"Larian, latihan dan keperluan aktif.", ".sport-card i":"Terokai sukan ↗",
   ".travel-card b":"KEMBARA", ".travel-card small":"Kemas dengan bijak dan terokai lebih jauh.", ".travel-card i":"Terokai kembara ↗",
