@@ -1,4 +1,8 @@
 (()=>{
+const removeLanguageSwitch=()=>{document.querySelectorAll('#langToggle').forEach(el=>el.remove());document.querySelectorAll('button,a,[role="button"]').forEach(el=>{const t=(el.textContent||'').replace(/\\s+/g,' ').trim().toUpperCase();if(t==='BM / EN'||t==='EN / BM'||t==='BM | EN'||t==='EN | BM')el.remove();});};
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',removeLanguageSwitch,{once:true});}else{removeLanguageSwitch();}
+if(document.body)new MutationObserver(removeLanguageSwitch).observe(document.body,{childList:true,subtree:true});
+
 const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 fetch("/api/features").then(r=>r.json()).then(d=>{const n=$("#seasonalNav");if(n){n.hidden=!d.features?.seasonalEnabled;if(d.features?.seasonalTitle)n.textContent=d.features.seasonalTitle;}});
 let lang=("en");
@@ -82,7 +86,7 @@ function applyHomeLanguage(){
  const nav=document.querySelectorAll('.main-nav a');if(nav[0])nav[0].textContent='SHOP';if(nav[1])nav[1].textContent=bm?'TEROKAI':'EXPLORE';
  const cta=$('.header-cta');if(cta)cta.textContent=bm?'Terokai ↗':'Discover ↗';
  if(input)input.placeholder=bm?'Cari produk, destinasi dan panduan…':'Search products, destinations and guides…';
- const lb=$('#langToggle');if(lb){lb.textContent='BM / EN';lb.setAttribute('aria-label',bm?'Bahasa semasa: Bahasa Melayu. Klik untuk English':'Current language: English. Click for Bahasa Melayu');}
+ 
  // Force budget-card copy from the active language after theme/customization updates.
  const budgetCopy=bm
   ? [["BAWAH","Pilihan harian"],["JULAT SEDERHANA","Pilihan bijak harian"],["MELEBIHI","Pilihan premium"]]
@@ -108,7 +112,7 @@ const languageRepairObserver=new MutationObserver(()=>{
 });
 if(document.body)languageRepairObserver.observe(document.body,{subtree:true,childList:true,characterData:true});
 
-const langButton=$("#langToggle");if(langButton)langButton.onclick=()=>{lang=lang==="en"?"ms":"en";localStorage.setItem("hempires_lang",lang);applyHomeLanguage();window.dispatchEvent(new Event("hempires:language"));};if(langButton)langButton.textContent="BM / EN";
+
 if(!input||!out)return;
 let timer=0,last="";
 function group(title,items,kind){if(!items?.length)return "";const translated=lang==="ms"?({Products:"Produk",Destinations:"Destinasi",Articles:"Artikel"}[kind]||title):({Products:"Products",Destinations:"Destinations",Articles:"Articles"}[kind]||title);return `<section class="search-group"><h3>${translated}</h3>${items.map(x=>{const name=kind==="Products"?(lang==="ms"?(x.title_ms||x.title):(x.title||x.title_ms)):(lang==="ms"?(x.title_ms||x.title_en):(x.title_en||x.title_ms));const href=kind==="Products"?`/shop?q=${encodeURIComponent(x.title||x.title_ms||"")}`:kind==="Destinations"?`/explore.html?destination=${encodeURIComponent(x.slug)}`:`/explore.html?article=${encodeURIComponent(x.slug)}`;return `<a href="${href}"><img src="${esc(x.image_url||"")}" alt=""><span><b>${esc(name)}</b><small>${esc(x.state||x.category||kind)}</small></span></a>`}).join("")}</section>`}

@@ -315,3 +315,27 @@ button,input,select{font:inherit}
 .global-search-results small{color:#c9c1b6}
 .product-image-wrap img,.product-image-wrap video{transform:none!important}
 .product-card:hover .product-image-wrap img,.product-card:hover .product-image-wrap video{transform:none!important}
+
+/* HEMPIRES V2.4 — simplified two-door experience */
+.site-header{justify-content:space-between}
+.main-nav{margin:0 auto;gap:48px}
+.site-header .header-actions{display:none!important}
+/* Homepage: one calm landing screen; SHOP and EXPLORE live only in the top navigation. */
+body.home-page #introStrip,body.home-page #discover,body.home-page #featured,body.home-page #trending,body.home-page #manifesto,body.home-page #seoCopy,body.home-page .site-footer{display:none!important}
+body.home-page .hero{min-height:calc(100vh - 82px);align-items:center;padding-top:54px;padding-bottom:54px}
+body.home-page .hero-copy{padding-bottom:40px}
+body.home-page .hero-bottom{bottom:20px}
+body.home-page .hero-actions{display:none!important}
+/* SHOP is its own destination: budget first, then the three category choices and catalogue. */
+body.shop-page .hero,body.shop-page #introStrip,body.shop-page #trending,body.shop-page #manifesto,body.shop-page #seoCopy,body.shop-page .site-footer{display:none!important}
+body.shop-page #discover{padding-top:62px;padding-bottom:55px}
+body.shop-page #featured{padding-top:55px}
+body.shop-page .header-cta,body.shop-page .search-toggle{display:none!important}
+.discovery-categories .category-card{background:#fff!important;color:#242424!important;min-height:300px;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;border:1px solid #e5e1da!important;padding:0!important}
+.discovery-categories .category-product-image{display:block;width:100%;height:205px;object-fit:contain;object-position:center;background:#fff;padding:14px;mix-blend-mode:multiply}
+.discovery-categories .category-content{position:relative!important;inset:auto!important;padding:18px 20px 20px!important;color:#242424!important;background:#fff}
+.discovery-categories .category-content b{font-size:25px!important;color:#242424}
+.discovery-categories .category-content small{color:#77736d!important;max-width:none!important}
+.discovery-categories .category-content i{color:#242424}
+.discovery-categories .category-card.selected{outline:3px solid #f06a28!important;outline-offset:2px}
+@media(max-width:700px){.main-nav{gap:24px;margin:0 auto}.site-header{padding:0 18px}.brand-name{font-size:21px}body.home-page .hero{min-height:auto;padding-top:36px;padding-bottom:58px;grid-template-columns:1fr}body.home-page .hero-visual{min-height:320px}body.home-page .hero-copy{padding:15px 0 25px}body.shop-page #discover{padding-top:42px}.discovery-categories .category-product-image{height:190px}}

@@ -29,7 +29,8 @@
 .global-search-results small{display:block;color:#888;margin-top:3px}
 </style></head>
 
-<body>
+<body class="home-page">
+<script>document.body.classList.toggle("shop-page",location.pathname==="/shop"||location.pathname==="/shop/");document.body.classList.toggle("home-page",!document.body.classList.contains("shop-page"));</script>
 
 <header class="site-header">
   <a class="brand" href="/">
@@ -40,14 +41,7 @@
   <nav class="main-nav">
     <a href="/shop" data-hempires-route="shop">SHOP</a>
     <a href="/explore" data-hempires-route="explore">EXPLORE</a>
-    <a id="seasonalNav" href="/seasonal" hidden>SEASONAL</a>
   </nav>
-
-  <div class="header-actions">
-    <button class="icon-btn search-toggle" aria-label="Search">⌕</button>
-    <a class="header-cta" href="/#discover" data-hempires-route="discover">Discover ↗</a>
-    <button class="menu-toggle" aria-label="Menu">☰</button>
-  </div>
 </header>
 
 <main>
@@ -67,11 +61,6 @@
       Choose your budget, pick what you need, and discover
       products in one place.
     </p>
-
-    <div class="hero-actions">
-      <a class="btn btn-dark" href="/#discover">Explore the catalogue ↗</a>
-      <a class="text-link" href="#how-it-works">How it works ↓</a>
-    </div>
   </div>
 
   <div class="hero-visual">
@@ -151,6 +140,7 @@
   <div class="category-grid discovery-categories">
 
     <button class="category-card sport-card" data-category="SPORT">
+      <img class="category-product-image" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=90" alt="Running shoes, sportswear and active accessories">
       <span class="category-content">
         <b>SPORT</b>
         <small>Training, running and active essentials.</small>
@@ -158,19 +148,21 @@
       </span>
     </button>
 
-    <button class="category-card travel-card" data-category="TRAVEL">
-      <span class="category-content">
-        <b>TRAVEL</b>
-        <small>Pack smarter and explore further.</small>
-        <i>Explore travel ↗</i>
-      </span>
-    </button>
-
     <button class="category-card gadget-card" data-category="GADGETS">
+      <img class="category-product-image" src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=90" alt="Everyday technology gadget">
       <span class="category-content">
         <b>GADGETS</b>
         <small>Useful tech for everyday life.</small>
         <i>Explore gadgets ↗</i>
+      </span>
+    </button>
+
+    <button class="category-card travel-card" data-category="TRAVEL">
+      <img class="category-product-image" src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=90" alt="Travel backpack and essentials">
+      <span class="category-content">
+        <b>TRAVEL</b>
+        <small>Pack smarter and explore further.</small>
+        <i>Explore travel ↗</i>
       </span>
     </button>
 
