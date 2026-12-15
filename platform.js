@@ -4,9 +4,10 @@ fetch("/api/features").then(r=>r.json()).then(d=>{const n=$("#seasonalNav");if(n
 let lang=localStorage.getItem("hempires_lang")||"en";
 const input=$("#searchInput"),out=$("#globalSearchResults");
 function applyHomeLanguage(){
+ lang=localStorage.getItem("hempires_lang")||"en";
  const bm=lang==="ms";
- const put=(sel,txt)=>{const el=$(sel);if(el)el.textContent=txt;};
- const html=(sel,txt)=>{const el=$(sel);if(el)el.innerHTML=txt;};
+ const put=(sel,txt)=>{const el=$(sel);if(el&&el.textContent!==txt)el.textContent=txt;};
+ const html=(sel,txt)=>{const el=$(sel);if(el&&el.innerHTML!==txt)el.innerHTML=txt;};
  const map=bm?{
   ".hero-copy .eyebrow":"PILIHAN PENTING ANDA BERMULA DI SINI",
   ".hero-copy h1":"Cari pilihan anda.<br><em>Terokai lebih jauh.</em>",
@@ -86,6 +87,16 @@ function applyHomeLanguage(){
 applyHomeLanguage();
 window.addEventListener("hempires:theme-applied",applyHomeLanguage);
 window.addEventListener("hempires:language",applyHomeLanguage);
+// Theme rendering and dynamic homepage updates can replace translated text.
+// Re-apply the selected language after those updates; setters are idempotent.
+let languageRepairQueued=false;
+const languageRepairObserver=new MutationObserver(()=>{
+ if(languageRepairQueued)return;
+ languageRepairQueued=true;
+ requestAnimationFrame(()=>{languageRepairQueued=false;applyHomeLanguage();});
+});
+if(document.body)languageRepairObserver.observe(document.body,{subtree:true,childList:true,characterData:true});
+
 const langButton=$("#langToggle");if(langButton)langButton.onclick=()=>{lang=lang==="en"?"ms":"en";localStorage.setItem("hempires_lang",lang);applyHomeLanguage();window.dispatchEvent(new Event("hempires:language"));};if(langButton)langButton.textContent="BM / EN";
 if(!input||!out)return;
 let timer=0,last="";

@@ -4,21 +4,25 @@ fetch("/api/features").then(r=>r.json()).then(d=>{const n=$("#seasonalNav");if(n
 let lang=localStorage.getItem("hempires_lang")||"en";
 const input=$("#searchInput"),out=$("#globalSearchResults");
 function applyHomeLanguage(){
+ lang=localStorage.getItem("hempires_lang")||"en";
  const bm=lang==="ms";
- const put=(sel,txt)=>{const el=$(sel);if(el)el.textContent=txt;};
- const html=(sel,txt)=>{const el=$(sel);if(el)el.innerHTML=txt;};
+ const put=(sel,txt)=>{const el=$(sel);if(el&&el.textContent!==txt)el.textContent=txt;};
+ const html=(sel,txt)=>{const el=$(sel);if(el&&el.innerHTML!==txt)el.innerHTML=txt;};
  const map=bm?{
   ".hero-copy .eyebrow":"PILIHAN PENTING ANDA BERMULA DI SINI",
   ".hero-copy h1":"Cari pilihan anda.<br><em>Terokai lebih jauh.</em>",
   ".hero-copy>p":"Temui pilihan berguna untuk sukan, perjalanan dan teknologi harian. Pilih bajet, tentukan keperluan anda dan terokai produk di satu tempat.",
   ".hero-actions .btn":"Terokai katalog ↗", ".hero-actions .text-link":"Cara ia berfungsi ↓",
   "#introStrip p":"Kurang mencari. <b>Lebih banyak menemui.</b>", "#introStrip .strip-side":"PILIH BAJET. TEMUI PILIHAN ANDA.",
-  "#discovery .section-heading .eyebrow":"CARA LEBIH MUDAH UNTUK MEMILIH",
-  "#discovery .section-heading h2":"Mulakan dengan <em>bajet anda.</em>",
-  "#discovery .section-heading>p":"Pilih julat harga dahulu.<br>Kemudian pilih perkara yang anda cari.",
-  "#discovery .step-label:not(.step-two) b":"Berapakah bajet anda?",
-  "#discovery .step-label:not(.step-two) small":"Pilih julat harga dalam Ringgit Malaysia",
-  "#discovery .step-two b":"Apa yang anda cari?", "#discovery .step-two small":"Pilih kategori untuk teruskan",
+  ".hero-bottom span:first-child":"SUKAN / KEMBARA / GAJET", ".hero-bottom span:last-child":"SHOPEE MALAYSIA · MYR",
+  "#howItWorks":"Cara ia berfungsi", "#subcatTitle":"Pilih subkategori", "#resultsSummary":"Pilih bajet dan kategori untuk melihat produk.",
+  "#sortLabel":"Susun mengikut", "#closeSearch":"Tutup carian", "#viewerClose":"Tutup paparan", "#zoomReset":"Tetapkan semula",
+  "#discover .section-heading .eyebrow":"CARA LEBIH MUDAH UNTUK MEMILIH",
+  "#discover .section-heading h2":"Mulakan dengan <em>bajet anda.</em>",
+  "#discover .section-heading>p":"Pilih julat harga dahulu.<br>Kemudian pilih perkara yang anda cari.",
+  "#discover .step-label:not(.step-two) b":"Berapakah bajet anda?",
+  "#discover .step-label:not(.step-two) small":"Pilih julat harga dalam Ringgit Malaysia",
+  "#discover .step-two b":"Apa yang anda cari?", "#discover .step-two small":"Pilih kategori untuk teruskan",
   ".budget-card:nth-child(1) small":"Pilihan harian", ".budget-card:nth-child(2) small":"Pilihan bijak harian", ".budget-card:nth-child(3) small":"Pilihan premium",
   ".sport-card b":"SUKAN", ".sport-card small":"Larian, latihan dan keperluan aktif.", ".sport-card i":"Terokai sukan ↗",
   ".travel-card b":"KEMBARA", ".travel-card small":"Kemas dengan bijak dan terokai lebih jauh.", ".travel-card i":"Terokai kembara ↗",
@@ -42,10 +46,13 @@ function applyHomeLanguage(){
   ".hero-copy>p":"Explore useful finds for sport, travel and everyday tech. Choose your budget, pick what you need, and discover products in one place.",
   ".hero-actions .btn":"Explore the catalogue ↗", ".hero-actions .text-link":"How it works ↓",
   "#introStrip p":"Less searching. <b>More discovering.</b>", "#introStrip .strip-side":"CHOOSE YOUR BUDGET. FIND YOUR THING.",
-  "#discovery .section-heading .eyebrow":"A BETTER WAY TO BROWSE", "#discovery .section-heading h2":"Start with your <em>budget.</em>",
-  "#discovery .section-heading>p":"Pick a price range first.<br>Then choose what you're looking for.",
-  "#discovery .step-label:not(.step-two) b":"What's your budget?", "#discovery .step-label:not(.step-two) small":"Choose a price range in Malaysian Ringgit",
-  "#discovery .step-two b":"What are you looking for?", "#discovery .step-two small":"Choose a category to continue",
+  ".hero-bottom span:first-child":"SPORT / TRAVEL / GADGETS", ".hero-bottom span:last-child":"SHOPEE MALAYSIA · MYR",
+  "#howItWorks":"How it works", "#subcatTitle":"Choose a subcategory", "#resultsSummary":"Choose a budget and category to browse products.",
+  "#sortLabel":"Sort by", "#closeSearch":"Close search", "#viewerClose":"Close viewer", "#zoomReset":"Reset",
+  "#discover .section-heading .eyebrow":"A BETTER WAY TO BROWSE", "#discover .section-heading h2":"Start with your <em>budget.</em>",
+  "#discover .section-heading>p":"Pick a price range first.<br>Then choose what you're looking for.",
+  "#discover .step-label:not(.step-two) b":"What's your budget?", "#discover .step-label:not(.step-two) small":"Choose a price range in Malaysian Ringgit",
+  "#discover .step-two b":"What are you looking for?", "#discover .step-two small":"Choose a category to continue",
   ".budget-card:nth-child(1) small":"Everyday finds", ".budget-card:nth-child(2) small":"Smart everyday picks", ".budget-card:nth-child(3) small":"Premium picks",
   ".sport-card b":"SPORT", ".sport-card small":"Training, running and active essentials.", ".sport-card i":"Explore sport ↗",
   ".travel-card b":"TRAVEL", ".travel-card small":"Pack smarter and explore further.", ".travel-card i":"Explore travel ↗",
@@ -66,8 +73,11 @@ function applyHomeLanguage(){
   ".footer-bottom span:nth-child(2)":"Affiliate disclosure: We may earn a commission from qualifying purchases.", ".footer-bottom span:nth-child(3)":"Prices subject to marketplace changes."
  };
  Object.entries(map).forEach(([sel,txt])=>{if(txt.includes("<"))html(sel,txt);else put(sel,txt)});
+ const howLink=$(".hero-actions .text-link");if(howLink)howLink.textContent=bm?"Cara ia berfungsi ↓":"How it works ↓";
+ const searchClose=$("#closeSearch");if(searchClose)searchClose.setAttribute("aria-label",bm?"Tutup carian":"Close search");
+ const viewerClose=$("#viewerClose");if(viewerClose)viewerClose.setAttribute("aria-label",bm?"Tutup paparan":"Close viewer");
  const sortSelect=$("#sortSelect");if(sortSelect){const labels=bm?["Paling banyak diklik hari ini","Paling banyak diklik keseluruhan","Harga: rendah ke tinggi","Harga: tinggi ke rendah","Ketibaan baharu"]:["Most clicked today","Most clicked overall","Price: low to high","Price: high to low","New arrivals"];[...sortSelect.options].forEach((o,i)=>{if(labels[i])o.textContent=labels[i];});}
- const nav=document.querySelectorAll('.main-nav a');if(nav[0])nav[0].textContent=bm?'KEDAI':'SHOP';if(nav[1])nav[1].textContent=bm?'TEROKAI':'EXPLORE';
+ const nav=document.querySelectorAll('.main-nav a');if(nav[0])nav[0].textContent='SHOP';if(nav[1])nav[1].textContent=bm?'TEROKAI':'EXPLORE';
  const cta=$('.header-cta');if(cta)cta.textContent=bm?'Terokai ↗':'Discover ↗';
  if(input)input.placeholder=bm?'Cari produk, destinasi dan panduan…':'Search products, destinations and guides…';
  const lb=$('#langToggle');if(lb){lb.textContent='BM / EN';lb.setAttribute('aria-label',bm?'Bahasa semasa: Bahasa Melayu. Klik untuk English':'Current language: English. Click for Bahasa Melayu');}
@@ -76,10 +86,21 @@ function applyHomeLanguage(){
 
 applyHomeLanguage();
 window.addEventListener("hempires:theme-applied",applyHomeLanguage);
+window.addEventListener("hempires:language",applyHomeLanguage);
+// Theme rendering and dynamic homepage updates can replace translated text.
+// Re-apply the selected language after those updates; setters are idempotent.
+let languageRepairQueued=false;
+const languageRepairObserver=new MutationObserver(()=>{
+ if(languageRepairQueued)return;
+ languageRepairQueued=true;
+ requestAnimationFrame(()=>{languageRepairQueued=false;applyHomeLanguage();});
+});
+if(document.body)languageRepairObserver.observe(document.body,{subtree:true,childList:true,characterData:true});
+
 const langButton=$("#langToggle");if(langButton)langButton.onclick=()=>{lang=lang==="en"?"ms":"en";localStorage.setItem("hempires_lang",lang);applyHomeLanguage();window.dispatchEvent(new Event("hempires:language"));};if(langButton)langButton.textContent="BM / EN";
 if(!input||!out)return;
 let timer=0,last="";
-function group(title,items,kind){if(!items?.length)return "";return `<section class="search-group"><h3>${title}</h3>${items.map(x=>{const name=kind==="Products"?(lang==="ms"?(x.title_ms||x.title):(x.title||x.title_ms)):(lang==="ms"?(x.title_ms||x.title_en):(x.title_en||x.title_ms));const href=kind==="Products"?`/shop?q=${encodeURIComponent(x.title||x.title_ms||"")}`:kind==="Destinations"?`/explore.html?destination=${encodeURIComponent(x.slug)}`:`/explore.html?article=${encodeURIComponent(x.slug)}`;return `<a href="${href}"><img src="${esc(x.image_url||"")}" alt=""><span><b>${esc(name)}</b><small>${esc(x.state||x.category||kind)}</small></span></a>`}).join("")}</section>`}
+function group(title,items,kind){if(!items?.length)return "";const translated=lang==="ms"?({Products:"Produk",Destinations:"Destinasi",Articles:"Artikel"}[kind]||title):({Products:"Products",Destinations:"Destinations",Articles:"Articles"}[kind]||title);return `<section class="search-group"><h3>${translated}</h3>${items.map(x=>{const name=kind==="Products"?(lang==="ms"?(x.title_ms||x.title):(x.title||x.title_ms)):(lang==="ms"?(x.title_ms||x.title_en):(x.title_en||x.title_ms));const href=kind==="Products"?`/shop?q=${encodeURIComponent(x.title||x.title_ms||"")}`:kind==="Destinations"?`/explore.html?destination=${encodeURIComponent(x.slug)}`:`/explore.html?article=${encodeURIComponent(x.slug)}`;return `<a href="${href}"><img src="${esc(x.image_url||"")}" alt=""><span><b>${esc(name)}</b><small>${esc(x.state||x.category||kind)}</small></span></a>`}).join("")}</section>`}
 input.addEventListener("input",()=>{
  clearTimeout(timer);const q=input.value.trim();if(q.length<2){out.innerHTML="";return;}
  timer=setTimeout(async()=>{if(q===last)return;last=q;out.innerHTML="<p>Searching HEMPIRES…</p>";try{const r=await fetch("/api/search?q="+encodeURIComponent(q)),d=await r.json();out.innerHTML=group("PRODUCTS",d.products,"Products")+group("DESTINATIONS",d.destinations,"Destinations")+group("TRAVEL GUIDES",d.articles,"Articles")+
