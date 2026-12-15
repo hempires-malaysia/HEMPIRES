@@ -1,6 +1,6 @@
 (()=>{
 const states=["Kedah","Kelantan","Terengganu","Pahang","Perlis","Pulau Pinang","Perak","Selangor","Negeri Sembilan","Melaka","Johor","Kuala Lumpur","Putrajaya","Labuan","Sabah","Sarawak"];
-const $=id=>document.getElementById(id);let lang=localStorage.getItem("hempires_lang")==="ms"?"ms":"en",selected="";
+const $=id=>document.getElementById(id);let lang="en",selected="";
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function translate(){const bm=lang==="ms";const toggle=$("langToggle");if(toggle)toggle.textContent=bm?"BM | EN":"EN | BM";const nav=document.querySelector(".main-nav");if(nav){const links=nav.querySelectorAll("a");if(links[0])links[0].textContent="SHOP";if(links[1])links[1].textContent=bm?"TEROKAI":"EXPLORE";}const searchBtn=$("searchBtn");if(searchBtn)searchBtn.textContent=bm?"CARI":"SEARCH";
  const seasonal=document.getElementById("seasonalNav");if(seasonal)seasonal.textContent=bm?"MUSIMAN":"SEASONAL";
@@ -20,6 +20,6 @@ async function applyLayout(){try{const r=await fetch("/api/explore-layout"),d=aw
 $("stateGrid").addEventListener("click",e=>{const b=e.target.closest("[data-state]");if(!b)return;selected=b.dataset.state;stateList();$("contentTitle").textContent=(lang==="ms"?"Terokai ":"Explore ")+selected;loadList();});
 $("clearState").onclick=()=>{selected="";stateList();$("contentTitle").textContent=lang==="ms"?"Temui Malaysia":"Discover Malaysia";loadList();};
 $("searchBtn").onclick=()=>{const q=$("travelSearch").value.trim();if(q)location.href="/?q="+encodeURIComponent(q);};
-$("langToggle").onclick=()=>{lang=lang==="en"?"ms":"en";localStorage.setItem("hempires_lang",lang);translate();load();};
+const languageToggle=$("langToggle");if(languageToggle)languageToggle.onclick=null;
 $("year").textContent=new Date().getFullYear();translate();applyLayout();fetch("/api/features").then(r=>r.json()).then(d=>{if(d.features?.seasonalEnabled)$("seasonalNav").hidden=false;});load();
 })();

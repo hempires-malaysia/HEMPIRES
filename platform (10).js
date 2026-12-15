@@ -1,10 +1,10 @@
 (()=>{
 const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 fetch("/api/features").then(r=>r.json()).then(d=>{const n=$("#seasonalNav");if(n){n.hidden=!d.features?.seasonalEnabled;if(d.features?.seasonalTitle)n.textContent=d.features.seasonalTitle;}});
-let lang=(localStorage.getItem("hempires_lang")==="ms"?"ms":"en");
+let lang=("en");
 const input=$("#searchInput"),out=$("#globalSearchResults");
 function applyHomeLanguage(){
- lang=localStorage.getItem("hempires_lang")==="ms"?"ms":"en";
+ lang="en";
  const bm=lang==="ms";
  const put=(sel,txt)=>{const el=$(sel);if(el&&el.textContent!==txt)el.textContent=txt;};
  const html=(sel,txt)=>{const el=$(sel);if(el&&el.innerHTML!==txt)el.innerHTML=txt;};
