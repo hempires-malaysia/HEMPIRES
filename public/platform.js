@@ -3,9 +3,80 @@ const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"']/g,c=>
 fetch("/api/features").then(r=>r.json()).then(d=>{const n=$("#seasonalNav");if(n){n.hidden=!d.features?.seasonalEnabled;if(d.features?.seasonalTitle)n.textContent=d.features.seasonalTitle;}});
 let lang=localStorage.getItem("hempires_lang")||"en";
 const input=$("#searchInput"),out=$("#globalSearchResults");
-function applyHomeLanguage(){const bm=lang==="ms";const put=(sel,txt)=>{const el=$(sel);if(el)el.textContent=txt;};if(bm){put(".hero-copy .eyebrow","PILIHAN SETERUSNYA BERMULA DI SINI");const h=$(".hero-copy h1");if(h)h.innerHTML="Cari pilihan anda.<br><em>Terokai lebih jauh.</em>";put(".hero-copy>p","Temui pilihan praktikal untuk sukan, perjalanan dan teknologi harian. Pilih bajet dan cari apa yang anda perlukan.");put(".hero-actions .btn","Terokai katalog ↗");put(".hero-actions .text-link","Cara ia berfungsi ↓");put("#introStrip p","Kurang mencari. Lebih banyak menemui.");put("#discovery .section-heading h2","Mulakan dengan bajet anda.");put("#discovery .section-heading>p","Pilih julat harga, kemudian pilih kategori yang anda perlukan.");put("#discovery .step-two b","Apa yang anda cari?");put("#resultsTitle","Pilihan menarik untuk anda.");put("#trending h2","Paling banyak diklik hari ini.");put(".sport-card b","SUKAN");put(".sport-card small","Larian, latihan dan keperluan aktif.");put(".travel-card b","PERJALANAN");put(".travel-card small","Kemas dengan bijak dan terokai lebih jauh.");put(".gadget-card b","GADGET");put(".gadget-card small","Teknologi berguna untuk kehidupan harian.");put(".sport-card i","Terokai sukan ↗");put(".travel-card i","Terokai travel ↗");put(".gadget-card i","Terokai gadget ↗");put(".main-nav a[href='/shop']","KEDAI");put(".main-nav a[href='/explore']","TEROKAI");if(input)input.placeholder="Cari produk, destinasi, panduan...";}else{put(".hero-copy .eyebrow","YOUR NEXT ESSENTIAL STARTS HERE");const h=$(".hero-copy h1");if(h)h.innerHTML="Find your next.<br><em>Go beyond.</em>";put(".hero-copy>p","Explore useful finds for sport, travel and everyday tech. Choose your budget, pick what you need, and discover products in one place.");put(".hero-actions .btn","Explore the catalogue ↗");put(".hero-actions .text-link","How it works ↓");put("#discovery .section-heading h2","Start with your budget.");put("#discovery .step-two b","What are you looking for?");put(".sport-card b","SPORT");put(".sport-card small","Running, training and active essentials.");put(".sport-card i","Explore sport ↗");put(".travel-card b","TRAVEL");put(".travel-card small","Pack smarter and explore further.");put(".travel-card i","Explore travel ↗");put(".gadget-card b","GADGETS");put(".gadget-card small","Useful tech for everyday life.");put(".gadget-card i","Explore gadgets ↗");put(".main-nav a[href='/shop']","SHOP");put(".main-nav a[href='/explore']","EXPLORE");if(input)input.placeholder="Search products, destinations, guides…";}}
+function applyHomeLanguage(){
+ const bm=lang==="ms";
+ const put=(sel,txt)=>{const el=$(sel);if(el)el.textContent=txt;};
+ const html=(sel,txt)=>{const el=$(sel);if(el)el.innerHTML=txt;};
+ const map=bm?{
+  ".hero-copy .eyebrow":"PILIHAN PENTING ANDA BERMULA DI SINI",
+  ".hero-copy h1":"Cari pilihan anda.<br><em>Terokai lebih jauh.</em>",
+  ".hero-copy>p":"Temui pilihan berguna untuk sukan, perjalanan dan teknologi harian. Pilih bajet, tentukan keperluan anda dan terokai produk di satu tempat.",
+  ".hero-actions .btn":"Terokai katalog ↗", ".hero-actions .text-link":"Cara ia berfungsi ↓",
+  "#introStrip p":"Kurang mencari. <b>Lebih banyak menemui.</b>", "#introStrip .strip-side":"PILIH BAJET. TEMUI PILIHAN ANDA.",
+  "#discovery .section-heading .eyebrow":"CARA LEBIH MUDAH UNTUK MEMILIH",
+  "#discovery .section-heading h2":"Mulakan dengan <em>bajet anda.</em>",
+  "#discovery .section-heading>p":"Pilih julat harga dahulu.<br>Kemudian pilih perkara yang anda cari.",
+  "#discovery .step-label:not(.step-two) b":"Berapakah bajet anda?",
+  "#discovery .step-label:not(.step-two) small":"Pilih julat harga dalam Ringgit Malaysia",
+  "#discovery .step-two b":"Apa yang anda cari?", "#discovery .step-two small":"Pilih kategori untuk teruskan",
+  ".budget-card:nth-child(1) small":"Pilihan harian", ".budget-card:nth-child(2) small":"Pilihan bijak harian", ".budget-card:nth-child(3) small":"Pilihan premium",
+  ".sport-card b":"SUKAN", ".sport-card small":"Larian, latihan dan keperluan aktif.", ".sport-card i":"Terokai sukan ↗",
+  ".travel-card b":"KEMBARA", ".travel-card small":"Kemas dengan bijak dan terokai lebih jauh.", ".travel-card i":"Terokai kembara ↗",
+  ".gadget-card b":"GAJET", ".gadget-card small":"Teknologi berguna untuk kehidupan harian.", ".gadget-card i":"Terokai gajet ↗",
+  "#subcatPanel .eyebrow":"03 / PERINCIKAN CARIAN", "#changeSelection":"Tukar pilihan ↗",
+  "#resultsEyebrow":"PILIHAN HEMPIRES", "#resultsTitle":"Pilihan menarik untuk anda.", "#clearFilters":"Kosongkan pilihan ↗",
+  ".filter-pill[data-filter='ALL']":"Semua pilihan", ".filter-pill[data-filter='SPORT']":"Sukan", ".filter-pill[data-filter='TRAVEL']":"Kembara", ".filter-pill[data-filter='GADGETS']":"Gajet",
+  "#showMore":"Lihat lebih banyak pilihan ↗",
+  ".catalogue-note":"Katalog Shopee Malaysia · Harga dan ketersediaan mungkin berubah. Semak maklumat terkini di halaman marketplace sebelum membeli.",
+  "#trending .eyebrow":"APA YANG SEDANG DITEROKAI", "#trending h2":"Paling banyak diklik <em>hari ini.</em>",
+  "#trending p":"Jumlah klik produk dikemas kini setiap hari. Klik menunjukkan minat, bukan pembelian atau jualan.", "#viewTrending":"Lihat pilihan popular ↗",
+  "#manifesto .eyebrow":"CARA FIKIR HEMPIRES", "#manifesto h2":"Dunia sedang menanti.<br><em>Ayuh terokai.</em>",
+  "#manifesto .manifesto-copy>p":"Daripada larian awal pagi hingga penerbangan seterusnya, HEMPIRES menghimpunkan pilihan praktikal untuk mereka yang suka meneroka.",
+  "#manifesto .btn":"Cari pilihan seterusnya ↗", "#seoCopy .eyebrow":"TEROKAI BERSAMA HEMPIRES",
+  "#seoCopy h2":"Cari produk mengikut <em>bajet anda.</em>",
+  "#seoCopy>p":"HEMPIRES ialah katalog penemuan produk untuk pembeli di Malaysia. Terokai aksesori sukan, keperluan perjalanan dan gajet berguna mengikut julat harga, kemudian kunjungi halaman penjual untuk menyemak harga, butiran produk dan ketersediaan terkini.",
+  ".footer-top>p":"Lebih aktif. Lebih meneroka.", ".footer-links a:nth-child(1)":"Terokai", ".footer-links a:nth-child(2)":"Tentang", ".footer-links a:nth-child(3)":"Privasi",
+  ".footer-bottom span:nth-child(2)":"Pendedahan afiliasi: Kami mungkin menerima komisen daripada pembelian yang layak.", ".footer-bottom span:nth-child(3)":"Harga tertakluk kepada perubahan di marketplace."
+ }:{
+  ".hero-copy .eyebrow":"YOUR NEXT ESSENTIAL STARTS HERE", ".hero-copy h1":"Find your next.<br><em>Go beyond.</em>",
+  ".hero-copy>p":"Explore useful finds for sport, travel and everyday tech. Choose your budget, pick what you need, and discover products in one place.",
+  ".hero-actions .btn":"Explore the catalogue ↗", ".hero-actions .text-link":"How it works ↓",
+  "#introStrip p":"Less searching. <b>More discovering.</b>", "#introStrip .strip-side":"CHOOSE YOUR BUDGET. FIND YOUR THING.",
+  "#discovery .section-heading .eyebrow":"A BETTER WAY TO BROWSE", "#discovery .section-heading h2":"Start with your <em>budget.</em>",
+  "#discovery .section-heading>p":"Pick a price range first.<br>Then choose what you're looking for.",
+  "#discovery .step-label:not(.step-two) b":"What's your budget?", "#discovery .step-label:not(.step-two) small":"Choose a price range in Malaysian Ringgit",
+  "#discovery .step-two b":"What are you looking for?", "#discovery .step-two small":"Choose a category to continue",
+  ".budget-card:nth-child(1) small":"Everyday finds", ".budget-card:nth-child(2) small":"Smart everyday picks", ".budget-card:nth-child(3) small":"Premium picks",
+  ".sport-card b":"SPORT", ".sport-card small":"Training, running and active essentials.", ".sport-card i":"Explore sport ↗",
+  ".travel-card b":"TRAVEL", ".travel-card small":"Pack smarter and explore further.", ".travel-card i":"Explore travel ↗",
+  ".gadget-card b":"GADGETS", ".gadget-card small":"Useful tech for everyday life.", ".gadget-card i":"Explore gadgets ↗",
+  "#subcatPanel .eyebrow":"03 / REFINE YOUR SEARCH", "#changeSelection":"Change selection ↗",
+  "#resultsEyebrow":"THE HEMPIRES EDIT", "#resultsTitle":"Discover good finds.", "#clearFilters":"Clear selection ↗",
+  ".filter-pill[data-filter='ALL']":"All finds", ".filter-pill[data-filter='SPORT']":"Sport", ".filter-pill[data-filter='TRAVEL']":"Travel", ".filter-pill[data-filter='GADGETS']":"Gadgets",
+  "#showMore":"Explore more finds ↗",
+  ".catalogue-note":"Shopee Malaysia catalogue · Prices and availability may change. Check the marketplace listing before purchasing.",
+  "#trending .eyebrow":"WHAT PEOPLE ARE EXPLORING", "#trending h2":"Most clicked <em>today.</em>",
+  "#trending p":"Product-level click counts, refreshed daily. Clicks show interest, not purchases or sales.", "#viewTrending":"Explore trending ↗",
+  "#manifesto .eyebrow":"THE HEMPIRES MINDSET", "#manifesto h2":"Life is out there.<br><em>Go meet it.</em>",
+  "#manifesto .manifesto-copy>p":"From early morning miles to your next boarding call, HEMPIRES brings together practical finds for people who would rather be out there.",
+  "#manifesto .btn":"Find your next essential ↗", "#seoCopy .eyebrow":"DISCOVER WITH HEMPIRES",
+  "#seoCopy h2":"Find products that fit <em>your budget.</em>",
+  "#seoCopy>p":"HEMPIRES is a product discovery catalogue for shoppers in Malaysia. Browse sport accessories, travel essentials and useful gadgets by price range, then visit the marketplace listing to check the latest price, product details and availability.",
+  ".footer-top>p":"Move more. Explore more.", ".footer-links a:nth-child(1)":"Discover", ".footer-links a:nth-child(2)":"About", ".footer-links a:nth-child(3)":"Privacy",
+  ".footer-bottom span:nth-child(2)":"Affiliate disclosure: We may earn a commission from qualifying purchases.", ".footer-bottom span:nth-child(3)":"Prices subject to marketplace changes."
+ };
+ Object.entries(map).forEach(([sel,txt])=>{if(txt.includes("<"))html(sel,txt);else put(sel,txt)});
+ const sortSelect=$("#sortSelect");if(sortSelect){const labels=bm?["Paling banyak diklik hari ini","Paling banyak diklik keseluruhan","Harga: rendah ke tinggi","Harga: tinggi ke rendah","Ketibaan baharu"]:["Most clicked today","Most clicked overall","Price: low to high","Price: high to low","New arrivals"];[...sortSelect.options].forEach((o,i)=>{if(labels[i])o.textContent=labels[i];});}
+ const nav=document.querySelectorAll('.main-nav a');if(nav[0])nav[0].textContent=bm?'KEDAI':'SHOP';if(nav[1])nav[1].textContent=bm?'TEROKAI':'EXPLORE';
+ const cta=$('.header-cta');if(cta)cta.textContent=bm?'Terokai ↗':'Discover ↗';
+ if(input)input.placeholder=bm?'Cari produk, destinasi dan panduan…':'Search products, destinations and guides…';
+ const lb=$('#langToggle');if(lb){lb.textContent='BM / EN';lb.setAttribute('aria-label',bm?'Bahasa semasa: Bahasa Melayu. Klik untuk English':'Current language: English. Click for Bahasa Melayu');}
+ document.documentElement.lang=bm?'ms-MY':'en-MY';
+}
+
 applyHomeLanguage();
-const langButton=$("#langToggle");if(langButton)langButton.onclick=()=>{lang=lang==="en"?"ms":"en";localStorage.setItem("hempires_lang",lang);langButton.textContent=lang==="en"?"EN | BM":"BM | EN";applyHomeLanguage();window.dispatchEvent(new Event("hempires:language"));};if(langButton)langButton.textContent=lang==="en"?"EN | BM":"BM | EN";
+window.addEventListener("hempires:theme-applied",applyHomeLanguage);
+const langButton=$("#langToggle");if(langButton)langButton.onclick=()=>{lang=lang==="en"?"ms":"en";localStorage.setItem("hempires_lang",lang);applyHomeLanguage();window.dispatchEvent(new Event("hempires:language"));};if(langButton)langButton.textContent="BM / EN";
 if(!input||!out)return;
 let timer=0,last="";
 function group(title,items,kind){if(!items?.length)return "";return `<section class="search-group"><h3>${title}</h3>${items.map(x=>{const name=kind==="Products"?(lang==="ms"?(x.title_ms||x.title):(x.title||x.title_ms)):(lang==="ms"?(x.title_ms||x.title_en):(x.title_en||x.title_ms));const href=kind==="Products"?`/shop?q=${encodeURIComponent(x.title||x.title_ms||"")}`:kind==="Destinations"?`/explore.html?destination=${encodeURIComponent(x.slug)}`:`/explore.html?article=${encodeURIComponent(x.slug)}`;return `<a href="${href}"><img src="${esc(x.image_url||"")}" alt=""><span><b>${esc(name)}</b><small>${esc(x.state||x.category||kind)}</small></span></a>`}).join("")}</section>`}
