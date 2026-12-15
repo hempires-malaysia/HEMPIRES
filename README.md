@@ -1,4 +1,4 @@
-# HEMPIRES V2.0 — RUN & GO
+# HEMPIRES V2.1 — RUN & GO
 
 ## Platform structure
 - SHOP: SPORT, TRAVEL and GADGETS product catalogue.
@@ -61,6 +61,22 @@ Or use Cloudflare Dashboard → D1 → `hempires-db` → Console and run the SQL
 Migration 0005 only adds columns/tables/settings. It does not delete or rewrite existing product rows, product affiliate URLs, product total click counts or daily click history. Back up the D1 database before applying migrations as a normal deployment precaution.
 
 ## Release notes
-- Version: HEMPIRES V2.0
+- Version: HEMPIRES V2.1
 - Main tabs: SHOP / EXPLORE / SEASONAL (Seasonal is optional and disabled by default).
 - Explore navigation is by Malaysia state, not districts.
+
+
+## HEMPIRES V2.1 maintenance note
+For the existing production database, deploy application files only. Do not re-run `migrations/0005_platform_modules.sql`; the V2.0 platform schema was already applied to the existing D1 database. See `DEPLOYMENT_GUIDE.md`.
+
+
+## V2.1 fixes
+- Preserves the English and Bahasa Melayu Seasonal labels when saving settings.
+- Supports editing existing Travel Booking Links by their record ID instead of creating a duplicate.
+- Loads saved destination gallery URLs back into the Explore Studio editor.
+- Shows a clear re-login flow when a Studio API request returns an expired/invalid session.
+- Switches the homepage language without a full-page reload and refreshes product card text.
+- Sets the configured same-origin Worker URL in `wrangler.toml`.
+- No new D1 migration is required for the existing V2.0 database. Do not rerun migration 0005.
+
+See `DEPLOYMENT_GUIDE.md` before uploading.

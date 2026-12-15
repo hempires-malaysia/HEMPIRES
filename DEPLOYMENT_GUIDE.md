@@ -1,33 +1,59 @@
-# HEMPIRES V2.0 — Quick Deployment Guide
+# HEMPIRES V2.1 — Deployment Guide
 
-## Before uploading
-1. Download/keep a backup of your current GitHub repository and D1 database.
-2. Keep your existing `ADMIN_TOKEN` secret in Cloudflare. Never put it in GitHub.
-3. Confirm the existing D1 database name is `hempires-db`.
+This package is a code update for the existing HEMPIRES V2.0 deployment.
 
-## One-time database step
-Apply `migrations/0005_platform_modules.sql` to the existing D1 database once:
-- Wrangler: `npx wrangler d1 migrations apply hempires-db --remote`
-- Or Cloudflare Dashboard → D1 → hempires-db → Console, paste the SQL file and run it.
+## Important: keep the existing database
 
-Do not run migration 0005 twice. It adds two columns to existing tables and creates new content tables.
+- Keep the existing Cloudflare D1 database `hempires-db`.
+- Keep its current database ID in `wrangler.toml`.
+- Keep the existing Cloudflare Worker secret `ADMIN_TOKEN`.
+- Do **not** delete, recreate, or rename the database.
+- Do **not** run `migrations/0005_platform_modules.sql` again. The V2.0 platform columns, tables and settings were already added manually to the existing database. Running the SQL again will fail on duplicate columns.
+- The V2.1 code fixes in this package do not require a new D1 migration.
 
-## Upload and deploy
-1. Replace the repository contents with the contents of this ZIP. Keep `public/`, `worker/`, `migrations/` and `wrangler.toml` paths intact.
-2. Commit/push to GitHub.
-3. Wait for Cloudflare deployment status **Ready**.
-4. Visit the homepage and check SHOP and EXPLORE.
-5. Visit `/builder.html`; enter the existing owner token once.
-6. Use Shop Studio, Explore Studio and Seasonal from the same Master Studio.
+A Time Travel bookmark is useful for restore points, but it is not the same as a downloadable database export. If possible, create a D1 export before deployment as an additional precaution.
 
-## First checks
-- Shop Studio: add/edit one product and verify its Shopee URL.
-- Explore Studio: add one test destination, article and booking link.
-- Search: try a product title, state name and destination.
-- Seasonal: confirm it is OFF by default; enable it for a test, then turn it OFF again.
-- Confirm old products and click counters still exist.
+## Upload to GitHub
 
-## Notes
-- Travelpayouts URLs must be created in your approved partner account and pasted into Explore Studio manually.
-- Images and videos are stored as external URLs. R2 is optional; automatic R2 backup is not included.
-- Do not delete the old D1 database.
+1. Keep a copy of the current GitHub repository ZIP as a code backup.
+2. Download and extract `HEMPIRES_V2.1_COMPLETE.zip`.
+3. Open the extracted `HEMPIRES-main` folder.
+4. Upload the **contents inside** `HEMPIRES-main` to the root of the existing GitHub repository. Do not upload an extra enclosing `HEMPIRES-main` folder.
+5. Preserve the folder structure, especially `public/`, `worker/`, and `migrations/`.
+6. Commit the changes to the `main` branch.
+
+## Cloudflare deployment
+
+1. Open Cloudflare → Workers & Pages → the existing HEMPIRES Worker.
+2. Confirm the deployment is connected to the same GitHub repository and `main` branch.
+3. Wait for the deployment status to show **Ready**.
+4. Do not change the D1 binding or `ADMIN_TOKEN` secret.
+
+## First verification after deployment
+
+Open these pages:
+
+- Homepage: `https://hempires.hempiresmalaysia.workers.dev/`
+- Shop: `https://hempires.hempiresmalaysia.workers.dev/shop`
+- Explore: `https://hempires.hempiresmalaysia.workers.dev/explore`
+- Master Studio: `https://hempires.hempiresmalaysia.workers.dev/builder.html`
+
+In Master Studio, sign in using the existing owner access token. Test with a harmless existing record first; do not delete live products during the first test.
+
+1. Shop Studio: load the existing product list; edit one test product and save.
+2. Explore Studio: load destinations, articles and travel links. Edit a test travel link and confirm it updates rather than creating a duplicate.
+3. Seasonal: save English and BM labels, reload the tab, and confirm both languages remain.
+4. Explore layout: reorder or hide one section, save, and reload the public Explore page.
+5. Language: switch EN/BM on the homepage and Explore page; confirm the selected language remains visible without a full page flash.
+6. Affiliate tracking: use a test product/link and confirm the redirect opens the stored partner URL.
+7. Confirm the existing product catalogue and click counts are still present.
+
+If any test fails, stop and report the exact page, action and error message. Do not run SQL as a troubleshooting step unless we have checked the schema first.
+
+## Current integration limits
+
+- Shopee affiliate URLs are entered manually. The Shopee Affiliate API is not connected.
+- Travelpayouts partner URLs are entered manually after the user's own partner account and approval are in place. This package does not create or approve partner accounts.
+- Images and videos use publicly accessible URLs. Cloudflare R2 upload and automatic backup are not included.
+- HEMPIRES is a discovery/catalogue platform; it does not take payment or complete bookings on the site.
+- Click counts measure tracked redirects, not confirmed orders or commission.

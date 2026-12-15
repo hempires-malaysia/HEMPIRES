@@ -9,7 +9,7 @@ database_id = "fc2bac69-ec1b-4f4d-ad5e-4900a438b1a7"
 migrations_dir = "migrations"
 
 [vars]
-CORS_ORIGIN = "https://YOUR-PAGES-SUBDOMAIN.pages.dev"
+CORS_ORIGIN = "https://hempires.hempiresmalaysia.workers.dev"
 
 [assets]
 directory = "./public"

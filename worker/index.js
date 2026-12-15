@@ -229,7 +229,7 @@ export default {
         ok: true,
         brand: "HEMPIRES",
         marketplace: "Shopee Malaysia",
-        version: "4.0.0"
+        version: "2.1.0"
       }, 200, headers);
     }
 
@@ -418,6 +418,8 @@ export default {
           seasonalEnabled:f.seasonalEnabled===true,
           seasonalTitle:clean(f.seasonalTitle||"Seasonal",60),
           seasonalCampaign:clean(f.seasonalCampaign||"Seasonal Collection",100),
+          seasonalTitleMs:clean(f.seasonalTitleMs||"Musiman",60),
+          seasonalCampaignMs:clean(f.seasonalCampaignMs||"Koleksi Musiman",100),
           seasonalStart:clean(f.seasonalStart||"",20),
           seasonalEnd:clean(f.seasonalEnd||"",20)
         };
