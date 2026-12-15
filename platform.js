@@ -83,6 +83,15 @@ function applyHomeLanguage(){
  const cta=$('.header-cta');if(cta)cta.textContent=bm?'Terokai ↗':'Discover ↗';
  if(input)input.placeholder=bm?'Cari produk, destinasi dan panduan…':'Search products, destinations and guides…';
  const lb=$('#langToggle');if(lb){lb.textContent='BM / EN';lb.setAttribute('aria-label',bm?'Bahasa semasa: Bahasa Melayu. Klik untuk English':'Current language: English. Click for Bahasa Melayu');}
+ // Force budget-card copy from the active language after theme/customization updates.
+ const budgetCopy=bm
+  ? [["BAWAH","Pilihan harian"],["JULAT SEDERHANA","Pilihan bijak harian"],["MELEBIHI","Pilihan premium"]]
+  : [["UNDER","Everyday finds"],["MID RANGE","Smart everyday picks"],["ABOVE","Premium picks"]];
+ document.querySelectorAll(".budget-card").forEach((card,i)=>{
+  const copy=budgetCopy[i]; if(!copy)return;
+  const label=card.querySelector("span"); if(label)label.textContent=copy[0];
+  const description=card.querySelector("small"); if(description)description.textContent=copy[1];
+ });
  document.documentElement.lang=bm?'ms-MY':'en-MY';
 }
 

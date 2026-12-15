@@ -7,3 +7,5 @@
 - No database schema or migration changes.
 
 Deploy by replacing the repository contents with this release and allowing the Cloudflare Worker deployment to complete. Verify English on a clean browser profile, switch to BM, refresh, and navigate between Shop and Explore.
+
+- Follow-up patch: explicitly updates all three budget-card labels and descriptions from the active language after theme updates, using direct card selection rather than positional CSS selectors.
