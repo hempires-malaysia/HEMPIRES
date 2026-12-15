@@ -229,7 +229,7 @@ export default {
         ok: true,
         brand: "HEMPIRES",
         marketplace: "Shopee Malaysia",
-        version: "2.1.6"
+        version: "2.5.1"
       }, 200, headers);
     }
 
@@ -826,12 +826,27 @@ export default {
       return json({ error: "Not found" }, 404, headers);
     }
 
+    // Explicit homepage route: serve the landing page from the configured ./public assets directory.
+    if (request.method === "GET" && (path === "/" || path === "")) {
+      const target = new URL(request.url);
+      target.pathname = "/index.html";
+      const assetResponse = await env.ASSETS.fetch(new Request(target, request));
+      const responseHeaders = new Headers(assetResponse.headers);
+      responseHeaders.set("X-HEMPIRES-Route", "home");
+      responseHeaders.set("Cache-Control", "no-store");
+      return new Response(assetResponse.body, {
+        status: assetResponse.status,
+        statusText: assetResponse.statusText,
+        headers: responseHeaders
+      });
+    }
+
     if (request.method === "GET" && (path === "/explore" || path === "/explore/")) {
       const target=new URL(request.url);target.pathname="/explore.html";
       return env.ASSETS.fetch(new Request(target,request));
     }
     if (request.method === "GET" && (path === "/shop" || path === "/shop/")) {
-      const target=new URL(request.url);target.pathname="/index.html";
+      const target=new URL(request.url);target.pathname="/shop.html";
       const assetResponse=await env.ASSETS.fetch(new Request(target,request));
       const headers=new Headers(assetResponse.headers);
       headers.set("X-HEMPIRES-Route","shop");

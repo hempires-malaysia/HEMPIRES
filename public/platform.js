@@ -7,6 +7,21 @@ const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"']/g,c=>
 fetch("/api/features").then(r=>r.json()).then(d=>{const n=$("#seasonalNav");if(n){n.hidden=!d.features?.seasonalEnabled;if(d.features?.seasonalTitle)n.textContent=d.features.seasonalTitle;}});
 let lang=("en");
 const input=$("#searchInput"),out=$("#globalSearchResults");
+const searchPanel=$("#searchPanel");
+document.querySelectorAll(".search-toggle").forEach(btn=>btn.addEventListener("click",()=>{
+ if(!searchPanel||!input)return;
+ searchPanel.classList.add("open");
+ searchPanel.setAttribute("aria-hidden","false");
+ input.focus();
+}));
+const closeSearch=$("#closeSearch");
+if(closeSearch)closeSearch.addEventListener("click",()=>{
+ searchPanel?.classList.remove("open");
+ searchPanel?.setAttribute("aria-hidden","true");
+});
+document.addEventListener("keydown",e=>{
+ if(e.key==="Escape"&&searchPanel){searchPanel.classList.remove("open");searchPanel.setAttribute("aria-hidden","true");}
+});
 function applyHomeLanguage(){
  lang="en";
  const bm=lang==="ms";
