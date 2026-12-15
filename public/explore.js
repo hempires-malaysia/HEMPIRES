@@ -1,8 +1,12 @@
 (()=>{
+const removeLanguageSwitch=()=>{document.querySelectorAll('#langToggle').forEach(el=>el.remove());document.querySelectorAll('button,a,[role="button"]').forEach(el=>{const t=(el.textContent||'').replace(/\\s+/g,' ').trim().toUpperCase();if(t==='BM / EN'||t==='EN / BM'||t==='BM | EN'||t==='EN | BM')el.remove();});};
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',removeLanguageSwitch,{once:true});}else{removeLanguageSwitch();}
+if(document.body)new MutationObserver(removeLanguageSwitch).observe(document.body,{childList:true,subtree:true});
+
 const states=["Kedah","Kelantan","Terengganu","Pahang","Perlis","Pulau Pinang","Perak","Selangor","Negeri Sembilan","Melaka","Johor","Kuala Lumpur","Putrajaya","Labuan","Sabah","Sarawak"];
-const $=id=>document.getElementById(id);let lang=localStorage.getItem("hempires_lang")||"en",selected="";
+const $=id=>document.getElementById(id);let lang="en",selected="";
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-function translate(){const bm=lang==="ms";const toggle=$("langToggle");if(toggle)toggle.textContent=bm?"BM | EN":"EN | BM";const nav=document.querySelector(".main-nav");if(nav){const links=nav.querySelectorAll("a");if(links[0])links[0].textContent="SHOP";if(links[1])links[1].textContent=bm?"TEROKAI":"EXPLORE";}const searchBtn=$("searchBtn");if(searchBtn)searchBtn.textContent=bm?"CARI":"SEARCH";
+function translate(){const bm=lang==="ms";const nav=document.querySelector(".main-nav");if(nav){const links=nav.querySelectorAll("a");if(links[0])links[0].textContent="SHOP";if(links[1])links[1].textContent=bm?"TEROKAI":"EXPLORE";}const searchBtn=$("searchBtn");if(searchBtn)searchBtn.textContent=bm?"CARI":"SEARCH";
  const seasonal=document.getElementById("seasonalNav");if(seasonal)seasonal.textContent=bm?"MUSIMAN":"SEASONAL";
  const headerCta=document.querySelector(".header-cta");if(headerCta)headerCta.textContent=bm?"KEDAI ↗":"SHOP ↗";
  const footerP=document.querySelector(".footer-top>p");if(footerP)footerP.textContent=bm?"Lebih aktif. Lebih meneroka.":"Move more. Explore more.";
@@ -20,6 +24,6 @@ async function applyLayout(){try{const r=await fetch("/api/explore-layout"),d=aw
 $("stateGrid").addEventListener("click",e=>{const b=e.target.closest("[data-state]");if(!b)return;selected=b.dataset.state;stateList();$("contentTitle").textContent=(lang==="ms"?"Terokai ":"Explore ")+selected;loadList();});
 $("clearState").onclick=()=>{selected="";stateList();$("contentTitle").textContent=lang==="ms"?"Temui Malaysia":"Discover Malaysia";loadList();};
 $("searchBtn").onclick=()=>{const q=$("travelSearch").value.trim();if(q)location.href="/?q="+encodeURIComponent(q);};
-$("langToggle").onclick=()=>{lang=lang==="en"?"ms":"en";localStorage.setItem("hempires_lang",lang);translate();load();};
+
 $("year").textContent=new Date().getFullYear();translate();applyLayout();fetch("/api/features").then(r=>r.json()).then(d=>{if(d.features?.seasonalEnabled)$("seasonalNav").hidden=false;});load();
 })();

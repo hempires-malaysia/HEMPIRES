@@ -1,6 +1,6 @@
 (()=>{
-const removeLanguageSwitch=()=>{document.querySelectorAll('#langToggle,button,[role="button"],a').forEach(el=>{if(el.id==="langToggle"||/^(BM\\s*[\\/|]\\s*EN|EN\\s*[\\/|]\\s*BM)$/i.test((el.textContent||"").trim()))el.remove();});};
-removeLanguageSwitch();
+const removeLanguageSwitch=()=>{document.querySelectorAll('#langToggle').forEach(el=>el.remove());document.querySelectorAll('button,a,[role="button"]').forEach(el=>{const t=(el.textContent||'').replace(/\\s+/g,' ').trim().toUpperCase();if(t==='BM / EN'||t==='EN / BM'||t==='BM | EN'||t==='EN | BM')el.remove();});};
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',removeLanguageSwitch,{once:true});}else{removeLanguageSwitch();}
 if(document.body)new MutationObserver(removeLanguageSwitch).observe(document.body,{childList:true,subtree:true});
 
 const states=["Kedah","Kelantan","Terengganu","Pahang","Perlis","Pulau Pinang","Perak","Selangor","Negeri Sembilan","Melaka","Johor","Kuala Lumpur","Putrajaya","Labuan","Sabah","Sarawak"];

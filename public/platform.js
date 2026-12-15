@@ -1,10 +1,14 @@
 (()=>{
+const removeLanguageSwitch=()=>{document.querySelectorAll('#langToggle').forEach(el=>el.remove());document.querySelectorAll('button,a,[role="button"]').forEach(el=>{const t=(el.textContent||'').replace(/\\s+/g,' ').trim().toUpperCase();if(t==='BM / EN'||t==='EN / BM'||t==='BM | EN'||t==='EN | BM')el.remove();});};
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',removeLanguageSwitch,{once:true});}else{removeLanguageSwitch();}
+if(document.body)new MutationObserver(removeLanguageSwitch).observe(document.body,{childList:true,subtree:true});
+
 const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 fetch("/api/features").then(r=>r.json()).then(d=>{const n=$("#seasonalNav");if(n){n.hidden=!d.features?.seasonalEnabled;if(d.features?.seasonalTitle)n.textContent=d.features.seasonalTitle;}});
-let lang=localStorage.getItem("hempires_lang")||"en";
+let lang=("en");
 const input=$("#searchInput"),out=$("#globalSearchResults");
 function applyHomeLanguage(){
- lang=localStorage.getItem("hempires_lang")||"en";
+ lang="en";
  const bm=lang==="ms";
  const put=(sel,txt)=>{const el=$(sel);if(el&&el.textContent!==txt)el.textContent=txt;};
  const html=(sel,txt)=>{const el=$(sel);if(el&&el.innerHTML!==txt)el.innerHTML=txt;};
@@ -52,6 +56,7 @@ function applyHomeLanguage(){
   "#sortLabel":"Sort by", "#closeSearch":"Close search", "#viewerClose":"Close viewer", "#zoomReset":"Reset",
   "#discover .section-heading .eyebrow":"A BETTER WAY TO BROWSE", "#discover .section-heading h2":"Start with your <em>budget.</em>",
   "#discover .section-heading>p":"Pick a price range first.<br>Then choose what you're looking for.",
+  ".budget-card:nth-child(1) span":"UNDER", ".budget-card:nth-child(2) span":"MID RANGE", ".budget-card:nth-child(3) span":"ABOVE",
   "#discover .step-label:not(.step-two) b":"What's your budget?", "#discover .step-label:not(.step-two) small":"Choose a price range in Malaysian Ringgit",
   "#discover .step-two b":"What are you looking for?", "#discover .step-two small":"Choose a category to continue",
   ".budget-card:nth-child(1) small":"Everyday finds", ".budget-card:nth-child(2) small":"Smart everyday picks", ".budget-card:nth-child(3) small":"Premium picks",
@@ -81,7 +86,16 @@ function applyHomeLanguage(){
  const nav=document.querySelectorAll('.main-nav a');if(nav[0])nav[0].textContent='SHOP';if(nav[1])nav[1].textContent=bm?'TEROKAI':'EXPLORE';
  const cta=$('.header-cta');if(cta)cta.textContent=bm?'Terokai ↗':'Discover ↗';
  if(input)input.placeholder=bm?'Cari produk, destinasi dan panduan…':'Search products, destinations and guides…';
- const lb=$('#langToggle');if(lb){lb.textContent='BM / EN';lb.setAttribute('aria-label',bm?'Bahasa semasa: Bahasa Melayu. Klik untuk English':'Current language: English. Click for Bahasa Melayu');}
+ 
+ // Force budget-card copy from the active language after theme/customization updates.
+ const budgetCopy=bm
+  ? [["BAWAH","Pilihan harian"],["JULAT SEDERHANA","Pilihan bijak harian"],["MELEBIHI","Pilihan premium"]]
+  : [["UNDER","Everyday finds"],["MID RANGE","Smart everyday picks"],["ABOVE","Premium picks"]];
+ document.querySelectorAll(".budget-card").forEach((card,i)=>{
+  const copy=budgetCopy[i]; if(!copy)return;
+  const label=card.querySelector("span"); if(label)label.textContent=copy[0];
+  const description=card.querySelector("small"); if(description)description.textContent=copy[1];
+ });
  document.documentElement.lang=bm?'ms-MY':'en-MY';
 }
 
@@ -98,7 +112,7 @@ const languageRepairObserver=new MutationObserver(()=>{
 });
 if(document.body)languageRepairObserver.observe(document.body,{subtree:true,childList:true,characterData:true});
 
-const langButton=$("#langToggle");if(langButton)langButton.onclick=()=>{lang=lang==="en"?"ms":"en";localStorage.setItem("hempires_lang",lang);applyHomeLanguage();window.dispatchEvent(new Event("hempires:language"));};if(langButton)langButton.textContent="BM / EN";
+
 if(!input||!out)return;
 let timer=0,last="";
 function group(title,items,kind){if(!items?.length)return "";const translated=lang==="ms"?({Products:"Produk",Destinations:"Destinasi",Articles:"Artikel"}[kind]||title):({Products:"Products",Destinations:"Destinations",Articles:"Articles"}[kind]||title);return `<section class="search-group"><h3>${translated}</h3>${items.map(x=>{const name=kind==="Products"?(lang==="ms"?(x.title_ms||x.title):(x.title||x.title_ms)):(lang==="ms"?(x.title_ms||x.title_en):(x.title_en||x.title_ms));const href=kind==="Products"?`/shop?q=${encodeURIComponent(x.title||x.title_ms||"")}`:kind==="Destinations"?`/explore.html?destination=${encodeURIComponent(x.slug)}`:`/explore.html?article=${encodeURIComponent(x.slug)}`;return `<a href="${href}"><img src="${esc(x.image_url||"")}" alt=""><span><b>${esc(name)}</b><small>${esc(x.state||x.category||kind)}</small></span></a>`}).join("")}</section>`}
