@@ -606,7 +606,9 @@ export default {
 
       const category = clean(url.searchParams.get("category"), 20);
       const query = clean(url.searchParams.get("q"), 100);
-      const productId = clean(url.searchParams.get("id"), 80);
+      // When a visitor selects a global-search result, load that exact product
+      // even if it is outside the default 200-item catalogue window.
+      const productId = clean(url.searchParams.get("id"), 64);
       const day = today();
 
       let sql = `
@@ -618,7 +620,6 @@ export default {
       `;
       const values = [day];
 
-      // Allow the public catalogue to load one exact product from a search result.
       if (productId) {
         sql += " AND p.id=?";
         values.push(productId);

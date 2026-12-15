@@ -1,12 +1,27 @@
 (()=>{
-const removeLanguageSwitch=()=>{document.querySelectorAll('#langToggle,button,[role="button"],a').forEach(el=>{if(el.id==="langToggle"||/^(BM\\s*[\\/|]\\s*EN|EN\\s*[\\/|]\\s*BM)$/i.test((el.textContent||"").trim()))el.remove();});};
-removeLanguageSwitch();
+const removeLanguageSwitch=()=>{document.querySelectorAll('#langToggle').forEach(el=>el.remove());document.querySelectorAll('button,a,[role="button"]').forEach(el=>{const t=(el.textContent||'').replace(/\\s+/g,' ').trim().toUpperCase();if(t==='BM / EN'||t==='EN / BM'||t==='BM | EN'||t==='EN | BM')el.remove();});};
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',removeLanguageSwitch,{once:true});}else{removeLanguageSwitch();}
 if(document.body)new MutationObserver(removeLanguageSwitch).observe(document.body,{childList:true,subtree:true});
 
 const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 fetch("/api/features").then(r=>r.json()).then(d=>{const n=$("#seasonalNav");if(n){n.hidden=!d.features?.seasonalEnabled;if(d.features?.seasonalTitle)n.textContent=d.features.seasonalTitle;}});
 let lang=("en");
 const input=$("#searchInput"),out=$("#globalSearchResults");
+const searchPanel=$("#searchPanel");
+document.querySelectorAll(".search-toggle").forEach(btn=>btn.addEventListener("click",()=>{
+ if(!searchPanel||!input)return;
+ searchPanel.classList.add("open");
+ searchPanel.setAttribute("aria-hidden","false");
+ input.focus();
+}));
+const closeSearch=$("#closeSearch");
+if(closeSearch)closeSearch.addEventListener("click",()=>{
+ searchPanel?.classList.remove("open");
+ searchPanel?.setAttribute("aria-hidden","true");
+});
+document.addEventListener("keydown",e=>{
+ if(e.key==="Escape"&&searchPanel){searchPanel.classList.remove("open");searchPanel.setAttribute("aria-hidden","true");}
+});
 function applyHomeLanguage(){
  lang="en";
  const bm=lang==="ms";
@@ -115,12 +130,23 @@ if(document.body)languageRepairObserver.observe(document.body,{subtree:true,chil
 
 if(!input||!out)return;
 let timer=0,last="";
-function group(title,items,kind){if(!items?.length)return "";const translated=lang==="ms"?({Products:"Produk",Destinations:"Destinasi",Articles:"Artikel"}[kind]||title):({Products:"Products",Destinations:"Destinations",Articles:"Articles"}[kind]||title);return `<section class="search-group"><h3>${translated}</h3>${items.map(x=>{const name=kind==="Products"?(lang==="ms"?(x.title_ms||x.title):(x.title||x.title_ms)):(lang==="ms"?(x.title_ms||x.title_en):(x.title_en||x.title_ms));const href=kind==="Products"?`/shop?q=${encodeURIComponent(x.title||x.title_ms||"")}`:kind==="Destinations"?`/explore.html?destination=${encodeURIComponent(x.slug)}`:`/explore.html?article=${encodeURIComponent(x.slug)}`;return `<a href="${href}"><img src="${esc(x.image_url||"")}" alt=""><span><b>${esc(name)}</b><small>${esc(x.state||x.category||kind)}</small></span></a>`}).join("")}</section>`}
+function group(title,items,kind){if(!items?.length)return "";const translated=lang==="ms"?({Products:"Produk",Destinations:"Destinasi",Articles:"Artikel"}[kind]||title):({Products:"Products",Destinations:"Destinations",Articles:"Articles"}[kind]||title);return `<section class="search-group"><h3>${translated}</h3>${items.map(x=>{const name=kind==="Products"?(lang==="ms"?(x.title_ms||x.title):(x.title||x.title_ms)):(lang==="ms"?(x.title_ms||x.title_en):(x.title_en||x.title_ms));const href=kind==="Products"?`/shop?focusProduct=${encodeURIComponent(x.id)}`:kind==="Destinations"?`/explore?focus=destination&slug=${encodeURIComponent(x.slug)}`:`/explore?focus=article&slug=${encodeURIComponent(x.slug)}`;return `<a href="${href}"><img src="${esc(x.image_url||"")}" alt=""><span><b>${esc(name)}</b><small>${esc(x.state||x.category||kind)}</small></span></a>`}).join("")}</section>`}
 input.addEventListener("input",()=>{
  clearTimeout(timer);const q=input.value.trim();if(q.length<2){out.innerHTML="";return;}
  timer=setTimeout(async()=>{if(q===last)return;last=q;out.innerHTML="<p>Searching HEMPIRES…</p>";try{const r=await fetch("/api/search?q="+encodeURIComponent(q)),d=await r.json();out.innerHTML=group("PRODUCTS",d.products,"Products")+group("DESTINATIONS",d.destinations,"Destinations")+group("TRAVEL GUIDES",d.articles,"Articles")+
 (d.travelLinks?.length?`<section class="search-group"><h3>TRAVEL BOOKING</h3>${d.travelLinks.map(x=>`<a href="/go/travel/${encodeURIComponent(x.id)}" target="_blank" rel="sponsored nofollow"><span><b>${esc(lang==="ms"?(x.label_ms||x.label_en):x.label_en)}</b><small>${esc(x.partner||x.link_type)}</small></span></a>`).join("")}</section>`:"")+
 (d.seasonalItems?.length?`<section class="search-group"><h3>SEASONAL</h3>${d.seasonalItems.map(x=>`<a href="/seasonal"><img src="${esc(x.image_url||"")}" alt=""><span><b>${esc(x.title)}</b><small>${esc(x.category)}</small></span></a>`).join("")}</section>`:"")||"<p>No results found.</p>";}catch{out.innerHTML="<p>Search is temporarily unavailable.</p>";}},220);
 });
-const query=new URLSearchParams(location.search).get("q");if(query&&input){$("#searchPanel")?.classList.add("open");input.value=query;input.dispatchEvent(new Event("input"));}
+const searchParams=new URLSearchParams(location.search),query=searchParams.get("q"),hasTarget=searchParams.has("focusProduct")||(searchParams.has("focus")&&searchParams.has("slug"));if(query&&input&&!hasTarget){$("#searchPanel")?.classList.add("open");input.value=query;input.dispatchEvent(new Event("input"));}
 })();
+// Reliable shared navigation across Home, Shop and Explore pages.
+document.addEventListener("click",e=>{
+ const link=e.target.closest("a[data-hempires-route]");
+ if(!link)return;
+ const route=link.dataset.hempiresRoute;
+ const target=route==="shop"?"/shop":route==="explore"?"/explore":route==="discover"?"/#discover":null;
+ if(!target)return;
+ e.preventDefault();
+ if(location.pathname+location.hash===target){window.scrollTo({top:0,behavior:"smooth"});return;}
+ window.location.href=target;
+},true);

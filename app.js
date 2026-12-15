@@ -15,9 +15,34 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const rm=n=>new Intl.NumberFormat("en-MY",{style:"currency",currency:"MYR"}).format(Number(n)||0);
 const daily=p=>Number(p.daily_clicks||0), life=p=>Number(p.total_clicks||0);
 function inBudget(p){if(!budget)return true;const n=Number(p.price);if(p.currency!=="MYR"||!Number.isFinite(n))return false;return budget==="under50"?n>=1&&n<=50:budget==="51to100"?n>=51&&n<=100:n>100;}
-async function load(){try{const r=await fetch(API_BASE+"/api/products");if(!r.ok)throw 0;const d=await r.json();products=(d.products||[]).filter(p=>p.currency==="MYR"&&p.is_active!==0);if(!products.length)products=demos;}catch{products=demos;}
- if(focusProduct){const chosen=products.find(p=>String(p.id)===String(focusProduct));if(chosen){category=chosen.category||"";subcategory="";filter="ALL";query="";budget=Number(chosen.price)<=50?"under50":Number(chosen.price)<=100?"51to100":"above100";shown=Math.max(shown,products.length);document.querySelectorAll(".budget-card").forEach(b=>b.classList.toggle("active",b.dataset.budget===budget));document.querySelectorAll("[data-category]").forEach(b=>b.classList.toggle("selected",b.dataset.category===category));} }
- render();if(focusProduct){requestAnimationFrame(()=>requestAnimationFrame(()=>{const target=[...document.querySelectorAll("[data-product-card]")].find(el=>el.dataset.productCard===focusProduct);if(target){target.scrollIntoView({behavior:"smooth",block:"center"});target.classList.add("search-focus");setTimeout(()=>target.classList.remove("search-focus"),3000);}else{$("#results")?.scrollIntoView({behavior:"smooth",block:"start"});}}));}}
+async function load(){
+ try{
+  const endpoint=focusProduct
+   ? API_BASE+"/api/products?id="+encodeURIComponent(focusProduct)
+   : API_BASE+"/api/products";
+  const r=await fetch(endpoint,{cache:"no-store"});
+  if(!r.ok)throw new Error("Product request failed");
+  const d=await r.json();
+  products=(d.products||[]).filter(p=>p.currency==="MYR"&&p.is_active!==0);
+  if(!products.length&&!focusProduct)products=demos;
+ }catch(error){
+  console.error("HEMPIRES product loading:",error);
+  if(!focusProduct)products=demos;
+ }
+ render();
+ if(focusProduct){
+  requestAnimationFrame(()=>{
+   const target=document.querySelector(`[data-product-card="${CSS.escape(focusProduct)}"]`);
+   if(target){
+    target.scrollIntoView({behavior:"smooth",block:"center"});
+    target.classList.add("search-focus");
+    setTimeout(()=>target.classList.remove("search-focus"),2200);
+   }else{
+    $("#results")?.scrollIntoView({behavior:"smooth",block:"start"});
+   }
+  });
+ }
+}
 function chooseCat(c){category=c;subcategory="";document.querySelectorAll("[data-category]").forEach(b=>b.classList.toggle("selected",b.dataset.category===c));const bm=false;$("#subcatTitle").textContent=bm?({SPORT:"Pilih subkategori sukan",TRAVEL:"Pilih subkategori kembara",GADGETS:"Pilih subkategori gajet"}[c]||"Pilih subkategori"): `Explore ${c.toLowerCase()} by type`;$("#subcatList").innerHTML=(subcats[c]||[]).map(s=>`<button class="subcat-chip" data-subcat="${esc(s)}">${esc(bm?({"Running Shoes":"Kasut Larian","Running Accessories":"Aksesori Larian","Gym Equipment":"Peralatan Gim","Sportswear":"Pakaian Sukan","Fitness Technology":"Teknologi Kecergasan","Backpacks":"Beg Galas","Luggage & Organisers":"Bagasi & Penyusun","Travel Accessories":"Aksesori Kembara","Outdoor & Hiking":"Aktiviti Luar & Mendaki","Travel Gadgets":"Gajet Kembara",Audio:"Audio","Mobile Accessories":"Aksesori Telefon","Smart Wearables":"Peranti Pintar Boleh Pakai","Computer Accessories":"Aksesori Komputer","Everyday Tech":"Teknologi Harian"}[s]||s):s)} <span>↗</span></button>`).join("")+`<button class="subcat-chip subcat-all" data-subcat="ALL">${bm?"Semua produk":"All products"} ↗</button>`;$("#subcatPanel").hidden=false;$("#subcatPanel").scrollIntoView({behavior:"smooth",block:"center"});}
 function card(p){const lang="en",productTitle=lang==="ms"?(p.title_ms||p.title):(p.title||p.title_ms),productDesc=lang==="ms"?(p.description_ms||p.description):(p.description||p.description_ms);const categoryLabel=lang==="ms"?({SPORT:"Sukan",TRAVEL:"Kembara",GADGETS:"Gajet"}[p.category]||p.category):p.category;const subcategoryLabel=lang==="ms"?({"Running Shoes":"Kasut Larian","Running Accessories":"Aksesori Larian","Gym Equipment":"Peralatan Gim","Sportswear":"Pakaian Sukan","Fitness Technology":"Teknologi Kecergasan","Backpacks":"Beg Galas","Luggage & Organisers":"Bagasi & Penyusun","Travel Accessories":"Aksesori Kembara","Outdoor & Hiking":"Aktiviti Luar & Mendaki","Travel Gadgets":"Gajet Kembara",Audio:"Audio","Mobile Accessories":"Aksesori Telefon","Smart Wearables":"Peranti Pintar Boleh Pakai","Computer Accessories":"Aksesori Komputer","Everyday Tech":"Teknologi Harian"}[p.subcategory]||p.subcategory):p.subcategory;const demo=p.is_demo||String(p.id).startsWith("demo-"),dest=demo||!p.affiliate_url?"#":`/go/${encodeURIComponent(p.id)}`,ui=lang==="ms"?{fallback:"Temui pilihan ini di Shopee Malaysia.",check:"Semak harga",today:"Klik Hari Ini",total:"Jumlah Klik",preview:"Pratonton — pautan belum disambungkan",view:"Lihat di Shopee ↗",alt:"Lihat imej produk"}:{fallback:"Discover this find on Shopee Malaysia.",check:"Check price",today:"Clicks Today",total:"Total Clicks",preview:"Preview item — link not connected",view:"View on Shopee ↗",alt:"View product images"};return `<article class="product-card" data-product-card="${esc(p.id)}"><div class="product-image-wrap" data-view="${esc(p.id)}">${p.video_url?`<video autoplay muted loop playsinline preload="metadata" poster="${esc(p.image_url)}" src="${esc(p.video_url)}"></video>`:`<img loading="lazy" src="${esc(p.image_url)}" alt="${esc(productTitle)}">`}<span class="product-tag">${esc(categoryLabel)}</span><button class="quick-view" aria-label="${esc(ui.alt)}">⌕</button></div><div class="product-info"><div class="product-category">${esc(subcategoryLabel||categoryLabel)}</div><h3>${esc(productTitle)}</h3><p class="product-desc">${esc(productDesc||ui.fallback)}</p><div class="product-bottom"><strong class="product-price">${p.price!=null?rm(p.price):ui.check}</strong><span class="product-market">Shopee MY</span></div><div class="product-clicks"><span>${esc(ui.today)}: <strong>${daily(p).toLocaleString("en-MY")}</strong></span><span>${esc(ui.total)}: <strong>${life(p).toLocaleString("en-MY")}</strong></span></div>${demo?`<span class="product-cta disabled">${esc(ui.preview)}</span>`:`<a class="product-cta" href="${dest}" target="_blank" rel="sponsored nofollow noopener">${esc(ui.view)}</a>`}</div></article>`;}
 function render(){const sort=$("#sortSelect")?.value||"daily";let a=products.filter(p=>(filter==="ALL"||p.category===filter)&&(!category||p.category===category)&&(!subcategory||subcategory==="ALL"||p.subcategory===subcategory)&&inBudget(p)&&(!query||`${p.title} ${p.title_ms||""} ${p.description} ${p.description_ms||""} ${p.category} ${p.subcategory}`.toLowerCase().includes(query.toLowerCase())));a.sort((x,y)=>sort==="low"?x.price-y.price:sort==="high"?y.price-x.price:sort==="lifetime"?life(y)-life(x):sort==="new"?String(y.created_at||"").localeCompare(String(x.created_at||"")):daily(y)-daily(x));$("#productGrid").innerHTML=a.length?a.slice(0,shown).map(card).join(""):(false?'<div class="empty-state"><h3>Tiada produk yang sepadan buat masa ini.</h3><p>Cuba julat bajet atau kategori yang lain.</p></div>':'<div class="empty-state"><h3>No matching products yet.</h3><p>Try another budget or category.</p></div>');const liveTheme=window.HEMPIRES_THEME?.get?.()||{},lang="en",bm=lang==="ms";$("#resultsTitle").textContent=category?(bm?`${category==="SPORT"?"Sukan":category==="TRAVEL"?"Kembara":"Gajet"} pilihan.`:`${category} finds.`):(bm?"Pilihan menarik untuk anda.":(liveTheme.featuredTitle||"Discover good finds."));const b=(bm?{under50:"BAWAH RM50","51to100":"RM51–RM100",above100:"LEBIH RM100"}:{under50:"UNDER RM50","51to100":"RM51–RM100",above100:"ABOVE RM100"})[budget]||(bm?"SEMUA BAJET":"ALL BUDGETS");$("#resultsSummary").textContent=`${b}${category?" · "+(bm?(category==="SPORT"?"Sukan":category==="TRAVEL"?"Kembara":"Gajet"):category):""}${subcategory&&subcategory!=="ALL"?" · "+subcategory:""} · ${a.length} ${bm?"produk":"products"}`;$("#resultsEyebrow").textContent=sort==="daily"?(bm?"PALING BANYAK DIKLIK HARI INI · KEDUDUKAN PRODUK":"MOST CLICKED TODAY · PRODUCT RANKING"):(bm?"PILIHAN HEMPIRES EDIT":"THE HEMPIRES EDIT");$("#showMore").style.display=a.length>shown?"inline-flex":"none";}
@@ -37,8 +62,17 @@ function closeViewer(){$("#viewer").classList.remove("open");document.body.style
 $("#viewerClose").addEventListener("click",closeViewer);$("#zoomIn").addEventListener("click",()=>setZoom(zoom+.35));$("#zoomOut").addEventListener("click",()=>setZoom(zoom-.35));$("#zoomReset").addEventListener("click",()=>setZoom(1));$("#viewerThumbs").addEventListener("click",e=>{const b=e.target.closest("[data-thumb]");if(b){imgIndex=+b.dataset.thumb;setZoom(1);}});$("#viewerImage").addEventListener("dblclick",()=>setZoom(zoom===1?2:1));
 const stage=$("#viewerStage");stage.addEventListener("pointerdown",e=>{if(zoom>1){drag=true;last={x:e.clientX,y:e.clientY};stage.setPointerCapture(e.pointerId);}});stage.addEventListener("pointermove",e=>{if(drag&&last){px+=e.clientX-last.x;py+=e.clientY-last.y;last={x:e.clientX,y:e.clientY};$("#viewerImage").style.transform=`translate(${px}px,${py}px) scale(${zoom})`;}});stage.addEventListener("pointerup",()=>{drag=false;last=null;});stage.addEventListener("wheel",e=>{e.preventDefault();setZoom(zoom+(e.deltaY<0?.15:-.15));},{passive:false});stage.addEventListener("touchstart",e=>{if(e.touches.length===2){pinch=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);pinchZoom=zoom;}},{passive:true});stage.addEventListener("touchmove",e=>{if(e.touches.length===2){const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);setZoom(pinchZoom*d/pinch);}},{passive:true});document.addEventListener("keydown",e=>{if(e.key==="Escape"){closeViewer();panel.classList.remove("open");}});
 window.addEventListener("hempires:language",()=>{render();const bm=false;const close=$("#viewerClose"),reset=$("#zoomReset");if(close)close.setAttribute("aria-label",bm?"Tutup paparan":"Close viewer");if(reset)reset.textContent=bm?"Tetapkan semula":"Reset";});
+// Explicit, reliable header routing: keep SHOP, EXPLORE and DISCOVER distinct.
+document.addEventListener("click",e=>{
+  const link=e.target.closest("a[data-hempires-route]");
+  if(!link)return;
+  const route=link.dataset.hempiresRoute;
+  const target=route==="shop"?"/shop":route==="explore"?"/explore":"/#discover";
+  if(route){e.preventDefault();window.location.assign(target);}
+},true);
 load().then(()=>{
-  if(location.pathname==="/shop"||location.pathname==="/shop/"){
+  // Do not override the selected-product scroll with the default SHOP scroll.
+  if(!focusProduct && (location.pathname==="/shop"||location.pathname==="/shop/")){
     requestAnimationFrame(()=>document.querySelector("#featured")?.scrollIntoView({block:"start"}));
   }
 });
