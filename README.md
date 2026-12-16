@@ -100,3 +100,13 @@ Adds Malay translations for the three budget-card labels (UNDER, middle range, A
 - Explore list APIs return daily and lifetime counts; detail pages show the count including the current visit.
 - Existing `/go/travel/:id` booking-link tracking is retained.
 - No D1 migration is required. Existing data and product click tracking are preserved.
+
+
+## HEMPIRES V2.6 — Approved Shop Landing Page Refresh
+- Preserves the existing header, SHOP/EXPLORE navigation, budget selection and category selection.
+- Updates SPORT, GADGETS and TRAVEL category imagery to matching 16:9 landscape crops.
+- Keeps the Most Clicked Today sorting control and existing sort options.
+- Removes the Shop featured hero heading, Clear Selection control, category filter pills and Explore More Finds button from the visible layout.
+- Suppresses the empty-results message while keeping real product cards and sorting functional.
+- Shows the HEMPIRES footer on the Shop page.
+- No Worker, D1 schema, migration, affiliate redirect, or search implementation changes.
