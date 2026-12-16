@@ -606,6 +606,7 @@ export default {
 
       const category = clean(url.searchParams.get("category"), 20);
       const query = clean(url.searchParams.get("q"), 100);
+      const productId = clean(url.searchParams.get("id"), 80);
       const day = today();
 
       let sql = `
@@ -616,6 +617,12 @@ export default {
         WHERE p.is_active=1 AND p.currency='MYR'
       `;
       const values = [day];
+
+      // Search-result deep link: return the exact active product by ID.
+      if (productId) {
+        sql += " AND p.id=?";
+        values.push(productId);
+      }
 
       if (validCategory(category)) {
         sql += " AND p.category=?";
