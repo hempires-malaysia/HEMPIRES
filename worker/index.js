@@ -324,7 +324,8 @@ export default {
       });
     }
 
-    // Protect both clean and .html Studio paths. Keep /builder as the canonical browser URL.
+    // Protect Studio pages on the server so unauthenticated browser sessions
+    // land on the login form directly instead of entering a client-side redirect loop.
     if (
       request.method === "GET" &&
       (path === "/admin.html" || path === "/builder.html" || path === "/admin" || path === "/builder")
@@ -335,6 +336,10 @@ export default {
 
       if (path === "/admin.html" || path === "/admin") {
         return Response.redirect(new URL("/builder", request.url), 302);
+      }
+
+      if (!(await verifySession(request, env))) {
+        return pageResponse(loginPage(), 200);
       }
 
       const assetRequest = new Request(new URL("/builder.html", request.url), request);
