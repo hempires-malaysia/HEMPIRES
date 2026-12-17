@@ -863,12 +863,10 @@ export default {
       return json({ error: "Not found" }, 404, headers);
     }
 
-    // Explicit homepage route: serve the landing page from the configured ./public assets directory.
+    // Serve the homepage from the asset binding without rewriting / to /index.html.
+    // The homepage records its visit through the same-origin POST endpoint.
     if (request.method === "GET" && (path === "/" || path === "")) {
-      await recordSiteVisit(env);
-      const target = new URL(request.url);
-      target.pathname = "/index.html";
-      const assetResponse = await env.ASSETS.fetch(new Request(target, request));
+      const assetResponse = await env.ASSETS.fetch(request);
       const responseHeaders = new Headers(assetResponse.headers);
       responseHeaders.set("X-HEMPIRES-Route", "home");
       responseHeaders.set("Cache-Control", "no-store");
