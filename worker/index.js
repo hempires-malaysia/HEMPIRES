@@ -327,15 +327,16 @@ export default {
     // Protect private HTML pages
     if (
       request.method === "GET" &&
-      (path === "/admin.html" || path === "/builder.html")
+      (path === "/admin.html" || path === "/builder.html" || path === "/admin" || path === "/builder")
     ) {
       const authenticated = await verifySession(request, env);
 
       if (!authenticated) {
-        return pageResponse(loginPage(path), 401);
+        const destination = path === "/builder" || path === "/builder.html" ? "/builder.html" : "/admin.html";
+        return pageResponse(loginPage(destination), 401);
       }
 
-      if (path === "/admin.html") return Response.redirect(new URL("/builder.html", request.url), 302);
+      if (path !== "/builder.html") return Response.redirect(new URL("/builder.html", request.url), 302);
       return env.ASSETS.fetch(request);
     }
 
