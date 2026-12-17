@@ -1,4 +1,4 @@
-(()=>{
+﻿(()=>{
 const removeLanguageSwitch=()=>{document.querySelectorAll('#langToggle').forEach(el=>el.remove());document.querySelectorAll('button,a,[role="button"]').forEach(el=>{const t=(el.textContent||'').replace(/\\s+/g,' ').trim().toUpperCase();if(t==='BM / EN'||t==='EN / BM'||t==='BM | EN'||t==='EN | BM')el.remove();});};
 if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',removeLanguageSwitch,{once:true});}else{removeLanguageSwitch();}
 if(document.body)new MutationObserver(removeLanguageSwitch).observe(document.body,{childList:true,subtree:true});
@@ -148,8 +148,10 @@ const searchParams=new URLSearchParams(location.search),query=searchParams.get("
     if(week)week.textContent=Number(d.week||0).toLocaleString("en-MY");
     if(yearCount)yearCount.textContent=Number(d.year||0).toLocaleString("en-MY");
   }).catch(()=>{
-    if(today)today.textContent="0";
-    if(week)week.textContent="0";
-    if(yearCount)yearCount.textContent="0";
+    if(today)today.textContent="—";
+    if(week)week.textContent="—";
+    if(yearCount)yearCount.textContent="—";
   });
 })();
+
+

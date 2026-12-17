@@ -1,4 +1,4 @@
-
+﻿
 const clean = (s, n = 500) => String(s ?? "").trim().slice(0, n);
 const validCategory = c => ["SPORT", "TRAVEL", "GADGETS"].includes(c);
 
@@ -35,6 +35,22 @@ const today = () =>
     month: "2-digit",
     day: "2-digit"
   }).format(new Date());
+
+const weekStart = day => {
+  const date = new Date(`${day}T00:00:00Z`);
+  date.setUTCDate(date.getUTCDate() - ((date.getUTCDay() + 6) % 7));
+  return date.toISOString().slice(0, 10);
+};
+
+async function recordSiteVisit(env) {
+  if (!env.DB) return;
+  try {
+    await env.DB.prepare("INSERT INTO content_clicks(content_type,content_id,click_date,clicks) VALUES('site_visit','all',?,1) ON CONFLICT(content_type,content_id,click_date) DO UPDATE SET clicks=clicks+1")
+      .bind(today()).run();
+  } catch (error) {
+    console.error("HEMPIRES visit counter:", error);
+  }
+}
 
 const cookieValue = (request, name) => {
   const cookies = request.headers.get("Cookie") || "";
@@ -231,6 +247,21 @@ export default {
         marketplace: "Shopee Malaysia",
         version: "2.5.1"
       }, 200, headers);
+    }
+
+    if (path === "/api/site-visits" && request.method === "GET") {
+      if (!env.DB) return json({ error: "Visit counter database is not configured." }, 503, headers);
+      const day = today();
+      const week = weekStart(day);
+      const year = `${day.slice(0, 4)}-01-01`;
+      const stats = await env.DB.prepare(`
+        SELECT
+          COALESCE(SUM(CASE WHEN click_date=? THEN clicks ELSE 0 END),0) AS today,
+          COALESCE(SUM(CASE WHEN click_date>=? THEN clicks ELSE 0 END),0) AS week,
+          COALESCE(SUM(CASE WHEN click_date>=? THEN clicks ELSE 0 END),0) AS year
+        FROM content_clicks WHERE content_type='site_visit' AND content_id='all'
+      `).bind(day, week, year).first();
+      return json({ today: Number(stats?.today || 0), week: Number(stats?.week || 0), year: Number(stats?.year || 0) }, 200, headers);
     }
 
     // Owner login
@@ -606,6 +637,7 @@ export default {
 
       const category = clean(url.searchParams.get("category"), 20);
       const query = clean(url.searchParams.get("q"), 100);
+      const id = clean(url.searchParams.get("id"), 100);
       const day = today();
 
       let sql = `
@@ -620,6 +652,11 @@ export default {
       if (validCategory(category)) {
         sql += " AND p.category=?";
         values.push(category);
+      }
+
+      if (id) {
+        sql += " AND p.id=?";
+        values.push(id);
       }
 
       if (query) {
@@ -828,6 +865,7 @@ export default {
 
     // Explicit homepage route: serve the landing page from the configured ./public assets directory.
     if (request.method === "GET" && (path === "/" || path === "")) {
+      await recordSiteVisit(env);
       const target = new URL(request.url);
       target.pathname = "/index.html";
       const assetResponse = await env.ASSETS.fetch(new Request(target, request));
@@ -872,3 +910,4 @@ export default {
     }
   }
 };
+
