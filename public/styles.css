@@ -483,3 +483,106 @@ body.shop-page .budget-card,body.shop-page .discovery-categories .category-card{
 body.shop-page .catalogue-empty{grid-column:1/-1;display:flex;flex-direction:column;align-items:flex-start;gap:9px;padding:26px;background:#fff;border:1px solid #e5e1da;color:#242424}
 body.shop-page .catalogue-empty span{color:#77736d;font-size:13px}
 
+
+
+/* Phone layout: clearer navigation, readable cards and larger touch targets. */
+@media (max-width: 600px) {
+  .site-header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 42px;
+    grid-template-areas: "brand search" "nav nav";
+    align-items: center;
+    gap: 8px 12px;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    padding: 12px 16px 8px;
+  }
+  .site-header > .brand { grid-area: brand; min-width: 0; }
+  .site-header > .main-nav {
+    grid-area: nav;
+    display: flex;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 7px 0 0;
+    gap: 24px;
+    justify-content: flex-start;
+    border-top: 1px solid rgba(36,36,36,.1);
+  }
+  .site-header > .main-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+    font-size: 11px;
+    white-space: nowrap;
+  }
+  .site-header > .search-toggle {
+    grid-area: search;
+    width: 42px;
+    min-width: 42px;
+    height: 42px;
+    padding: 0;
+    justify-content: center;
+    border-radius: 50%;
+  }
+  .site-header > .search-toggle .search-prompt { display: none; }
+
+  .home-visit-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding: 16px;
+    gap: 7px;
+  }
+  .home-visit-stats div { min-width: 0; padding: 11px 4px; }
+  .home-visit-stats span { font-size: 7px; line-height: 1.35; letter-spacing: .08em; }
+  .home-visit-stats strong { font-size: 18px; }
+
+  body.shop-page #discover { padding: 38px 16px 34px; }
+  body.shop-page .section-heading { gap: 8px; }
+  body.shop-page .step-label { align-items: center; }
+  body.shop-page .budget-card { min-height: 86px; padding: 14px; }
+  body.shop-page .discovery-categories { gap: 12px; }
+  body.shop-page .discovery-categories .category-card { min-height: 0; }
+  body.shop-page .discovery-categories .category-product-image {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+  body.shop-page .discovery-categories .category-content { padding: 14px 16px 16px !important; }
+  body.shop-page .discovery-categories .category-content b { font-size: 23px !important; }
+  body.shop-page .discovery-categories .category-content small { margin: 5px 0 10px; line-height: 1.5; }
+  body.shop-page #featured.section-wrap { padding-left: 0; padding-right: 0; }
+  body.shop-page #featured .filter-bar { padding: 12px 16px; }
+  body.shop-page #featured .sort-label { width: 100%; flex-wrap: wrap; gap: 5px 12px; }
+  body.shop-page #featured #sortSelect { width: 100%; max-width: 100%; min-height: 44px; padding-left: 0; }
+  body.shop-page .product-grid { gap: 9px; padding: 0 12px; }
+  body.shop-page .product-info { padding: 10px; }
+  body.shop-page .product-info h3 { line-height: 1.35; }
+  body.shop-page .product-cta { display: flex; min-height: 44px; align-items: center; justify-content: center; padding: 10px 6px; line-height: 1.35; }
+  body.shop-page .catalogue-note { padding: 0 16px; line-height: 1.6; }
+
+  body .explore-shell { padding: 24px 16px; }
+  body .explore-hero { min-height: 0; padding: 38px 20px; }
+  body .explore-hero h1 { font-size: clamp(36px, 10vw, 48px); line-height: 1.02; overflow-wrap: anywhere; }
+  body .explore-hero p { font-size: 14px; line-height: 1.65; }
+  body .explore-shell .state-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  body .explore-shell .state-chip { min-height: 50px; padding: 10px; font-size: 13px; line-height: 1.35; }
+  body .explore-shell .content-grid { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  body .explore-shell .search-wide { gap: 8px; }
+  body .explore-shell .search-wide button { min-height: 48px; }
+  body .explore-results-heading .btn { min-height: 44px; }
+
+  .footer-links { gap: 6px 12px; }
+  .footer-links a { display: inline-flex; align-items: center; min-height: 42px; }
+  .search-panel { padding: 96px 16px 24px; }
+  .search-panel-inner input { min-width: 0; font-size: 20px; }
+  .search-panel-inner button { min-width: 44px; min-height: 44px; }
+}
+
+@media (max-width: 380px) {
+  body.shop-page .product-grid { grid-template-columns: minmax(0, 1fr); }
+  body.shop-page .product-image-wrap { aspect-ratio: 4 / 3; }
+  .home-visit-stats span { font-size: 6.5px; }
+  body .explore-shell .state-chip { font-size: 12px; }
+}
