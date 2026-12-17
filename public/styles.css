@@ -749,3 +749,34 @@ body.home-page .site-header > .home-visit-stats > small {
     line-height: 1.45;
   }
 }
+
+
+/* Final phone layout corrections: keep nav in its own row and compact the footer. */
+@media (max-width: 600px) {
+  body.home-page .site-header > .main-nav {
+    position: static;
+    inset: auto;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    min-height: 42px;
+    padding: 0;
+    background: transparent;
+    border: 0;
+  }
+  body.home-page .site-header > .main-nav a {
+    min-height: 42px;
+    padding: 0 4px;
+  }
+  body.home-page .site-header > .home-visit-stats > small {
+    display: none;
+  }
+
+  .site-footer { padding: 10px 16px 8px; }
+  .footer-top { row-gap: 2px; padding-bottom: 4px; }
+  .footer-links { row-gap: 0; }
+  .footer-links a { min-height: 30px; }
+  .share-menu summary { min-height: 30px; }
+  .footer-bottom { gap: 3px; padding-top: 6px; line-height: 1.35; }
+}
