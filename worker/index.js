@@ -342,7 +342,7 @@ export default {
         return pageResponse(loginPage(), 200);
       }
 
-      const assetRequest = new Request(new URL("/builder.html", request.url), request);
+      const assetRequest = new Request(new URL("/builder", request.url), request);
       return env.ASSETS.fetch(assetRequest);
     }
 
