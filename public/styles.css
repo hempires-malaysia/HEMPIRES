@@ -136,6 +136,23 @@ button,input,select{font:inherit}
 .viewer-thumbs img{width:100%;height:100%;object-fit:cover}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
+.home-visit-stats{max-width:1200px;margin:0 auto;padding:28px 6.5% 38px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;text-align:center}
+.home-visit-stats div{display:flex;flex-direction:column;gap:5px;padding:16px;background:#f5f2ec;border:1px solid #e7e1d8}
+.home-visit-stats span{font-size:9px;letter-spacing:.14em;font-weight:800;color:#77736d}
+.home-visit-stats strong{font:800 22px Manrope;color:#f06a28}
+.home-visit-stats small{grid-column:1/-1;color:#817b72;font-size:10px}
+.share-menu{position:relative;align-self:center;color:#ddd;font-size:9px;letter-spacing:.13em;text-transform:uppercase}
+.share-menu summary{cursor:pointer;list-style:none;font-weight:700}.share-menu summary::-webkit-details-marker{display:none}
+.share-menu summary:hover{color:#f06a28}
+.share-options{position:absolute;z-index:20;right:0;bottom:calc(100% + 10px);min-width:160px;display:grid;padding:8px;background:#fff;box-shadow:0 8px 24px rgba(0,0,0,.2);letter-spacing:normal;text-transform:none}
+.share-options a{padding:10px 12px;color:#242424!important;font-size:12px!important;text-decoration:none}
+.share-options a:hover{background:#f5f2ec;color:#f06a28!important}
+.explore-results-heading{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:38px 0 18px}
+.explore-results-heading .btn{flex-shrink:0}
+.budget-card,.discovery-categories .category-card,.search-wide button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.discovery-categories .category-card img,.discovery-categories .category-content{pointer-events:none}
+@media(max-width:600px){.home-visit-stats{padding:18px 22px 28px;gap:8px}.home-visit-stats div{padding:12px 6px}.home-visit-stats span{font-size:8px}.home-visit-stats strong{font-size:18px}.explore-results-heading{align-items:flex-start;flex-direction:column}.share-menu{align-self:flex-start}}
+
 /* HEMPIRES BUDGET-FIRST CATALOGUE */
 .discovery{padding-top:92px;padding-bottom:88px}
 .step-label{display:flex;align-items:center;gap:14px;margin:34px 0 18px}
@@ -321,7 +338,7 @@ button,input,select{font:inherit}
 .main-nav{margin:0 auto;gap:48px}
 .site-header .header-actions{display:none!important}
 /* Homepage: one calm landing screen; SHOP and EXPLORE live only in the top navigation. */
-body.home-page #introStrip,body.home-page #discover,body.home-page #featured,body.home-page #trending,body.home-page #manifesto,body.home-page #seoCopy,body.home-page .site-footer{display:none!important}
+body.home-page #introStrip,body.home-page #discover,body.home-page #featured,body.home-page #trending,body.home-page #manifesto,body.home-page #seoCopy{display:none!important}
 body.home-page .hero{min-height:calc(100vh - 82px);align-items:center;padding-top:54px;padding-bottom:54px}
 body.home-page .hero-copy{padding-bottom:40px}
 body.home-page .hero-bottom{bottom:20px}
@@ -457,3 +474,6 @@ body.shop-page #productGrid:empty {
     height: auto;
   }
 }
+
+.form-link-pending{opacity:.58;cursor:not-allowed}.form-links-pending{display:block;color:#a9a39a;font-size:9px;line-height:1.5;padding:8px 12px}.story-form-pending{color:#ddd}
+
