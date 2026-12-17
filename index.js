@@ -1,4 +1,4 @@
-
+﻿
 const clean = (s, n = 500) => String(s ?? "").trim().slice(0, n);
 const validCategory = c => ["SPORT", "TRAVEL", "GADGETS"].includes(c);
 
@@ -250,7 +250,7 @@ export default {
     }
 
     if (path === "/api/site-visits" && request.method === "GET") {
-      if (!env.DB) return json({ today: 0, week: 0, year: 0 }, 200, headers);
+      if (!env.DB) return json({ error: "Visit counter database is not configured." }, 503, headers);
       const day = today();
       const week = weekStart(day);
       const year = `${day.slice(0, 4)}-01-01`;
@@ -880,12 +880,10 @@ export default {
     }
 
     if (request.method === "GET" && (path === "/explore" || path === "/explore/")) {
-      await recordSiteVisit(env);
       const target=new URL(request.url);target.pathname="/explore.html";
       return env.ASSETS.fetch(new Request(target,request));
     }
     if (request.method === "GET" && (path === "/shop" || path === "/shop/")) {
-      await recordSiteVisit(env);
       const target=new URL(request.url);target.pathname="/shop.html";
       const assetResponse=await env.ASSETS.fetch(new Request(target,request));
       const headers=new Headers(assetResponse.headers);
@@ -912,3 +910,4 @@ export default {
     }
   }
 };
+

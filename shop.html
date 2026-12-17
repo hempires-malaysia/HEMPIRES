@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 
 <!DOCTYPE html>
 
@@ -64,17 +64,17 @@
 </div>
 </div>
 <div class="budget-grid" id="budgetGrid">
-<button class="budget-card active" data-budget="under50">
+<button type="button" class="budget-card active" data-budget="under50" aria-pressed="true">
 <span>UNDER</span>
 <strong>RM50</strong>
 <small>Everyday finds</small>
 </button>
-<button class="budget-card" data-budget="51to100">
+<button type="button" class="budget-card" data-budget="51to100" aria-pressed="false">
 <span>RM51 —</span>
 <strong>RM100</strong>
 <small>Smart everyday picks</small>
 </button>
-<button class="budget-card" data-budget="above100">
+<button type="button" class="budget-card" data-budget="above100" aria-pressed="false">
 <span>ABOVE</span>
 <strong>RM100</strong>
 <small>Premium picks</small>
@@ -88,7 +88,7 @@
 </div>
 </div>
 <div class="category-grid discovery-categories">
-<button class="category-card sport-card" data-category="SPORT">
+<button type="button" class="category-card sport-card" data-category="SPORT" aria-pressed="false">
 <img alt="Black running shoes on a red running track" class="category-product-image" src="https://images.unsplash.com/photo-1792495654405-91cc180b9d9a?auto=format&amp;fit=crop&amp;w=1400&amp;q=85"/>
 <span class="category-content">
 <b>SPORT</b>
@@ -96,7 +96,7 @@
 <i>Explore sport ↗</i>
 </span>
 </button>
-<button class="category-card gadget-card" data-category="GADGETS">
+<button type="button" class="category-card gadget-card" data-category="GADGETS" aria-pressed="false">
 <img alt="Black headphones on a modern dark tech workspace" class="category-product-image" src="https://images.unsplash.com/photo-1616159845908-b8f1fe04b15e?auto=format&amp;fit=crop&amp;w=1400&amp;q=85"/>
 <span class="category-content">
 <b>GADGETS</b>
@@ -104,7 +104,7 @@
 <i>Explore gadgets ↗</i>
 </span>
 </button>
-<button class="category-card travel-card" data-category="TRAVEL">
+<button type="button" class="category-card travel-card" data-category="TRAVEL" aria-pressed="false">
 <img alt="Travel backpack in a green woodland setting" class="category-product-image" src="https://images.unsplash.com/photo-1720534671256-b8d432f10122?auto=format&amp;fit=crop&amp;w=1400&amp;q=85"/>
 <span class="category-content">
 <b>TRAVEL GEAR</b>
@@ -219,3 +219,4 @@
 <script src="platform.js"></script><script src="forms-config.js"></script><script src="forms.js"></script>
 </body>
 </html>
+
