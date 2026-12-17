@@ -704,3 +704,48 @@ body.home-page .site-header > .home-visit-stats > small {
     font-size: 7px;
   }
 }
+
+
+/* Compact footer on phones while keeping every link easy to tap. */
+@media (max-width: 600px) {
+  .site-footer {
+    padding: 20px 16px 12px;
+  }
+  .footer-top {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 8px 12px;
+    padding-bottom: 12px;
+  }
+  .footer-brand {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .footer-brand .brand-name { font-size: 18px; }
+  .footer-links {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    width: auto;
+    gap: 4px 14px;
+  }
+  .footer-links a {
+    min-height: 38px;
+    padding: 0 2px;
+  }
+  .share-menu {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
+    align-self: center;
+    font-size: 8px;
+  }
+  .share-menu summary { min-height: 38px; display: flex; align-items: center; }
+  .footer-bottom {
+    flex-direction: column;
+    gap: 5px;
+    padding-top: 10px;
+    font-size: 8px;
+    line-height: 1.45;
+  }
+}
