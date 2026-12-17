@@ -212,14 +212,16 @@ document.getElementById("login").addEventListener("submit",async e=>{
  const error=document.getElementById("error");
  error.textContent="Signing in...";
  try{
+  const token=document.getElementById("password").value;
   const response=await fetch("/api/auth/login",{
    method:"POST",
    headers:{"Content-Type":"application/json"},
    credentials:"same-origin",
-   body:JSON.stringify({token:document.getElementById("password").value})
+   body:JSON.stringify({token})
   });
   const data=await response.json();
   if(!response.ok)throw new Error(data.error||"Login failed");
+  sessionStorage.setItem("hempires_admin_token",token);
   location.href=${JSON.stringify(destination)};
  }catch(err){error.textContent=err.message;}
 });
@@ -328,11 +330,8 @@ export default {
       (path === "/admin.html" || path === "/builder.html" || path === "/admin" || path === "/builder")
     ) {
       if (url.searchParams.get("reauth") === "1") {
-        return pageResponse(loginPage(), 401);
+        return pageResponse(loginPage(), 200);
       }
-
-      const authenticated = await verifySession(request, env);
-      if (!authenticated) return pageResponse(loginPage(), 401);
 
       if (path === "/admin.html" || path === "/admin") {
         return Response.redirect(new URL("/builder", request.url), 302);
