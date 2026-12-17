@@ -76,7 +76,7 @@ function applyHomeLanguage(){
   "#discover .step-two b":"What are you looking for?", "#discover .step-two small":"Choose a category to continue",
   ".budget-card:nth-child(1) small":"Everyday finds", ".budget-card:nth-child(2) small":"Smart everyday picks", ".budget-card:nth-child(3) small":"Premium picks",
   ".sport-card b":"SPORT", ".sport-card small":"Training, running and active essentials.", ".sport-card i":"Explore sport ↗",
-  ".travel-card b":"TRAVEL", ".travel-card small":"Pack smarter and explore further.", ".travel-card i":"Explore travel ↗",
+  ".travel-card b":"TRAVEL GEAR", ".travel-card small":"Pack smarter and explore further.", ".travel-card i":"Explore travel ↗",
   ".gadget-card b":"GADGETS", ".gadget-card small":"Useful tech for everyday life.", ".gadget-card i":"Explore gadgets ↗",
   "#subcatPanel .eyebrow":"03 / REFINE YOUR SEARCH", "#changeSelection":"Change selection ↗",
   "#resultsEyebrow":"THE HEMPIRES EDIT", "#resultsTitle":"Discover good finds.", "#clearFilters":"Clear selection ↗",
