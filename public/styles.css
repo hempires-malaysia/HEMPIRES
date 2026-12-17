@@ -780,3 +780,38 @@ body.home-page .site-header > .home-visit-stats > small {
   .share-menu summary { min-height: 30px; }
   .footer-bottom { gap: 3px; padding-top: 6px; line-height: 1.35; }
 }
+
+
+/* Use the same stable two-row header on Shop and Explore phones. */
+@media (max-width: 600px) {
+  .site-header > .main-nav {
+    position: static !important;
+    inset: auto !important;
+    display: flex !important;
+    grid-area: nav;
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    min-height: 42px;
+    margin: 0;
+    padding: 7px 0 0;
+    gap: 24px;
+    background: transparent;
+    border: 0;
+    border-top: 1px solid rgba(36,36,36,.1);
+  }
+  .site-header > .main-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 42px;
+    padding: 0 4px;
+    font-size: 11px;
+    white-space: nowrap;
+  }
+  body.home-page .site-header > .main-nav {
+    justify-content: center;
+    padding-top: 0;
+    border-top: 0;
+  }
+}
