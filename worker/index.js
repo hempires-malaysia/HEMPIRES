@@ -1,6 +1,18 @@
 ﻿
 const clean = (s, n = 500) => String(s ?? "").trim().slice(0, n);
 const validCategory = c => ["SPORT", "TRAVEL", "GADGETS"].includes(c);
+const backupSchemas = {
+  products: ["id","title","category","subcategory","description","image_url","gallery_json","price","currency","marketplace","affiliate_url","rating","is_active","is_demo","created_at","updated_at","total_clicks","title_ms","description_ms","video_url"],
+  destinations: ["id","slug","state","title_en","title_ms","summary_en","summary_ms","body_en","body_ms","image_url","gallery_json","video_url","is_active","sort_order","created_at","updated_at","related_product_ids_json"],
+  articles: ["id","slug","state","title_en","title_ms","summary_en","summary_ms","body_en","body_ms","image_url","is_active","published_at","updated_at","related_product_ids_json"],
+  travel_links: ["id","destination_id","label_en","label_ms","partner","link_type","url","is_active","created_at"],
+  seasonal_items: ["id","title","category","description","image_url","price","affiliate_url","is_active","total_clicks","created_at","updated_at","title_ms","description_ms"],
+  site_settings: ["setting_key","setting_value","updated_at"],
+  product_daily_clicks: ["product_id","click_date","clicks"],
+  content_clicks: ["id","content_type","content_id","click_date","clicks"],
+  theme_versions: ["id","setting_value","note","created_at"],
+  sync_logs: ["id","marketplace","status","message","created_at"]
+};
 
 const safeJson = (s, fallback = []) => {
   try {
@@ -570,6 +582,95 @@ export default {
       if (!seasonalIsActive(f) && !preview) return json({enabled:false,items:[]},200,headers);
       const items=env.DB?await env.DB.prepare("SELECT * FROM seasonal_items WHERE is_active=1 ORDER BY updated_at DESC LIMIT 100").all():{results:[]};
       return json({enabled:true,features:f,items:items.results||[]},200,headers);
+    }
+
+    // Owner-only full database backup and restore. The backup excludes Worker secrets.
+    if (path === "/api/admin/backup") {
+      if (!(await isAuthorized(request, env))) return json({ error: "Unauthorized" }, 401, headers);
+      if (!env.DB) return json({ error: "D1 database is not configured." }, 503, headers);
+
+      if (request.method === "GET") {
+        const tables = {};
+        for (const table of Object.keys(backupSchemas)) {
+          const result = await env.DB.prepare("SELECT * FROM " + table).all();
+          tables[table] = result.results || [];
+        }
+        const backup = {
+          brand: "HEMPIRES",
+          backupVersion: 1,
+          exportedAt: new Date().toISOString(),
+          tables
+        };
+        if (new TextEncoder().encode(JSON.stringify(backup)).byteLength > 8_000_000) {
+          return json({ error: "Full-site backup exceeds the 8 MB restore limit." }, 413, headers);
+        }
+        return json(backup, 200, headers);
+      }
+
+      if (request.method === "POST") {
+        const contentLength = Number(request.headers.get("Content-Length") || 0);
+        if (contentLength > 8_000_000) return json({ error: "Backup file is too large (maximum 8 MB)." }, 413, headers);
+        let raw, backup;
+        try {
+          raw = await request.text();
+          if (raw.length > 8_000_000) return json({ error: "Backup file is too large (maximum 8 MB)." }, 413, headers);
+          backup = JSON.parse(raw);
+        } catch {
+          return json({ error: "Backup file is not valid JSON." }, 400, headers);
+        }
+
+        const names = Object.keys(backupSchemas);
+        const tables = backup?.tables;
+        if (backup?.brand !== "HEMPIRES" || backup?.backupVersion !== 1 ||
+            !tables || typeof tables !== "object" || Array.isArray(tables) ||
+            names.some(name => !Array.isArray(tables[name])) ||
+            Object.keys(tables).some(name => !Object.hasOwn(backupSchemas, name))) {
+          return json({ error: "This is not a complete HEMPIRES full-site backup." }, 400, headers);
+        }
+
+        let rowCount = 0;
+        for (const [table, columns] of Object.entries(backupSchemas)) {
+          const rows = tables[table];
+          if (rows.length > 10000) return json({ error: "Backup contains too many rows in " + table + "." }, 400, headers);
+          rowCount += rows.length;
+          for (const row of rows) {
+            if (!row || typeof row !== "object" || Array.isArray(row) ||
+                columns.some(column => !Object.prototype.hasOwnProperty.call(row, column))) {
+              return json({ error: "Backup data is incomplete or invalid in " + table + "." }, 400, headers);
+            }
+          }
+        }
+        if (rowCount > 30000) return json({ error: "Backup contains too many records." }, 400, headers);
+
+        const statements = [
+          "product_daily_clicks", "content_clicks", "travel_links", "seasonal_items",
+          "articles", "destinations", "products", "site_settings", "theme_versions", "sync_logs"
+        ].map(table => env.DB.prepare("DELETE FROM " + table));
+
+        for (const [table, columns] of Object.entries(backupSchemas)) {
+          const columnList = columns.join(",");
+          const values = columns.map(column => "json_extract(value,'$." + column + "')").join(",");
+          statements.push(
+            env.DB.prepare("INSERT INTO " + table + " (" + columnList + ") SELECT " + values + " FROM json_each(?)")
+              .bind(JSON.stringify(tables[table]))
+          );
+        }
+
+        try {
+          await env.DB.batch(statements);
+        } catch (error) {
+          console.error("HEMPIRES full backup restore failed:", error);
+          return json({ error: "Restore failed. The database was left unchanged." }, 500, headers);
+        }
+
+        return json({
+          ok: true,
+          restoredRecords: rowCount,
+          restoredCounts: Object.fromEntries(names.map(name => [name, tables[name].length]))
+        }, 200, headers);
+      }
+
+      return json({ error: "Method not allowed." }, 405, headers);
     }
 
     // Owner content management APIs. Supports destination, article, travel link and seasonal item records.
