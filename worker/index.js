@@ -249,7 +249,7 @@ export default {
       }, 200, headers);
     }
 
-    if (path === "/api/site-visits" && request.method === "GET") {
+    if (path === "/api/site-visits" && request.method === "POST") {\r\n      if (!env.DB) return json({ error: "Visit counter database is not configured." }, 503, headers);\r\n      await recordSiteVisit(env);\r\n      return json({ ok: true }, 200, headers);\r\n    }\r\n\r\n    if (path === "/api/site-visits" && request.method === "GET") {
       if (!env.DB) return json({ error: "Visit counter database is not configured." }, 503, headers);
       const day = today();
       const week = weekStart(day);

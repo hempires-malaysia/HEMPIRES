@@ -143,7 +143,7 @@ const searchParams=new URLSearchParams(location.search),query=searchParams.get("
   if(year)year.textContent=new Date().getFullYear();
   const today=document.getElementById("visitToday"),week=document.getElementById("visitWeek"),yearCount=document.getElementById("visitYear");
   if(!today&&!week&&!yearCount)return;
-  fetch("/api/site-visits",{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{
+  fetch("/api/site-visits",{method:"POST",cache:"no-store"}).then(r=>r.ok?fetch("/api/site-visits",{cache:"no-store"}):Promise.reject()).then(r=>r.ok?r.json():Promise.reject()).then(d=>{
     if(today)today.textContent=Number(d.today||0).toLocaleString("en-MY");
     if(week)week.textContent=Number(d.week||0).toLocaleString("en-MY");
     if(yearCount)yearCount.textContent=Number(d.year||0).toLocaleString("en-MY");
