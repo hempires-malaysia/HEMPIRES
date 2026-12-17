@@ -130,7 +130,7 @@ if(document.body)languageRepairObserver.observe(document.body,{subtree:true,chil
 
 if(!input||!out)return;
 let timer=0,last="";
-function group(title,items,kind){if(!items?.length)return "";const translated=lang==="ms"?({Products:"Produk",Destinations:"Destinasi",Articles:"Artikel"}[kind]||title):({Products:"Products",Destinations:"Destinations",Articles:"Articles"}[kind]||title);return `<section class="search-group"><h3>${translated}</h3>${items.map(x=>{const name=kind==="Products"?(lang==="ms"?(x.title_ms||x.title):(x.title||x.title_ms)):(lang==="ms"?(x.title_ms||x.title_en):(x.title_en||x.title_ms));const href=kind==="Products"?`/shop?focusProduct=${encodeURIComponent(x.id)}`:kind==="Destinations"?`/explore?focus=destination&slug=${encodeURIComponent(x.slug)}`:`/explore?focus=article&slug=${encodeURIComponent(x.slug)}`;return `<a href="${href}"><img src="${esc(x.image_url||"")}" alt=""><span><b>${esc(name)}</b><small>${esc(x.state||x.category||kind)}</small></span></a>`}).join("")}</section>`}
+function group(title,items,kind){if(!items?.length)return "";const translated=lang==="ms"?({Products:"Produk",Destinations:"Destinasi",Articles:"Artikel"}[kind]||title):({Products:"Products",Destinations:"Destinations",Articles:"Articles"}[kind]||title);return `<section class="search-group"><h3>${translated}</h3>${items.map(x=>{const name=kind==="Products"?(lang==="ms"?(x.title_ms||x.title):(x.title||x.title_ms)):(lang==="ms"?(x.title_ms||x.title_en):(x.title_en||x.title_ms));const href=kind==="Products"?`/shop?focusProduct=${encodeURIComponent(x.id)}`:kind==="Destinations"?`/explore?focus=destination&slug=${encodeURIComponent(x.slug)}`:`/explore?focus=article&slug=${encodeURIComponent(x.slug)}`;return `<a href="${href}"><img src="${esc(x.image_url||"")}" alt=""><span><b>${esc(name)}</b><small>${esc(x.state||(x.category==="TRAVEL"?"TRAVEL GEAR":x.category)||kind)}</small></span></a>`}).join("")}</section>`}
 input.addEventListener("input",()=>{
  clearTimeout(timer);const q=input.value.trim();if(q.length<2){out.innerHTML="";return;}
  timer=setTimeout(async()=>{if(q===last)return;last=q;out.innerHTML="<p>Searching HEMPIRES…</p>";try{const r=await fetch("/api/search?q="+encodeURIComponent(q)),d=await r.json();out.innerHTML=group("PRODUCTS",d.products,"Products")+group("DESTINATIONS",d.destinations,"Destinations")+group("TRAVEL GUIDES",d.articles,"Articles")+
@@ -138,4 +138,18 @@ input.addEventListener("input",()=>{
 (d.seasonalItems?.length?`<section class="search-group"><h3>SEASONAL</h3>${d.seasonalItems.map(x=>`<a href="/seasonal"><img src="${esc(x.image_url||"")}" alt=""><span><b>${esc(x.title)}</b><small>${esc(x.category)}</small></span></a>`).join("")}</section>`:"")||"<p>No results found.</p>";}catch{out.innerHTML="<p>Search is temporarily unavailable.</p>";}},220);
 });
 const searchParams=new URLSearchParams(location.search),query=searchParams.get("q"),hasTarget=searchParams.has("focusProduct")||(searchParams.has("focus")&&searchParams.has("slug"));if(query&&input&&!hasTarget){$("#searchPanel")?.classList.add("open");input.value=query;input.dispatchEvent(new Event("input"));}
+})();(()=>{
+  const year=document.getElementById("year");
+  if(year)year.textContent=new Date().getFullYear();
+  const today=document.getElementById("visitToday"),week=document.getElementById("visitWeek"),yearCount=document.getElementById("visitYear");
+  if(!today&&!week&&!yearCount)return;
+  fetch("/api/site-visits",{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{
+    if(today)today.textContent=Number(d.today||0).toLocaleString("en-MY");
+    if(week)week.textContent=Number(d.week||0).toLocaleString("en-MY");
+    if(yearCount)yearCount.textContent=Number(d.year||0).toLocaleString("en-MY");
+  }).catch(()=>{
+    if(today)today.textContent="0";
+    if(week)week.textContent="0";
+    if(yearCount)yearCount.textContent="0";
+  });
 })();

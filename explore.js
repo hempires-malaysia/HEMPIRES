@@ -1,29 +1,79 @@
 (()=>{
-const removeLanguageSwitch=()=>{document.querySelectorAll('#langToggle').forEach(el=>el.remove());document.querySelectorAll('button,a,[role="button"]').forEach(el=>{const t=(el.textContent||'').replace(/\\s+/g,' ').trim().toUpperCase();if(t==='BM / EN'||t==='EN / BM'||t==='BM | EN'||t==='EN | BM')el.remove();});};
-if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',removeLanguageSwitch,{once:true});}else{removeLanguageSwitch();}
-if(document.body)new MutationObserver(removeLanguageSwitch).observe(document.body,{childList:true,subtree:true});
-
-const states=["Kedah","Kelantan","Terengganu","Pahang","Perlis","Pulau Pinang","Perak","Selangor","Negeri Sembilan","Melaka","Johor","Kuala Lumpur","Putrajaya","Labuan","Sabah","Sarawak"];
-const $=id=>document.getElementById(id);let lang="en",selected="";
-const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-function translate(){const bm=lang==="ms";const nav=document.querySelector(".main-nav");if(nav){const links=nav.querySelectorAll("a");if(links[0])links[0].textContent="SHOP";if(links[1])links[1].textContent=bm?"TEROKAI":"EXPLORE";}const searchBtn=$("searchBtn");if(searchBtn)searchBtn.textContent=bm?"CARI":"SEARCH";
- const seasonal=document.getElementById("seasonalNav");if(seasonal)seasonal.textContent=bm?"MUSIMAN":"SEASONAL";
- const headerCta=document.querySelector(".header-cta");if(headerCta)headerCta.textContent=bm?"KEDAI ↗":"SHOP ↗";
- const footerP=document.querySelector(".footer-top>p");if(footerP)footerP.textContent=bm?"Lebih aktif. Lebih meneroka.":"Move more. Explore more.";
- const footerLinks=document.querySelectorAll(".footer-links a");if(footerLinks.length>=3){footerLinks[0].textContent=bm?"Kedai":"Shop";footerLinks[1].textContent=bm?"Terokai":"Explore";footerLinks[2].textContent=bm?"Privasi":"Privacy";}
- const footerDisclosure=document.querySelector(".footer-bottom span:nth-child(2)");if(footerDisclosure)footerDisclosure.textContent=bm?"Pendedahan afiliasi: Kami mungkin menerima komisen daripada tempahan yang layak.":"Affiliate disclosure: We may earn a commission from qualifying bookings.";const clear=$("clearState");if(clear)clear.textContent=bm?"Semua negeri":"All states";$("heroTitle").textContent=bm?"Terokai Malaysia.":"Explore Malaysia.";$("heroCopy").textContent=bm?"Temui destinasi menarik, hidden gems dan panduan perjalanan di seluruh Malaysia. Pilih negeri dan mula meneroka.":"Find remarkable destinations, hidden gems and useful travel guides across Malaysia. Choose a state and start exploring.";$("stateTitle").textContent=bm?"Terokai mengikut negeri":"Explore by state";$("contentTitle").textContent=bm?"Destinasi pilihan":"Discover Destinations";$("articleHeading").textContent=bm?"Panduan Perjalanan":"Travel Guides";$("travelSearch").placeholder=bm?"Cari destinasi, aktiviti, panduan...":"Search destinations, activities, travel guides...";}
-function stateList(){ $("stateGrid").innerHTML=states.map(s=>`<button class="state-chip ${selected===s?"active":""}" data-state="${esc(s)}">${esc(s)}</button>`).join("");}
-function relatedMarkup(items){if(!items?.length)return "";return `<section style="margin-top:36px"><h2>${lang==="ms"?"Pilihan berkaitan":"Related products"}</h2><div class="content-grid">${items.map(p=>`<article class="travel-card"><img src="${esc(p.image_url)}" alt="${esc(lang==="ms"?(p.title_ms||p.title):(p.title||p.title_ms))}"><div class="pad"><small>${esc(p.category)}</small><h3>${esc(lang==="ms"?(p.title_ms||p.title):(p.title||p.title_ms))}</h3><p>${p.price==null?"":new Intl.NumberFormat("en-MY",{style:"currency",currency:"MYR"}).format(p.price)}</p><a href="/go/${encodeURIComponent(p.id)}" target="_blank" rel="sponsored nofollow">${lang==="ms"?"Lihat produk ↗":"View product ↗"}</a></div></article>`).join("")}</div></section>`;}
-function clickStats(x){const today=Number(x.daily_clicks||0).toLocaleString("en-MY"),total=Number(x.total_clicks||0).toLocaleString("en-MY");return `<div class="explore-click-stats"><span>${lang==="ms"?"Klik Hari Ini":"Clicks Today"}: <strong>${today}</strong></span><span>${lang==="ms"?"Jumlah Klik":"Total Clicks"}: <strong>${total}</strong></span></div>`;}
-function card(x,type){const title=lang==="ms"?(x.title_ms||x.title_en):(x.title_en||x.title_ms);const summary=lang==="ms"?(x.summary_ms||x.summary_en):(x.summary_en||x.summary_ms);const url=type==="destination"?`/explore.html?destination=${encodeURIComponent(x.slug)}`:`/explore.html?article=${encodeURIComponent(x.slug)}`;return `<article class="travel-card" data-content-slug="${esc(x.slug)}"><img loading="lazy" src="${esc(x.image_url||"")}" alt="${esc(title)}" onerror="this.style.display='none'"><div class="pad"><div class="eyebrow">${type==="destination"?(lang==="ms"?"DESTINASI":"DESTINATION"):(lang==="ms"?"PANDUAN KEMBARA":"TRAVEL GUIDE")} · ${esc(x.state||"MALAYSIA")}</div><h3>${esc(title)}</h3><p>${esc(summary||(lang==="ms"?"Temui lebih banyak bersama HEMPIRES.":"Discover more with HEMPIRES."))}</p>${clickStats(x)}<a href="${url}">${lang==="ms"?"Terokai lanjut":"Explore more"} ↗</a></div></article>`;}
-async function load(){stateList();const params=new URLSearchParams(location.search);const focus=params.get("focus"),focusSlug=params.get("slug");const dest=params.get("destination"),article=params.get("article");if(dest){const r=await fetch("/api/destination/"+encodeURIComponent(dest));const d=await r.json();if(!r.ok){$("contentGrid").innerHTML=(lang==="ms"?'<div class="empty">Destinasi tidak ditemui.</div>':'<div class="empty">Destination not found.</div>');return;}const x=d.destination,title=lang==="ms"?(x.title_ms||x.title_en):x.title_en,body=lang==="ms"?(x.body_ms||x.body_en):x.body_en;$("exploreRoot").innerHTML=`<article class="detail"><div class="eyebrow">${esc(x.state)} · ${lang==="ms"?"DESTINASI":"DESTINATION"}</div><h1>${esc(title)}</h1>${clickStats(x)}<img src="${esc(x.image_url)}" alt="${esc(title)}">${x.video_url?`<video controls playsinline preload="metadata" style="width:100%;max-height:420px;margin-top:14px" src="${esc(x.video_url)}"></video>`:""}${(x.gallery||[]).length?`<div class="content-grid" style="margin:18px 0">${x.gallery.map(u=>`<img src="${esc(u)}" alt="${esc(title)}" style="width:100%;height:150px;object-fit:cover"></div>`).join("")}</div>`:""}<p>${esc(lang==="ms"?(x.summary_ms||x.summary_en):(x.summary_en||x.summary_ms))}</p><div class="detail-body">${esc(body)}</div>${relatedMarkup(d.relatedProducts)}<div class="link-list"><h2>${lang==="ms"?"Tempahan & aktiviti":(lang==="ms"?"Penginapan & tempahan":"Stay & book")}</h2>${(d.links||[]).map(l=>`<a href="/go/travel/${encodeURIComponent(l.id)}" target="_blank" rel="sponsored nofollow">${esc(lang==="ms"?(l.label_ms||l.label_en):l.label_en)} ↗</a>`).join("")}</div></article>`;return;}
-if(article){const r=await fetch("/api/article/"+encodeURIComponent(article));const d=await r.json();if(!r.ok){$("contentGrid").innerHTML=(lang==="ms"?'<div class="empty">Artikel tidak ditemui.</div>':'<div class="empty">Article not found.</div>');return;}const x=d.article,title=lang==="ms"?(x.title_ms||x.title_en):x.title_en,body=lang==="ms"?(x.body_ms||x.body_en):x.body_en;$("exploreRoot").innerHTML=`<article class="detail"><div class="eyebrow">${esc(x.state)} · ${lang==="ms"?"PANDUAN KEMBARA":"TRAVEL GUIDE"}</div><h1>${esc(title)}</h1>${clickStats(x)}<img src="${esc(x.image_url)}" alt="${esc(title)}"><p>${esc(lang==="ms"?(x.summary_ms||x.summary_en):x.summary_en)}</p><div class="detail-body">${esc(body)}</div>${relatedMarkup(d.relatedProducts)}<p><a href="/explore">← Explore Malaysia</a></p></article>`;return;}
-await loadList();}
-async function loadList(){const url="/api/explore"+(selected?"?state="+encodeURIComponent(selected):"");const r=await fetch(url),d=await r.json();$("contentGrid").innerHTML=(d.destinations||[]).length?d.destinations.map(x=>card(x,"destination")).join(""):(lang==="ms"?'<div class="empty">Belum ada destinasi diterbitkan.</div>':'<div class="empty">No destinations published yet.</div>');$("articleGrid").innerHTML=(d.articles||[]).length?d.articles.map(x=>card(x,"article")).join(""):(lang==="ms"?'<div class="empty">Panduan kembara akan datang tidak lama lagi.</div>':'<div class="empty">Travel guides coming soon.</div>');const params=new URLSearchParams(location.search),focus=params.get("focus"),slug=params.get("slug");if(focus&&slug){requestAnimationFrame(()=>{const section=focus==="article"?$("articleGrid"):$("contentGrid");const target=section?.querySelector(`[data-content-slug="${CSS.escape(slug)}"]`);if(target){target.scrollIntoView({behavior:"smooth",block:"center"});target.classList.add("search-focus");setTimeout(()=>target.classList.remove("search-focus"),2200);}else{section?.scrollIntoView({behavior:"smooth",block:"start"});}});}}
-async function applyLayout(){try{const r=await fetch("/api/explore-layout"),d=await r.json(),layout=d.layout||{},map={hero:"exploreHero",states:"stateSection",destinations:"destinationSection",articles:"articleSection"},main=$("exploreRoot");(layout.customSections||[]).forEach(x=>{let el=document.getElementById(x.id);if(!el){el=document.createElement("section");el.id=x.id;el.className="explore-custom-section";el.style.cssText="padding:34px 0";if(x.imageUrl&&/^https?:\/\//i.test(x.imageUrl)){const img=document.createElement("img");img.src=x.imageUrl;img.alt="";img.style.cssText="width:100%;max-height:320px;object-fit:cover";el.appendChild(img)}const h=document.createElement("h2");h.textContent=x.title||"Explore";const p=document.createElement("p");p.textContent=x.body||"";p.style.cssText="line-height:1.8;max-width:760px";el.append(h,p);main.appendChild(el)}map[x.id]=x.id});const order=layout.sections||["hero","states","destinations","articles"];order.forEach(k=>{const id=map[k]||k,el=$(id);if(el){el.hidden=(layout.hidden||[]).includes(k);main.appendChild(el)}})}catch{}}
-$("stateGrid").addEventListener("click",e=>{const b=e.target.closest("[data-state]");if(!b)return;selected=b.dataset.state;stateList();$("contentTitle").textContent=(lang==="ms"?"Terokai ":"Explore ")+selected;loadList();});
-$("clearState").onclick=()=>{selected="";stateList();$("contentTitle").textContent=lang==="ms"?"Temui Malaysia":"Discover Malaysia";loadList();};
-$("searchBtn").onclick=()=>{const q=$("travelSearch").value.trim();if(q)location.href="/?q="+encodeURIComponent(q);};
-
-$("year").textContent=new Date().getFullYear();translate();applyLayout();fetch("/api/features").then(r=>r.json()).then(d=>{if(d.features?.seasonalEnabled)$("seasonalNav").hidden=false;});load();
+  const $=id=>document.getElementById(id);
+  const states=["Kedah","Kelantan","Terengganu","Pahang","Perlis","Pulau Pinang","Perak","Selangor","Negeri Sembilan","Melaka","Johor","Kuala Lumpur","Putrajaya","Labuan","Sabah","Sarawak"];
+  let selected="";
+  const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const lang="en";
+  const clickStats=x=>`<div class="product-clicks"><span>Clicks Today: <strong>${Number(x.daily_clicks||0).toLocaleString("en-MY")}</strong></span><span>Total Clicks: <strong>${Number(x.total_clicks||0).toLocaleString("en-MY")}</strong></span></div>`;
+  function stateList(){
+    $("stateGrid").innerHTML=states.map(s=>`<button type="button" class="state-chip ${selected===s?"active":""}" data-state="${esc(s)}" aria-pressed="${selected===s}">${esc(s)}</button>`).join("");
+  }
+  function card(x,type="destination"){
+    const title=x.title_en||x.title_ms||"Malaysia";
+    const summary=x.summary_en||x.summary_ms||"Discover more with HEMPIRES.";
+    const url=type==="destination"?`/explore?destination=${encodeURIComponent(x.slug)}`:`/explore?article=${encodeURIComponent(x.slug)}`;
+    const label=type==="destination"?"DESTINATION":"TRAVEL STORY";
+    return `<article class="product-card travel-card" data-content-slug="${esc(x.slug)}"><div class="product-image-wrap"><img loading="lazy" src="${esc(x.image_url||"")}" alt="${esc(title)}" onerror="this.style.display='none'"><span class="product-tag">${esc(x.state||"MALAYSIA")}</span></div><div class="product-info"><div class="product-category">${label} · ${esc(x.state||"MALAYSIA")}</div><h3>${esc(title)}</h3><p class="product-desc">${esc(summary)}</p>${clickStats(x)}<a class="product-cta" href="${url}">Explore more ↗</a></div></article>`;
+  }
+  function relatedMarkup(items){
+    if(!items?.length)return "";
+    return `<section style="margin-top:36px"><h2>Related products</h2><div class="content-grid">${items.map(p=>`<article class="product-card"><div class="product-image-wrap"><img src="${esc(p.image_url||"")}" alt="${esc(p.title||p.title_ms||"")}"></div><div class="product-info"><div class="product-category">${esc(p.category==="TRAVEL"?"TRAVEL GEAR":(p.category||""))}</div><h3>${esc(p.title||p.title_ms||"")}</h3><p>${p.price==null?"":new Intl.NumberFormat("en-MY",{style:"currency",currency:"MYR"}).format(p.price)}</p><a class="product-cta" href="/go/${encodeURIComponent(p.id)}" target="_blank" rel="sponsored nofollow noopener">View product ↗</a></div></article>`).join("")}</div></section>`;
+  }
+  async function showDestination(slug){
+    const r=await fetch("/api/destination/"+encodeURIComponent(slug));
+    const d=await r.json();
+    if(!r.ok){$("contentGrid").innerHTML='<div class="empty">Destination not found.</div>';return;}
+    const x=d.destination;
+    $("exploreRoot").innerHTML=`<article class="detail"><div class="eyebrow">${esc(x.state)} · DESTINATION</div><h1>${esc(x.title_en||x.title_ms)}</h1>${clickStats(x)}<img src="${esc(x.image_url||"")}" alt="${esc(x.title_en||x.title_ms)}">${x.video_url?`<video controls playsinline preload="metadata" style="width:100%;max-height:420px;margin-top:14px" src="${esc(x.video_url)}"></video>`:""}${(x.gallery||[]).length?`<div class="content-grid" style="margin:18px 0">${x.gallery.map(u=>`<img src="${esc(u)}" alt="${esc(x.title_en||x.title_ms)}" style="width:100%;height:150px;object-fit:cover">`).join("")}</div>`:""}<p>${esc(x.summary_en||x.summary_ms||"")}</p><div class="detail-body">${esc(x.body_en||x.body_ms||"")}</div>${relatedMarkup(d.relatedProducts)}<div class="link-list"><h2>Stay &amp; book</h2>${(d.links||[]).map(l=>`<a href="/go/travel/${encodeURIComponent(l.id)}" target="_blank" rel="sponsored nofollow noopener">${esc(l.label_en||l.label_ms)} ↗</a>`).join("")}</div><p><a href="/explore">← Explore Malaysia</a></p></article>`;
+  }
+  async function showArticle(slug){
+    const r=await fetch("/api/article/"+encodeURIComponent(slug));
+    const d=await r.json();
+    if(!r.ok){$("contentGrid").innerHTML='<div class="empty">Travel story not found.</div>';return;}
+    const x=d.article;
+    $("exploreRoot").innerHTML=`<article class="detail"><div class="eyebrow">${esc(x.state)} · TRAVEL STORY</div><h1>${esc(x.title_en||x.title_ms)}</h1>${clickStats(x)}<img src="${esc(x.image_url||"")}" alt="${esc(x.title_en||x.title_ms)}"><p>${esc(x.summary_en||x.summary_ms||"")}</p><div class="detail-body">${esc(x.body_en||x.body_ms||"")}</div>${relatedMarkup(d.relatedProducts)}<p><a href="/explore">← Explore Malaysia</a></p></article>`;
+  }
+  async function loadList(){
+    const params=new URLSearchParams(location.search);
+    const focus=params.get("focus"),slug=params.get("slug");
+    const url="/api/explore"+(selected?"?state="+encodeURIComponent(selected):"");
+    const r=await fetch(url,{cache:"no-store"});
+    const d=await r.json();
+    const items=d.destinations||[];
+    $("contentGrid").innerHTML=items.length?items.map(x=>card(x,"destination")).join(""):'<div class="empty">No places published for this state yet.</div>';
+    $("contentTitle").textContent=selected?`Explore ${selected}`:"";
+    if(focus&&slug){
+      requestAnimationFrame(()=>{
+        const target=$("contentGrid").querySelector(`[data-content-slug="${CSS.escape(slug)}"]`);
+        if(target){target.scrollIntoView({behavior:"smooth",block:"center"});target.classList.add("search-focus");setTimeout(()=>target.classList.remove("search-focus"),2200);}
+      });
+    }
+  }
+  async function applyLayout(){
+    try{
+      const r=await fetch("/api/explore-layout"),d=await r.json(),layout=d.layout||{};
+      const map={hero:"exploreHero",states:"stateSection",destinations:"destinationSection"},main=$("exploreRoot");
+      (layout.customSections||[]).forEach(x=>{
+        let el=document.getElementById(x.id);
+        if(!el){el=document.createElement("section");el.id=x.id;el.className="explore-custom-section";el.style.cssText="padding:34px 0";const h=document.createElement("h2");h.textContent=x.title||"Explore";const p=document.createElement("p");p.textContent=x.body||"";el.append(h,p);main.appendChild(el);}
+        map[x.id]=x.id;
+      });
+      (layout.sections||["hero","states","destinations"]).forEach(k=>{const el=$(map[k]||k);if(el){el.hidden=(layout.hidden||[]).includes(k);main.appendChild(el);}});
+    }catch{}
+  }
+  $("stateGrid").addEventListener("click",e=>{
+    const b=e.target.closest("[data-state]");if(!b)return;
+    selected=b.dataset.state===selected?"":b.dataset.state;
+    stateList();
+    loadList();
+  });
+  $("searchBtn").addEventListener("click",()=>{const q=$("travelSearch").value.trim();if(q)location.href="/?q="+encodeURIComponent(q);});
+  $("travelSearch").addEventListener("keydown",e=>{if(e.key==="Enter")$("searchBtn").click();});
+  $("year").textContent=new Date().getFullYear();
+  stateList();
+  const params=new URLSearchParams(location.search);
+  const destination=params.get("destination");
+  const article=params.get("article")||(params.get("focus")==="article"?params.get("slug"):"");
+  applyLayout();
+  if(destination)showDestination(destination);else if(article)showArticle(article);else loadList();
 })();
