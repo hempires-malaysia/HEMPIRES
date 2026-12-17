@@ -586,3 +586,42 @@ body.shop-page .catalogue-empty span{color:#77736d;font-size:13px}
   .home-visit-stats span { font-size: 6.5px; }
   body .explore-shell .state-chip { font-size: 12px; }
 }
+
+
+/* Keep all visit totals visible and easy to read on narrow home screens. */
+@media (max-width: 600px) {
+  body.home-page .home-visit-stats {
+    display: grid;
+    width: 100%;
+    max-width: 100%;
+    grid-template-columns: minmax(0, 1fr);
+    padding: 16px 16px 24px;
+    gap: 8px;
+  }
+  body.home-page .home-visit-stats > div {
+    display: grid;
+    width: 100%;
+    min-width: 0;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 14px;
+    text-align: left;
+  }
+  body.home-page .home-visit-stats > div > span {
+    min-width: 0;
+    font-size: 9px;
+    line-height: 1.4;
+    letter-spacing: .1em;
+    overflow-wrap: anywhere;
+  }
+  body.home-page .home-visit-stats > div > strong {
+    font-size: 20px;
+    white-space: nowrap;
+  }
+  body.home-page .home-visit-stats > small {
+    padding: 2px 4px;
+    text-align: left;
+    line-height: 1.5;
+  }
+}
