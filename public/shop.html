@@ -1,7 +1,5 @@
 ﻿<!doctype html>
 
-<!DOCTYPE html>
-
 <html lang="en-MY">
 <head>
 <script>/* HEMPIRES English launch mode */try{localStorage.setItem("hempires_lang","en");}catch(e){}document.documentElement.lang="en";</script>
@@ -29,169 +27,27 @@
 .global-search-results a{display:flex;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid #e8e2d9;color:inherit;text-decoration:none}
 .global-search-results img{width:54px;height:54px;object-fit:cover;background:#eee}
 .global-search-results small{display:block;color:#888;margin-top:3px}
-</style></head>
-<body class="shop-page">
-<script>document.body.classList.toggle("shop-page",location.pathname==="/shop"||location.pathname==="/shop/");document.body.classList.toggle("home-page",!document.body.classList.contains("shop-page"));</script>
-<header class="site-header">
-<a class="brand" href="/">
-<span class="brand-name">HEMPIRES</span>
-<span class="brand-tag">RUN &amp; GO</span>
-</a>
-<nav class="main-nav">
-<a data-hempires-route="shop" href="/shop">SHOP</a>
-<a data-hempires-route="explore" href="/explore">EXPLORE</a>
-</nav>
-<button aria-label="Open search" class="search-toggle" type="button"><span aria-hidden="true" class="search-icon"></span><span class="search-prompt">Search products &amp; places...</span></button></header>
-<main>
+</style><link href="/refresh.css" rel="stylesheet"></head>
+<body class="shop-page refresh">
+
+<header class="topline">
+<a class="wordmark" href="/">HEMPIRES<small>RUN &amp; GO</small></a>
+<nav><a href="/shop" aria-current="page">SHOP</a><a href="/explore" >EXPLORE</a></nav>
+<button class="shareOpen" data-share aria-label="Share with Us"><svg viewBox="0 0 24 24" aria-hidden="true" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 9 15M22 2l-7 20-5-8-8-5Z"/></svg><span>Share with Us</span></button>
+<button class="search-toggle" type="button" aria-label="Open search"><svg viewBox="0 0 24 24" aria-hidden="true" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 17l5 5M10 2a8 8 0 1 0 .01 0"/></svg><span>Search products &amp; places...</span></button></header>
+<main class="store"><div class="crumb"><a href="/">Home</a>  ›  Shop</div>
+<div class="sectionline"><h1>Shop <em>All Products</em></h1><select id="cat" aria-label="Category"></select></div>
+<p>Discover handpicked products for your active, travel and tech lifestyle.</p>
+<div class="priceTabs"><b>Shop by Budget</b><button data-cost="0" aria-pressed="true">All Budgets</button><button data-cost="1" aria-pressed="false">Under RM50</button><button data-cost="2" aria-pressed="false">Under RM100</button><button data-cost="3" aria-pressed="false">Under RM250</button><button data-cost="4" aria-pressed="false">RM250 & above</button></div>
+<div class="shopping"><aside id="refine"><h3>Category</h3><div id="cats"></div><h3>Subcategory</h3><select id="sub" aria-label="Subcategory"></select><h3>Price Range (RM)</h3><form id="range"><input type="number" min="0" step=".01" id="minPrice" placeholder="Min" aria-label="Minimum price"><input type="number" min="0" step=".01" id="maxPrice" placeholder="Max" aria-label="Maximum price"><button class="orange">Apply</button></form><button id="clearFilters">Reset filters</button></aside>
+<section id="featured"><div class="sortrow"><span id="summary" aria-live="polite"></span><label>Sort by <select id="order"><option value="popular">Most Popular</option><option value="new">Newest Arrivals</option><option value="low">Price Low to High</option><option value="high">Price High to Low</option><option value="rating">Highest Rating</option></select></label><button id="filters" aria-expanded="false">Filters</button><button id="layout" aria-label="Toggle list view">☷</button></div>
+<div class="product-grid" id="productGrid"></div><div id="pages"></div><div class="center-action"><button class="btn btn-outline" id="showMore">Explore more finds ↗</button></div></section></div></main>
 
 
-<section class="discovery section-wrap" id="discover">
-<div class="section-heading">
-<div>
-<div class="eyebrow">A BETTER WAY TO BROWSE</div>
-<h2>Start with your <em>budget.</em></h2>
-</div>
-<p>
-      Pick a price range first.<br/>
-      Then choose what you're looking for.
-    </p>
-</div>
-<div class="step-label">
-<span>01</span>
-<div>
-<b>What's your budget?</b>
-<small>Choose a price range in Malaysian Ringgit</small>
-</div>
-</div>
-<div class="budget-grid" id="budgetGrid">
-<button type="button" class="budget-card active" data-budget="under50" aria-pressed="true">
-<span>UNDER</span>
-<strong>RM50</strong>
-<small>Everyday finds</small>
-</button>
-<button type="button" class="budget-card" data-budget="51to100" aria-pressed="false">
-<span>RM51 —</span>
-<strong>RM100</strong>
-<small>Smart everyday picks</small>
-</button>
-<button type="button" class="budget-card" data-budget="above100" aria-pressed="false">
-<span>ABOVE</span>
-<strong>RM100</strong>
-<small>Premium picks</small>
-</button>
-</div>
-<div class="step-label step-two">
-<span>02</span>
-<div>
-<b>What are you looking for?</b>
-<small>Choose a category to continue</small>
-</div>
-</div>
-<div class="category-grid discovery-categories">
-<button type="button" class="category-card sport-card" data-category="SPORT" aria-pressed="false">
-<img alt="Black running shoes on a red running track" class="category-product-image" src="https://images.unsplash.com/photo-1792495654405-91cc180b9d9a?auto=format&amp;fit=crop&amp;w=1400&amp;q=85"/>
-<span class="category-content">
-<b>SPORT</b>
-<small>Training, running and active essentials.</small>
-<i>Explore sport ↗</i>
-</span>
-</button>
-<button type="button" class="category-card gadget-card" data-category="GADGETS" aria-pressed="false">
-<img alt="Black headphones on a modern dark tech workspace" class="category-product-image" src="https://images.unsplash.com/photo-1616159845908-b8f1fe04b15e?auto=format&amp;fit=crop&amp;w=1400&amp;q=85"/>
-<span class="category-content">
-<b>GADGETS</b>
-<small>Useful tech for everyday life.</small>
-<i>Explore gadgets ↗</i>
-</span>
-</button>
-<button type="button" class="category-card travel-card" data-category="TRAVEL" aria-pressed="false">
-<img alt="Travel backpack in a green woodland setting" class="category-product-image" src="https://images.unsplash.com/photo-1720534671256-b8d432f10122?auto=format&amp;fit=crop&amp;w=1400&amp;q=85"/>
-<span class="category-content">
-<b>TRAVEL GEAR</b>
-<small>Pack smarter and explore further.</small>
-<i>Explore travel ↗</i>
-</span>
-</button>
-</div>
-<div class="subcat-panel" hidden="" id="subcatPanel">
-<div class="subcat-heading">
-<div>
-<div class="eyebrow">03 / REFINE YOUR SEARCH</div>
-<h3 id="subcatTitle">Choose a subcategory</h3>
-</div>
-<button class="text-link" id="changeSelection">Change selection ↗</button>
-</div>
-<div class="subcat-list" id="subcatList"></div>
-</div>
-</section>
-<section class="featured section-wrap" id="featured">
-<div class="section-heading featured-heading">
-<div>
-<div class="eyebrow" id="resultsEyebrow">THE HEMPIRES EDIT</div>
-<h2 id="resultsTitle">Discover <em>good finds.</em></h2>
-<p class="results-summary" id="resultsSummary">
-        Choose a budget and category to explore the catalogue.
-      </p>
-</div>
-<button class="text-link" id="clearFilters">Clear selection ↗</button>
-</div>
-<div class="filter-bar">
-<div class="filter-pills">
-<button class="filter-pill active" data-filter="ALL">All finds</button>
-<button class="filter-pill" data-filter="SPORT">Sport</button>
-<button class="filter-pill" data-filter="TRAVEL">Travel Gear</button>
-<button class="filter-pill" data-filter="GADGETS">Gadgets</button>
-</div>
-<label class="sort-label">
-      SORT
-      <select id="sortSelect">
-<option value="daily">Most clicked today</option>
-<option value="lifetime">Most clicked overall</option>
-<option value="low">Price: low to high</option>
-<option value="high">Price: high to low</option>
-<option value="new">New arrivals</option>
-</select>
-</label>
-</div>
-<div aria-live="polite" class="product-grid" id="productGrid"></div>
-<div class="catalogue-note">
-    Shopee Malaysia catalogue · Prices and availability may change.
-    Check the marketplace listing before purchasing.
-  </div>
-<div class="center-action">
-<button class="btn btn-outline" id="showMore">Explore more finds ↗</button>
-</div>
-</section>
-
-
-
-</main>
-
-
-<footer class="site-footer">
-  <div class="footer-top">
-    <a class="brand footer-brand" href="/">
-      <span class="brand-name">HEMPIRES</span>
-      <span class="brand-tag">RUN &amp; GO</span>
-    </a>
-    <p>Move more. Explore more.</p>
-    <div class="footer-links">
-      <a href="/shop">Shop</a>
-      <a href="/explore">Explore</a>
-      <a href="/privacy.html">Privacy</a>
-    </div>
-    <details class="share-menu"><summary>Share with us</summary><div class="share-options">
-      <a href="#" data-form-link="feedback" target="_blank" rel="noopener">Feedback</a>
-      <a href="#" data-form-link="travelStory" target="_blank" rel="noopener">Travel Story</a>
-      <a href="#" data-form-link="advertise" target="_blank" rel="noopener">Advertise</a>
-    </div></details>
-  </div>
-  <div class="footer-bottom">
-    <span>© <span id="year"></span> HEMPIRES</span>
-    <span>Affiliate disclosure: We may earn a commission from qualifying purchases.</span>
-    <span>Prices subject to marketplace changes.</span>
-  </div>
-</footer>
+<footer class="endline">
+<div class="counts"><div>VISIT TODAY <strong id="visitToday">—</strong></div><div>VISIT THIS WEEK <strong id="visitWeek">—</strong></div><div>VISIT THIS YEAR <strong id="visitYear">—</strong></div>
+<div class="networks"><a hidden aria-label="Instagram" data-network="instagram"><svg viewBox="0 0 24 24" aria-hidden="true" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2h8q6 0 6 6v8q0 6-6 6H8q-6 0-6-6V8q0-6 6-6ZM12 7.6a4.4 4.4 0 1 0 .01 0M18 6h.01"/></svg></a><a hidden data-network="threads" aria-label="Threads"><svg viewBox="0 0 24 24" aria-hidden="true" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 9C20 0 5-1 4 10S11 24 17 21c6-4 2-11-5-9-5 1-3 6 1 5 4-1 4-13-4-9"/></svg></a></div></div>
+<div class="legal"><b>© <span id="year">2026</span> HEMPIRES</b><span><b>Affiliate Disclosure:</b> We may earn a commission from qualifying purchases.</span><a href="/privacy.html">Privacy Notice</a></div></footer>
 
 
 <div aria-hidden="true" class="search-panel" id="searchPanel">

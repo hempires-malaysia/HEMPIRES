@@ -1,7 +1,5 @@
 <!doctype html>
 
-<!DOCTYPE html>
-
 <html lang="en-MY">
 <head>
 <script>/* HEMPIRES English launch mode */try{localStorage.setItem("hempires_lang","en");}catch(e){}document.documentElement.lang="en";</script>
@@ -29,66 +27,21 @@
 .global-search-results a{display:flex;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid #e8e2d9;color:inherit;text-decoration:none}
 .global-search-results img{width:54px;height:54px;object-fit:cover;background:#eee}
 .global-search-results small{display:block;color:#888;margin-top:3px}
-</style></head>
-<body class="home-page">
-<script>document.body.classList.toggle("shop-page",location.pathname==="/shop"||location.pathname==="/shop/");document.body.classList.toggle("home-page",!document.body.classList.contains("shop-page"));</script>
-<header class="site-header">
-<a class="brand" href="/">
-<span class="brand-name">HEMPIRES</span>
-<span class="brand-tag">RUN &amp; GO</span>
-</a>
-<nav class="main-nav">
-<a data-hempires-route="shop" href="/shop">SHOP</a>
-<a data-hempires-route="explore" href="/explore">EXPLORE</a>
-</nav>
-<button aria-label="Open search" class="search-toggle" type="button"><span aria-hidden="true" class="search-icon"></span><span class="search-prompt">Search products &amp; places...</span></button><section class="home-visit-stats" aria-label="Website visits">
-  <div><span>VISITS TODAY</span><strong id="visitToday">—</strong></div>
-  <div><span>VISITS THIS WEEK</span><strong id="visitWeek">—</strong></div>
-  <div><span>VISITS THIS YEAR</span><strong id="visitYear">—</strong></div>
-  
-</section>
-</header>
-<main>
-<section class="hero" id="hero">
-<div class="hero-copy">
-<div class="eyebrow">
-<span class="eyebrow-line"></span>
-      YOUR NEXT ESSENTIAL STARTS HERE
-    </div>
-<h1>Find your next.<br/><em>Go beyond.</em></h1>
-<p>
-      Explore useful finds for sport, travel and everyday tech.
-      Choose your budget, pick what you need, and discover
-      products in one place.
-    </p>
-</div>
-<div class="hero-visual">
-<div aria-label="Runner on a scenic trail" class="hero-photo hero-photo-main" role="img">
-</div>
-<div aria-label="Travel landscape" class="hero-photo hero-photo-small" role="img">
-</div>
-</div>
-<div class="hero-bottom">
-<span>SPORT / TRAVEL GEAR / GADGETS</span>
-<span>SHOPEE MALAYSIA · MYR</span>
-</div>
-</section>
+</style><link href="/refresh.css" rel="stylesheet"></head>
+<body class="home-page refresh">
 
-</main>
+<header class="topline">
+<a class="wordmark" href="/">HEMPIRES<small>RUN &amp; GO</small></a>
 
-<footer class="site-footer">
-  <div class="footer-top">
-    <a class="brand footer-brand" href="/"><span class="brand-name">HEMPIRES</span><span class="brand-tag">RUN &amp; GO</span></a>
-    <p>Move more. Explore more.</p>
-    <div class="footer-links"><a href="/shop">Shop</a><a href="/explore">Explore</a><a href="/privacy.html">Privacy</a></div>
-    <details class="share-menu"><summary>Share with us</summary><div class="share-options">
-      <a href="#" data-form-link="feedback" target="_blank" rel="noopener">Feedback</a>
-      <a href="#" data-form-link="travelStory" target="_blank" rel="noopener">Travel Story</a>
-      <a href="#" data-form-link="advertise" target="_blank" rel="noopener">Advertise</a>
-    </div></details>
-  </div>
-  <div class="footer-bottom"><span>© <span id="year"></span> HEMPIRES</span><span>Affiliate disclosure: We may earn a commission from qualifying purchases.</span></div>
-</footer>
+<button class="shareOpen" data-share aria-label="Share with Us"><svg viewBox="0 0 24 24" aria-hidden="true" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 9 15M22 2l-7 20-5-8-8-5Z"/></svg><span>Share with Us</span></button>
+<button class="search-toggle" type="button" aria-label="Open search"><svg viewBox="0 0 24 24" aria-hidden="true" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 17l5 5M10 2a8 8 0 1 0 .01 0"/></svg><span>Search products &amp; places...</span></button></header>
+<main class="front"><section id="hero"><div class="hero-copy"><div class="kicker">YOUR NEXT ESSENTIAL STARTS HERE</div><h1>Find your next.<br><em>Go beyond.</em></h1></div>
+<div class="doors"><a href="/shop"><img src="/shop.webp" alt="" fetchpriority="high"><span><svg viewBox="0 0 24 24" aria-hidden="true" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h3l3 13h11l3-10H6M9 20a1 1 0 1 0 2 0 1 1 0 1 0-2 0M17 20a1 1 0 1 0 2 0 1 1 0 1 0-2 0"/></svg>SHOP<i></i></span></a><a href="/explore"><img src="/explore.webp" alt="" fetchpriority="high"><span><svg viewBox="0 0 24 24" aria-hidden="true" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22Q3 13 4 9a8 8 0 1 1 16 0q1 4-8 13ZM12 6a3 3 0 1 0 .01 0"/></svg>EXPLORE<i></i></span></a></div></section></main>
+
+<footer class="endline">
+<div class="counts"><div>VISIT TODAY <strong id="visitToday">—</strong></div><div>VISIT THIS WEEK <strong id="visitWeek">—</strong></div><div>VISIT THIS YEAR <strong id="visitYear">—</strong></div>
+<div class="networks"><a hidden aria-label="Instagram" data-network="instagram"><svg viewBox="0 0 24 24" aria-hidden="true" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2h8q6 0 6 6v8q0 6-6 6H8q-6 0-6-6V8q0-6 6-6ZM12 7.6a4.4 4.4 0 1 0 .01 0M18 6h.01"/></svg></a><a hidden data-network="threads" aria-label="Threads"><svg viewBox="0 0 24 24" aria-hidden="true" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 9C20 0 5-1 4 10S11 24 17 21c6-4 2-11-5-9-5 1-3 6 1 5 4-1 4-13-4-9"/></svg></a></div></div>
+<div class="legal"><b>© <span id="year">2026</span> HEMPIRES</b><span><b>Affiliate Disclosure:</b> We may earn a commission from qualifying purchases.</span></div></footer>
 
 <div aria-hidden="true" class="search-panel" id="searchPanel">
 <div class="search-panel-inner">

@@ -1,0 +1,66 @@
+{
+  "Kuala Lumpur": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Kuala_Lumpur_Skyline_at_dusk_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_Skyline_at_dusk_1.jpg"
+  },
+  "Melaka": {
+    "photo": "/states/Melaka.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Christ_church_melaka.jpg"
+  },
+  "Penang": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Khoo_Kongsi_Clan_House%2C_Georgetown%2C_Penang.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Khoo_Kongsi_Clan_House%2C_Georgetown%2C_Penang.jpg"
+  },
+  "Kedah": {
+    "photo": "/states/Kedah.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Pentai_Cenang_%28Malaysia%29_banner_Sunrise.jpg"
+  },
+  "Sabah": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Lankayan_sunset_panorama_banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lankayan_sunset_panorama_banner.jpg"
+  },
+  "Johor": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/4/46/WV_banner_Johor_Muar_panorama.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:WV_banner_Johor_Muar_panorama.jpg"
+  },
+  "Kelantan": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/7/77/WV_banner_Kelantan_Kuala_Krai_street_view.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:WV_banner_Kelantan_Kuala_Krai_street_view.jpg"
+  },
+  "Negeri Sembilan": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/3/35/Istana_Ampang_Tinggi.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Istana_Ampang_Tinggi.jpg"
+  },
+  "Pahang": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f7/WV_banner_Pahang_Genting_Skyway.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:WV_banner_Pahang_Genting_Skyway.jpg"
+  },
+  "Perak": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e0/WV_banner_Perak_Leaning_tower_in_Teluk_Intan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:WV_banner_Perak_Leaning_tower_in_Teluk_Intan.jpg"
+  },
+  "Perlis": {
+    "photo": "/states/Perlis.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Limestone_formations_in_Perlis.jpg"
+  },
+  "Sarawak": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/e/ee/WV_banner_Sarawak_Bakelalan_paddy_rice_field.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:WV_banner_Sarawak_Bakelalan_paddy_rice_field.jpg"
+  },
+  "Selangor": {
+    "photo": "/states/Selangor.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:WV_banner_Selangor_Inside_Batu_cave.jpg"
+  },
+  "Terengganu": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/9/90/WV_banner_Terengganu_Pasir_Panjang_beach.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:WV_banner_Terengganu_Pasir_Panjang_beach.jpg"
+  },
+  "Putrajaya": {
+    "photo": "/states/Putrajaya.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:PerdanaPutra_Overview.JPG"
+  },
+  "Labuan": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/0/05/Labuan_Wikivoyage_banner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Labuan_Wikivoyage_banner.jpg"
+  }
+}

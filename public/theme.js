@@ -28,6 +28,9 @@
 
   set('.hero-copy h1',t.heroTitle+' '+t.heroHighlight);
   const hero=document.querySelector('.hero-copy h1');
+  if(!hasPreview && t.heroTitle==='Find your next' && t.heroHighlight==='Go beyond and above'){
+    t.heroTitle='Find your next.';t.heroHighlight='Go beyond.';
+  }
   if(hero){
    hero.innerHTML='';
    const a=document.createElement('span');
@@ -220,15 +223,16 @@
 
  let current=defaults;
  window.HEMPIRES_THEME={apply,get:()=>({...current})};
+ let hasPreview=false;
  window.addEventListener('message',e=>{
   if(e.origin!==location.origin||e.data?.type!=='HEMPIRES_PREVIEW')return;
-  current={...defaults,...e.data.theme};
+  hasPreview=true;current={...defaults,...e.data.theme};
   apply(current);
  });
  fetch('/api/theme',{cache:'no-store'})
   .then(r=>r.ok?r.json():null)
   .then(d=>{
-   if(d?.theme){
+   if(d?.theme&&!hasPreview){
     current={...defaults,...d.theme};
     apply(current);
    }

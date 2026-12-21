@@ -1,4 +1,5 @@
-﻿
+import {community} from './community.js';
+
 const clean = (s, n = 500) => String(s ?? "").trim().slice(0, n);
 const validCategory = c => ["SPORT", "TRAVEL", "GADGETS"].includes(c);
 const backupSchemas = {
@@ -252,6 +253,10 @@ export default {
       return new Response(null, { status: 204, headers });
     }
 
+    if (/^\/api\/community(?:-admin)?(?:\/|$)/.test(path)) {
+      try {return await community(request,env,path.startsWith("/api/community-admin") && await isAuthorized(request,env))}
+      catch {return json({error:"Unable to process this submission."},500,headers)}
+    }
     if (path === "/api/health" && request.method === "GET") {
       return json({
         ok: true,

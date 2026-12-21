@@ -23,6 +23,7 @@ document.addEventListener("keydown",e=>{
  if(e.key==="Escape"&&searchPanel){searchPanel.classList.remove("open");searchPanel.setAttribute("aria-hidden","true");}
 });
 function applyHomeLanguage(){
+ if(document.body?.classList.contains('refresh'))return;
  lang="en";
  const bm=lang==="ms";
  const put=(sel,txt)=>{const el=$(sel);if(el&&el.textContent!==txt)el.textContent=txt;};
@@ -125,7 +126,7 @@ const languageRepairObserver=new MutationObserver(()=>{
  languageRepairQueued=true;
  requestAnimationFrame(()=>{languageRepairQueued=false;applyHomeLanguage();});
 });
-if(document.body)languageRepairObserver.observe(document.body,{subtree:true,childList:true,characterData:true});
+if(document.body&&!document.body.classList.contains("refresh"))languageRepairObserver.observe(document.body,{subtree:true,childList:true,characterData:true});
 
 
 if(!input||!out)return;

@@ -19,7 +19,7 @@ function buildSections(){const root=$('sectionList');root.innerHTML='';state.sec
 function addSection(){snapshot();const id='custom_'+Date.now();state.customSections.push({id,title:'New section',body:'Add your section description here.',imageUrl:'',buttonText:'',buttonUrl:''});state.sections.push(id);buildSections();preview();editSection(id)}
 function editSection(id){const x=state.customSections.find(v=>v.id===id);if(!x)return;const title=prompt('Section title',x.title);if(title===null)return;const body=prompt('Section description',x.body);if(body===null)return;const imageUrl=prompt('Image URL (optional)',x.imageUrl||'');if(imageUrl===null)return;const buttonText=prompt('Button text (optional)',x.buttonText||'');if(buttonText===null)return;const buttonUrl=prompt('Button URL (optional)',x.buttonUrl||'');if(buttonUrl===null)return;snapshot();Object.assign(x,{title,body,imageUrl,buttonText,buttonUrl});buildSections();preview()}
 function move(i,d){snapshot();const a=[...state.sections];[a[i],a[i+d]]=[a[i+d],a[i]];state.sections=a;buildSections();preview()}
-async function request(url,opts={}){const target=new URL(url,location.origin).href;const adminToken=sessionStorage.getItem('hempires_admin_token')||'';const headers={'Content-Type':'application/json',...(adminToken?{Authorization:'Bearer '+adminToken}:{}),...(opts.headers||{})};const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),15000);let r;try{r=await fetch(target,{...opts,headers,credentials:'same-origin',cache:'no-store',signal:controller.signal})}finally{clearTimeout(timeout)}let d={};try{d=await r.json()}catch{}if(r.status===401){status('Sesi pemilik tamat atau tidak sah. Sila log masuk semula.',true);if(location.search.indexOf('reauth=1')===-1)setTimeout(()=>location.replace('/builder?reauth=1'),350);throw new Error(d.error||'Sesi tamat. Log masuk semula.')}if(!r.ok)throw new Error(d.error||`Request failed (${r.status})`);return d}
+async function request(url,opts={}){const target=new URL(url,location.origin).href;const adminToken=sessionStorage.getItem('hempires_admin_token')||'';const headers={'Content-Type':'application/json',...(adminToken?{Authorization:'Bearer '+adminToken}:{}),...(opts.headers||{})};const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),15000);let r;try{r=await fetch(target,{...opts,headers,credentials:'same-origin',cache:'no-store',signal:controller.signal})}finally{clearTimeout(timeout)}let d={};try{d=await r.json()}catch{}if(r.status===401){status('Session expired. Please sign in again.',true);if(location.search.indexOf('reauth=1')===-1)setTimeout(()=>location.replace('/builder?reauth=1'),350);throw new Error(d.error||'Please sign in again.')}if(!r.ok)throw new Error(d.error||`Request failed (${r.status})`);return d}
 async function load(){try{const d=await request('/api/admin/theme');state={...defaults,...(d.theme||{})};buildFields();buildSections();$('customCss').value=state.customCss||'';document.querySelectorAll('[data-key]').forEach(el=>el.value=state[el.dataset.key]??'');preview();status('Connected · Published theme loaded.');await history();await loadSeasonalStudio()}catch(e){status('Unable to load settings: '+e.message,true);}}
 async function publish(){if(busy)return;busy=true;$('publish').disabled=true;try{state.customCss=$('customCss').value.slice(0,15000);await request('/api/admin/theme',{method:'PUT',body:JSON.stringify({theme:state})});localStorage.removeItem('hempires_theme_draft');status('Published successfully · Live homepage updated.');toast('Website published successfully');undoStack=[];redoStack=[];buttons();await history()}catch(e){status('Publish failed: '+e.message,true);toast('Publish failed')}finally{busy=false;$('publish').disabled=false}}
 async function history(){try{const d=await request('/api/admin/theme/history');const root=$('historyList');root.innerHTML='';if(!d.versions?.length){root.textContent='No previous published versions yet.';return}d.versions.forEach(v=>{const row=document.createElement('div');row.className='history-item';const info=document.createElement('div');const b=document.createElement('b');b.textContent='Version #'+v.id;const small=document.createElement('small');small.textContent=new Date(v.created_at.replace(' ','T')+'Z').toLocaleString();info.append(b,small);const btn=document.createElement('button');btn.className='btn';btn.textContent='Restore';btn.onclick=async()=>{if(!confirm('Restore version #'+v.id+' and publish it live?'))return;try{const x=await request('/api/admin/theme/history',{method:'POST',body:JSON.stringify({id:v.id})});snapshot();state={...defaults,...x.theme};buildFields();buildSections();$('customCss').value=state.customCss||'';preview();status('Previous version restored and published.');toast('Version restored');await history()}catch(e){status(e.message,true)}};row.append(info,btn);root.append(row)})}catch(e){$('historyList').textContent='History unavailable: '+e.message}}
@@ -64,4 +64,59 @@ $('undo').onclick=()=>{if(!undoStack.length)return;redoStack.push(clone(state));
 $('saveDraft').onclick=()=>{state.customCss=$('customCss').value.slice(0,15000);localStorage.setItem('hempires_theme_draft',JSON.stringify(state));status('Draft saved in this browser. Not published.');toast('Draft saved')};$('preview').onclick=()=>{preview();toast('Preview refreshed')};$('publish').onclick=publish;$('refreshHistory').onclick=history;$('export').onclick=downloadBackup;
 $('resetSections').onclick=()=>{snapshot();state.sections=[...defaults.sections,...(state.customSections||[]).map(x=>x.id)];state.hiddenSections=[];buildSections();preview()};$('addSection').onclick=addSection;$('customCss').addEventListener('input',()=>{state.customCss=$('customCss').value.slice(0,15000);preview()});$('importFile').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{applyImported(JSON.parse(await f.text()));toast('Backup imported. Publish to make it live.')}catch(err){toast(err.message)}e.target.value=''};
 (async()=>{buildFields();buildSections();await load();const draft=localStorage.getItem('hempires_theme_draft');if(draft&&confirm('Load your saved local draft?')){try{state={...defaults,...JSON.parse(draft)};buildFields();buildSections();$('customCss').value=state.customCss||'';preview();status('Local draft loaded · Not published.')}catch{}}buttons()})();
+
+const inbox=$('inbox'),review=$('review')
+const base='/api/community-admin'
+const make=(tag,t)=>{const el=document.createElement(tag);el.textContent=t;return el}
+async function listInbox(){
+ try{
+  const {items}=await request(base)
+  inbox.replaceChildren()
+  if(!items.length)inbox.textContent='No submissions yet.'
+  for(const x of items){
+   const btn=make('button',`${x.created.slice(0,10)} · ${x.kind} · ${x.status}`)
+   btn.onclick=()=>openReview(x.id);inbox.append(btn)
+  }
+ }catch(e){inbox.textContent=e.message}
+}
+async function openReview(id){
+ try{
+ const {item:x,log}=await request(base+'/'+encodeURIComponent(id)),data=JSON.parse(x.original)
+ review.replaceChildren(make('h3',x.kind==='story'?'Travel Story':'Feedback'),make('p',`${x.status} · Email ${x.mail}`),make('p',[data.name,data.email,data.platform,data.account].join(' · ')),make('pre',data.content),make('small',x.consent))
+ for(let i=0;i<x.photos;i++){
+  const a=make('a',''),img=make('img','')
+  img.src=base+'/'+x.id+'/photos/'+i;img.alt=`Submitted photo ${i+1}`;a.href=img.src;a.target='_blank';a.rel='noopener';a.append(img);review.append(a)
+ }
+ const input=(name,value,type='text')=>{
+  const label=make('label',name),el=make(type==='long'?'textarea':'input','')
+  if(type!=='long')el.type=type
+  el.value=value||'';label.append(el);review.append(label);return el
+ }
+ let title,place,body,date
+ if(x.kind==='story'){
+  title=input('Editorial title',x.title);place=input('Verified location (optional)',x.place);body=input('Editorial text',x.body??data.content,'long')
+  if(['approved','published'].includes(x.status))for(const el of [title,place,body])el.disabled=true
+  if(x.status==='approved')date=input('Publish at (local time, blank for now)','','datetime-local')
+  review.append(make('p','Check every photo, remove private details and promotional references before approval. To revise approved content, save it as a draft first.'))
+ }
+ const actions={pending:['draft','approved','rejected'],draft:['draft','approved','rejected'],approved:['published','draft','rejected'],published:['unpublished'],unpublished:['draft','approved','rejected'],rejected:['draft']}
+ for(const action of x.kind==='feedback'?(x.status==='reviewed'?[]:['reviewed']):actions[x.status]){
+  const btn=make('button',({draft:'Save draft',approved:'Approve text and all photos',published:'Publish',unpublished:'Unpublish',rejected:'Reject',reviewed:'Mark reviewed'})[action])
+  btn.onclick=async()=>{
+   btn.disabled=true
+   try{
+    await request(base+'/'+id,{method:'PUT',body:JSON.stringify({revision:x.revision,action,title:title?.value,place:place?.value,body:body?.value,date:date?.value?new Date(date.value).toISOString():null})})
+    await openReview(id);await listInbox()
+   }catch(e){btn.disabled=false;review.append(make('p',e.message))}
+  }
+  review.append(btn)
+ }
+ const history=make('details','');history.append(make('summary','Review history'),make('pre',JSON.stringify(log,null,2)));review.append(history)
+ }catch(e){review.textContent=e.message}
+}
+document.querySelector('[data-panel="inbox"]').addEventListener('click',listInbox)
+const selectedSubmission=new URLSearchParams(location.search).get('submission')
+if(selectedSubmission&&/^[a-f0-9-]{36}$/.test(selectedSubmission)){document.querySelector('[data-panel="inbox"]').click();openReview(selectedSubmission)}
+
 })();
+

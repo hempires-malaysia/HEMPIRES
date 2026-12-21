@@ -15,7 +15,6 @@ const focusStyle=document.createElement("style");focusStyle.textContent=".produc
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const rm=n=>new Intl.NumberFormat("en-MY",{style:"currency",currency:"MYR"}).format(Number(n)||0);
 const daily=p=>Number(p.daily_clicks||0), life=p=>Number(p.total_clicks||0);
-function inBudget(p){if(!budget)return true;const n=Number(p.price);if(p.currency!=="MYR"||!Number.isFinite(n))return false;return budget==="under50"?n>=1&&n<=50:budget==="51to100"?n>=51&&n<=100:n>100;}
 async function load(){
  try{
   const endpoint=focusProduct
@@ -25,12 +24,12 @@ async function load(){
   if(!r.ok)throw new Error("Product request failed");
   const d=await r.json();
   products=(d.products||[]).filter(p=>p.currency==="MYR"&&p.is_active!==0&&(!focusProduct||String(p.id)===focusProduct));
-  if(!products.length&&!focusProduct)products=demos;
+  if(!products.length&&!focusProduct)products=[];
  }catch(error){
   console.error("HEMPIRES product loading:",error);
-  if(!focusProduct)products=demos;
+  if(!focusProduct)products=[];
  }
- render();
+ setup();
  
  if(focusProduct){
   requestAnimationFrame(()=>{
@@ -45,17 +44,66 @@ async function load(){
   });
  }
 }
-function chooseCat(c){category=c;subcategory="";document.querySelectorAll("[data-category]").forEach(b=>{b.classList.toggle("selected",b.dataset.category===c);b.setAttribute("aria-pressed",String(b.dataset.category===c));});const bm=false;$("#subcatTitle").textContent=bm?({SPORT:"Pilih subkategori sukan",TRAVEL:"Pilih subkategori kembara",GADGETS:"Pilih subkategori gajet"}[c]||"Pilih subkategori"): `Explore ${c==="TRAVEL"?"travel gear":c.toLowerCase()} by type`;$("#subcatList").innerHTML=(subcats[c]||[]).map(s=>`<button class="subcat-chip" data-subcat="${esc(s)}">${esc(bm?({"Running Shoes":"Kasut Larian","Running Accessories":"Aksesori Larian","Gym Equipment":"Peralatan Gim","Sportswear":"Pakaian Sukan","Fitness Technology":"Teknologi Kecergasan","Backpacks":"Beg Galas","Luggage & Organisers":"Bagasi & Penyusun","Travel Accessories":"Aksesori Kembara","Outdoor & Hiking":"Aktiviti Luar & Mendaki","Travel Gadgets":"Gajet Kembara",Audio:"Audio","Mobile Accessories":"Aksesori Telefon","Smart Wearables":"Peranti Pintar Boleh Pakai","Computer Accessories":"Aksesori Komputer","Everyday Tech":"Teknologi Harian"}[s]||s):s)} <span>↗</span></button>`).join("")+`<button class="subcat-chip subcat-all" data-subcat="ALL">${bm?"Semua produk":"All products"} ↗</button>`;$("#subcatPanel").hidden=false;render();$("#subcatPanel").scrollIntoView({behavior:"smooth",block:"center"});}
 function card(p){const lang="en",productTitle=lang==="ms"?(p.title_ms||p.title):(p.title||p.title_ms),productDesc=lang==="ms"?(p.description_ms||p.description):(p.description||p.description_ms);const categoryLabel=lang==="ms"?({SPORT:"Sukan",TRAVEL:"Kembara",GADGETS:"Gajet"}[p.category]||p.category):(p.category==="TRAVEL"?"TRAVEL GEAR":p.category);const subcategoryLabel=lang==="ms"?({"Running Shoes":"Kasut Larian","Running Accessories":"Aksesori Larian","Gym Equipment":"Peralatan Gim","Sportswear":"Pakaian Sukan","Fitness Technology":"Teknologi Kecergasan","Backpacks":"Beg Galas","Luggage & Organisers":"Bagasi & Penyusun","Travel Accessories":"Aksesori Kembara","Outdoor & Hiking":"Aktiviti Luar & Mendaki","Travel Gadgets":"Gajet Kembara",Audio:"Audio","Mobile Accessories":"Aksesori Telefon","Smart Wearables":"Peranti Pintar Boleh Pakai","Computer Accessories":"Aksesori Komputer","Everyday Tech":"Teknologi Harian"}[p.subcategory]||p.subcategory):p.subcategory;const demo=p.is_demo||String(p.id).startsWith("demo-"),dest=demo||!p.affiliate_url?"#":`/go/${encodeURIComponent(p.id)}`,ui=lang==="ms"?{fallback:"Temui pilihan ini di Shopee Malaysia.",check:"Semak harga",today:"Klik Hari Ini",total:"Jumlah Klik",preview:"Pratonton — pautan belum disambungkan",view:"Lihat di Shopee ↗",alt:"Lihat imej produk"}:{fallback:"Discover this find on Shopee Malaysia.",check:"Check price",today:"Clicks Today",total:"Total Clicks",preview:"Preview item — link not connected",view:"View on Shopee ↗",alt:"View product images"};return `<article class="product-card" data-product-card="${esc(p.id)}"><div class="product-image-wrap" data-view="${esc(p.id)}">${p.video_url?`<video autoplay muted loop playsinline preload="metadata" poster="${esc(p.image_url)}" src="${esc(p.video_url)}"></video>`:`<img loading="lazy" src="${esc(p.image_url)}" alt="${esc(productTitle)}">`}<span class="product-tag">${esc(categoryLabel)}</span><button class="quick-view" aria-label="${esc(ui.alt)}">⌕</button></div><div class="product-info"><div class="product-category">${esc(subcategoryLabel||categoryLabel)}</div><h3>${esc(productTitle)}</h3><p class="product-desc">${esc(productDesc||ui.fallback)}</p><div class="product-bottom"><strong class="product-price">${p.price!=null?rm(p.price):ui.check}</strong><span class="product-market">Shopee MY</span></div><div class="product-clicks"><span>${esc(ui.today)}: <strong>${daily(p).toLocaleString("en-MY")}</strong></span><span>${esc(ui.total)}: <strong>${life(p).toLocaleString("en-MY")}</strong></span></div>${demo?`<span class="product-cta disabled">${esc(ui.preview)}</span>`:`<a class="product-cta" href="${dest}" target="_blank" rel="sponsored nofollow noopener">${esc(ui.view)}</a>`}</div></article>`;}
-function render(){const sort=$("#sortSelect")?.value||"daily";let a=products.filter(p=>(filter==="ALL"||p.category===filter)&&(!category||p.category===category)&&(!subcategory||subcategory==="ALL"||p.subcategory===subcategory)&&inBudget(p)&&(!query||`${p.title} ${p.title_ms||""} ${p.description} ${p.description_ms||""} ${p.category} ${p.subcategory}`.toLowerCase().includes(query.toLowerCase())));a.sort((x,y)=>sort==="low"?x.price-y.price:sort==="high"?y.price-x.price:sort==="lifetime"?life(y)-life(x):sort==="new"?String(y.created_at||"").localeCompare(String(x.created_at||"")):daily(y)-daily(x));$("#productGrid").innerHTML=a.length?a.slice(0,shown).map(card).join(""):`<div class="catalogue-empty" role="status"><strong>No products match these choices yet.</strong><span>Try another budget, category or search term.</span></div>`;const liveTheme=window.HEMPIRES_THEME?.get?.()||{},lang="en",bm=lang==="ms";$("#resultsTitle").textContent=category?(bm?`${category==="SPORT"?"Sukan":category==="TRAVEL"?"Kembara":"Gajet"} pilihan.`:`${category==="TRAVEL"?"TRAVEL GEAR":category} finds.`):(bm?"Pilihan menarik untuk anda.":(liveTheme.featuredTitle||"Discover good finds."));const b=(bm?{under50:"BAWAH RM50","51to100":"RM51–RM100",above100:"LEBIH RM100"}:{under50:"UNDER RM50","51to100":"RM51–RM100",above100:"ABOVE RM100"})[budget]||(bm?"SEMUA BAJET":"ALL BUDGETS");$("#resultsSummary").textContent=`${b}${category?" · "+(bm?(category==="SPORT"?"Sukan":category==="TRAVEL"?"Kembara":"Gajet"):category):""}${subcategory&&subcategory!=="ALL"?" · "+subcategory:""} · ${a.length} ${bm?"produk":"products"}`;$("#resultsEyebrow").textContent=sort==="daily"?(bm?"PALING BANYAK DIKLIK HARI INI · KEDUDUKAN PRODUK":"MOST CLICKED TODAY · PRODUCT RANKING"):(bm?"PILIHAN HEMPIRES EDIT":"THE HEMPIRES EDIT");$("#showMore").style.display=a.length>shown?"inline-flex":"none";}
-document.addEventListener("click",e=>{const b=e.target.closest(".budget-card");if(b&&$("#budgetGrid")?.contains(b)){budget=b.dataset.budget;document.querySelectorAll(".budget-card").forEach(x=>{x.classList.toggle("active",x===b);x.setAttribute("aria-pressed",String(x===b));});render();return;}const c=e.target.closest(".discovery-categories [data-category]");if(c)chooseCat(c.dataset.category);});
 
-$("#subcatList").addEventListener("click",e=>{const b=e.target.closest("[data-subcat]");if(!b)return;subcategory=b.dataset.subcat;render();$("#featured")?.scrollIntoView({behavior:"smooth"});});
-$("#changeSelection").addEventListener("click",()=>{category="";subcategory="";$("#subcatPanel").hidden=true;document.querySelectorAll("[data-category]").forEach(x=>x.classList.remove("selected"));render();});
-$("#sortSelect").addEventListener("change",render);document.querySelectorAll("[data-filter]").forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.filter;document.querySelectorAll("[data-filter]").forEach(x=>x.classList.toggle("active",x===b));render();}));
-$("#clearFilters").addEventListener("click",()=>{budget="";category="";subcategory="";filter="ALL";query="";$("#searchInput").value="";$("#subcatPanel").hidden=true;document.querySelectorAll(".budget-card,[data-category]").forEach(x=>{x.classList.remove("active","selected");x.setAttribute("aria-pressed","false");});render();});
-$("#showMore").addEventListener("click",()=>{shown+=12;render();});$("#viewTrending")?.addEventListener("click",()=>{$("#sortSelect").value="daily";render();});
-$("#year").textContent=new Date().getFullYear();const panel=$("#searchPanel");$(".search-toggle").addEventListener("click",()=>{panel.classList.add("open");$("#searchInput").focus();});$("#closeSearch").addEventListener("click",()=>panel.classList.remove("open"));$("#searchInput").addEventListener("input",e=>{query=e.target.value;render();});$(".menu-toggle")?.addEventListener("click",()=>$(".main-nav").classList.toggle("open"));
+const labels={ALL:'All Products',SPORT:'Sport',TRAVEL:'Travel Gear',GADGETS:'Gadgets'}
+const pageSize=24
+let start=0,min=0,max=Infinity,mode=0
+function classify(p){
+ if(p.category==='SPORT'&&p.subcategory==='Shoes')return 'Running Shoes'
+ if(p.title==='Quick-dry running visor')return 'Running Accessories'
+ if(p.title==='TNW S30 tripod')return 'Mobile Accessories'
+ return p.subcategory||'Other'
+}
+function inBudget(p){
+ const n=Number(p.price)
+ return Number.isFinite(n)&&n>=min&&n<=max&&(!mode||[true,n<50,n<100,n<250,n>=250][mode])
+}
+function setCategory(c){
+ category=c;subcategory='';$('#cat').value=c
+ const names=[...new Set([...(subcats[c]||[]),...products.filter(p=>!c||p.category===c).map(p=>p.subcategory)])]
+ $('#sub').replaceChildren(new Option('All subcategories',''),...names.map(s=>new Option(s,s)))
+ resetPage()
+}
+function resetPage(){start=0;shown=pageSize;render()}
+function setup(){
+ products=products.map(p=>({...p,subcategory:classify(p)}))
+ $('#cat').replaceChildren(...Object.entries(labels).map(([key,label])=>new Option(key==='ALL'?'All Categories':label,key==='ALL'?'':key)))
+ $('#cat').onchange=e=>setCategory(e.target.value)
+ $('#cats').onclick=e=>{if(e.target.matches('button'))setCategory(e.target.dataset.cat)}
+ $('#sub').onchange=e=>{subcategory=e.target.value;resetPage()}
+ $('#order').onchange=resetPage
+ document.querySelectorAll('[data-cost]').forEach(b=>b.onclick=()=>{
+  mode=Number(b.dataset.cost);min=0;max=Infinity;$('#range').reset();resetPage()
+ })
+ $('#range').onsubmit=e=>{
+  e.preventDefault()
+  const a=Number($('#minPrice').value),b=Number($('#maxPrice').value||Infinity)
+  if(a>b){$('#summary').textContent='Minimum price exceeds maximum.';return}
+  mode=0;min=a;max=b;resetPage()
+ }
+ $('#filters').onclick=e=>e.target.setAttribute('aria-expanded',$('#refine').classList.toggle('expanded'))
+ $('#layout').onclick=()=>$('#productGrid').classList.toggle('listMode')
+ $('#clearFilters').onclick=()=>{if(focusProduct){location.href='/shop';return}query='';mode=min=0;max=Infinity;$('#range').reset();setCategory('')}
+ $('#showMore').onclick=()=>{shown+=pageSize;render()}
+ $('#pages').onclick=e=>{if(e.target.matches('button')){start=Number(e.target.dataset.page)*pageSize;shown=pageSize;render();$('#featured').scrollIntoView()}}
+ setCategory('')
+}
+function render(){
+ const order=$('#order').value
+ const pool=products.filter(p=>inBudget(p)&&(!query||[p.title,p.description,p.category,p.subcategory].join(' ').toLowerCase().includes(query.toLowerCase())))
+ const rows=pool.filter(p=>(!category||p.category===category)&&(!subcategory||p.subcategory===subcategory))
+ rows.sort((a,b)=>order==='low'?a.price-b.price:order==='high'?b.price-a.price:order==='rating'?Number(b.rating||0)-Number(a.rating||0):order==='new'?String(b.created_at).localeCompare(String(a.created_at)):life(b)-life(a)||daily(b)-daily(a))
+ $('#cats').innerHTML=Object.entries(labels).map(([c,label])=>`<button data-cat="${c==='ALL'?'':c}" aria-pressed="${(category||'ALL')===c}">${label} (${pool.filter(p=>c==='ALL'||p.category===c).length})</button>`).join('')
+ document.querySelectorAll('[data-cost]').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.cost)===mode))
+ $('#summary').textContent=rows.length?`Showing ${start+1}–${Math.min(start+shown,rows.length)} of ${rows.length} products`:'No matches'
+ $('#productGrid').innerHTML=rows.slice(start,start+shown).map(card).join('')||'<p>No products match these filters.</p>'
+ $('#pages').innerHTML=rows.length>pageSize?Array.from({length:Math.ceil(rows.length/pageSize)},(_,i)=>`<button data-page="${i}" aria-pressed="${i*pageSize===start}">${i+1}</button>`).join(''):''
+ $('#showMore').style.display=start+shown<rows.length?'inline-flex':'none'
+}
+
+
+const panel=$("#searchPanel");
 $("#productGrid").addEventListener("click",e=>{const w=e.target.closest("[data-view]");if(w){const p=products.find(x=>x.id===w.dataset.view);if(p)openViewer(p);}});
 function openViewer(p){imgs=[p.image_url,...(p.gallery||[])].filter(Boolean);imgIndex=0;setZoom(1);$("#viewer").classList.add("open");document.body.style.overflow="hidden";drawViewer();}
 function drawViewer(){$("#viewerImage").src=imgs[imgIndex];$("#viewerImage").style.transform=`translate(${px}px,${py}px) scale(${zoom})`;$("#viewerCount").textContent=`${imgIndex+1} / ${imgs.length}`;$("#viewerThumbs").innerHTML=imgs.map((s,i)=>`<button class="${i===imgIndex?"active":""}" data-thumb="${i}"><img src="${s}" alt=""></button>`).join("");}
