@@ -108,14 +108,39 @@ export async function renderState({slug,root,request,esc,photo}){
   function hotel(h){
     let liked=false
     try{liked=localStorage.getItem(favKey(h.id))==='1'}catch{}
-    return `<article><img src="${esc(h.image)}" alt="" loading="lazy">
+    const partner=safe(h.affiliateUrl)
+    return `<article><img src="${esc(h.image)}" alt="${esc(h.name)}" referrerpolicy="no-referrer" loading="lazy">
+      <div class="stay-meta">${h.stars?esc(h.stars)+' ★':''} ${h.tier==='Budget'?' · Budget':''}</div>
       <button type="button" data-fav="${esc(h.id)}" aria-label="Favourite ${esc(h.name)}" aria-pressed="${liked}">${icon('heart')}</button>
-      <h3>${esc(h.name)}</h3><span>${icon('pin')}${esc(h.location)}</span>
-      ${h.rating!=null?`<span><strong>★ ${esc(h.rating)}</strong> ${h.reviews!=null?'('+esc(h.reviews.toLocaleString('en-GB'))+' reviews)':''}</span>`:''}
+      <h3>${esc(h.name)}</h3><details class="stay-address"><summary>${icon('pin')}${esc(h.location)} ▾</summary>${esc(h.address||h.location)}</details>
+      ${h.rating!=null?`<span><strong>${esc(h.rating)}/10</strong> ${h.reviews!=null?'('+esc(h.reviews.toLocaleString('en-GB'))+' reviews)':''}</span>`:''}
       <p>${h.priceMYR>0?'From <strong>RM'+esc(h.priceMYR)+'</strong> / night':'Check current rates'}</p>
-      <a href="${esc(h.affiliateUrl)}" target="_blank" rel="noopener noreferrer sponsored">Booking Now ${icon('next')}</a></article>`
+      <a href="${esc(partner?h.affiliateUrl:h.url)}" target="_blank" rel="noopener noreferrer${partner?' sponsored':''}">${partner?'Booking Now':'View on Trip.com'} ${icon('next')}</a></article>`
   }
-  list('hotels',d.hotels.filter(h=>safe(h.affiliateUrl)),3,hotel,'<p>Hotel recommendations are coming soon.</p>')
+  const stays=d.hotels.filter(h=>safe(h.affiliateUrl)||(safe(h.url)&&new URL(h.url).origin==='https://my.trip.com'&&new URL(h.url).pathname.includes('hotel-detail-'+h.id+'/')))
+  const bar=document.createElement('div')
+  bar.className='stay-filters'
+  const filters=[['tier','All categories',['4–5 stars','1–3 stars','Budget']],['segment','All prices',['Under RM100','RM100–199','RM200–349','RM350+']]]
+  for(const [field,label,values] of filters){
+    const select=document.createElement('select')
+    select.setAttribute('aria-label',label==='All prices'?'Price per night':'Hotel category')
+    select.name=field
+    select.add(new window.Option(label,''))
+    for(const value of values)if(stays.some(h=>h[field]===value))select.add(new window.Option(value,value))
+    bar.append(select)
+  }
+  const note=document.createElement('small')
+  note.setAttribute('aria-live','polite')
+  bar.append(note)
+  if(stays.length)root.querySelector('#guide-hotels .guide-list').before(bar)
+  function filterHotels(){
+    const filtered=stays.filter(h=>Array.from(bar.querySelectorAll('select')).every(el=>!el.value||h[el.name]===el.value))
+    const date=stays.find(h=>h.checked)?.checked
+    note.textContent=filtered.length+' of '+stays.length+' hotels'+(date?' · Trip.com Malaysia · Rates checked '+new Date(date).toLocaleDateString('en-GB',{timeZone:'Asia/Kuala_Lumpur',day:'numeric',month:'short',year:'numeric'})+' · Prices may change.':'')
+    list('hotels',filtered,3,hotel,stays.length?'<p>No hotels match both filters. Try another price or category.</p>':'<p>Hotel recommendations are coming soon.</p>')
+  }
+  bar.onchange=filterHotels
+  filterHotels()
   root.querySelector('#guide-hotels').onclick=e=>{
     const b=e.target.closest('[data-fav]')
     if(!b)return
