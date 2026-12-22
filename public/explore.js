@@ -6,13 +6,6 @@
   const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const lang="en";
   const clickStats=x=>`<div class="product-clicks"><span>Clicks Today: <strong>${Number(x.daily_clicks||0).toLocaleString("en-MY")}</strong></span><span>Total Clicks: <strong>${Number(x.total_clicks||0).toLocaleString("en-MY")}</strong></span></div>`;
-  function card(x,type="destination"){
-    const title=x.title_en||x.title_ms||"Malaysia";
-    const summary=x.summary_en||x.summary_ms||"Discover more with HEMPIRES.";
-    const url=type==="destination"?`/explore?destination=${encodeURIComponent(x.slug)}`:`/explore?article=${encodeURIComponent(x.slug)}`;
-    const label=type==="destination"?"DESTINATION":"TRAVEL STORY";
-    return `<article class="product-card travel-card" data-content-slug="${esc(x.slug)}"><div class="product-image-wrap"><img loading="lazy" src="${esc(x.image_url||"")}" alt="${esc(title)}" onerror="this.style.display='none'"><span class="product-tag">${esc(x.state||"MALAYSIA")}</span></div><div class="product-info"><div class="product-category">${label} · ${esc(x.state||"MALAYSIA")}</div><h3>${esc(title)}</h3><p class="product-desc">${esc(summary)}</p>${clickStats(x)}<a class="product-cta" href="${url}">Explore more ↗</a></div></article>`;
-  }
   function relatedMarkup(items){
     if(!items?.length)return "";
     return `<section style="margin-top:36px"><h2>Related products</h2><div class="content-grid">${items.map(p=>`<article class="product-card"><div class="product-image-wrap"><img src="${esc(p.image_url||"")}" alt="${esc(p.title||p.title_ms||"")}"></div><div class="product-info"><div class="product-category">${esc(p.category==="TRAVEL"?"TRAVEL GEAR":(p.category||""))}</div><h3>${esc(p.title||p.title_ms||"")}</h3><p>${p.price==null?"":new Intl.NumberFormat("en-MY",{style:"currency",currency:"MYR"}).format(p.price)}</p><a class="product-cta" href="/go/${encodeURIComponent(p.id)}" target="_blank" rel="sponsored nofollow noopener">View product ↗</a></div></article>`).join("")}</div></section>`;
@@ -34,13 +27,13 @@
   async function applyLayout(){
     try{
       const r=await fetch("/api/explore-layout"),d=await r.json(),layout=d.layout||{};
-      const map={hero:"exploreHero",states:"stateSection",destinations:"destinationSection"},main=$("exploreRoot");
+      const map={hero:"exploreHero",states:"stateSection"},main=$("exploreRoot");
       (layout.customSections||[]).forEach(x=>{
         let el=document.getElementById(x.id);
         if(!el){el=document.createElement("section");el.id=x.id;el.className="explore-custom-section";el.style.cssText="padding:34px 0";const h=document.createElement("h2");h.textContent=x.title||"Explore";const p=document.createElement("p");p.textContent=x.body||"";el.append(h,p);main.appendChild(el);}
         map[x.id]=x.id;
       });
-      (layout.sections||["hero","states","destinations"]).forEach(k=>{const el=$(map[k]||k);if(el){el.hidden=(k==='destinations'&&!selected)||(layout.hidden||[]).includes(k);main.appendChild(el);}});
+      (layout.sections||["hero","states"]).forEach(k=>{const el=$(map[k]||k);if(el){el.hidden=(layout.hidden||[]).includes(k);main.appendChild(el);}});
     }catch{}
   }
 
@@ -87,6 +80,7 @@ async function init(){
  }
  if(params.has('stories'))return showStories(true)
  if(slug||article){$('destinationSection').hidden=false;return slug?showDestination(slug):showArticle(article)}
+ $('destinationSection').remove()
  catalogue=await request('/states.json')
  const segment=location.pathname.split('/')[2]
  const key=stateSlug(segment || params.get('state') || '')
@@ -108,21 +102,7 @@ async function init(){
  await applyLayout()
  $('exploreRoot').append($('storySection'))
  paint()
- if(selected)await loadList()
  await showStories(false)
-}
-let serial=0
-async function loadList(){
- const token=++serial
- $('destinationSection').hidden=false
- $('contentTitle').textContent='Explore '+selected
- $('contentGrid').textContent='Loading…'
- $('destinationSection').scrollIntoView({block:'start'})
- try{
-  const data=await request('/api/explore?state='+encodeURIComponent(selected==='Penang'?'Pulau Pinang':selected))
-  if(token!==serial)return
-  $('contentGrid').innerHTML=[...(data.destinations||[]).map(x=>card(x)),...(data.articles||[]).map(x=>card(x,'article'))].join('')||'<p>No places published for this state yet.</p>'
- }catch{if(token===serial)$('contentGrid').textContent='Destinations are temporarily unavailable.'}
 }
 init().catch(()=>{$('exploreRoot').innerHTML='<p class="detail">This page is unavailable. <a href="/explore">Return to Explore</a></p>'})
 
