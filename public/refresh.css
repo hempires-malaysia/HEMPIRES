@@ -29,3 +29,16 @@ body.refresh.shop-page #featured{padding:0;min-width:0;margin:0;width:auto}.refr
 @media(max-width:780px){.topline{gap:10px;min-height:65px;flex-wrap:wrap;padding-block:10px}.wordmark{font-size:19px}.topline nav{order:4;flex-basis:100%;gap:24px}.topline nav a{font-size:13px;padding:5px 0}.refresh .shareOpen{font-size:12px;gap:5px;border:1px solid var(--orange);border-radius:22px;padding:8px}.shareOpen svg{width:16px;height:16px}.front{padding-top:21px}.front h1{font-size:clamp(39px,10vw,66px)}.front .hero-copy{padding:0 0 23px}.kicker{font-size:10px}.doors{grid-template-columns:1fr;gap:12px}.doors a{aspect-ratio:2.25}.doors span{font-size:clamp(20px,5vw,29px)}.counts{flex-wrap:wrap;row-gap:15px;padding:10px 0}.counts>div{font-size:10px;letter-spacing:0}.counts .networks{border:none;flex-basis:100%}.legal{flex-wrap:wrap;gap:5px;font-size:11px;padding:10px 0}.legal>span{width:100%}.panorama{padding:28px 18px;min-height:295px;background-position:63% center;background-image:linear-gradient(90deg,#ffffffcf,transparent 95%),url('/paddy.webp')}.panorama p{max-width:27ch;font-size:15px}.panorama .orange{font-size:14px}.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.shelf .sectionline :is(a,button){font-size:12px;flex-shrink:0}.shelf h2{font-size:19px}.shelf p{font-size:13px}.shopping{display:block}#refine{display:none}#refine.expanded,#filters{display:block}.store .sectionline{display:block}.store #cat{width:100%}.priceTabs{gap:6px;font-size:12px}.priceTabs b{width:100%}.store .priceTabs button{padding:7px}.sortrow{gap:6px;font-size:12px}#summary{width:100%}#layout,#filters,.sortrow select{padding:7px}.refresh #productGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.refresh #productGrid .product-info{padding:9px}.refresh #productGrid h3{font-size:14px}.refresh #productGrid .product-desc,.refresh #productGrid .product-clicks,.refresh #productGrid .product-cta{font-size:11px}.refresh #productGrid .product-price{font-size:16px}.refresh #productGrid .product-market{display:none}.sheet{padding:17px;font-size:14px}}
 
 .refresh .detail small{display:inline-flex;align-items:center;gap:7px;margin:0 18px 12px 0}.refresh .detail img{display:block;max-width:100%;height:auto}
+
+/* Keep search controls legible on the dark overlay. */
+#searchPanel #searchInput,
+#searchPanel #closeSearch {
+  color: #fff;
+}
+#searchPanel #searchInput {
+  caret-color: #fff;
+  color-scheme: dark;
+}
+#searchPanel #searchInput::-webkit-search-cancel-button {
+  filter: brightness(0) invert(1);
+}
