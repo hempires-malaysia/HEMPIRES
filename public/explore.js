@@ -1,6 +1,7 @@
 (()=>{
   const $=id=>document.getElementById(id);
-  const states=["Kedah","Kelantan","Terengganu","Pahang","Perlis","Pulau Pinang","Perak","Selangor","Negeri Sembilan","Melaka","Johor","Kuala Lumpur","Putrajaya","Labuan","Sabah","Sarawak"];
+  const stateSlug=name=>name.toLowerCase().replace(/\s+/g,'');
+  const statePath=name=>'/explore/'+stateSlug(name);
   let selected="";
   const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const lang="en";
@@ -87,20 +88,23 @@ async function init(){
  if(params.has('stories'))return showStories(true)
  if(slug||article){$('destinationSection').hidden=false;return slug?showDestination(slug):showArticle(article)}
  catalogue=await request('/states.json')
- selected=params.get('state')||''
- if(selected==='Pulau Pinang')selected='Penang'
- if(!Object.hasOwn(catalogue,selected))selected=''
+ const segment=location.pathname.split('/')[2]
+ const key=stateSlug(segment || params.get('state') || '')
+ selected=Object.keys(catalogue).find(s=>stateSlug(s)===(key==='pulaupinang'?'penang':key))||''
+ if(selected){
+  const url=new URL(location.href)
+  url.pathname=statePath(selected)
+  url.searchParams.delete('state')
+  history.replaceState(null,'',url)
+  document.title='Explore '+selected+' | HEMPIRES'
+ }
  expanded=Boolean(selected)
  function paint(){
-  $('stateGrid').innerHTML=Object.entries(catalogue).slice(0,expanded?16:5).map(([s,x])=>`<button data-state="${esc(s)}" aria-pressed="${selected===s}"><img src="${esc(x.photo)}" alt="" loading="lazy"><b>${esc(s)}</b></button>`).join('')
+  $('stateGrid').innerHTML=Object.entries(catalogue).slice(0,expanded?16:5).map(([s,x])=>`<a href="${statePath(s)}" data-state="${esc(s)}" aria-current="${selected===s?"page":"false"}"><img src="${esc(x.photo)}" alt="" loading="lazy"><b>${esc(s)}</b></a>`).join('')
   $('allStates').textContent=expanded?'Show Fewer ↑':'View All States →'
  }
  $('sources').innerHTML=Object.entries(catalogue).map(([s,x])=>`<a href="${esc(x.source)}" target="_blank" rel="noopener">${esc(s)} · Wikimedia Commons</a>`).join(' ')
  $('allStates').onclick=()=>{expanded=!expanded;paint()}
- $('stateGrid').onclick=e=>{
-  const b=e.target.closest('button[data-state]');if(!b)return
-  selected=b.dataset.state;paint();history.replaceState(null,'','?state='+encodeURIComponent(selected));loadList()
- }
  await applyLayout()
  $('exploreRoot').append($('storySection'))
  paint()

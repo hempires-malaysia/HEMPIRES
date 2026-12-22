@@ -1,5 +1,6 @@
 import {community} from './community.js';
 
+const exploreStates = new Set(["kualalumpur","melaka","penang","kedah","sabah","johor","kelantan","negerisembilan","pahang","perak","perlis","sarawak","selangor","terengganu","putrajaya","labuan"]);
 const clean = (s, n = 500) => String(s ?? "").trim().slice(0, n);
 const validCategory = c => ["SPORT", "TRAVEL", "GADGETS"].includes(c);
 const backupSchemas = {
@@ -248,6 +249,17 @@ export default {
     const url = new URL(request.url);
     const path = url.pathname;
     const headers = corsHeaders(request, env);
+    if ((request.method === "GET" || request.method === "HEAD") && path.startsWith("/explore/") && path !== "/explore/") {
+      const slug = path.slice(9).replace(/\/$/, "").toLowerCase();
+      const state = slug === "pulaupinang" ? "penang" : slug;
+      if (!exploreStates.has(state)) return new Response("State not found", {status:404});
+      if (path !== "/explore/" + state) {
+        url.pathname = "/explore/" + state;
+        return Response.redirect(url, 301);
+      }
+      url.pathname = "/explore";
+      return env.ASSETS.fetch(new Request(url, request));
+    }
 
     if (request.method === "OPTIONS") {
       return new Response(null, { status: 204, headers });
