@@ -1,7 +1,7 @@
 {
   "name": "Johor",
   "tagline": "Across the strait from Singapore",
-  "about": "Follow the Johor River into the history of the sultanate, then explore the streets of Johor Bahru and the food stalls of Muar.",
+  "about": "Spend a morning exploring Johor Bahru’s old streets, then follow the coast towards Muar for noodles and riverside views. For a change of scenery, head to the mangroves at Tanjung Piai.",
   "capital": "Johor Bahru",
   "territory": false,
   "population": 4224300,
@@ -12,23 +12,43 @@
   "topics": [
     {
       "id": "history",
-      "text": "After the fall of Melaka in 1511, a new sultanate took shape along the Johor River.",
-      "image": "johor0"
+      "text": "The Chinese Heritage Museum tells the story of families who helped build the city. Its building once housed a community association and opened as a museum in 2009.",
+      "image": "johor0",
+      "heading": "A community’s record of Johor Bahru",
+      "tip": "Pair a visit with the Old Chinese Temple. The two stops tell different stories about how newcomers organised their lives.",
+      "reference": {
+        "label": "Tourism Johor",
+        "url": "https://tourismjohor.my/wp-content/uploads/2023/10/Travelguide-johorv3_finalprint_compressed-2.pdf"
+      }
     },
     {
       "id": "food",
-      "text": "In Muar, look for mee bandung. Yellow noodles sit in a thick gravy made with chillies and dried prawns.",
-      "image": "malaysiancuisine17"
+      "text": "Despite the name, Muar is the place to try this Johor noodle dish. Yellow noodles sit under thick gravy with the sweetness of prawns and the heat of chilli.",
+      "image": "malaysiancuisine17",
+      "heading": "Mee bandung in Muar",
+      "tip": "Try a spoonful of gravy before mixing in the noodles. For another local flavour, look for otak-otak, a spiced fish mixture grilled in leaves."
     },
     {
       "id": "culture",
-      "text": "Watch the footwork in zapin. Different communities in Muar and Mersing have their own variations of the dance.",
-      "image": "johor51"
+      "text": "In a zapin performance, watch the dancers’ feet. Small, quick steps carry them across the floor while the upper body stays relatively still.",
+      "image": "johor51",
+      "heading": "The footwork of zapin",
+      "tip": "Johor has several local styles. Listen for the name of the village or district when a troupe introduces its dance.",
+      "reference": {
+        "label": "JKKN",
+        "url": "https://pemetaanbudaya.jkkn.gov.my/senibudaya/detail/1038"
+      }
     },
     {
       "id": "architecture",
-      "text": "Compare the towers of Sultan Abu Bakar State Mosque with the tiled roof of the Old Chinese Temple in Johor Bahru.",
-      "image": "johor46"
+      "text": "The Old Chinese Temple stands on Jalan Trus among the much taller buildings of modern Johor Bahru. Its low roofline makes the colourful entrance particularly easy to pick out.",
+      "image": "johor46",
+      "heading": "The Old Chinese Temple",
+      "tip": "Look above the doorway for ceramic figures and painted details. Compare the scale of the gate with the neighbouring shopfronts.",
+      "reference": {
+        "label": "Tourism Johor",
+        "url": "https://tourismjohor.my/wp-content/uploads/2023/10/Travelguide-johorv3_finalprint_compressed-2.pdf"
+      }
     }
   ],
   "hotels": [],
@@ -41,7 +61,8 @@
     "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
     "guide": "https://en.wikipedia.org/wiki/Johor",
     "readMore": "https://en.wikipedia.org/wiki/Johor_Sultanate",
-    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Johor.svg"
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Johor.svg",
+    "tourism": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/johor/"
   },
   "credits": {
     "johor45": {

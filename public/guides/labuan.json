@@ -1,7 +1,7 @@
 {
   "name": "Labuan",
   "tagline": "An island port in Brunei Bay",
-  "about": "Explore the harbour at Victoria, wartime memorials and traces of the island’s coal mining past.",
+  "about": "Victoria’s harbour faces Brunei Bay. A journey north across the island links the town’s museum and wartime memorials with the old coal-mining area at Tanjung Kubong.",
   "capital": "Victoria",
   "territory": true,
   "population": 101100,
@@ -12,23 +12,31 @@
   "topics": [
     {
       "id": "history",
-      "text": "The Sultan of Brunei ceded Labuan to Britain in 1846. The island became a federal territory in 1984.",
-      "image": "labuan21"
+      "text": "Labuan Museum occupies a building that predates the Second World War. Its displays follow the wartime period and the island’s later development as a federal territory.",
+      "image": "labuan21",
+      "heading": "An island’s changing role",
+      "tip": "Look for photographs of the harbour and compare them with the waterfront outside. The location helps explain why shipping has mattered to the island."
     },
     {
       "id": "food",
-      "text": "Look for amplang, a crisp fish cracker popular in Malaysian Borneo, for a snack to take on the ferry.",
-      "image": "malaysiancuisine42"
+      "text": "Labuan’s coconut pudding combines coconut water with jelly for a light dessert. Another local speciality, lamban, is made with sweetened rice steamed in coconut leaves.",
+      "image": "malaysiancuisine42",
+      "heading": "Coconut pudding and lamban",
+      "tip": "Look at how the two recipes use different parts of the same palm. One depends on the liquid inside the fruit, the other on folded leaves that hold the rice together."
     },
     {
       "id": "culture",
-      "text": "Visit the Labuan War Cemetery to learn about those who died in Borneo during the Second World War.",
-      "image": "labuan19"
+      "text": "Labuan War Cemetery is the resting place of thousands who died during the Second World War. The island’s annual Remembrance Day ceremony honours those who lost their lives.",
+      "image": "labuan19",
+      "heading": "Remembrance on the island",
+      "tip": "Take time to read individual inscriptions. Stay clear of ceremonies in progress and keep the paths open for families and other visitors."
     },
     {
       "id": "architecture",
-      "text": "Look for the tall red-brick chimney at Tanjung Kubong. Its original purpose remains uncertain.",
-      "image": "labuan18"
+      "text": "A tall shaft of red brick rises at Tanjung Kubong near Labuan’s former coal workings. Several explanations have been proposed for the Chimney, but its original purpose remains uncertain.",
+      "image": "labuan18",
+      "heading": "The mystery of the Chimney",
+      "tip": "Look at the shape of the base and the way the brickwork narrows upwards. At the nearby museum, compare the proposed uses with the evidence on display."
     }
   ],
   "hotels": [],
@@ -41,7 +49,8 @@
     "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
     "guide": "https://en.wikipedia.org/wiki/Labuan",
     "readMore": "https://en.wikipedia.org/wiki/Labuan_War_Cemetery",
-    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Labuan.svg"
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Labuan.svg",
+    "tourism": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/labuan/"
   },
   "credits": {
     "labuan0": {

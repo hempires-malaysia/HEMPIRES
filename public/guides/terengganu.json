@@ -1,7 +1,7 @@
 {
   "name": "Terengganu",
   "tagline": "Woven silk and island waters",
-  "about": "Explore the riverfront of Kuala Terengganu and the clear waters around the Perhentian Islands.",
+  "about": "Begin at the river mouth in Kuala Terengganu, where markets and shophouses face the water. Inland, museums preserve the state’s maritime traditions. Offshore, islands offer a different view of the coast.",
   "capital": "Kuala Terengganu",
   "territory": false,
   "population": 1260900,
@@ -12,23 +12,39 @@
   "topics": [
     {
       "id": "history",
-      "text": "The Terengganu Inscription Stone carries an early record of Malay written in Jawi and the spread of Islam in the region.",
-      "image": "terengganu0"
+      "text": "The Terengganu Inscription Stone preserves an early example of Malay written in Jawi. Its text records legal and religious ideas that circulated on the peninsula centuries ago.",
+      "image": "terengganu0",
+      "heading": "A record written in stone",
+      "tip": "At the state museum complex, pair the historical displays with the maritime collection to explore how people and ideas travelled along the coast."
     },
     {
       "id": "food",
-      "text": "Nasi dagang pairs rice cooked in coconut milk with fish curry and pickled vegetables.",
-      "image": "malaysiancuisine18"
+      "text": "Nasi dagang takes its name from travellers and traders who carried rice on long journeys. In Terengganu, coconut-rich rice often comes with a spiced fish curry.",
+      "image": "malaysiancuisine18",
+      "heading": "Rice for the journey",
+      "tip": "For another coastal speciality, look for satar. The banana-leaf parcels hold a seasoned fish mixture that picks up a smoky aroma on the grill.",
+      "reference": {
+        "label": "Malaysian breakfasts",
+        "url": "https://www.malaysia.travel/explore/20-awesome-and-true-malaysian-breakfast"
+      }
     },
     {
       "id": "culture",
-      "text": "Look for metallic threads woven into songket and compare their patterns with the wax-resist designs of batik.",
-      "image": "songket12"
+      "text": "The pattern in songket comes from extra threads worked into the cloth during weaving. Gold or silver threads catch the light as the fabric moves. UNESCO lists the Malaysian craft as intangible cultural heritage.",
+      "image": "songket12",
+      "heading": "The shimmer of songket",
+      "tip": "At Pasar Payang, compare a woven motif with a batik design. Look closely at the surface to see where threads rise above the base fabric.",
+      "reference": {
+        "label": "UNESCO",
+        "url": "https://ich.unesco.org/en/RL/songket-01505"
+      }
     },
     {
       "id": "architecture",
-      "text": "The Crystal Mosque on Wan Man Island reflects the river and sky in its glass and steel surfaces.",
-      "image": "crystalmosque1"
+      "text": "The Crystal Mosque stands at Taman Tamadun Islam. Its glass and steel surfaces change with the light, picking up reflections of the sky and river.",
+      "image": "crystalmosque1",
+      "heading": "Glass and steel on Wan Man Island",
+      "tip": "Compare its domes with the white forms of Tengku Tengah Zaharah Mosque near Kuala Ibai. Both buildings use water as part of the view."
     }
   ],
   "hotels": [],
@@ -41,7 +57,8 @@
     "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
     "guide": "https://en.wikipedia.org/wiki/Terengganu",
     "readMore": "https://en.wikipedia.org/wiki/Terengganu_Inscription_Stone",
-    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Terengganu.svg"
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Terengganu.svg",
+    "tourism": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/terengganu/"
   },
   "credits": {
     "terengganu3": {

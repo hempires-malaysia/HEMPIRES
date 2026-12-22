@@ -1,7 +1,7 @@
 {
   "name": "Putrajaya",
   "tagline": "A garden city by the lake",
-  "about": "Walk along Putrajaya Lake to see bridges, gardens and the buildings of Malaysia’s federal administrative centre.",
+  "about": "Putrajaya’s administrative buildings, parks and bridges sit around a man-made lake. Start at Putra Square, then take the promenade to see how the waterfront connects the city’s different precincts.",
   "capital": "Putrajaya",
   "territory": true,
   "population": 121400,
@@ -12,23 +12,35 @@
   "topics": [
     {
       "id": "history",
-      "text": "The federal government began relocating offices here from Kuala Lumpur in 1999. Putrajaya became a federal territory in 2001.",
-      "image": "putrajaya21"
+      "text": "Federal offices began moving to Putrajaya in 1999. The city became a federal territory in 2001. The broad avenue of Persiaran Perdana links many of its principal public buildings.",
+      "image": "putrajaya21",
+      "heading": "A purpose-built administrative centre",
+      "tip": "Start at the Millennium Monument in Precinct 2, then walk towards the Palace of Justice to see the scale of the city’s civic centre."
     },
     {
       "id": "food",
-      "text": "Cool off with ais kacang, a Malaysian shaved ice dessert with syrup, beans and colourful toppings.",
-      "image": "malaysiancuisine49"
+      "text": "At Penanggah in Taman Warisan Pertanian, Precinct 16, the stalls offer familiar Malaysian dishes such as chicken rice and bihun sup, a broth with fine rice noodles.",
+      "image": "malaysiancuisine49",
+      "heading": "Where to stop for lunch",
+      "tip": "For a different setting, look for the city’s food trucks or a night market. On a hot afternoon, a bowl of shaved ice makes a refreshing finish.",
+      "reference": {
+        "label": "Perbadanan Putrajaya",
+        "url": "https://tourism.ppj.gov.my/destination/detail/101"
+      }
     },
     {
       "id": "culture",
-      "text": "Visit the lakeside promenades in the evening to see how residents use the city’s public gardens and waterfront.",
-      "image": "putrajaya15"
+      "text": "The lake is a meeting place as well as a backdrop for government offices. Lakeside paths connect gardens, bridges and public gathering spaces that are especially pleasant towards evening.",
+      "image": "putrajaya15",
+      "heading": "Life around the lake",
+      "tip": "Try walking one stretch of the promenade around sunset. For a closer look at cultivated plants, visit the agricultural heritage park in Precinct 16."
     },
     {
       "id": "architecture",
-      "text": "Look across the water at the pink dome of Putra Mosque, then compare it with the green dome of Perdana Putra.",
-      "image": "putrajaya0"
+      "text": "The green dome of Perdana Putra overlooks Putra Square and the lake. Nearby, the pink dome of Putra Mosque rises beside the water. Their colours make the two landmarks easy to distinguish.",
+      "image": "putrajaya0",
+      "heading": "Domes around Putra Square",
+      "tip": "View both from Putra Bridge, then walk towards the square. Notice how the bridge frames the buildings differently as you approach."
     }
   ],
   "hotels": [],
@@ -41,7 +53,8 @@
     "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
     "guide": "https://en.wikipedia.org/wiki/Putrajaya",
     "readMore": "https://en.wikipedia.org/wiki/Putra_Mosque",
-    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Putrajaya.svg"
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Putrajaya.svg",
+    "tourism": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/putrajaya/"
   },
   "credits": {
     "putrajaya1": {

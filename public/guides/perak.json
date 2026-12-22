@@ -1,7 +1,7 @@
 {
   "name": "Perak",
   "tagline": "Tin towns and royal palaces",
-  "about": "In the Kinta Valley, limestone hills frame Ipoh. Further north, Kuala Kangsar offers a different view of Perak’s royal heritage.",
+  "about": "Explore Ipoh’s coffee shops and old commercial streets, then head north to the royal town of Kuala Kangsar. Off the west coast, Pangkor preserves a different chapter of Perak’s trading history.",
   "capital": "Ipoh",
   "territory": false,
   "population": 2577900,
@@ -12,23 +12,31 @@
   "topics": [
     {
       "id": "history",
-      "text": "Tin mining drew workers and traders to the Kinta Valley and helped Ipoh grow into a major town.",
-      "image": "perak2"
+      "text": "The Dutch built a fort on Pangkor to support their trade in tin from Perak. Sections of brick wall survive near the shoreline at Teluk Gedung.",
+      "image": "perak2",
+      "heading": "Tin and the coast of Pangkor",
+      "tip": "Pair the fort with nearby Batu Bersurat, an inscribed rock. One site records the scale of a trading post, the other a much smaller trace of its occupants."
     },
     {
       "id": "food",
-      "text": "Try white coffee in Ipoh’s old town. The local roasting style gives the drink its name, and condensed milk adds sweetness.",
-      "image": "malaysiancuisine29"
+      "text": "Ipoh’s coffee tradition begins with the roast. Beans are slowly roasted with margarine before being brewed and often served with sweetened milk.",
+      "image": "malaysiancuisine29",
+      "heading": "How Ipoh white coffee gets its flavour",
+      "tip": "Try a cup in an old-town kopitiam. Ask for less sweetness if you want to taste the roasted notes more clearly, and pair it with toast."
     },
     {
       "id": "culture",
-      "text": "Explore the craft of labu sayong around Kuala Kangsar. These dark, gourd-shaped clay vessels traditionally hold drinking water.",
-      "image": "perak50"
+      "text": "Across the river from Kuala Kangsar, Kampung Sayong is associated with labu sayong. These gourd-shaped earthenware vessels traditionally stored drinking water.",
+      "image": "perak50",
+      "heading": "Clay vessels of Sayong",
+      "tip": "Look at the neck, rounded body and surface patterns of different vessels. If a workshop is demonstrating the craft, watch when the decoration is added."
     },
     {
       "id": "architecture",
-      "text": "Look closely at the patterned walls of Istana Kenangan in Kuala Kangsar, a striking example of timber and woven bamboo construction.",
-      "image": "perak31"
+      "text": "In Kuala Kangsar, the former Istana Hulu now houses the Sultan Azlan Shah Gallery. The displays trace the life of the ruler and the genealogy of Perak’s royal family.",
+      "image": "perak31",
+      "heading": "A royal residence becomes a gallery",
+      "tip": "Study the façade before going inside. Compare the arched entrance and projecting wings with the timber construction of nearby Istana Kenangan."
     }
   ],
   "hotels": [],
@@ -41,7 +49,8 @@
     "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
     "guide": "https://en.wikipedia.org/wiki/Perak",
     "readMore": "https://en.wikipedia.org/wiki/Istana_Kenangan",
-    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Perak.svg"
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Perak.svg",
+    "tourism": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/perak/"
   },
   "credits": {
     "perak30": {

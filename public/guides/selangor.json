@@ -1,7 +1,7 @@
 {
   "name": "Selangor",
   "tagline": "From the Klang Valley to the coast",
-  "about": "Explore Shah Alam’s skyline, the limestone caves of Gombak and the port communities around Klang.",
+  "about": "Selangor surrounds Kuala Lumpur and reaches west to the Strait of Malacca. Explore Klang’s trading streets, the limestone cliffs at Batu Caves and the hilltop defences of Kuala Selangor.",
   "capital": "Shah Alam",
   "territory": false,
   "population": 7454200,
@@ -12,23 +12,39 @@
   "topics": [
     {
       "id": "history",
-      "text": "Tin mining brought new settlements to the Klang Valley in the nineteenth century. The river linked mines with the coast.",
-      "image": "selangor3"
+      "text": "A fort was built on Bukit Malawati in the late eighteenth century under Selangor’s second sultan. The hill commands a view over the low ground towards the coast.",
+      "image": "selangor3",
+      "heading": "A lookout over Kuala Selangor",
+      "tip": "From the hilltop, trace the approach from the sea. For another chapter in the state’s history, follow the heritage walk through royal Klang."
     },
     {
       "id": "food",
-      "text": "In Klang, look for bak kut teh, pork simmered with herbs and garlic, usually served with rice.",
-      "image": "malaysiancuisine23"
+      "text": "Klang is famous for bak kut teh, a pork dish simmered with garlic and herbs. At the table, rice soaks up the fragrant broth. Recipes vary between shops.",
+      "image": "malaysiancuisine23",
+      "heading": "From Klang to Kajang",
+      "tip": "In Kajang, look for skewers of satay grilled over charcoal. Chicken and beef are common choices, served with a thick peanut sauce.",
+      "reference": {
+        "label": "Tourism Selangor",
+        "url": "https://selangor.travel/wp-content/uploads/2022/03/Deliciously-Selangor-The-Ultimate-Selangor-Food-Directory.pdf#page=40"
+      }
     },
     {
       "id": "culture",
-      "text": "During Thaipusam, Hindu devotees make their way to the temple caves at Batu Caves.",
-      "image": "batucaves0"
+      "text": "Batu Caves is a Hindu pilgrimage destination. During Thaipusam, devotees bring offerings and fulfil vows as they climb the stairs towards the cave temple.",
+      "image": "batucaves0",
+      "heading": "Thaipusam at Batu Caves",
+      "tip": "Leave space for worshippers on the staircase. At the top, pause to see how the temple structures fit into the natural limestone chamber.",
+      "reference": {
+        "label": "Tourism Selangor",
+        "url": "https://selangor.travel/listing/batu-caves/"
+      }
     },
     {
       "id": "architecture",
-      "text": "Shah Alam’s Sultan Salahuddin Abdul Aziz Mosque is known for its blue and silver dome and four minarets.",
-      "image": "selangor6"
+      "text": "The Sultan Salahuddin Abdul Aziz Shah Mosque is a landmark of Shah Alam. Its blue and silver dome sits between four slender minarets that can be seen from across the surrounding parkland.",
+      "image": "selangor6",
+      "heading": "Shah Alam’s Blue Mosque",
+      "tip": "Look at the dome from a distance first. Closer to the building, the geometric patterns on its surface become easier to distinguish."
     }
   ],
   "hotels": [],
@@ -41,7 +57,8 @@
     "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
     "guide": "https://en.wikipedia.org/wiki/Selangor",
     "readMore": "https://en.wikipedia.org/wiki/Batu_Caves",
-    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Selangor.svg"
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Selangor.svg",
+    "tourism": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/selangor/"
   },
   "credits": {
     "selangor6": {

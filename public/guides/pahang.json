@@ -1,7 +1,7 @@
 {
   "name": "Pahang",
   "tagline": "Tea hills, rainforest and coast",
-  "about": "Travel from the tea slopes of Cameron Highlands to the forests of Taman Negara and the beaches near Kuantan.",
+  "about": "Pahang stretches from highland tea gardens to the South China Sea. Follow the Pahang River towards the royal town of Pekan, or explore the mining history of Sungai Lembing inland from Kuantan.",
   "capital": "Kuantan",
   "territory": false,
   "population": 1686200,
@@ -12,23 +12,31 @@
   "topics": [
     {
       "id": "history",
-      "text": "The Pahang River was a route between inland settlements and the coast. Pekan remains the royal town.",
-      "image": "pahang6"
+      "text": "Tin mining once sustained Sungai Lembing. Miners worked underground, following seams of ore through a network of tunnels beneath the hills.",
+      "image": "pahang6",
+      "heading": "Beneath Sungai Lembing",
+      "tip": "The Sungai Lembing Museum is a useful starting point. Look for the equipment used below ground and consider how workers moved ore back to the surface."
     },
     {
       "id": "food",
-      "text": "Look for patin masak tempoyak in Temerloh. Fermented durian lends the catfish gravy its distinctive tang.",
-      "image": "malaysiancuisine20"
+      "text": "Temerloh is associated with patin masak tempoyak, catfish cooked with fermented durian. The fermentation gives the gravy a sour edge that balances the richness of the fish.",
+      "image": "malaysiancuisine20",
+      "heading": "Two ways to taste Pahang",
+      "tip": "For a different kind of richness, try opor Pahang. Spices and coconut milk flavour the meat, usually served with plain or buttered rice."
     },
     {
       "id": "culture",
-      "text": "In Pekan, look for Tenun Pahang Diraja, a handwoven textile associated with the royal town.",
-      "image": "songket12"
+      "text": "Pekan is Pahang’s royal town. The Sultan Abu Bakar Museum brings together objects associated with the royal family and the wider history of the state.",
+      "image": "songket12",
+      "heading": "Royal traditions in Pekan",
+      "tip": "Look for local textiles and ask about Tenun Pahang Diraja. The arrangement of coloured threads creates patterns that change as the fabric folds."
     },
     {
       "id": "architecture",
-      "text": "Compare the river crossings in Temerloh with the hillside buildings tucked between the tea plantations of Cameron Highlands.",
-      "image": "pahang5"
+      "text": "At Temerloh, bridges carry roads over the broad Pahang River. From the riverside, the repeated spans show how the crossing covers the distance between the banks.",
+      "image": "pahang5",
+      "heading": "Crossing the Pahang River",
+      "tip": "Follow the bridge with your eye from the riverbank to the middle of the channel. Notice how the piers divide the open view of the water."
     }
   ],
   "hotels": [],
@@ -41,7 +49,8 @@
     "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
     "guide": "https://en.wikipedia.org/wiki/Pahang",
     "readMore": "https://en.wikipedia.org/wiki/Tenun_Pahang_Diraja",
-    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Pahang.svg"
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Pahang.svg",
+    "tourism": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/pahang/"
   },
   "credits": {
     "pahang2": {

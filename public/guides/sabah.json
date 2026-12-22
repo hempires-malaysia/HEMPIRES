@@ -1,7 +1,7 @@
 {
   "name": "Sabah",
   "tagline": "From Mount Kinabalu to the islands",
-  "about": "Start on the waterfront in Kota Kinabalu and head inland towards Mount Kinabalu or out to the islands of the west coast.",
+  "about": "Kota Kinabalu faces a group of islands just offshore. Inland, the road towards Kundasang climbs into the foothills of Mount Kinabalu, while the east coast opens onto the islands of Semporna.",
   "capital": "Kota Kinabalu",
   "territory": false,
   "population": 3767000,
@@ -12,23 +12,39 @@
   "topics": [
     {
       "id": "history",
-      "text": "Formerly known as North Borneo, Sabah joined Sarawak, Malaya and Singapore in forming Malaysia in 1963.",
-      "image": "sabah5"
+      "text": "The Sabah State Museum complex in Kota Kinabalu brings together objects from the region’s trading history and the everyday lives of its communities. Its Heritage Village takes the story outdoors.",
+      "image": "sabah5",
+      "heading": "Sabah’s trading past",
+      "tip": "Start with the museum collections, then compare the tools and household objects with the spaces in which people used them."
     },
     {
       "id": "food",
-      "text": "Hinava pairs fresh fish with citrus, ginger and chilli. It is closely associated with Kadazan-Dusun cooking.",
-      "image": "sabah43"
+      "text": "Hinava is a Kadazan-Dusun dish of fish dressed with citrus juice. Ginger, shallots and chilli contribute fragrance, crunch and heat. Recipes vary between households.",
+      "image": "sabah43",
+      "heading": "Hinava and the sharpness of citrus",
+      "tip": "For a broader taste of local cooking, look for hinava alongside rice and other dishes such as tuhau, made from wild ginger.",
+      "reference": {
+        "label": "Sabah Tourism Board",
+        "url": "https://sabahtourism.com/article/gastronomical-adventure-with-sabahs-traditional-food/"
+      }
     },
     {
       "id": "culture",
-      "text": "Kaamatan celebrates the rice harvest. Music, dance and gatherings bring communities together each May.",
-      "image": "kaamatan5"
+      "text": "Kaamatan is a time of thanksgiving for the rice harvest among Kadazan-Dusun and other communities in Sabah. Celebrations culminate on 30 and 31 May.",
+      "image": "kaamatan5",
+      "heading": "Kaamatan and the rice harvest",
+      "tip": "Look for local programmes featuring music, dance and food. Ask before photographing participants, especially during ceremonial parts of the festival.",
+      "reference": {
+        "label": "Kaamatan",
+        "url": "https://www.malaysia.travel/index.php/events/kaamatan"
+      }
     },
     {
       "id": "architecture",
-      "text": "Look at the raised floors and shared spaces in the longhouses of northern Sabah. House styles vary between communities.",
-      "image": "sabah38"
+      "text": "A Rungus longhouse brings several households under one roof. A shared gallery runs alongside individual family spaces, giving neighbours a place to gather.",
+      "image": "sabah38",
+      "heading": "Sharing space in a longhouse",
+      "tip": "At a cultural village, follow the line of the gallery and look for the thresholds leading to private rooms. Ask your host which areas visitors can enter."
     }
   ],
   "hotels": [],
@@ -41,7 +57,8 @@
     "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
     "guide": "https://en.wikipedia.org/wiki/Sabah",
     "readMore": "https://en.wikipedia.org/wiki/Kaamatan",
-    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Sabah.svg"
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Sabah.svg",
+    "tourism": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/sabah/"
   },
   "credits": {
     "sabah8": {

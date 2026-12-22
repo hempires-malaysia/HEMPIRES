@@ -1,7 +1,7 @@
 {
   "name": "Kedah",
   "tagline": "From paddy fields to island shores",
-  "about": "The rice fields of mainland Kedah give way to the foothills of Gunung Jerai. Offshore, Langkawi faces the Andaman Sea.",
+  "about": "Start in Alor Setar, where a short journey takes you from the domes of Zahir Mosque to rice fields beneath Gunung Keriang. Further south, the Bujang Valley preserves traces of early trade.",
   "capital": "Alor Setar",
   "territory": false,
   "population": 2237400,
@@ -12,23 +12,35 @@
   "topics": [
     {
       "id": "history",
-      "text": "The temple remains in the Bujang Valley trace early trade connections between the Malay Peninsula and South Asia.",
-      "image": "kedah0"
+      "text": "Long before modern ports lined the coast, merchants crossed the waters between the Malay Peninsula and South Asia. Archaeologists have found temple foundations and trade goods in the valley.",
+      "image": "kedah0",
+      "heading": "The temples of the Bujang Valley",
+      "tip": "At the archaeological museum near Merbok, compare the surviving stone and brick foundations with the smaller objects recovered nearby."
     },
     {
       "id": "food",
-      "text": "Start the day with nasi lemak. Coconut rice, sambal and crisp anchovies make a classic Malaysian breakfast.",
-      "image": "malaysiancuisine0"
+      "text": "Kedah’s paddy fields supply a staple of Malaysian breakfasts. In nasi lemak, coconut milk scents the rice, often served with sambal, anchovies and cucumber.",
+      "image": "malaysiancuisine0",
+      "heading": "From the rice fields to breakfast",
+      "tip": "For a coastal speciality, head towards Kuala Kedah for laksa. Compare the tang of the fish broth with the richness of the coconut rice.",
+      "reference": {
+        "label": "Malaysian breakfasts",
+        "url": "https://www.malaysia.travel/explore/20-awesome-and-true-malaysian-breakfast"
+      }
     },
     {
       "id": "culture",
-      "text": "Look for the changing colours of the rice fields. Planting and harvesting shape the rhythm of life in the Kedah plain.",
-      "image": "kedah1"
+      "text": "At the foot of Gunung Keriang, the Paddy Museum explores the work behind a bowl of rice. Its displays follow cultivation and the tools farmers use.",
+      "image": "kedah1",
+      "heading": "The rice-growing year",
+      "tip": "Look at the landscape in the museum’s panoramic painting, then compare it with the fields outside. Water, green shoots and ripe grain mark different stages of the crop."
     },
     {
       "id": "architecture",
-      "text": "In Alor Setar, look across the square at Zahir Mosque and follow the line of its dark domes.",
-      "image": "zahirmosque1"
+      "text": "Dark domes stand out against the light walls of Masjid Zahir in central Alor Setar. Repeated arches frame the covered spaces around the prayer hall.",
+      "image": "zahirmosque1",
+      "heading": "The domes of Zahir Mosque",
+      "tip": "From the public square, trace the line of the smaller domes towards the largest one. Nearby Balai Besar offers a contrasting example of royal architecture."
     }
   ],
   "hotels": [],
@@ -41,7 +53,8 @@
     "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
     "guide": "https://en.wikipedia.org/wiki/Kedah",
     "readMore": "https://en.wikipedia.org/wiki/Bujang_Valley",
-    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Kedah.svg"
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Kedah.svg",
+    "tourism": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/kedah/"
   },
   "credits": {
     "kedah5": {

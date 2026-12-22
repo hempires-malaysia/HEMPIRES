@@ -1,7 +1,7 @@
 {
   "name": "Sarawak",
   "tagline": "River routes through Borneo",
-  "about": "From Kuching’s waterfront, explore the music, food and river communities of Malaysia’s largest state by area.",
+  "about": "Begin on the Kuching waterfront, where the Sarawak River links old trading streets with forts and government buildings. Beyond the city, coastal villages and longhouses offer different perspectives on life in Borneo.",
   "capital": "Kuching",
   "territory": false,
   "population": 2539800,
@@ -12,23 +12,35 @@
   "topics": [
     {
       "id": "history",
-      "text": "James Brooke became Rajah in 1841. The Brooke family ruled until Sarawak became a British colony in 1946.",
-      "image": "kuching2"
+      "text": "Fort Margherita overlooks the Sarawak River opposite the old commercial streets of Kuching. The Brooke Gallery inside explores the family that ruled Sarawak from 1841 to 1946.",
+      "image": "kuching2",
+      "heading": "Fort Margherita on the river",
+      "tip": "Look across from the waterfront before visiting the fort. The view makes it easier to see why the river was so important to the town and its defences."
     },
     {
       "id": "food",
-      "text": "Sarawak laksa combines thin rice noodles with a spiced broth, prawns and strips of omelette.",
-      "image": "sarawak32"
+      "text": "Thin rice noodles carry a fragrant, spiced broth in Sarawak laksa. Prawns, shredded chicken and strips of omelette are familiar toppings, with lime often served on the side.",
+      "image": "sarawak32",
+      "heading": "Sarawak laksa for breakfast",
+      "tip": "Try the broth before squeezing in the lime. For a second breakfast to compare, order kolo mee, noodles tossed with seasoning and served without a bowlful of soup."
     },
     {
       "id": "culture",
-      "text": "Watch an Iban ngajat performance and listen for the rhythm of the gongs that guide the dancers.",
-      "image": "sarawak31"
+      "text": "Gawai Dayak marks the end of the rice harvest. For many Dayak families it is a time to return home, receive guests and share food. Ngajat is among the dances associated with Iban celebrations.",
+      "image": "sarawak31",
+      "heading": "Music and movement at Gawai",
+      "tip": "At Sarawak Cultural Village, look for performances alongside the different houses. Listen to how the rhythm guides the dancers’ turns and steps.",
+      "reference": {
+        "label": "Gawai Dayak",
+        "url": "https://www.malaysia.travel/events/hari-gawai-3"
+      }
     },
     {
       "id": "architecture",
-      "text": "Along the Kuching waterfront, compare Chinese temples with the buildings from the Brooke era across the river.",
-      "image": "sarawak29"
+      "text": "The streets close to the river bring Chinese temples and commercial buildings into a small area. Across the water, the white walls of Fort Margherita give the opposite bank a different silhouette.",
+      "image": "sarawak29",
+      "heading": "Kuching’s riverfront buildings",
+      "tip": "Look above the entrance to a temple for painted beams and figures along the roof. Then compare that ornament with the plain walls and towers of the fort."
     }
   ],
   "hotels": [],
@@ -41,7 +53,8 @@
     "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
     "guide": "https://en.wikipedia.org/wiki/Sarawak",
     "readMore": "https://en.wikipedia.org/wiki/Ngajat",
-    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Sarawak.svg"
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Sarawak.svg",
+    "tourism": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/sarawak/"
   },
   "credits": {
     "sarawak5": {

@@ -100,3 +100,11 @@ body.refresh.state-view{--paper:#fffaf6;--accent:#f54a05;--gutter:clamp(16px,3.6
  .guide-foot{grid-template-columns:auto 1.3fr 1fr;gap:20px}
  .guide-foot p{padding-left:18px;border-left:1px solid #cec4be}
 }
+
+.guide .guide-refs{font-size:12px;color:#625249;line-height:1.65;margin-top:12px;letter-spacing:0}
+.guide .guide-refs a{color:#a63a04;font-weight:700;text-decoration:underline;text-underline-offset:2px;display:inline;margin:0}
+.guide-detail h3{margin-top:16px;font-size:clamp(17px,1.55vw,21px);letter-spacing:-.02em}
+.guide-detail>img{max-height:none;min-height:0;position:absolute;inset:0}
+.guide-detail{position:relative}
+@media(min-width:681px){.guide-detail>img{width:39%}.guide-detail>div{grid-column:2;padding-left:6px}}
+@media(max-width:680px){.guide-detail>img{position:static;height:auto;aspect-ratio:2.15}.guide-detail>div{padding-inline:16px}}

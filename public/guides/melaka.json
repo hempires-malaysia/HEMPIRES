@@ -1,7 +1,7 @@
 {
   "name": "Melaka",
   "tagline": "A trading port on the Straits",
-  "about": "Walk from the river to the old town, where generations of traders left their mark on the food, languages and buildings.",
+  "about": "Follow the Melaka River from Dutch Square towards the old trading streets. A short walk connects riverside defences, merchant houses and kitchens shaped by generations of cultural exchange.",
   "capital": "Malacca City",
   "territory": false,
   "population": 1057400,
@@ -12,23 +12,39 @@
   "topics": [
     {
       "id": "history",
-      "text": "The Melaka Sultanate made the port a major trading centre. Portuguese forces captured it in 1511, followed by the Dutch in 1641.",
-      "image": "malacca2"
+      "text": "Melaka grew as a trading centre under its sultans. Portuguese forces took the port in 1511 and the Dutch followed in 1641. Each period left traces in the town’s layout.",
+      "image": "malacca2",
+      "heading": "A port that changed hands",
+      "tip": "Look for the remains of fortifications near the river. From there, the importance of controlling access between the harbour and the town becomes clear.",
+      "reference": {
+        "label": "UNESCO",
+        "url": "https://whc.unesco.org/en/list/1223/"
+      }
     },
     {
       "id": "food",
-      "text": "Try Nyonya kuih. Pandan, coconut and glutinous rice give these small sweets their fragrance and texture.",
-      "image": "malaysiancuisine48"
+      "text": "Pandan, coconut and glutinous rice recur in Nyonya sweets. A steamed layer cake and a piece of kuih made from whole grains can taste surprisingly different.",
+      "image": "malaysiancuisine48",
+      "heading": "Nyonya kuih and family kitchens",
+      "tip": "Try two pieces side by side. Notice how finely ground rice gives a smooth bite while glutinous rice holds its shape."
     },
     {
       "id": "culture",
-      "text": "Baba Nyonya traditions bring Chinese family customs together with local Malay influences in dress, food and speech.",
-      "image": "malacca0"
+      "text": "The Baba & Nyonya Heritage Museum occupies a former family home. Furniture, decorative objects and the layout of the rooms offer a close look at Straits Chinese domestic life.",
+      "image": "malacca0",
+      "heading": "Inside a Baba Nyonya home",
+      "tip": "Watch how the rooms change as you move away from the street. The front reception area and the spaces used by the family served different purposes.",
+      "reference": {
+        "label": "UNESCO",
+        "url": "https://whc.unesco.org/en/list/1223/"
+      }
     },
     {
       "id": "architecture",
-      "text": "Compare the timber design of the Melaka Sultanate Palace Museum with the red façades of Dutch Square.",
-      "image": "malacca0"
+      "text": "The Melaka Sultanate Palace Museum recreates a fifteenth-century royal residence. Its raised floor and tiered roofs give a sense of how a timber palace was organised.",
+      "image": "malacca0",
+      "heading": "A palace reconstructed in timber",
+      "tip": "Compare the silhouette with the masonry buildings around Dutch Square. The museum is a reconstruction, so it is best read as an interpretation of the earlier palace."
     }
   ],
   "hotels": [],
@@ -41,7 +57,8 @@
     "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
     "guide": "https://en.wikipedia.org/wiki/Malacca",
     "readMore": "https://en.wikipedia.org/wiki/Malacca_Sultanate",
-    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Malacca.svg"
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Malacca.svg",
+    "tourism": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/melaka/"
   },
   "credits": {
     "malacca5": {

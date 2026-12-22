@@ -1,7 +1,7 @@
 {
   "name": "Negeri Sembilan",
   "tagline": "The Land of Adat Perpatih",
-  "about": "Explore the royal town of Seri Menanti, try the fiery coconut dishes of the Minangkabau community and discover how Adat Perpatih shapes family life.",
+  "about": "Begin in Seremban with the timber buildings of the state museum, then head inland to the royal town of Seri Menanti. Along the way, look for Minangkabau rooflines and stalls serving smoked meats in coconut gravy.",
   "capital": "Seremban",
   "territory": false,
   "population": 1248500,
@@ -12,23 +12,35 @@
   "topics": [
     {
       "id": "history",
-      "text": "The name means nine states. It recalls the chiefdoms that formed a confederation with close ties to the Minangkabau highlands of Sumatra.",
-      "image": "negerisembilan18"
+      "text": "The state museum complex in Seremban brings together Teratak Perpatih, Istana Ampang Tinggi and a traditional Negeri Sembilan house. The buildings help explain the difference between court and village life.",
+      "image": "negerisembilan18",
+      "heading": "Three buildings, three histories",
+      "tip": "Start with the palace and then visit the house. Look at the entrances, raised floors and spaces where a household might receive guests."
     },
     {
       "id": "food",
-      "text": "Order ayam salai masak lemak cili api. Smoked chicken, coconut milk, turmeric and bird’s eye chillies give the dish its rich, spicy gravy.",
-      "image": "negerisembilan14"
+      "text": "Coconut milk gives this dish its richness, turmeric gives it colour and bird’s eye chillies supply the heat. In ayam salai masak lemak, the chicken adds a smoky flavour.",
+      "image": "negerisembilan14",
+      "heading": "The heat of masak lemak cili api",
+      "tip": "Spoon the gravy over plain rice before adding more chilli. For a sweet finish, look for apam Johol, a steamed cake wrapped in leaves."
     },
     {
       "id": "culture",
-      "text": "Under Adat Perpatih, clan membership follows the mother’s line. Ancestral land traditionally passes through the women of the family.",
-      "image": "songket12"
+      "text": "In the Minangkabau tradition of Adat Perpatih, clan membership follows the mother’s line. Ancestral land has a special place in this system and traditionally passes through women.",
+      "image": "songket12",
+      "heading": "Adat Perpatih and family ties",
+      "tip": "At the Rembau Museum, look for family heirlooms and the distinctive horn-shaped headdress. These objects offer a way into the customs behind formal occasions.",
+      "reference": {
+        "label": "JKKN",
+        "url": "https://pemetaanbudaya.jkkn.gov.my/senibudaya/detail/933"
+      }
     },
     {
       "id": "architecture",
-      "text": "In Seri Menanti, look for the upswept roof of Istana Lama. Completed in 1908, the timber palace uses wooden pegs to join its structure.",
-      "image": "serimenanti4"
+      "text": "Completed in 1908, Istana Lama once housed the royal family. Today the palace is a museum, with a timber frame held together by wooden joints and pegs.",
+      "image": "serimenanti4",
+      "heading": "The wooden palace of Seri Menanti",
+      "tip": "Step back to see how the tiers of the roof rise above the grounds. Up close, follow the columns from the raised floor to the beams overhead."
     }
   ],
   "hotels": [],
@@ -41,7 +53,8 @@
     "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
     "guide": "https://en.wikipedia.org/wiki/Negeri_Sembilan",
     "readMore": "https://en.wikipedia.org/wiki/Seri_Menanti",
-    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Negeri_Sembilan.svg"
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Negeri_Sembilan.svg",
+    "tourism": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/negeri-sembilan/"
   },
   "credits": {
     "serimenanti0": {

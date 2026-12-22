@@ -40,6 +40,13 @@ export async function renderState({slug,root,request,esc,photo}){
   const stat=(key,label,value,note='')=>`<div>${icon(key)}<span>${label}</span><b>${value}</b><small>${note}</small></div>`
   const card=(t)=>`<a href="#${t.id}"><img src="${image(t.image)}" alt=""><span>${icon(t.id)}${title(t.id)}${icon('next')}</span></a>`
   const source=(url,label)=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`
+  function references(topic){
+    const photo=d.credits[topic?.image||d.hero]
+    const links=[source(d.sources.tourism,'Tourism Malaysia')]
+    if(!topic) links.push(source(d.sources.population,'OpenDOSM'),source(d.sources.area,'DOSM land area'))
+    if(topic?.reference) links.push(source(topic.reference.url,topic.reference.label))
+    return `<div class="guide-refs">Sources · ${links.join(' · ')}<br>Photo · ${source(photo.url,photo.author)} (${esc(photo.license)})</div>`
+  }
   const credit=({url,author,license})=>{
     const match=license.match(/^CC (BY(?:-SA)?) ([\d.]+)/)
     const link=match?source('https://creativecommons.org/licenses/'+match[1].toLowerCase()+'/'+match[2]+'/',license):esc(license)
@@ -59,15 +66,15 @@ export async function renderState({slug,root,request,esc,photo}){
     <nav class="guide-tabs" aria-label="Explore ${name}">${tabs.map(k=>`<a href="#${k}">${icon(k)}${title(k)}</a>`).join('')}</nav>
     <div class="guide-main">
       <section class="guide-overview">
-        <div><h2>About ${name}</h2><p>${esc(d.about)}</p></div>
+        <div><h2>About ${name}</h2><p>${esc(d.about)}</p>${references()}</div>
         <aside>${stat('pin',d.territory?'Main city':'Capital',esc(d.capital))}${stat('culture','Population',d.population.toLocaleString('en-GB'),'As at '+d.year)}${stat('area','Area','≈ '+Math.round(d.area).toLocaleString('en-GB')+' km²')}</aside>
       </section>
       <div class="guide-topics">${d.topics.map(card).join('')}</div>
-      <section class="guide-detail" hidden></section>
+      <section class="guide-detail" aria-live="polite" hidden></section>
       ${section('guide-hotels','Recommended Hotels in')}
       ${section('guide-stories','Travel Stories in')}
       <details class="guide-credit"><summary>Sources &amp; image credits</summary>
-      ${source(d.sources.guide,'State guide')} · ${source(d.sources.readMore,'Further reading')} · ${source(d.sources.food,'Cuisine')} · ${source(d.sources.capitals,'Capitals')} · ${source(d.sources.population,'OpenDOSM population')} · ${source(d.sources.area,'DOSM area (Table 1.13)')} · ${source(d.sources.flag,'Flag')}
+      ${source(d.sources.tourism,'Tourism Malaysia')} · ${source(d.sources.guide,'State background')} · ${source(d.sources.readMore,'Further reading')} · ${source(d.sources.food,'Cuisine')} · ${source(d.sources.capitals,'Capitals')} · ${source(d.sources.population,'OpenDOSM population')} · ${source(d.sources.area,'DOSM area (Table 1.13)')} · ${source(d.sources.flag,'Flag')}
       <ul>${Object.values(d.credits).map(credit).join('')}</ul>Images from Wikimedia Commons, resized and cropped for display. ShareAlike images retain their respective licences.</details>
     </div>`
   root.hidden=false
@@ -80,7 +87,7 @@ export async function renderState({slug,root,request,esc,photo}){
     detail.hidden=!t
     root.querySelector('.guide-overview').hidden=!!t
     root.querySelector('.guide-topics').hidden=!!t
-    if(t)detail.innerHTML=`<img src="${image(t.image)}" alt=""><div><h2>${title(key)} in ${name}</h2><p>${esc(t.text)}</p><a href="#overview">‹ Back to overview</a></div>`
+    if(t)detail.innerHTML=`<img src="${image(t.image)}" alt=""><div><h2>${title(key)} in ${name}</h2><h3>${esc(t.heading)}</h3><p>${esc(t.text)}</p><p>${esc(t.tip)}</p>${references(t)}<a href="#overview">‹ Back to overview</a></div>`
     if(scroll)nav.scrollIntoView({block:'start'})
   }
   change(!!location.hash)

@@ -1,7 +1,7 @@
 {
   "name": "Perlis",
   "tagline": "At the northern edge of the peninsula",
-  "about": "Explore limestone outcrops, the town of Kangar and the ferry waterfront at Kuala Perlis near the Thai border.",
+  "about": "Between the limestone hills of the north and the ferry harbour at Kuala Perlis, short journeys link caves, paddy fields and coastal villages. Use Kangar as a base for exploring the state.",
   "capital": "Kangar",
   "territory": false,
   "population": 297300,
@@ -12,23 +12,35 @@
   "topics": [
     {
       "id": "history",
-      "text": "Once part of Kedah, Perlis became a separate polity under Siamese influence in the nineteenth century.",
-      "image": "perlis4"
+      "text": "Kota Kayang Museum brings together objects from very different periods of Perlis history. Neolithic stone tools share the collection with coins, brassware and royal regalia.",
+      "image": "perlis4",
+      "heading": "From stone tools to royal regalia",
+      "tip": "Start with the tools, then look at the coins and documents. Each group of objects offers a different clue to how people lived and traded."
     },
     {
       "id": "food",
-      "text": "Try roti telur with curry at a breakfast stall. The folded flatbread has an egg filling and crisp edges.",
-      "image": "malaysiancuisine3"
+      "text": "Kuala Perlis gives its name to a local style of laksa. A trip to the coast is also a chance to try seafood before the ferries leave for Langkawi.",
+      "image": "malaysiancuisine3",
+      "heading": "Laksa by the harbour",
+      "tip": "For something sweet, look for kuih karas or sticky rice with Harumanis mango when the fruit is in season. Perlis Geopark records both among the state’s traditional foods.",
+      "reference": {
+        "label": "Perlis Geopark",
+        "url": "https://geopark.perlis.gov.my/tour-item/makanan-tradisi/"
+      }
     },
     {
       "id": "culture",
-      "text": "Listen for northern Malay and Southern Thai in the border communities of Perlis.",
-      "image": "perlis2"
+      "text": "Perlis shares a border with southern Thailand. In the towns around Kangar and Padang Besar, the region’s connections are visible in places of worship, food stalls and market signs.",
+      "image": "perlis2",
+      "heading": "Everyday life near the border",
+      "tip": "Take a slow walk through the trading area at Padang Besar. Look at the languages on packaging and listen for the sounds of northern Malay."
     },
     {
       "id": "architecture",
-      "text": "Look out over the water at Kuala Perlis to see the domes and minarets of the Al-Hussain Floating Mosque.",
-      "image": "kualaperlis1"
+      "text": "Masjid Al-Hussain stretches out over the water near the ferry terminal. Different kinds of stone and quartz give the walls their texture and colour.",
+      "image": "kualaperlis1",
+      "heading": "The floating mosque of Kuala Perlis",
+      "tip": "Walk along the public waterfront to see how the building meets the sea. Late in the day, the dome and minarets stand out against the western sky."
     }
   ],
   "hotels": [],
@@ -41,7 +53,8 @@
     "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
     "guide": "https://en.wikipedia.org/wiki/Perlis",
     "readMore": "https://en.wikipedia.org/wiki/History_of_Perlis",
-    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Perlis.svg"
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Perlis.svg",
+    "tourism": "https://storage.ebrochures.malaysia.travel/storage/Map_Guide_PERLIS_Eng.pdf#page=2"
   },
   "credits": {
     "perlis0": {

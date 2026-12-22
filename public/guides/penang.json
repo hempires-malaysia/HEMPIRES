@@ -1,7 +1,7 @@
 {
   "name": "Penang",
   "tagline": "Heritage streets and hawker stalls",
-  "about": "Discover George Town on the island and Seberang Perai on the mainland, connected by ferries and bridges.",
+  "about": "George Town’s historic streets face the mainland across the channel. Explore the old port on foot, stop for a bowl of asam laksa and take the ferry across to Butterworth for another view of the city.",
   "capital": "George Town",
   "territory": false,
   "population": 1808300,
@@ -12,23 +12,43 @@
   "topics": [
     {
       "id": "history",
-      "text": "In 1786 Francis Light established a British trading settlement at George Town. Its port attracted merchants from across Asia.",
-      "image": "penang7"
+      "text": "A British trading settlement took shape here in 1786. The port drew merchants from across Asia, and their places of worship, shops and homes still share the same streets.",
+      "image": "penang7",
+      "heading": "George Town’s trading streets",
+      "tip": "UNESCO recognises George Town and Melaka together. Compare the civic buildings near the waterfront with the narrow plots of the trading streets further inland.",
+      "reference": {
+        "label": "UNESCO",
+        "url": "https://whc.unesco.org/en/list/1223/"
+      }
     },
     {
       "id": "food",
-      "text": "Try asam laksa for a sour fish broth with thick rice noodles, herbs and a spoonful of pungent prawn paste.",
-      "image": "malaysiancuisine47"
+      "text": "Penang asam laksa pairs thick rice noodles with a sour fish broth. Tamarind, fresh herbs and slivers of vegetables give each mouthful a different balance.",
+      "image": "malaysiancuisine47",
+      "heading": "A bowl of asam laksa",
+      "tip": "If the stall serves dark prawn paste on the spoon, taste the broth first. Stir in a little paste and notice how the sweetness changes the sour finish.",
+      "reference": {
+        "label": "Penang food guide",
+        "url": "https://www.malaysia.travel/explore/a-gastronomic-journey-through-penang-s-culinary-gems"
+      }
     },
     {
       "id": "culture",
-      "text": "Look for the mix of languages on shop signs and the places of worship shared by neighbouring communities in George Town.",
-      "image": "penang24"
+      "text": "Jalan Masjid Kapitan Keling links a church, a Chinese temple, a Hindu temple and a mosque within a short walk. Each serves a different local community.",
+      "image": "penang24",
+      "heading": "A walk along the Street of Harmony",
+      "tip": "Begin near St George’s Church and walk towards Kapitan Keling Mosque. Notice the languages used on signs and the different ways each entrance meets the street."
     },
     {
       "id": "architecture",
-      "text": "Compare the height of Komtar with the rows of traditional shophouses below it in George Town.",
-      "image": "penang6"
+      "text": "Komtar rises well above George Town’s older commercial streets. At pavement level, rows of shophouses shelter pedestrians beneath covered walkways.",
+      "image": "penang6",
+      "heading": "From shophouses to Komtar",
+      "tip": "Look down the length of a walkway to see how separate buildings form a continuous shaded route. Then look up for changes in tiles, shutters and plasterwork.",
+      "reference": {
+        "label": "UNESCO",
+        "url": "https://whc.unesco.org/en/list/1223/"
+      }
     }
   ],
   "hotels": [],
@@ -41,7 +61,8 @@
     "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
     "guide": "https://en.wikipedia.org/wiki/Penang",
     "readMore": "https://en.wikipedia.org/wiki/George_Town,_Penang",
-    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Penang_%28Malaysia%29.svg"
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Penang_%28Malaysia%29.svg",
+    "tourism": "https://storage.ebrochures.malaysia.travel/storage/Map_Guide_PENANG_Eng.pdf#page=1"
   },
   "credits": {
     "penang2": {

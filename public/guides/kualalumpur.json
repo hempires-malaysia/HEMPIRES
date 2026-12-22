@@ -1,7 +1,7 @@
 {
   "name": "Kuala Lumpur",
   "tagline": "A city at the meeting of two rivers",
-  "about": "Walk from the confluence of the Klang and Gombak rivers to the old commercial streets and the towers of the modern city.",
+  "about": "Follow the Klang and Gombak rivers to their meeting point at Masjid Jamek. Within a short walk, you can move from Merdeka Square to Central Market and the lanes behind Petaling Street.",
   "capital": "Kuala Lumpur",
   "territory": true,
   "population": 2082300,
@@ -12,23 +12,31 @@
   "topics": [
     {
       "id": "history",
-      "text": "Tin mining and trade helped the settlement grow in the nineteenth century. Kuala Lumpur became a federal territory in 1974.",
-      "image": "kualalumpur10"
+      "text": "Masjid Jamek opened in 1909 near the confluence of the Klang and Gombak rivers. The site anchors a walk through the historic centre of a city that grew around mining and trade.",
+      "image": "kualalumpur10",
+      "heading": "Where the rivers meet",
+      "tip": "Start at the riverside viewing area. Follow the bank towards Merdeka Square to see how civic buildings gathered close to the water."
     },
     {
       "id": "food",
-      "text": "Try char kway teow, flat rice noodles quickly fried in a hot wok with soy sauce and bean sprouts.",
-      "image": "malaysiancuisine24"
+      "text": "Hawker stalls and small restaurants line the streets of Chinatown. Look for char kway teow, flat rice noodles tossed in a hot wok with soy sauce and bean sprouts.",
+      "image": "malaysiancuisine24",
+      "heading": "Eating around Petaling Street",
+      "tip": "Watch a cook prepare a portion to order. For a different texture, try a bowl of soup noodles and compare the two ways of serving rice noodles."
     },
     {
       "id": "culture",
-      "text": "Explore the shops and stalls of Petaling Street in Chinatown, then follow the lanes towards Central Market.",
-      "image": "kualalumpur3"
+      "text": "Behind Petaling Street, the lane of Kwai Chai Hong uses murals to recall everyday life in an earlier Chinatown. Nearby Central Market brings local craft and design under one roof.",
+      "image": "kualalumpur3",
+      "heading": "Scenes from Chinatown",
+      "tip": "Look for details in the paintings that echo the surrounding buildings, from window shutters to old doorways. Then walk back through the working shopfronts of Petaling Street."
     },
     {
       "id": "architecture",
-      "text": "Look for the clock tower and copper-coloured domes of the Sultan Abdul Samad Building opposite Merdeka Square.",
-      "image": "kualalumpur2"
+      "text": "The Sultan Abdul Samad Building dates to 1897. A tall clock tower marks the centre of its long frontage, with rows of arches stretching out to either side.",
+      "image": "kualalumpur2",
+      "heading": "The clock tower at Merdeka Square",
+      "tip": "Stand across the square to see the overall symmetry. Closer in, notice how the arches create a shaded passage along the building."
     }
   ],
   "hotels": [],
@@ -41,7 +49,8 @@
     "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
     "guide": "https://en.wikipedia.org/wiki/Kuala_Lumpur",
     "readMore": "https://en.wikipedia.org/wiki/History_of_Kuala_Lumpur",
-    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Kuala_Lumpur%2C_Malaysia.svg"
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Kuala_Lumpur%2C_Malaysia.svg",
+    "tourism": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/kuala-lumpur/"
   },
   "credits": {
     "kualalumpur0": {

@@ -1,7 +1,7 @@
 {
   "name": "Kelantan",
   "tagline": "Kites and shadow plays on the east coast",
-  "about": "Explore Kota Bharu for traditional crafts, colourful rice dishes and the performing arts of northeastern Malaysia.",
+  "about": "Kota Bharu brings together palace museums, market kitchens and traditional performance. Start at Siti Khadijah Market before exploring the streets around the royal quarter.",
   "capital": "Kota Bharu",
   "territory": false,
   "population": 1925300,
@@ -12,23 +12,39 @@
   "topics": [
     {
       "id": "history",
-      "text": "In Kota Bharu, the former royal residence of Istana Jahar now houses a museum of Kelantan’s royal customs.",
-      "image": "kotabharu3"
+      "text": "Istana Jahar now houses a museum devoted to Kelantan’s royal traditions. Its displays put ceremonies and customs in the setting of a former royal residence.",
+      "image": "kotabharu3",
+      "heading": "A palace of royal customs",
+      "tip": "Visit nearby Istana Batu as well. Compare what a ceremonial object tells you with what you can learn from a furnished room."
     },
     {
       "id": "food",
-      "text": "Look for nasi kerabu with herbs, shredded vegetables and rice sometimes tinted blue with butterfly pea flowers.",
-      "image": "malaysiancuisine19"
+      "text": "Rice is only the beginning of nasi kerabu. Herbs, grated coconut, fish flakes and sauces add contrasting textures, and some cooks colour the rice blue with butterfly pea flowers.",
+      "image": "malaysiancuisine19",
+      "heading": "Building a plate of nasi kerabu",
+      "tip": "Mix in the condiments a little at a time. Budu, a fermented fish sauce, adds a strong salty note even in small amounts."
     },
     {
       "id": "culture",
-      "text": "Mak Yong brings together music, dance and spoken drama. Wayang kulit tells stories with shadows cast by carved puppets.",
-      "image": "kelantan0"
+      "text": "Mak Yong weaves acting, song, dance and instrumental music into a story. Kelantan is a centre of this tradition, which UNESCO recognises as intangible cultural heritage.",
+      "image": "kelantan0",
+      "heading": "Mak Yong and the performing arts",
+      "tip": "At Gelanggang Seni, check the programme for live performances. A wayang kulit show offers another way to tell a story, using puppets and a lit screen.",
+      "reference": {
+        "label": "UNESCO",
+        "url": "https://ich.unesco.org/en/RL/mak-yong-theatre-00167"
+      }
     },
     {
       "id": "architecture",
-      "text": "Compare the rooflines of the mosques and Buddhist temples around Kota Bharu and Tumpat.",
-      "image": "kelantan2"
+      "text": "At Wat Photivihan, a long sheltered hall accommodates a reclining Buddha. The length of the figure changes the way visitors move through the building.",
+      "image": "kelantan2",
+      "heading": "Temple halls around Tumpat",
+      "tip": "Follow the line of columns from one end to the other. Compare that low, extended roof with the taller forms of the temples nearby.",
+      "reference": {
+        "label": "Kelantan map & guide",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/KELANTAN_MnG.pdf#page=2"
+      }
     }
   ],
   "hotels": [],
@@ -41,7 +57,8 @@
     "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
     "guide": "https://en.wikipedia.org/wiki/Kelantan",
     "readMore": "https://en.wikipedia.org/wiki/Mak_Yong",
-    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Kelantan.svg"
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Kelantan.svg",
+    "tourism": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/kelantan/"
   },
   "credits": {
     "kelantan1": {
