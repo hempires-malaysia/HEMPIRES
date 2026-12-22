@@ -1,0 +1,73 @@
+{
+  "name": "Sabah",
+  "tagline": "From Mount Kinabalu to the islands",
+  "about": "Start on the waterfront in Kota Kinabalu and head inland towards Mount Kinabalu or out to the islands of the west coast.",
+  "capital": "Kota Kinabalu",
+  "territory": false,
+  "population": 3767000,
+  "year": 2026,
+  "area": 74106.25,
+  "areaYear": 2025,
+  "hero": "sabah8",
+  "topics": [
+    {
+      "id": "history",
+      "text": "Formerly known as North Borneo, Sabah joined Sarawak, Malaya and Singapore in forming Malaysia in 1963.",
+      "image": "sabah5"
+    },
+    {
+      "id": "food",
+      "text": "Hinava pairs fresh fish with citrus, ginger and chilli. It is closely associated with Kadazan-Dusun cooking.",
+      "image": "sabah43"
+    },
+    {
+      "id": "culture",
+      "text": "Kaamatan celebrates the rice harvest. Music, dance and gatherings bring communities together each May.",
+      "image": "kaamatan5"
+    },
+    {
+      "id": "architecture",
+      "text": "Look at the raised floors and shared spaces in the longhouses of northern Sabah. House styles vary between communities.",
+      "image": "sabah38"
+    }
+  ],
+  "hotels": [],
+  "stories": [],
+  "sources": {
+    "population": "https://open.dosm.gov.my/data-catalogue/population_state",
+    "populationCSV": "https://storage.dosm.gov.my/population/population_state.csv",
+    "area": "https://www.dosm.gov.my/uploads/release-content/file_20260330124122.pdf#page=151",
+    "capitals": "https://en.wikipedia.org/wiki/States_and_federal_territories_of_Malaysia",
+    "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
+    "guide": "https://en.wikipedia.org/wiki/Sabah",
+    "readMore": "https://en.wikipedia.org/wiki/Kaamatan",
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Sabah.svg"
+  },
+  "credits": {
+    "sabah8": {
+      "url": "https://commons.wikimedia.org/wiki/File:South_Peak_Mount_Kinabalu_1.jpg",
+      "author": "kallerna",
+      "license": "CC BY-SA 4.0"
+    },
+    "sabah5": {
+      "url": "https://commons.wikimedia.org/wiki/File:KotaKinabalu_Sabah_Sabah-State-Administrative-Centre-02.jpg",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0"
+    },
+    "sabah43": {
+      "url": "https://commons.wikimedia.org/wiki/File:Swordfish_hinava.jpg",
+      "author": "Alexander Synaptic",
+      "license": "CC BY-SA 2.0"
+    },
+    "kaamatan5": {
+      "url": "https://commons.wikimedia.org/wiki/File:Penampang_Sabah_Kaamatan-Drinking-of-Tapai-01.jpg",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0"
+    },
+    "sabah38": {
+      "url": "https://commons.wikimedia.org/wiki/File:Kanibongan_Sabah_Longhouse-01.jpg",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "name": "Putrajaya",
+  "tagline": "A garden city by the lake",
+  "about": "Walk along Putrajaya Lake to see bridges, gardens and the buildings of Malaysia’s federal administrative centre.",
+  "capital": "Putrajaya",
+  "territory": true,
+  "population": 121400,
+  "year": 2026,
+  "area": 49.21,
+  "areaYear": 2025,
+  "hero": "putrajaya1",
+  "topics": [
+    {
+      "id": "history",
+      "text": "The federal government began relocating offices here from Kuala Lumpur in 1999. Putrajaya became a federal territory in 2001.",
+      "image": "putrajaya21"
+    },
+    {
+      "id": "food",
+      "text": "Cool off with ais kacang, a Malaysian shaved ice dessert with syrup, beans and colourful toppings.",
+      "image": "malaysiancuisine49"
+    },
+    {
+      "id": "culture",
+      "text": "Visit the lakeside promenades in the evening to see how residents use the city’s public gardens and waterfront.",
+      "image": "putrajaya15"
+    },
+    {
+      "id": "architecture",
+      "text": "Look across the water at the pink dome of Putra Mosque, then compare it with the green dome of Perdana Putra.",
+      "image": "putrajaya0"
+    }
+  ],
+  "hotels": [],
+  "stories": [],
+  "sources": {
+    "population": "https://open.dosm.gov.my/data-catalogue/population_state",
+    "populationCSV": "https://storage.dosm.gov.my/population/population_state.csv",
+    "area": "https://www.dosm.gov.my/uploads/release-content/file_20260330124122.pdf#page=151",
+    "capitals": "https://en.wikipedia.org/wiki/States_and_federal_territories_of_Malaysia",
+    "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
+    "guide": "https://en.wikipedia.org/wiki/Putrajaya",
+    "readMore": "https://en.wikipedia.org/wiki/Putra_Mosque",
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Putrajaya.svg"
+  },
+  "credits": {
+    "putrajaya1": {
+      "url": "https://commons.wikimedia.org/wiki/File:Masjid_Putra%2C_Putrajaya.jpg",
+      "author": "Muhammad Faqih",
+      "license": "CC BY-SA 4.0"
+    },
+    "putrajaya21": {
+      "url": "https://commons.wikimedia.org/wiki/File:Palace_of_Justice_Putrajaya_Dec_2006_003.jpg",
+      "author": "Gryffindor",
+      "license": "Public domain"
+    },
+    "malaysiancuisine49": {
+      "url": "https://commons.wikimedia.org/wiki/File:Ais_kacang.jpg",
+      "author": "Andrew Bogott",
+      "license": "CC BY-SA 3.0"
+    },
+    "putrajaya15": {
+      "url": "https://commons.wikimedia.org/wiki/File:Putrajaya_Lakeside_panoramic_%28221225%29_01.jpg",
+      "author": "*angys*",
+      "license": "CC BY-SA 4.0"
+    },
+    "putrajaya0": {
+      "url": "https://commons.wikimedia.org/wiki/File:Perdana_Putra.jpg",
+      "author": "Stefan Fussan",
+      "license": "CC BY-SA 4.0"
+    }
+  }
+}

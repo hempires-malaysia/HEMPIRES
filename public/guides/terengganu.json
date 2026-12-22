@@ -1,0 +1,73 @@
+{
+  "name": "Terengganu",
+  "tagline": "Woven silk and island waters",
+  "about": "Explore the riverfront of Kuala Terengganu and the clear waters around the Perhentian Islands.",
+  "capital": "Kuala Terengganu",
+  "territory": false,
+  "population": 1260900,
+  "year": 2026,
+  "area": 12983.63,
+  "areaYear": 2025,
+  "hero": "terengganu3",
+  "topics": [
+    {
+      "id": "history",
+      "text": "The Terengganu Inscription Stone carries an early record of Malay written in Jawi and the spread of Islam in the region.",
+      "image": "terengganu0"
+    },
+    {
+      "id": "food",
+      "text": "Nasi dagang pairs rice cooked in coconut milk with fish curry and pickled vegetables.",
+      "image": "malaysiancuisine18"
+    },
+    {
+      "id": "culture",
+      "text": "Look for metallic threads woven into songket and compare their patterns with the wax-resist designs of batik.",
+      "image": "songket12"
+    },
+    {
+      "id": "architecture",
+      "text": "The Crystal Mosque on Wan Man Island reflects the river and sky in its glass and steel surfaces.",
+      "image": "crystalmosque1"
+    }
+  ],
+  "hotels": [],
+  "stories": [],
+  "sources": {
+    "population": "https://open.dosm.gov.my/data-catalogue/population_state",
+    "populationCSV": "https://storage.dosm.gov.my/population/population_state.csv",
+    "area": "https://www.dosm.gov.my/uploads/release-content/file_20260330124122.pdf#page=151",
+    "capitals": "https://en.wikipedia.org/wiki/States_and_federal_territories_of_Malaysia",
+    "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
+    "guide": "https://en.wikipedia.org/wiki/Terengganu",
+    "readMore": "https://en.wikipedia.org/wiki/Terengganu_Inscription_Stone",
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Terengganu.svg"
+  },
+  "credits": {
+    "terengganu3": {
+      "url": "https://commons.wikimedia.org/wiki/File:Masjid_Kristal.jpg",
+      "author": "didiz rushdi",
+      "license": "CC BY-SA 2.0"
+    },
+    "terengganu0": {
+      "url": "https://commons.wikimedia.org/wiki/File:KlMuseumBatuBersurat.jpg",
+      "author": "Earth",
+      "license": "CC BY 2.5"
+    },
+    "malaysiancuisine18": {
+      "url": "https://commons.wikimedia.org/wiki/File:Mak_ngah_nasi_dagang.jpg",
+      "author": ":: cool ::",
+      "license": "CC BY 2.0"
+    },
+    "songket12": {
+      "url": "https://commons.wikimedia.org/wiki/File:Kain_Samping_Songket_Lelaki.jpg",
+      "author": "Andiamd",
+      "license": "CC BY-SA 4.0"
+    },
+    "crystalmosque1": {
+      "url": "https://commons.wikimedia.org/wiki/File:Crystal_Mosque.jpg",
+      "author": "Nafhatun",
+      "license": "CC BY-SA 4.0"
+    }
+  }
+}

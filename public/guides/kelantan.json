@@ -1,0 +1,73 @@
+{
+  "name": "Kelantan",
+  "tagline": "Kites and shadow plays on the east coast",
+  "about": "Explore Kota Bharu for traditional crafts, colourful rice dishes and the performing arts of northeastern Malaysia.",
+  "capital": "Kota Bharu",
+  "territory": false,
+  "population": 1925300,
+  "year": 2026,
+  "area": 15051.31,
+  "areaYear": 2025,
+  "hero": "kelantan1",
+  "topics": [
+    {
+      "id": "history",
+      "text": "In Kota Bharu, the former royal residence of Istana Jahar now houses a museum of Kelantan’s royal customs.",
+      "image": "kotabharu3"
+    },
+    {
+      "id": "food",
+      "text": "Look for nasi kerabu with herbs, shredded vegetables and rice sometimes tinted blue with butterfly pea flowers.",
+      "image": "malaysiancuisine19"
+    },
+    {
+      "id": "culture",
+      "text": "Mak Yong brings together music, dance and spoken drama. Wayang kulit tells stories with shadows cast by carved puppets.",
+      "image": "kelantan0"
+    },
+    {
+      "id": "architecture",
+      "text": "Compare the rooflines of the mosques and Buddhist temples around Kota Bharu and Tumpat.",
+      "image": "kelantan2"
+    }
+  ],
+  "hotels": [],
+  "stories": [],
+  "sources": {
+    "population": "https://open.dosm.gov.my/data-catalogue/population_state",
+    "populationCSV": "https://storage.dosm.gov.my/population/population_state.csv",
+    "area": "https://www.dosm.gov.my/uploads/release-content/file_20260330124122.pdf#page=151",
+    "capitals": "https://en.wikipedia.org/wiki/States_and_federal_territories_of_Malaysia",
+    "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
+    "guide": "https://en.wikipedia.org/wiki/Kelantan",
+    "readMore": "https://en.wikipedia.org/wiki/Mak_Yong",
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Kelantan.svg"
+  },
+  "credits": {
+    "kelantan1": {
+      "url": "https://commons.wikimedia.org/wiki/File:Masjid_Tengku_Muhammad_Faiz_Petra_%28346904242%29.jpg",
+      "author": "fazamania",
+      "license": "CC BY 2.0"
+    },
+    "kotabharu3": {
+      "url": "https://commons.wikimedia.org/wiki/File:Istana_Jahar%2C_Kota_Bharu.jpg",
+      "author": "Comelote",
+      "license": "CC BY-SA 4.0"
+    },
+    "malaysiancuisine19": {
+      "url": "https://commons.wikimedia.org/wiki/File:Nasi_kerabu.jpg",
+      "author": "amrufm from Shah Alam, Malaysia",
+      "license": "CC BY 2.0"
+    },
+    "kelantan0": {
+      "url": "https://commons.wikimedia.org/wiki/File:Burung_Petala_Indera_III.jpg",
+      "author": "Unknown",
+      "license": "Public domain"
+    },
+    "kelantan2": {
+      "url": "https://commons.wikimedia.org/wiki/File:Reclining_Buddha_in_a_Thai_Buddhist_temple_in_Kelantan.jpg",
+      "author": "Mr Aaron",
+      "license": "CC BY-SA 2.0"
+    }
+  }
+}

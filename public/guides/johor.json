@@ -1,0 +1,73 @@
+{
+  "name": "Johor",
+  "tagline": "Across the strait from Singapore",
+  "about": "Follow the Johor River into the history of the sultanate, then explore the streets of Johor Bahru and the food stalls of Muar.",
+  "capital": "Johor Bahru",
+  "territory": false,
+  "population": 4224300,
+  "year": 2026,
+  "area": 19322.44,
+  "areaYear": 2025,
+  "hero": "johor45",
+  "topics": [
+    {
+      "id": "history",
+      "text": "After the fall of Melaka in 1511, a new sultanate took shape along the Johor River.",
+      "image": "johor0"
+    },
+    {
+      "id": "food",
+      "text": "In Muar, look for mee bandung. Yellow noodles sit in a thick gravy made with chillies and dried prawns.",
+      "image": "malaysiancuisine17"
+    },
+    {
+      "id": "culture",
+      "text": "Watch the footwork in zapin. Different communities in Muar and Mersing have their own variations of the dance.",
+      "image": "johor51"
+    },
+    {
+      "id": "architecture",
+      "text": "Compare the towers of Sultan Abu Bakar State Mosque with the tiled roof of the Old Chinese Temple in Johor Bahru.",
+      "image": "johor46"
+    }
+  ],
+  "hotels": [],
+  "stories": [],
+  "sources": {
+    "population": "https://open.dosm.gov.my/data-catalogue/population_state",
+    "populationCSV": "https://storage.dosm.gov.my/population/population_state.csv",
+    "area": "https://www.dosm.gov.my/uploads/release-content/file_20260330124122.pdf#page=151",
+    "capitals": "https://en.wikipedia.org/wiki/States_and_federal_territories_of_Malaysia",
+    "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
+    "guide": "https://en.wikipedia.org/wiki/Johor",
+    "readMore": "https://en.wikipedia.org/wiki/Johor_Sultanate",
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Johor.svg"
+  },
+  "credits": {
+    "johor45": {
+      "url": "https://commons.wikimedia.org/wiki/File:Sultan_Abu_Bakar_State_Mosque.jpg",
+      "author": "Chongkian",
+      "license": "CC BY-SA 4.0"
+    },
+    "johor0": {
+      "url": "https://commons.wikimedia.org/wiki/File:Istana_Bukit_Serene_-_The_Royal_Crown_%28night%2C_2015%29.jpg",
+      "author": "Aimanabdulharis",
+      "license": "CC BY-SA 4.0"
+    },
+    "malaysiancuisine17": {
+      "url": "https://commons.wikimedia.org/wiki/File:Mee_Bandung_Muar.jpg",
+      "author": "Sham Hardy",
+      "license": "CC BY-SA 2.0"
+    },
+    "johor51": {
+      "url": "https://commons.wikimedia.org/wiki/File:Zapin.jpg",
+      "author": "Airiz",
+      "license": "CC BY-SA 2.0"
+    },
+    "johor46": {
+      "url": "https://commons.wikimedia.org/wiki/File:JB_Old_Chinese_Temple_3.JPG",
+      "author": "Terence Ong",
+      "license": "CC BY-SA 3.0"
+    }
+  }
+}

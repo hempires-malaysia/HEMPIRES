@@ -1,0 +1,139 @@
+const paths = {
+  overview:'M2 11 12 2l10 9M5 9v12h5v-7h4v7h5V9',
+  history:'M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15',
+  food:'M3 3v6q0 4 4 4t4-4V3M7 3v19M20 22V2q-6 4-5 12h5',
+  culture:'M16 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2h11ZM14 7a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0M18 5q5 3 0 6m1 4q4 1 3 6h-3M4 6q-4 2 0 5M3 15q-2 0-2 5',
+  architecture:'M2 8 12 2l10 6v1H2ZM5 11v7m5-7v7m4-7v7m5-7v7M2 21h20',
+  pin:'M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0',
+  area:'M1 20 8 7l4 6 4-9 7 16ZM12 13l2 3',
+  heart:'M12 21 3 12C-3 5 7 0 12 6c5-6 15-1 9 6Z',
+  calendar:'M3 5h18v16H3ZM7 2v6m10-6v6M3 11h18',
+  next:'m9 5 7 7-7 7'
+}
+const icon = id => `<svg aria-hidden="true" viewBox="0 0 24 24"><path d="${paths[id]}"/></svg>`
+const title = s => s[0].toUpperCase()+s.slice(1)
+const image = key => '/guides/'+key+'.webp'
+const safe = url => {
+  try {
+    const u = new URL(url)
+    return u.protocol==='https:' && !u.username && !u.password
+  } catch { return false }
+}
+function stateFooter(){
+  return `<footer class="guide-foot"><a class="wordmark" href="/">HEMPIRES<small>RUN &amp; GO</small></a>
+  <p>Hotel information, prices, ratings and availability are provided by our booking partners and may change without notice. Please verify all details before booking.</p>
+  <p><strong>Affiliate Disclosure:</strong> HEMPIRES may earn a commission from qualifying bookings made through our affiliate links, at no additional cost to you.</p></footer>`
+}
+
+export async function renderState({slug,root,request,esc,photo}){
+  const d=await request('/guides/'+slug+'.json')
+  const css=document.createElement('link')
+  css.rel='stylesheet'
+  css.href='/guides/state.css'
+  await new Promise((resolve,reject)=>{
+    css.onload=resolve
+    css.onerror=reject
+    document.head.append(css)
+  })
+  const name=esc(d.name)
+  const tabs=['overview',...d.topics.map(t=>t.id)]
+  const stat=(key,label,value,note='')=>`<div>${icon(key)}<span>${label}</span><b>${value}</b><small>${note}</small></div>`
+  const card=(t)=>`<a href="#${t.id}"><img src="${image(t.image)}" alt=""><span>${icon(t.id)}${title(t.id)}${icon('next')}</span></a>`
+  const source=(url,label)=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`
+  const credit=({url,author,license})=>{
+    const match=license.match(/^CC (BY(?:-SA)?) ([\d.]+)/)
+    const link=match?source('https://creativecommons.org/licenses/'+match[1].toLowerCase()+'/'+match[2]+'/',license):esc(license)
+    return `<li>${source(url,decodeURIComponent(url.split('File:')[1]).replaceAll('_',' '))} · ${esc(author)} · ${link}</li>`
+  }
+  const section=(id,heading)=>`<section class="guide-block" id="${id}"><div class="guide-row"><h2>${heading} ${name}</h2><button hidden type="button">See More ›</button></div><div class="guide-list" aria-live="polite"></div></section>`
+  document.body.classList.add('state-view')
+  document.querySelector('.endline').outerHTML=stateFooter()
+  root.classList.add('guide')
+  root.innerHTML=`
+    <section class="guide-hero">
+      <img src="${image(d.hero)}" fetchpriority="high" alt="">
+      <div><nav aria-label="Breadcrumb"><a href="/explore">Explore</a> › <a href="/explore#stateSection">Malaysia</a> › <span aria-current="page">${name}</span></nav>
+      <h1 aria-label="${name}">${name.split(' ')[0]} <img src="/guides/${slug}.png" alt="Flag of ${name}">${name.includes(' ')?'<br>'+name.slice(name.indexOf(' ')+1):''}</h1>
+      <p>${esc(d.tagline)}</p></div>
+    </section>
+    <nav class="guide-tabs" aria-label="Explore ${name}">${tabs.map(k=>`<a href="#${k}">${icon(k)}${title(k)}</a>`).join('')}</nav>
+    <div class="guide-main">
+      <section class="guide-overview">
+        <div><h2>About ${name}</h2><p>${esc(d.about)}</p></div>
+        <aside>${stat('pin',d.territory?'Main city':'Capital',esc(d.capital))}${stat('culture','Population',d.population.toLocaleString('en-GB'),'As at '+d.year)}${stat('area','Area','≈ '+Math.round(d.area).toLocaleString('en-GB')+' km²')}</aside>
+      </section>
+      <div class="guide-topics">${d.topics.map(card).join('')}</div>
+      <section class="guide-detail" hidden></section>
+      ${section('guide-hotels','Recommended Hotels in')}
+      ${section('guide-stories','Travel Stories in')}
+      <details class="guide-credit"><summary>Sources &amp; image credits</summary>
+      ${source(d.sources.guide,'State guide')} · ${source(d.sources.readMore,'Further reading')} · ${source(d.sources.food,'Cuisine')} · ${source(d.sources.capitals,'Capitals')} · ${source(d.sources.population,'OpenDOSM population')} · ${source(d.sources.area,'DOSM area (Table 1.13)')} · ${source(d.sources.flag,'Flag')}
+      <ul>${Object.values(d.credits).map(credit).join('')}</ul>Images from Wikimedia Commons, resized and cropped for display. ShareAlike images retain their respective licences.</details>
+    </div>`
+  root.hidden=false
+  const nav=root.querySelector('.guide-tabs')
+  const detail=root.querySelector('.guide-detail')
+  function change(scroll){
+    const key=location.hash.slice(1)
+    const t=d.topics.find(t=>t.id===key)
+    for(const a of nav.querySelectorAll('a'))a.setAttribute('aria-current',a.hash==='#'+(t?key:'overview')?'page':'false')
+    detail.hidden=!t
+    root.querySelector('.guide-overview').hidden=!!t
+    root.querySelector('.guide-topics').hidden=!!t
+    if(t)detail.innerHTML=`<img src="${image(t.image)}" alt=""><div><h2>${title(key)} in ${name}</h2><p>${esc(t.text)}</p><a href="#overview">‹ Back to overview</a></div>`
+    if(scroll)nav.scrollIntoView({block:'start'})
+  }
+  change(!!location.hash)
+  window.addEventListener('hashchange',()=>change(true))
+  function list(id,items,limit,render,empty){
+    const section=root.querySelector('#guide-'+id),button=section.querySelector('button'),box=section.querySelector('.guide-list')
+    function paint(all){
+      box.innerHTML=items.length?items.slice(0,all?items.length:limit).map(render).join(''):empty
+      button.hidden=items.length<=limit
+      button.textContent=all?'Show Less ‹':'See More ›'
+      button.setAttribute('aria-expanded',String(all))
+      section.classList.toggle('expanded',all)
+      button.onclick=()=>paint(!all)
+    }
+    paint(false)
+  }
+  const favKey=id=>'hempires.hotel.'+slug+'.'+id
+  function hotel(h){
+    let liked=false
+    try{liked=localStorage.getItem(favKey(h.id))==='1'}catch{}
+    return `<article><img src="${esc(h.image)}" alt="" loading="lazy">
+      <button type="button" data-fav="${esc(h.id)}" aria-label="Favourite ${esc(h.name)}" aria-pressed="${liked}">${icon('heart')}</button>
+      <h3>${esc(h.name)}</h3><span>${icon('pin')}${esc(h.location)}</span>
+      ${h.rating!=null?`<span><strong>★ ${esc(h.rating)}</strong> ${h.reviews!=null?'('+esc(h.reviews.toLocaleString('en-GB'))+' reviews)':''}</span>`:''}
+      <p>${h.priceMYR>0?'From <strong>RM'+esc(h.priceMYR)+'</strong> / night':'Check current rates'}</p>
+      <a href="${esc(h.affiliateUrl)}" target="_blank" rel="noopener noreferrer sponsored">Booking Now ${icon('next')}</a></article>`
+  }
+  list('hotels',d.hotels.filter(h=>safe(h.affiliateUrl)),3,hotel,'<p>Hotel recommendations are coming soon.</p>')
+  root.querySelector('#guide-hotels').onclick=e=>{
+    const b=e.target.closest('[data-fav]')
+    if(!b)return
+    const on=b.getAttribute('aria-pressed')!=='true'
+    b.setAttribute('aria-pressed',String(on))
+    try{localStorage.setItem(favKey(b.dataset.fav),on?'1':'0')}catch{}
+  }
+  const story=s=>`<a href="${esc(s.url)}" class="guide-story"><img loading="lazy" src="${esc(s.cover)}" alt="">
+    <div><small>${esc(s.category||'Travel Story')}</small><h3>${esc(s.title)}</h3><p>${esc(s.description)}</p>
+    <span>${icon('calendar')}${new Date(s.published).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'Asia/Kuala_Lumpur'})}</span></div>${icon('next')}</a>`
+  const stories=d.stories.filter(s=>safe(s.url)||/^\/explore\?story=/.test(s.url))
+  const aliases=[d.name,d.name==='Penang'?'Pulau Pinang':d.name==='Melaka'?'Malacca':d.name].map(x=>x.toLowerCase())
+  const matches=x=>x.place?.toLowerCase().split(',').some(p=>aliases.includes(p.trim().replace(/^w\.p\.\s*/,'')))
+  let empty='<button type="button" data-share="story">Share your travel story ›</button>'
+  try{
+    let offset=0
+    while(true){
+      const page=await request('/api/community?limit=20&offset='+offset)
+      for(const x of page.stories.filter(matches)){
+        const url='/explore?story='+encodeURIComponent(x.id)
+        if(!stories.some(s=>s.url===url))stories.push({...x,url,cover:photo(x.id),description:x.body.length>140?x.body.slice(0,137)+'…':x.body})
+      }
+      if(!page.more||!page.stories.length)break
+      offset+=page.stories.length
+    }
+  }catch{empty='<p>Travel stories are temporarily unavailable.</p>'}
+  list('stories',stories.sort((a,b)=>Date.parse(b.published)-Date.parse(a.published)),1,story,empty)
+}

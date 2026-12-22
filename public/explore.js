@@ -81,9 +81,13 @@ async function init(){
  if(params.has('stories'))return showStories(true)
  if(slug||article){$('destinationSection').hidden=false;return slug?showDestination(slug):showArticle(article)}
  $('destinationSection').remove()
- catalogue=await request('/states.json')
  const segment=location.pathname.split('/')[2]
  const key=stateSlug(segment || params.get('state') || '')
+ if(key){
+  $('exploreRoot').hidden=true
+  document.querySelector('.endline').hidden=true
+ }
+ catalogue=await request('/states.json')
  selected=Object.keys(catalogue).find(s=>stateSlug(s)===(key==='pulaupinang'?'penang':key))||''
  if(selected){
   const url=new URL(location.href)
@@ -91,8 +95,10 @@ async function init(){
   url.searchParams.delete('state')
   history.replaceState(null,'',url)
   document.title='Explore '+selected+' | HEMPIRES'
+  const {renderState}=await import('/guides/state.js')
+  return renderState({slug:stateSlug(selected),root:$('exploreRoot'),request,esc,photo})
  }
- expanded=Boolean(selected)
+ if(key){$('exploreRoot').hidden=false;document.querySelector('.endline').hidden=false}
  function paint(){
   $('stateGrid').innerHTML=Object.entries(catalogue).slice(0,expanded?16:5).map(([s,x])=>`<a href="${statePath(s)}" data-state="${esc(s)}" aria-current="${selected===s?"page":"false"}"><img src="${esc(x.photo)}" alt="" loading="lazy"><b>${esc(s)}</b></a>`).join('')
   $('allStates').textContent=expanded?'Show Fewer ↑':'View All States →'
@@ -104,6 +110,6 @@ async function init(){
  paint()
  await showStories(false)
 }
-init().catch(()=>{$('exploreRoot').innerHTML='<p class="detail">This page is unavailable. <a href="/explore">Return to Explore</a></p>'})
+init().catch(()=>{$('exploreRoot').hidden=false;$('exploreRoot').innerHTML='<p class="detail">This page is unavailable. <a href="/explore">Return to Explore</a></p>'})
 
 })();

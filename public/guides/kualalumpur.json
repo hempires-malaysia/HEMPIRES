@@ -1,0 +1,73 @@
+{
+  "name": "Kuala Lumpur",
+  "tagline": "A city at the meeting of two rivers",
+  "about": "Walk from the confluence of the Klang and Gombak rivers to the old commercial streets and the towers of the modern city.",
+  "capital": "Kuala Lumpur",
+  "territory": true,
+  "population": 2082300,
+  "year": 2026,
+  "area": 242.87,
+  "areaYear": 2025,
+  "hero": "kualalumpur0",
+  "topics": [
+    {
+      "id": "history",
+      "text": "Tin mining and trade helped the settlement grow in the nineteenth century. Kuala Lumpur became a federal territory in 1974.",
+      "image": "kualalumpur10"
+    },
+    {
+      "id": "food",
+      "text": "Try char kway teow, flat rice noodles quickly fried in a hot wok with soy sauce and bean sprouts.",
+      "image": "malaysiancuisine24"
+    },
+    {
+      "id": "culture",
+      "text": "Explore the shops and stalls of Petaling Street in Chinatown, then follow the lanes towards Central Market.",
+      "image": "kualalumpur3"
+    },
+    {
+      "id": "architecture",
+      "text": "Look for the clock tower and copper-coloured domes of the Sultan Abdul Samad Building opposite Merdeka Square.",
+      "image": "kualalumpur2"
+    }
+  ],
+  "hotels": [],
+  "stories": [],
+  "sources": {
+    "population": "https://open.dosm.gov.my/data-catalogue/population_state",
+    "populationCSV": "https://storage.dosm.gov.my/population/population_state.csv",
+    "area": "https://www.dosm.gov.my/uploads/release-content/file_20260330124122.pdf#page=151",
+    "capitals": "https://en.wikipedia.org/wiki/States_and_federal_territories_of_Malaysia",
+    "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
+    "guide": "https://en.wikipedia.org/wiki/Kuala_Lumpur",
+    "readMore": "https://en.wikipedia.org/wiki/History_of_Kuala_Lumpur",
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Kuala_Lumpur%2C_Malaysia.svg"
+  },
+  "credits": {
+    "kualalumpur0": {
+      "url": "https://commons.wikimedia.org/wiki/File:Kl-skyline-at-night-2022.jpg",
+      "author": "Shahee Ilyas",
+      "license": "CC BY-SA 4.0"
+    },
+    "kualalumpur10": {
+      "url": "https://commons.wikimedia.org/wiki/File:Masjid_Jamek_along_Klang_%26_Gombak_River_%28220512%29_06.jpg",
+      "author": "*angys*",
+      "license": "CC BY-SA 4.0"
+    },
+    "malaysiancuisine24": {
+      "url": "https://commons.wikimedia.org/wiki/File:Char_kway_teow_in_parit_buntar.jpg",
+      "author": "brown_colour",
+      "license": "CC BY 2.0"
+    },
+    "kualalumpur3": {
+      "url": "https://commons.wikimedia.org/wiki/File:Petaling_Street_%28230705-1330%29.jpg",
+      "author": "Wee Hong",
+      "license": "CC BY-SA 4.0"
+    },
+    "kualalumpur2": {
+      "url": "https://commons.wikimedia.org/wiki/File:Abdul_Samad_Building_view_from_the_Merdeka_Square_during_rainy_evening.jpg",
+      "author": "Maishootoniphone",
+      "license": "CC BY-SA 4.0"
+    }
+  }
+}

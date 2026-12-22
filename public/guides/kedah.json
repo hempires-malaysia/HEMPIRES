@@ -1,0 +1,73 @@
+{
+  "name": "Kedah",
+  "tagline": "From paddy fields to island shores",
+  "about": "The rice fields of mainland Kedah give way to the foothills of Gunung Jerai. Offshore, Langkawi faces the Andaman Sea.",
+  "capital": "Alor Setar",
+  "territory": false,
+  "population": 2237400,
+  "year": 2026,
+  "area": 9588.34,
+  "areaYear": 2025,
+  "hero": "kedah5",
+  "topics": [
+    {
+      "id": "history",
+      "text": "The temple remains in the Bujang Valley trace early trade connections between the Malay Peninsula and South Asia.",
+      "image": "kedah0"
+    },
+    {
+      "id": "food",
+      "text": "Start the day with nasi lemak. Coconut rice, sambal and crisp anchovies make a classic Malaysian breakfast.",
+      "image": "malaysiancuisine0"
+    },
+    {
+      "id": "culture",
+      "text": "Look for the changing colours of the rice fields. Planting and harvesting shape the rhythm of life in the Kedah plain.",
+      "image": "kedah1"
+    },
+    {
+      "id": "architecture",
+      "text": "In Alor Setar, look across the square at Zahir Mosque and follow the line of its dark domes.",
+      "image": "zahirmosque1"
+    }
+  ],
+  "hotels": [],
+  "stories": [],
+  "sources": {
+    "population": "https://open.dosm.gov.my/data-catalogue/population_state",
+    "populationCSV": "https://storage.dosm.gov.my/population/population_state.csv",
+    "area": "https://www.dosm.gov.my/uploads/release-content/file_20260330124122.pdf#page=151",
+    "capitals": "https://en.wikipedia.org/wiki/States_and_federal_territories_of_Malaysia",
+    "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
+    "guide": "https://en.wikipedia.org/wiki/Kedah",
+    "readMore": "https://en.wikipedia.org/wiki/Bujang_Valley",
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Kedah.svg"
+  },
+  "credits": {
+    "kedah5": {
+      "url": "https://commons.wikimedia.org/wiki/File:Masjid_Zahir.jpg",
+      "author": "Sham Hardy",
+      "license": "CC BY-SA 2.0"
+    },
+    "kedah0": {
+      "url": "https://commons.wikimedia.org/wiki/File:Candi_Batu_Pahat_of_Bujang_Valley.jpg",
+      "author": "abdullatif hamidin",
+      "license": "CC BY-SA 2.0"
+    },
+    "malaysiancuisine0": {
+      "url": "https://commons.wikimedia.org/wiki/File:Nasi_Lemak_dengan_Ayam_Goreng_Krispy_dengan_Sos_chili.jpg",
+      "author": "Meandkancil2020",
+      "license": "CC BY-SA 4.0"
+    },
+    "kedah1": {
+      "url": "https://commons.wikimedia.org/wiki/File:Kampung_Sungai_Meriam_2.jpg",
+      "author": "Wiki Farazi",
+      "license": "CC0"
+    },
+    "zahirmosque1": {
+      "url": "https://commons.wikimedia.org/wiki/File:Zahir_Masjid.jpg",
+      "author": "Choomengfoo",
+      "license": "CC BY-SA 4.0"
+    }
+  }
+}

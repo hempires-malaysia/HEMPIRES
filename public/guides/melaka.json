@@ -1,0 +1,68 @@
+{
+  "name": "Melaka",
+  "tagline": "A trading port on the Straits",
+  "about": "Walk from the river to the old town, where generations of traders left their mark on the food, languages and buildings.",
+  "capital": "Malacca City",
+  "territory": false,
+  "population": 1057400,
+  "year": 2026,
+  "area": 1691.13,
+  "areaYear": 2025,
+  "hero": "malacca5",
+  "topics": [
+    {
+      "id": "history",
+      "text": "The Melaka Sultanate made the port a major trading centre. Portuguese forces captured it in 1511, followed by the Dutch in 1641.",
+      "image": "malacca2"
+    },
+    {
+      "id": "food",
+      "text": "Try Nyonya kuih. Pandan, coconut and glutinous rice give these small sweets their fragrance and texture.",
+      "image": "malaysiancuisine48"
+    },
+    {
+      "id": "culture",
+      "text": "Baba Nyonya traditions bring Chinese family customs together with local Malay influences in dress, food and speech.",
+      "image": "malacca0"
+    },
+    {
+      "id": "architecture",
+      "text": "Compare the timber design of the Melaka Sultanate Palace Museum with the red façades of Dutch Square.",
+      "image": "malacca0"
+    }
+  ],
+  "hotels": [],
+  "stories": [],
+  "sources": {
+    "population": "https://open.dosm.gov.my/data-catalogue/population_state",
+    "populationCSV": "https://storage.dosm.gov.my/population/population_state.csv",
+    "area": "https://www.dosm.gov.my/uploads/release-content/file_20260330124122.pdf#page=151",
+    "capitals": "https://en.wikipedia.org/wiki/States_and_federal_territories_of_Malaysia",
+    "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
+    "guide": "https://en.wikipedia.org/wiki/Malacca",
+    "readMore": "https://en.wikipedia.org/wiki/Malacca_Sultanate",
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Malacca.svg"
+  },
+  "credits": {
+    "malacca5": {
+      "url": "https://commons.wikimedia.org/wiki/File:Malacca_River_Walk_2012.JPG",
+      "author": "Bjørn Christian Tørrissen",
+      "license": "CC BY-SA 3.0"
+    },
+    "malacca2": {
+      "url": "https://commons.wikimedia.org/wiki/File:Bastion_Middleburg.JPG",
+      "author": "Chongkian",
+      "license": "CC BY-SA 4.0"
+    },
+    "malaysiancuisine48": {
+      "url": "https://commons.wikimedia.org/wiki/File:Nyonya_Kuih_01.jpg",
+      "author": "Drywontonmee at English Wikipedia",
+      "license": "CC BY-SA 3.0"
+    },
+    "malacca0": {
+      "url": "https://commons.wikimedia.org/wiki/File:Malacca_Sultanate_Palace.JPG",
+      "author": "Adiput (talk)",
+      "license": "Public domain"
+    }
+  }
+}

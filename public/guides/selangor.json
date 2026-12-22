@@ -1,0 +1,68 @@
+{
+  "name": "Selangor",
+  "tagline": "From the Klang Valley to the coast",
+  "about": "Explore Shah Alam’s skyline, the limestone caves of Gombak and the port communities around Klang.",
+  "capital": "Shah Alam",
+  "territory": false,
+  "population": 7454200,
+  "year": 2026,
+  "area": 8337.2,
+  "areaYear": 2025,
+  "hero": "selangor6",
+  "topics": [
+    {
+      "id": "history",
+      "text": "Tin mining brought new settlements to the Klang Valley in the nineteenth century. The river linked mines with the coast.",
+      "image": "selangor3"
+    },
+    {
+      "id": "food",
+      "text": "In Klang, look for bak kut teh, pork simmered with herbs and garlic, usually served with rice.",
+      "image": "malaysiancuisine23"
+    },
+    {
+      "id": "culture",
+      "text": "During Thaipusam, Hindu devotees make their way to the temple caves at Batu Caves.",
+      "image": "batucaves0"
+    },
+    {
+      "id": "architecture",
+      "text": "Shah Alam’s Sultan Salahuddin Abdul Aziz Mosque is known for its blue and silver dome and four minarets.",
+      "image": "selangor6"
+    }
+  ],
+  "hotels": [],
+  "stories": [],
+  "sources": {
+    "population": "https://open.dosm.gov.my/data-catalogue/population_state",
+    "populationCSV": "https://storage.dosm.gov.my/population/population_state.csv",
+    "area": "https://www.dosm.gov.my/uploads/release-content/file_20260330124122.pdf#page=151",
+    "capitals": "https://en.wikipedia.org/wiki/States_and_federal_territories_of_Malaysia",
+    "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
+    "guide": "https://en.wikipedia.org/wiki/Selangor",
+    "readMore": "https://en.wikipedia.org/wiki/Batu_Caves",
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Selangor.svg"
+  },
+  "credits": {
+    "selangor6": {
+      "url": "https://commons.wikimedia.org/wiki/File:SA_Blue_Mosque.jpg",
+      "author": "Lerdsuwa",
+      "license": "CC BY-SA 3.0"
+    },
+    "selangor3": {
+      "url": "https://commons.wikimedia.org/wiki/File:Klang_River_-_panoramio.jpg",
+      "author": "Tony Ng",
+      "license": "CC BY-SA 3.0"
+    },
+    "malaysiancuisine23": {
+      "url": "https://commons.wikimedia.org/wiki/File:Bakutteh.jpg",
+      "author": "Indradi Soemardjan",
+      "license": "CC BY-SA 3.0"
+    },
+    "batucaves0": {
+      "url": "https://commons.wikimedia.org/wiki/File:Batu_Caves_stairs_2022-05.jpg",
+      "author": "Chainwit.",
+      "license": "CC BY-SA 4.0"
+    }
+  }
+}

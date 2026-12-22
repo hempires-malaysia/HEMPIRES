@@ -1,0 +1,73 @@
+{
+  "name": "Perak",
+  "tagline": "Tin towns and royal palaces",
+  "about": "In the Kinta Valley, limestone hills frame Ipoh. Further north, Kuala Kangsar offers a different view of Perak’s royal heritage.",
+  "capital": "Ipoh",
+  "territory": false,
+  "population": 2577900,
+  "year": 2026,
+  "area": 21226.1,
+  "areaYear": 2025,
+  "hero": "perak30",
+  "topics": [
+    {
+      "id": "history",
+      "text": "Tin mining drew workers and traders to the Kinta Valley and helped Ipoh grow into a major town.",
+      "image": "perak2"
+    },
+    {
+      "id": "food",
+      "text": "Try white coffee in Ipoh’s old town. The local roasting style gives the drink its name, and condensed milk adds sweetness.",
+      "image": "malaysiancuisine29"
+    },
+    {
+      "id": "culture",
+      "text": "Explore the craft of labu sayong around Kuala Kangsar. These dark, gourd-shaped clay vessels traditionally hold drinking water.",
+      "image": "perak50"
+    },
+    {
+      "id": "architecture",
+      "text": "Look closely at the patterned walls of Istana Kenangan in Kuala Kangsar, a striking example of timber and woven bamboo construction.",
+      "image": "perak31"
+    }
+  ],
+  "hotels": [],
+  "stories": [],
+  "sources": {
+    "population": "https://open.dosm.gov.my/data-catalogue/population_state",
+    "populationCSV": "https://storage.dosm.gov.my/population/population_state.csv",
+    "area": "https://www.dosm.gov.my/uploads/release-content/file_20260330124122.pdf#page=151",
+    "capitals": "https://en.wikipedia.org/wiki/States_and_federal_territories_of_Malaysia",
+    "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
+    "guide": "https://en.wikipedia.org/wiki/Perak",
+    "readMore": "https://en.wikipedia.org/wiki/Istana_Kenangan",
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Perak.svg"
+  },
+  "credits": {
+    "perak30": {
+      "url": "https://commons.wikimedia.org/wiki/File:Istana_kenangan.jpg",
+      "author": "zzclef Egard89 at en.wikipedia",
+      "license": "CC BY 2.0"
+    },
+    "perak2": {
+      "url": "https://commons.wikimedia.org/wiki/File:Dutch_Fort_Pulau_Pangkor_2007_020_pano.jpg",
+      "author": "Gryffindor",
+      "license": "Public domain"
+    },
+    "malaysiancuisine29": {
+      "url": "https://commons.wikimedia.org/wiki/File:Iced_Ipoh_White_Coffee.jpg",
+      "author": "KtMystic",
+      "license": "CC BY-SA 4.0"
+    },
+    "perak50": {
+      "url": "https://commons.wikimedia.org/wiki/File:Dance_at_the_2017_Ipoh_Cultural_Parade.jpg",
+      "author": "hams Nocete",
+      "license": "CC BY-SA 2.0"
+    },
+    "perak31": {
+      "url": "https://commons.wikimedia.org/wiki/File:Istana_Ulu_Kuala_Kangsar.jpg",
+      "author": "Miss Prema Darshini",
+      "license": "CC BY-SA 4.0"
+    }
+  }
+}

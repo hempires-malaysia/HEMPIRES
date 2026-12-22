@@ -1,0 +1,73 @@
+{
+  "name": "Negeri Sembilan",
+  "tagline": "The Land of Adat Perpatih",
+  "about": "Explore the royal town of Seri Menanti, try the fiery coconut dishes of the Minangkabau community and discover how Adat Perpatih shapes family life.",
+  "capital": "Seremban",
+  "territory": false,
+  "population": 1248500,
+  "year": 2026,
+  "area": 6667.91,
+  "areaYear": 2025,
+  "hero": "serimenanti0",
+  "topics": [
+    {
+      "id": "history",
+      "text": "The name means nine states. It recalls the chiefdoms that formed a confederation with close ties to the Minangkabau highlands of Sumatra.",
+      "image": "negerisembilan18"
+    },
+    {
+      "id": "food",
+      "text": "Order ayam salai masak lemak cili api. Smoked chicken, coconut milk, turmeric and bird’s eye chillies give the dish its rich, spicy gravy.",
+      "image": "negerisembilan14"
+    },
+    {
+      "id": "culture",
+      "text": "Under Adat Perpatih, clan membership follows the mother’s line. Ancestral land traditionally passes through the women of the family.",
+      "image": "songket12"
+    },
+    {
+      "id": "architecture",
+      "text": "In Seri Menanti, look for the upswept roof of Istana Lama. Completed in 1908, the timber palace uses wooden pegs to join its structure.",
+      "image": "serimenanti4"
+    }
+  ],
+  "hotels": [],
+  "stories": [],
+  "sources": {
+    "population": "https://open.dosm.gov.my/data-catalogue/population_state",
+    "populationCSV": "https://storage.dosm.gov.my/population/population_state.csv",
+    "area": "https://www.dosm.gov.my/uploads/release-content/file_20260330124122.pdf#page=151",
+    "capitals": "https://en.wikipedia.org/wiki/States_and_federal_territories_of_Malaysia",
+    "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
+    "guide": "https://en.wikipedia.org/wiki/Negeri_Sembilan",
+    "readMore": "https://en.wikipedia.org/wiki/Seri_Menanti",
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Negeri_Sembilan.svg"
+  },
+  "credits": {
+    "serimenanti0": {
+      "url": "https://commons.wikimedia.org/wiki/File:Seri_Menanti_palace.jpg",
+      "author": "Adiput at English Wikipedia",
+      "license": "Public domain"
+    },
+    "negerisembilan18": {
+      "url": "https://commons.wikimedia.org/wiki/File:Muzium_Negeri_Sembilan_A4.jpg",
+      "author": "PulauKakatua19",
+      "license": "CC BY-SA 4.0"
+    },
+    "negerisembilan14": {
+      "url": "https://commons.wikimedia.org/wiki/File:Ayam_Salai_Masak_Lemak_Cili_Api.jpg",
+      "author": "Mdsheth1986",
+      "license": "CC BY-SA 4.0"
+    },
+    "songket12": {
+      "url": "https://commons.wikimedia.org/wiki/File:Kain_Samping_Songket_Lelaki.jpg",
+      "author": "Andiamd",
+      "license": "CC BY-SA 4.0"
+    },
+    "serimenanti4": {
+      "url": "https://commons.wikimedia.org/wiki/File:Istana_Seri_Menanti_Negeri_Sembilan.jpg",
+      "author": "Adhmi",
+      "license": "CC BY-SA 4.0"
+    }
+  }
+}

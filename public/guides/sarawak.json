@@ -1,0 +1,73 @@
+{
+  "name": "Sarawak",
+  "tagline": "River routes through Borneo",
+  "about": "From Kuching’s waterfront, explore the music, food and river communities of Malaysia’s largest state by area.",
+  "capital": "Kuching",
+  "territory": false,
+  "population": 2539800,
+  "year": 2026,
+  "area": 124171.2,
+  "areaYear": 2025,
+  "hero": "sarawak5",
+  "topics": [
+    {
+      "id": "history",
+      "text": "James Brooke became Rajah in 1841. The Brooke family ruled until Sarawak became a British colony in 1946.",
+      "image": "kuching2"
+    },
+    {
+      "id": "food",
+      "text": "Sarawak laksa combines thin rice noodles with a spiced broth, prawns and strips of omelette.",
+      "image": "sarawak32"
+    },
+    {
+      "id": "culture",
+      "text": "Watch an Iban ngajat performance and listen for the rhythm of the gongs that guide the dancers.",
+      "image": "sarawak31"
+    },
+    {
+      "id": "architecture",
+      "text": "Along the Kuching waterfront, compare Chinese temples with the buildings from the Brooke era across the river.",
+      "image": "sarawak29"
+    }
+  ],
+  "hotels": [],
+  "stories": [],
+  "sources": {
+    "population": "https://open.dosm.gov.my/data-catalogue/population_state",
+    "populationCSV": "https://storage.dosm.gov.my/population/population_state.csv",
+    "area": "https://www.dosm.gov.my/uploads/release-content/file_20260330124122.pdf#page=151",
+    "capitals": "https://en.wikipedia.org/wiki/States_and_federal_territories_of_Malaysia",
+    "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
+    "guide": "https://en.wikipedia.org/wiki/Sarawak",
+    "readMore": "https://en.wikipedia.org/wiki/Ngajat",
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Sarawak.svg"
+  },
+  "credits": {
+    "sarawak5": {
+      "url": "https://commons.wikimedia.org/wiki/File:Kuching_Sarawak_Dewan-Undangan-Negeri-Sarawak-01.jpg",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 4.0"
+    },
+    "kuching2": {
+      "url": "https://commons.wikimedia.org/wiki/File:Fort_Margherita_in_Kuching_sarawak.jpg",
+      "author": "Damian Pankowiec",
+      "license": "CC BY-SA 4.0"
+    },
+    "sarawak32": {
+      "url": "https://commons.wikimedia.org/wiki/File:Laksa_Sarawak.JPG",
+      "author": "Jhlam79",
+      "license": "CC BY-SA 3.0"
+    },
+    "sarawak31": {
+      "url": "https://commons.wikimedia.org/wiki/File:Ngajat%2C_the_Iban%27s_Warrior_Dance.jpg",
+      "author": "John Ragai from Petaling Jaya, Malaysia",
+      "license": "CC BY 2.0"
+    },
+    "sarawak29": {
+      "url": "https://commons.wikimedia.org/wiki/File:Hong_San_Si_Temple_03.jpg",
+      "author": "Yeo Jiun Tzen",
+      "license": "CC BY-SA 4.0"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "name": "Pahang",
+  "tagline": "Tea hills, rainforest and coast",
+  "about": "Travel from the tea slopes of Cameron Highlands to the forests of Taman Negara and the beaches near Kuantan.",
+  "capital": "Kuantan",
+  "territory": false,
+  "population": 1686200,
+  "year": 2026,
+  "area": 36005.95,
+  "areaYear": 2025,
+  "hero": "pahang2",
+  "topics": [
+    {
+      "id": "history",
+      "text": "The Pahang River was a route between inland settlements and the coast. Pekan remains the royal town.",
+      "image": "pahang6"
+    },
+    {
+      "id": "food",
+      "text": "Look for patin masak tempoyak in Temerloh. Fermented durian lends the catfish gravy its distinctive tang.",
+      "image": "malaysiancuisine20"
+    },
+    {
+      "id": "culture",
+      "text": "In Pekan, look for Tenun Pahang Diraja, a handwoven textile associated with the royal town.",
+      "image": "songket12"
+    },
+    {
+      "id": "architecture",
+      "text": "Compare the river crossings in Temerloh with the hillside buildings tucked between the tea plantations of Cameron Highlands.",
+      "image": "pahang5"
+    }
+  ],
+  "hotels": [],
+  "stories": [],
+  "sources": {
+    "population": "https://open.dosm.gov.my/data-catalogue/population_state",
+    "populationCSV": "https://storage.dosm.gov.my/population/population_state.csv",
+    "area": "https://www.dosm.gov.my/uploads/release-content/file_20260330124122.pdf#page=151",
+    "capitals": "https://en.wikipedia.org/wiki/States_and_federal_territories_of_Malaysia",
+    "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
+    "guide": "https://en.wikipedia.org/wiki/Pahang",
+    "readMore": "https://en.wikipedia.org/wiki/Tenun_Pahang_Diraja",
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Pahang.svg"
+  },
+  "credits": {
+    "pahang2": {
+      "url": "https://commons.wikimedia.org/wiki/File:Cameron_Highlands_Tea_Plantation_2012.JPG",
+      "author": "Bjørn Christian Tørrissen",
+      "license": "CC BY-SA 3.0"
+    },
+    "pahang6": {
+      "url": "https://commons.wikimedia.org/wiki/File:Taman-Negara.jpg",
+      "author": "Vladimir Yu. Arkhipov, Arkhivov",
+      "license": "CC BY-SA 3.0"
+    },
+    "malaysiancuisine20": {
+      "url": "https://commons.wikimedia.org/wiki/File:Sambal_Tempoyak_Raw_and_Cooked.jpg",
+      "author": "Syukri Abd Rahman at English Wikipedia",
+      "license": "CC BY-SA 3.0"
+    },
+    "songket12": {
+      "url": "https://commons.wikimedia.org/wiki/File:Kain_Samping_Songket_Lelaki.jpg",
+      "author": "Andiamd",
+      "license": "CC BY-SA 4.0"
+    },
+    "pahang5": {
+      "url": "https://commons.wikimedia.org/wiki/File:Temerloh_bridge3.JPG",
+      "author": "Tabdulla at English Wikipedia",
+      "license": "CC BY-SA 3.0"
+    }
+  }
+}

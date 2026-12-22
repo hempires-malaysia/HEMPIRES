@@ -1,0 +1,73 @@
+{
+  "name": "Labuan",
+  "tagline": "An island port in Brunei Bay",
+  "about": "Explore the harbour at Victoria, wartime memorials and traces of the island’s coal mining past.",
+  "capital": "Victoria",
+  "territory": true,
+  "population": 101100,
+  "year": 2026,
+  "area": 115.8,
+  "areaYear": 2025,
+  "hero": "labuan0",
+  "topics": [
+    {
+      "id": "history",
+      "text": "The Sultan of Brunei ceded Labuan to Britain in 1846. The island became a federal territory in 1984.",
+      "image": "labuan21"
+    },
+    {
+      "id": "food",
+      "text": "Look for amplang, a crisp fish cracker popular in Malaysian Borneo, for a snack to take on the ferry.",
+      "image": "malaysiancuisine42"
+    },
+    {
+      "id": "culture",
+      "text": "Visit the Labuan War Cemetery to learn about those who died in Borneo during the Second World War.",
+      "image": "labuan19"
+    },
+    {
+      "id": "architecture",
+      "text": "Look for the tall red-brick chimney at Tanjung Kubong. Its original purpose remains uncertain.",
+      "image": "labuan18"
+    }
+  ],
+  "hotels": [],
+  "stories": [],
+  "sources": {
+    "population": "https://open.dosm.gov.my/data-catalogue/population_state",
+    "populationCSV": "https://storage.dosm.gov.my/population/population_state.csv",
+    "area": "https://www.dosm.gov.my/uploads/release-content/file_20260330124122.pdf#page=151",
+    "capitals": "https://en.wikipedia.org/wiki/States_and_federal_territories_of_Malaysia",
+    "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
+    "guide": "https://en.wikipedia.org/wiki/Labuan",
+    "readMore": "https://en.wikipedia.org/wiki/Labuan_War_Cemetery",
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Labuan.svg"
+  },
+  "credits": {
+    "labuan0": {
+      "url": "https://commons.wikimedia.org/wiki/File:Labuan_Financial_Park_-_01.JPG",
+      "author": "JKT-c",
+      "license": "CC BY 3.0"
+    },
+    "labuan21": {
+      "url": "https://commons.wikimedia.org/wiki/File:Labuan_MuziumLabuan.jpg",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0"
+    },
+    "malaysiancuisine42": {
+      "url": "https://commons.wikimedia.org/wiki/File:Amplang_from_Sabah%2C_Malaysia.jpg",
+      "author": "Ranking Update",
+      "license": "CC BY-SA 3.0"
+    },
+    "labuan19": {
+      "url": "https://commons.wikimedia.org/wiki/File:Labuan-war-cemetery.jpg",
+      "author": "Bubbha",
+      "license": "CC BY-SA 3.0"
+    },
+    "labuan18": {
+      "url": "https://commons.wikimedia.org/wiki/File:Labuan-Chimney.jpg",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0"
+    }
+  }
+}

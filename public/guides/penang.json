@@ -1,0 +1,73 @@
+{
+  "name": "Penang",
+  "tagline": "Heritage streets and hawker stalls",
+  "about": "Discover George Town on the island and Seberang Perai on the mainland, connected by ferries and bridges.",
+  "capital": "George Town",
+  "territory": false,
+  "population": 1808300,
+  "year": 2026,
+  "area": 1157.67,
+  "areaYear": 2025,
+  "hero": "penang2",
+  "topics": [
+    {
+      "id": "history",
+      "text": "In 1786 Francis Light established a British trading settlement at George Town. Its port attracted merchants from across Asia.",
+      "image": "penang7"
+    },
+    {
+      "id": "food",
+      "text": "Try asam laksa for a sour fish broth with thick rice noodles, herbs and a spoonful of pungent prawn paste.",
+      "image": "malaysiancuisine47"
+    },
+    {
+      "id": "culture",
+      "text": "Look for the mix of languages on shop signs and the places of worship shared by neighbouring communities in George Town.",
+      "image": "penang24"
+    },
+    {
+      "id": "architecture",
+      "text": "Compare the height of Komtar with the rows of traditional shophouses below it in George Town.",
+      "image": "penang6"
+    }
+  ],
+  "hotels": [],
+  "stories": [],
+  "sources": {
+    "population": "https://open.dosm.gov.my/data-catalogue/population_state",
+    "populationCSV": "https://storage.dosm.gov.my/population/population_state.csv",
+    "area": "https://www.dosm.gov.my/uploads/release-content/file_20260330124122.pdf#page=151",
+    "capitals": "https://en.wikipedia.org/wiki/States_and_federal_territories_of_Malaysia",
+    "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
+    "guide": "https://en.wikipedia.org/wiki/Penang",
+    "readMore": "https://en.wikipedia.org/wiki/George_Town,_Penang",
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Penang_%28Malaysia%29.svg"
+  },
+  "credits": {
+    "penang2": {
+      "url": "https://commons.wikimedia.org/wiki/File:Skyline_of_George_Town%2C_Penang_at_night_Nov2024-29-17.jpg",
+      "author": "HundenvonPenang",
+      "license": "CC BY-SA 4.0"
+    },
+    "penang7": {
+      "url": "https://commons.wikimedia.org/wiki/File:Penang_High_Court_%28I%29.jpg",
+      "author": "Supanut Arunoprayote",
+      "license": "CC BY 4.0"
+    },
+    "malaysiancuisine47": {
+      "url": "https://commons.wikimedia.org/wiki/File:Penang_laksa.jpg",
+      "author": "MichaelJLowe (Michael J. Lowe).",
+      "license": "CC BY-SA 2.5"
+    },
+    "penang24": {
+      "url": "https://commons.wikimedia.org/wiki/File:A_Hindu_temple_in_Penang_Malaysia.jpg",
+      "author": "shankar s. from sharjah, united arab emirates",
+      "license": "CC BY 2.0"
+    },
+    "penang6": {
+      "url": "https://commons.wikimedia.org/wiki/File:Komtar_at_dusk%2C_George_Town%2C_Penang.jpg",
+      "author": "HundenvonPenang",
+      "license": "CC BY-SA 4.0"
+    }
+  }
+}

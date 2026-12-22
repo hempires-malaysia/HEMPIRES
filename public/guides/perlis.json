@@ -1,0 +1,73 @@
+{
+  "name": "Perlis",
+  "tagline": "At the northern edge of the peninsula",
+  "about": "Explore limestone outcrops, the town of Kangar and the ferry waterfront at Kuala Perlis near the Thai border.",
+  "capital": "Kangar",
+  "territory": false,
+  "population": 297300,
+  "year": 2026,
+  "area": 862.94,
+  "areaYear": 2025,
+  "hero": "perlis0",
+  "topics": [
+    {
+      "id": "history",
+      "text": "Once part of Kedah, Perlis became a separate polity under Siamese influence in the nineteenth century.",
+      "image": "perlis4"
+    },
+    {
+      "id": "food",
+      "text": "Try roti telur with curry at a breakfast stall. The folded flatbread has an egg filling and crisp edges.",
+      "image": "malaysiancuisine3"
+    },
+    {
+      "id": "culture",
+      "text": "Listen for northern Malay and Southern Thai in the border communities of Perlis.",
+      "image": "perlis2"
+    },
+    {
+      "id": "architecture",
+      "text": "Look out over the water at Kuala Perlis to see the domes and minarets of the Al-Hussain Floating Mosque.",
+      "image": "kualaperlis1"
+    }
+  ],
+  "hotels": [],
+  "stories": [],
+  "sources": {
+    "population": "https://open.dosm.gov.my/data-catalogue/population_state",
+    "populationCSV": "https://storage.dosm.gov.my/population/population_state.csv",
+    "area": "https://www.dosm.gov.my/uploads/release-content/file_20260330124122.pdf#page=151",
+    "capitals": "https://en.wikipedia.org/wiki/States_and_federal_territories_of_Malaysia",
+    "food": "https://en.wikipedia.org/wiki/Malaysian_cuisine",
+    "guide": "https://en.wikipedia.org/wiki/Perlis",
+    "readMore": "https://en.wikipedia.org/wiki/History_of_Perlis",
+    "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Perlis.svg"
+  },
+  "credits": {
+    "perlis0": {
+      "url": "https://commons.wikimedia.org/wiki/File:Limestone_formations_in_Perlis.jpg",
+      "author": "Nicolai Bangsgaard",
+      "license": "CC BY 2.0"
+    },
+    "perlis4": {
+      "url": "https://commons.wikimedia.org/wiki/File:The_Cave_of_Darkness%2C_Gua_Kelam%2C_Perlis%2C_Malaysia_%284676312227%29.jpg",
+      "author": "Marufish from Alor Setar, Malaysia",
+      "license": "CC BY-SA 2.0"
+    },
+    "malaysiancuisine3": {
+      "url": "https://commons.wikimedia.org/wiki/File:Roti_Telur_and_Teh_Tarik.jpg",
+      "author": "Azreey",
+      "license": "CC BY-SA 4.0"
+    },
+    "perlis2": {
+      "url": "https://commons.wikimedia.org/wiki/File:Kuil_Kuil_Sri_Kamatchi_Amman_di_padang_besar.jpg",
+      "author": "Visnu92",
+      "license": "CC0"
+    },
+    "kualaperlis1": {
+      "url": "https://commons.wikimedia.org/wiki/File:Sunset_at_Al-Hussain_Floating_Mosque.jpg",
+      "author": "DanialNajmi",
+      "license": "CC BY-SA 4.0"
+    }
+  }
+}
