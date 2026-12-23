@@ -52,6 +52,17 @@ export async function renderState({slug,root,request,esc,photo}){
     const link=match?source('https://creativecommons.org/licenses/'+match[1].toLowerCase()+'/'+match[2]+'/',license):esc(license)
     return `<li>${source(url,decodeURIComponent(url.split('File:')[1]).replaceAll('_',' '))} · ${esc(author)} · ${link}</li>`
   }
+  const disclosure=topic=>{
+    const links=[[d.sources.tourism,'Tourism Malaysia'],[d.sources.flag,'Flag']]
+    if(topic){
+      if(topic.reference) links.push([topic.reference.url,topic.reference.label])
+      if(topic.id==='food') links.push([d.sources.food,'Cuisine'])
+    }else{
+      links.push([d.sources.guide,'State background'],[d.sources.readMore,'Further reading'],[d.sources.capitals,'Capitals'],[d.sources.population,'OpenDOSM population'],[d.sources.area,'DOSM area'])
+    }
+    const images=[...new Set([d.hero,...(topic?[topic.image]:d.topics.map(t=>t.image))])].map(key=>d.credits[key]).filter(Boolean)
+    return `<summary>Sources &amp; image credits</summary>${links.filter(([url,label])=>url&&label).map(([url,label])=>source(url,label)).join(' · ')}<ul>${images.map(credit).join('')}</ul>Images from Wikimedia Commons, resized and cropped for display. ShareAlike images retain their respective licences.`
+  }
   const section=(id,heading)=>`<section class="guide-block" id="${id}"><div class="guide-row"><h2>${heading} ${name}</h2><button hidden type="button">See More ›</button></div><div class="guide-list" aria-live="polite"></div></section>`
   document.body.classList.add('state-view')
   document.querySelector('.endline').outerHTML=stateFooter()
@@ -73,9 +84,7 @@ export async function renderState({slug,root,request,esc,photo}){
       <section class="guide-detail" aria-live="polite" hidden></section>
       ${section('guide-hotels','Recommended Hotels in')}
       ${section('guide-stories','Travel Stories in')}
-      <details class="guide-credit"><summary>Sources &amp; image credits</summary>
-      ${source(d.sources.tourism,'Tourism Malaysia')} · ${source(d.sources.guide,'State background')} · ${source(d.sources.readMore,'Further reading')} · ${source(d.sources.food,'Cuisine')} · ${source(d.sources.capitals,'Capitals')} · ${source(d.sources.population,'OpenDOSM population')} · ${source(d.sources.area,'DOSM area (Table 1.13)')} · ${source(d.sources.flag,'Flag')}
-      <ul>${Object.values(d.credits).map(credit).join('')}</ul>Images from Wikimedia Commons, resized and cropped for display. ShareAlike images retain their respective licences.</details>
+      <details class="guide-credit">${disclosure()}</details>
     </div>`
   root.hidden=false
   const nav=root.querySelector('.guide-tabs')
@@ -83,6 +92,13 @@ export async function renderState({slug,root,request,esc,photo}){
   function change(scroll){
     const key=location.hash.slice(1)
     const t=d.topics.find(t=>t.id===key)
+    const creditDisclosure=root.querySelector('.guide-credit')
+    const creditPage=(t?.id||'overview').toLowerCase().replace(/[\s_]+/g,'-')
+    const showCredit=['overview','history','food','culture','architecture','map','places-of-interest','places','poi','transport','shopping'].includes(creditPage)
+    creditDisclosure.hidden=!showCredit
+    creditDisclosure.style.display=showCredit?'':'none'
+    creditDisclosure.open=false
+    creditDisclosure.innerHTML=showCredit?disclosure(t):''
     for(const a of nav.querySelectorAll('a'))a.setAttribute('aria-current',a.hash==='#'+(t?key:'overview')?'page':'false')
     detail.hidden=!t
     root.querySelector('.guide-overview').hidden=!!t
