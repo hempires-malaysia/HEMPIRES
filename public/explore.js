@@ -103,7 +103,7 @@ async function init(){
   $('stateGrid').innerHTML=Object.entries(catalogue).slice(0,expanded?16:5).map(([s,x])=>`<a href="${statePath(s)}" data-state="${esc(s)}" aria-current="${selected===s?"page":"false"}"><img src="${esc(x.photo)}" alt="" loading="lazy"><b>${esc(s)}</b></a>`).join('')
   $('allStates').textContent=expanded?'Show Fewer ↑':'View All States →'
  }
- $('sources').innerHTML=Object.entries(catalogue).map(([s,x])=>`<a href="${esc(x.source)}" target="_blank" rel="noopener">${esc(s)} · Wikimedia Commons</a>`).join(' ')
+
  $('allStates').onclick=()=>{expanded=!expanded;paint()}
  await applyLayout()
  $('exploreRoot').append($('storySection'))

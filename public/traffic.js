@@ -26,6 +26,7 @@
     button.onclick=()=>{
       try{localStorage.setItem(key,button.value)}catch{}
       box.remove()
+      dismiss?.()
       if(button.value==='yes')return start()
       window['ga-disable-'+id]=true
       for(const pair of document.cookie.split(';')){
@@ -44,11 +45,17 @@
       else document.body.prepend(box)
     }else document.body.append(box)
   }
-  const settings=document.createElement('button')
-  settings.textContent='Analytics preferences'
-  settings.style.cssText='display:block;margin:8px auto 16px;font:12px Arial,sans-serif;background:none;border:0;color:#664f43;text-decoration:underline;cursor:pointer'
-  settings.onclick=()=>{open();box.scrollIntoView({block:'center'});box.querySelector('button').focus()}
-  document.body.append(settings)
+  let dismiss
+  document.addEventListener('hempires:preferences',event=>{
+    const {parent,close}=event.detail
+    dismiss=close
+    const status=document.createElement('p')
+    let saved
+    try{saved=localStorage.getItem(key)}catch{}
+    status.textContent='Analytics cookies are '+(saved==='yes'?'enabled.':'disabled.')+' You can change this choice at any time.'
+    box.removeAttribute('style')
+    parent.append(status,box)
+  })
   if(choice==='yes')start()
   else if(choice!=='no')open()
 })()

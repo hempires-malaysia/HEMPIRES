@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en-MY">
-<head><script defer src="/traffic.js"></script>
+<head><link rel="stylesheet" href="/footer.css"><script defer src="/traffic.js"></script><script defer src="/footer.js"></script>
 <script>try{localStorage.setItem("hempires_lang","en");}catch(e){}document.documentElement.lang="en";</script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Explore Malaysia with HEMPIRES: local places, travel stories and useful gear.">
@@ -27,13 +27,13 @@
 <button class="search-toggle" type="button" aria-label="Open search"><svg viewBox="0 0 24 24" aria-hidden="true" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 17l5 5M10 2a8 8 0 1 0 .01 0"/></svg><span>Search products &amp; places...</span></button></header>
 <main class="explore-shell" id="exploreRoot">
 <section class="panorama" id="exploreHero"><h1>Pick Your<br>Destination</h1><p>Discover amazing places, diverse cultures and real travel stories from across Malaysia.</p><button data-share="story" class="orange"><svg viewBox="0 0 24 24" aria-hidden="true" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 9 15M22 2l-7 20-5-8-8-5Z"/></svg>Submit Your Travel Story <b>›</b></button></section>
-<section id="stateSection" class="shelf"><div class="sectionline"><h2>Explore by State</h2><button id="allStates">View All States →</button></div><div class="tiles" id="stateGrid"></div><details class="credits"><summary>Photo credits</summary><div id="sources"></div></details></section>
+<section id="stateSection" class="shelf"><div class="sectionline"><h2>Explore by State</h2><button id="allStates">View All States →</button></div><div class="tiles" id="stateGrid"></div></section>
 <section class="shelf" id="destinationSection" hidden><h2 id="contentTitle"></h2><div class="content-grid" id="contentGrid"></div></section>
 <section class="shelf" id="storySection"><div class="sectionline"><h2>Latest Travel Stories</h2><a href="/explore?stories=all">View All Stories →</a></div><p>Real travel experiences, tips and inspiration from our community.</p><div id="storyGrid" class="tiles" aria-live="polite"></div></section></main>
 <footer class="endline">
 <div class="counts"><div>VISIT TODAY <strong id="visitToday">—</strong></div><div>VISIT THIS WEEK <strong id="visitWeek">—</strong></div><div>VISIT THIS YEAR <strong id="visitYear">—</strong></div>
 <div class="networks"><a hidden aria-label="Instagram" data-network="instagram"><svg viewBox="0 0 24 24" aria-hidden="true" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2h8q6 0 6 6v8q0 6-6 6H8q-6 0-6-6V8q0-6 6-6ZM12 7.6a4.4 4.4 0 1 0 .01 0M18 6h.01"/></svg></a><a hidden data-network="threads" aria-label="Threads"><svg viewBox="0 0 24 24" aria-hidden="true" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 9C20 0 5-1 4 10S11 24 17 21c6-4 2-11-5-9-5 1-3 6 1 5 4-1 4-13-4-9"/></svg></a></div></div>
-<div class="legal"><b>© <span id="year">2026</span> HEMPIRES</b><span><b>Affiliate Disclosure:</b> We may earn a commission from qualifying purchases.</span><a href="/privacy.html">Privacy Notice</a></div></footer>
+<div class="legal"><b>© <span id="year">2026</span> HEMPIRES</b><a href="/privacy.html">Privacy Notice</a></div></footer>
 <script src="/explore.js"></script>
 <div class="search-panel" id="searchPanel" aria-hidden="true"><div class="search-panel-inner"><input id="searchInput" type="search" placeholder="Search products &amp; places..." aria-label="Search products and places"><button id="closeSearch" type="button" aria-label="Close search">×</button></div><div id="globalSearchResults" class="global-search-results" aria-live="polite"></div></div>
 <script src="/platform.js"></script><script src="/forms-config.js"></script><script src="/forms.js"></script></body></html>

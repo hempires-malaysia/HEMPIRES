@@ -24,12 +24,6 @@ const safe = url => {
     return u.protocol==='https:' && !u.username && !u.password
   } catch { return false }
 }
-function stateFooter(){
-  return `<footer class="guide-foot"><a class="wordmark" href="/">HEMPIRES<small>RUN &amp; GO</small></a>
-  <p>Hotel information, prices, ratings and availability are provided by our booking partners and may change without notice. Please verify all details before booking.</p>
-  <p><strong>Affiliate Disclosure:</strong> HEMPIRES may earn a commission from qualifying bookings made through our affiliate links, at no additional cost to you.</p></footer>`
-}
-
 export async function renderState({slug,root,request,esc,photo}){
   const d=await request('/guides/'+slug+'.json')
   const css=document.createElement('link')
@@ -45,21 +39,9 @@ export async function renderState({slug,root,request,esc,photo}){
   const link=k=>`<a href="#${k}">${icon(k==='guide-hotels'?'accommodation':k==='places'?'pin':k)}${labels[k]||title(k)}</a>`
   const stat=(key,label,value,note='')=>`<div>${icon(key)}<span>${label}</span><b>${value}</b><small>${note}</small></div>`
   const source=(url,label)=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`
-  function references(topic){
-    const photo=d.credits[topic?.image||d.hero]
-    const links=[source(d.sources.tourism,'Tourism Malaysia')]
-    if(!topic) links.push(source(d.sources.population,'OpenDOSM'),source(d.sources.area,'DOSM land area'))
-    if(topic?.reference) links.push(source(topic.reference.url,topic.reference.label))
-    return `<div class="guide-refs">Sources · ${links.join(' · ')}<br>Photo · ${source(photo.url,photo.author)} (${esc(photo.license)})</div>`
-  }
-  const credit=({url,author,license})=>{
-    const match=license.match(/^CC (BY(?:-SA)?) ([\d.]+)/)
-    const link=match?source('https://creativecommons.org/licenses/'+match[1].toLowerCase()+'/'+match[2]+'/',license):esc(license)
-    return `<li>${source(url,decodeURIComponent(url.split('File:')[1]).replaceAll('_',' '))} · ${esc(author)} · ${link}</li>`
-  }
   const section=(id,heading)=>`<section class="guide-block" id="${id}"><div class="guide-row"><h2>${heading} ${name}</h2><button hidden type="button">See More ›</button></div><div class="guide-list" aria-live="polite"></div></section>`
   document.body.classList.add('state-view')
-  document.querySelector('.endline').outerHTML=stateFooter()
+  document.querySelector('.endline').hidden=true
   root.classList.add('guide')
   root.innerHTML=`
     <section class="guide-hero">
@@ -74,15 +56,13 @@ export async function renderState({slug,root,request,esc,photo}){
     </nav>
     <div class="guide-main">
       <section class="guide-overview">
-        <div><h2>About ${name}</h2><p>${esc(d.about)}</p>${references()}<a class="all-stops" href="#map">View the ${name} map →</a></div>
+        <div><h2>About ${name}</h2><p>${esc(d.about)}</p><a class="all-stops" href="#map">View the ${name} map →</a></div>
         <aside>${stat('pin',d.territory?'Main city':'Capital',esc(d.capital))}${stat('culture','Population',d.population.toLocaleString('en-GB'),'As at '+d.year)}${stat('area','Area','≈ '+Math.round(d.area).toLocaleString('en-GB')+' km²')}</aside>
       </section>
       <section class="guide-detail" aria-live="polite" hidden></section>
       ${section('guide-hotels','Recommended Hotels in')}
       ${section('guide-stories','Travel Stories in')}
-      <details class="guide-credit"><summary>Sources &amp; image credits</summary>
-      ${source(d.sources.tourism,'Tourism Malaysia')} · ${source(d.sources.guide,'State background')} · ${source(d.sources.readMore,'Further reading')} · ${source(d.sources.food,'Cuisine')} · ${source(d.sources.capitals,'Capitals')} · ${source(d.sources.population,'OpenDOSM population')} · ${source(d.sources.area,'DOSM area (Table 1.13)')} · ${source(d.sources.flag,'Flag')}
-      <ul>${Object.values(d.credits).map(credit).join('')}</ul>Images from Wikimedia Commons, resized and cropped for display. ShareAlike images retain their respective licences.</details>
+
     </div>`
   root.hidden=false
   const nav=root.querySelector('.guide-tabs')
@@ -107,7 +87,7 @@ export async function renderState({slug,root,request,esc,photo}){
     if(!mapPanel.firstElementChild){
       mapPanel.innerHTML=`<div class="guide-row"><h2>Place of Interest · ${name}</h2>${source(d.mapUrl,'Open full map ↗')}</div>
         <a class="map-sheet" target="_blank" rel="noopener noreferrer" href="${esc(d.mapUrl)}"><img src="/guides/map-${slug}.webp" alt="Tourism Malaysia map of ${name}"></a>
-        <div class="guide-refs">Map © Tourism Malaysia · Open the PDF to zoom in.</div>
+
         <div class="map-choices" role="group" aria-label="Browse the map guide">${Object.entries(mapLabels).map(([k,v])=>`<button type="button" data-guide="${k}">${icon(k==='places'?'pin':k)}${v}</button>`).join('')}</div>
         `
       mapPanel.querySelectorAll('button').forEach(b=>b.onclick=()=>{
@@ -123,7 +103,7 @@ export async function renderState({slug,root,request,esc,photo}){
   function topicDetail(t){
     detail.hidden=!t
     if(!t)return
-    detail.innerHTML=`<img src="${image(t.image)}" alt=""><div><h2>${title(t.id)} in ${name}</h2><h3>${esc(t.heading)}</h3><p>${esc(t.text)}</p><p>${esc(t.tip)}</p>${references(t)}<a href="#overview">‹ Back to overview</a></div>`
+    detail.innerHTML=`<img src="${image(t.image)}" alt=""><div><h2>${title(t.id)} in ${name}</h2><h3>${esc(t.heading)}</h3><p>${esc(t.text)}</p><p>${esc(t.tip)}</p><a href="#overview">‹ Back to overview</a></div>`
   }
   function browse(key,inMap=false){
     explorer.classList.toggle('compact-stops',key!=='transport')
@@ -156,7 +136,7 @@ export async function renderState({slug,root,request,esc,photo}){
       <div class="by-kind">${select('All categories',Object.entries(kinds).filter(([k])=>items.some(x=>x.kind===k)))}</div>
       <div class="by-area">${select('All areas',areas.map(x=>[x,x]))}</div><output></output></div>
       <div class="stops"></div><button type="button">Show more stops</button>
-      <div class="guide-refs">Regional guide · ${source(d.sources.tourism,'Tourism Malaysia')} · Directory adapted from linked Wikivoyage contributors (${source('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA 4.0')}). ${[...new Set(items.map(x=>x.source).filter(Boolean))].map(url=>source(url,decodeURIComponent(url.split("/").pop()).replaceAll("_"," "))).join(" · ")}. Map links without confirmed coordinates search by name and area. Check the result before travelling. Location checks © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> and Wikipedia. ${key==='transport'?'Regional images illustrate the area.':''}</div>`
+`
     const find=q=>explorer.querySelector(q),grid=find('.stops'),next=find('button')
     function tile(x,i){
       if(x.story)return `<article class="stop"><div class="stop-copy"><h3>${esc(x.name)}</h3><details><summary>Read More</summary><p>${esc(x.story.text)}</p><p>${esc(x.story.tip)}</p></details></div></article>`
@@ -168,14 +148,14 @@ export async function renderState({slug,root,request,esc,photo}){
         const read=x.wiki||x.source||d.sources.tourism
         return `<article class="stop"><div class="stop-copy"><h3>${esc(x.name)}</h3>
           ${key==='history'||key==='food'||!x.summary?'':'<p>'+esc(x.summary)+'</p>'}</div>
-          <div class="stop-actions">${key==='history'?source(read,'Read More'):x.guide?source(x.guide,'Guide · p. '+x.guide.split('#page=')[1]):''}${source(maps,'View Map')}</div></article>`
+          <div class="stop-actions">${key==='history'?source(read,'Read More'):''}${source(maps,'View Map')}</div></article>`
       }
       const regional=[d.hero,...d.topics.filter(t=>t.id!=='food').map(t=>t.image)]
       const pic=x.image||(x.kind==='food'?d.topics.find(t=>t.id==='food').image:regional[i%regional.length])
       return `<article class="stop"><div class="stop-picture"><img loading="lazy" src="${image(pic)}" alt="${x.image?esc(x.name):''}"><small>${x.image?kinds[x.kind]:name+' · Regional image'}</small></div>
         <div><small>${kinds[x.kind]} · ${esc(x.area||d.name)}</small><h3>${esc(x.name)}</h3>
         ${x.addr?`<p>${esc(x.addr)}</p>`:''}
-        <div class="stop-links">${x.source?source(x.source,'Local guide'):''}${x.wiki?source(x.wiki,'Read more'):''}
+        <div class="stop-links">${x.wiki?source(x.wiki,'Read more'):''}
         ${safe(affiliate)?`<a href="${esc(affiliate)}" target="_blank" rel="noopener noreferrer sponsored">Book transport ↗</a>`:''}</div>
         ${source(maps,transit?'Get directions ↗':'View map ↗')}</div></article>`
     }
@@ -219,7 +199,7 @@ export async function renderState({slug,root,request,esc,photo}){
     for(const a of nav.querySelectorAll('a'))a.setAttribute('aria-current',a.hash==='#'+(t||listing||stays?key:'overview')?'page':'false')
     const blank=key==='food'
     root.querySelector('.guide-overview').hidden=!!t||listing
-    for(const el of root.querySelectorAll('#guide-hotels,#guide-stories,.guide-credit'))el.hidden=blank
+    for(const el of root.querySelectorAll('#guide-hotels,#guide-stories'))el.hidden=blank
     mapPanel.hidden=true
     explorer.hidden=true
     topicDetail(blank?null:t)
@@ -272,8 +252,9 @@ export async function renderState({slug,root,request,esc,photo}){
   if(stays.length)root.querySelector('#guide-hotels .guide-list').before(bar)
   function filterHotels(){
     const filtered=stays.filter(h=>Array.from(bar.querySelectorAll('select')).every(el=>!el.value||h[el.name]===el.value))
-    const date=stays.find(h=>h.checked)?.checked
-    note.textContent=filtered.length+' of '+stays.length+' hotels'+(date?' · Trip.com Malaysia · Rates checked '+new Date(date).toLocaleDateString('en-GB',{timeZone:'Asia/Kuala_Lumpur',day:'numeric',month:'short',year:'numeric'})+' · Prices may change.':'')
+    const times=stays.map(h=>Date.parse(h.checked))
+    const date=times.length&&times.every(Number.isFinite)?Math.min(...times):null
+    note.textContent=filtered.length+' of '+stays.length+' hotels'+(date?' · Rate reviews planned twice a week. Last checked on '+new Date(date).toLocaleDateString('en-GB',{timeZone:'Asia/Kuala_Lumpur',day:'numeric',month:'short',year:'numeric'})+'.':'')
     list('hotels',filtered,3,hotel,stays.length?'<p>No hotels match both filters. Try another price or category.</p>':'<p>Hotel recommendations are coming soon.</p>')
   }
   bar.onchange=filterHotels
