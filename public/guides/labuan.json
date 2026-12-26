@@ -665,5 +665,99 @@
     "Ambuyat",
     "Soto Labuan"
   ],
-  "mapUrl": "https://www.jwp.gov.my/storage/article/Labuan-Map-%26-Guide.pdf#page=1"
+  "mapUrl": "https://www.jwp.gov.my/storage/article/Labuan-Map-%26-Guide.pdf#page=1",
+  "mapGuide": {
+    "places": [
+      {
+        "name": "The Chimney",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=197"
+      },
+      {
+        "name": "Layang-Layangan Beach",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=197"
+      },
+      {
+        "name": "Surrender Point",
+        "url": "https://www.jwp.gov.my/storage/article/Labuan-Map-%26-Guide.pdf#page=1"
+      },
+      {
+        "name": "Peace Park",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=197"
+      },
+      {
+        "name": "Labuan International Sea Sports Complex",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=203"
+      },
+      {
+        "name": "Bird Park",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=197"
+      },
+      {
+        "name": "Labuan Square",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=197"
+      },
+      {
+        "name": "Botanical Garden",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=197"
+      },
+      {
+        "name": "Labuan International Golf Club",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=197"
+      }
+    ],
+    "culture": [
+      {
+        "name": "Labuan Marine Museum",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=197"
+      },
+      {
+        "name": "Water Village",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=197"
+      },
+      {
+        "name": "Jamek An-Nur Mosque",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=204"
+      }
+    ],
+    "shopping": [
+      {
+        "name": "Labuan Central Market",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=204"
+      },
+      {
+        "name": "Financial Park Complex",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=205"
+      },
+      {
+        "name": "Labuan Weekend Tamu",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=205"
+      },
+      {
+        "name": "Jalan OKK Awang Besar",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=205"
+      }
+    ],
+    "food": [
+      {
+        "name": "Coconut Pudding",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=205"
+      },
+      {
+        "name": "Lamban",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=205"
+      },
+      {
+        "name": "Punjung",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=205"
+      },
+      {
+        "name": "Jelurut",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=205"
+      },
+      {
+        "name": "Seafood",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=205"
+      }
+    ]
+  }
 }

@@ -767,5 +767,95 @@
     "Masak lemak cili api",
     "Rendang maman"
   ],
-  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MAPN9_EN.pdf#page=2"
+  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MAPN9_EN.pdf#page=2",
+  "mapGuide": {
+    "places": [
+      {
+        "name": "Ulu Bendul Recreational Forest",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=46"
+      },
+      {
+        "name": "Pantai Teluk Kemang",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MAPN9_EN.pdf#page=1"
+      },
+      {
+        "name": "Seremban Lake Garden",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=43"
+      },
+      {
+        "name": "Gunung Angsi",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=46"
+      },
+      {
+        "name": "Rembau Crystal",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MAPN9_EN.pdf#page=2"
+      },
+      {
+        "name": "Jelita Ostrich Farm",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=43"
+      },
+      {
+        "name": "Blue Lagoon",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=43"
+      },
+      {
+        "name": "Mount Tampin",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MAPN9_EN.pdf#page=2"
+      }
+    ],
+    "culture": [
+      {
+        "name": "Seri Menanti Royal Museum",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MAPN9_EN.pdf#page=2"
+      },
+      {
+        "name": "Masjid Sri Sendayan",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MAPN9_EN.pdf#page=1"
+      },
+      {
+        "name": "Lukut Museum and Fort",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=48"
+      },
+      {
+        "name": "Army Museum Port Dickson",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=45"
+      }
+    ],
+    "shopping": [
+      {
+        "name": "Mydin Mall Seremban 2",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=50"
+      },
+      {
+        "name": "Nilai 3 Wholesale Centre",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=43"
+      },
+      {
+        "name": "Terminal One",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=50"
+      }
+    ],
+    "food": [
+      {
+        "name": "Masak Lemak Cili Api",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=50"
+      },
+      {
+        "name": "Apam Johol",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=50"
+      },
+      {
+        "name": "Lemang",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=50"
+      },
+      {
+        "name": "Satay Tulang Jelebu",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=50"
+      },
+      {
+        "name": "Nasi Ulam",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=50"
+      }
+    ]
+  }
 }

@@ -1554,5 +1554,75 @@
     "Ikan patin tempoyak",
     "Gulai asam rong"
   ],
-  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_PAHANG%20M%26G%202026.pdf#page=2"
+  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_PAHANG%20M%26G%202026.pdf#page=2",
+  "mapGuide": {
+    "places": [
+      {
+        "name": "Cameron Highlands",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=119"
+      },
+      {
+        "name": "Taman Negara, Kuala Tahan",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=119"
+      },
+      {
+        "name": "Teluk Chempedak",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=124"
+      },
+      {
+        "name": "Mossy Forest",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=130"
+      }
+    ],
+    "culture": [
+      {
+        "name": "Sungai Lembing Museum",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=126"
+      },
+      {
+        "name": "Sultan Abu Bakar Museum",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=127"
+      },
+      {
+        "name": "Sultan Abdullah Mosque Museum",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=129"
+      }
+    ],
+    "shopping": [
+      {
+        "name": "East Coast Mall, Kuantan",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=130"
+      },
+      {
+        "name": "Berjaya Megamall",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=130"
+      },
+      {
+        "name": "Kuantan Parade",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=130"
+      },
+      {
+        "name": "Natural Batik Village",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=130"
+      },
+      {
+        "name": "Serambi Teruntum",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=130"
+      }
+    ],
+    "food": [
+      {
+        "name": "Lemang Periuk Kera",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=130"
+      },
+      {
+        "name": "Laksa Pahang",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=130"
+      },
+      {
+        "name": "Ikan Patin, Temerloh",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=130"
+      }
+    ]
+  }
 }

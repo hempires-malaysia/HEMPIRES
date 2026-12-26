@@ -1620,5 +1620,207 @@
     "Char koay teow",
     "Asam laksa"
   ],
-  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/Map_Guide_PENANG_Eng.pdf#page=2"
+  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/Map_Guide_PENANG_Eng.pdf#page=2",
+  "mapGuide": {
+    "places": [
+      {
+        "name": "Penang Hill",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=89"
+      },
+      {
+        "name": "Penang National Park",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=88"
+      },
+      {
+        "name": "Armenian Street",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/Map_Guide_PENANG_Eng.pdf#page=1"
+      },
+      {
+        "name": "Fort Cornwallis",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=89"
+      },
+      {
+        "name": "Gurney Drive",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=89"
+      },
+      {
+        "name": "Little India",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=97"
+      },
+      {
+        "name": "Penang Botanic Gardens",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=97"
+      },
+      {
+        "name": "Tropical Spice Garden",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=89"
+      },
+      {
+        "name": "Padang Kota Lama",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/Map_Guide_PENANG_Eng.pdf#page=1"
+      },
+      {
+        "name": "City Hall",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=97"
+      },
+      {
+        "name": "Wisma Kastam",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/Map_Guide_PENANG_Eng.pdf#page=1"
+      },
+      {
+        "name": "Queen Victoria Memorial Clock Tower",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=89"
+      },
+      {
+        "name": "Cheong Fatt Tze Mansion",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=89"
+      },
+      {
+        "name": "Pinang Peranakan Mansion",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=89"
+      },
+      {
+        "name": "Kek Lok Si",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=89"
+      },
+      {
+        "name": "Rainbow Skywalk",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=92"
+      },
+      {
+        "name": "Penang Bowl",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/Map_Guide_PENANG_Eng.pdf#page=1"
+      },
+      {
+        "name": "The Habitat",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=89"
+      },
+      {
+        "name": "Batu Ferringhi",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=89"
+      },
+      {
+        "name": "Entopia",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=89"
+      },
+      {
+        "name": "Escape Adventureplay",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/Map_Guide_PENANG_Eng.pdf#page=2"
+      },
+      {
+        "name": "Saanen Dairy Goat Farm",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=89"
+      },
+      {
+        "name": "Tropical Fruit Farm",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=89"
+      }
+    ],
+    "culture": [
+      {
+        "name": "Kek Lok Si Temple",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=89"
+      },
+      {
+        "name": "Penang State Museum",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=89"
+      },
+      {
+        "name": "Sun Yat-sen Museum",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=97"
+      },
+      {
+        "name": "Asia Camera Museum",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=97"
+      },
+      {
+        "name": "St. George's Church",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=91"
+      },
+      {
+        "name": "Goddess of Mercy Temple",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=91"
+      },
+      {
+        "name": "Kapitan Keling Mosque",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=91"
+      },
+      {
+        "name": "Dhammikarama Burmese Temple",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=97"
+      },
+      {
+        "name": "Floating Mosque",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=97"
+      },
+      {
+        "name": "Snake Temple",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=89"
+      },
+      {
+        "name": "Forestry Museum",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=89"
+      }
+    ],
+    "shopping": [
+      {
+        "name": "Sunway Carnival Mall",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=89"
+      },
+      {
+        "name": "Lorong Kulit Flea Market",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=98"
+      },
+      {
+        "name": "1st Avenue",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=98"
+      },
+      {
+        "name": "Gurney Paragon",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=98"
+      },
+      {
+        "name": "Gurney Plaza",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=98"
+      },
+      {
+        "name": "Prangin Mall",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=98"
+      },
+      {
+        "name": "Queensbay Mall",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=89"
+      },
+      {
+        "name": "Straits Quay",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=89"
+      },
+      {
+        "name": "Ghee Hup Nutmeg Factory",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=89"
+      }
+    ],
+    "food": [
+      {
+        "name": "Char Kuay Teow",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=98"
+      },
+      {
+        "name": "Assam Laksa",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=98"
+      },
+      {
+        "name": "Nasi Kandar",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=98"
+      },
+      {
+        "name": "Hokkien Mee",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=98"
+      },
+      {
+        "name": "Pasembor",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=98"
+      }
+    ]
+  }
 }

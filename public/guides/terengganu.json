@@ -847,5 +847,111 @@
     "Keropok lekor",
     "Nasi dagang"
   ],
-  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_TERENGGANU%20M%26G%202026.pdf#page=2"
+  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_TERENGGANU%20M%26G%202026.pdf#page=2",
+  "mapGuide": {
+    "places": [
+      {
+        "name": "Kenyir Lake",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=136"
+      },
+      {
+        "name": "Taman Tamadun Islam",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=133"
+      },
+      {
+        "name": "Rantau Abang",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=133"
+      },
+      {
+        "name": "Pulau Kapas",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=133"
+      },
+      {
+        "name": "Bukit Puteri",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=133"
+      },
+      {
+        "name": "Kuala Terengganu Drawbridge",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=139"
+      },
+      {
+        "name": "Seberang Takir",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_TERENGGANU%20M%26G%202026.pdf#page=1"
+      },
+      {
+        "name": "Chinatown",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=133"
+      }
+    ],
+    "culture": [
+      {
+        "name": "Crystal Mosque",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=138"
+      },
+      {
+        "name": "Istana Maziah",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=133"
+      },
+      {
+        "name": "Terengganu State Museum",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=133"
+      },
+      {
+        "name": "Masjid Kristal",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=138"
+      },
+      {
+        "name": "Masjid Tengku Tengah Zaharah",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=133"
+      }
+    ],
+    "shopping": [
+      {
+        "name": "Pasar Payang",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=137"
+      },
+      {
+        "name": "Waterfront Heritage Bazaar",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_TERENGGANU%20M%26G%202026.pdf#page=1"
+      },
+      {
+        "name": "Noor Arfa Craft Complex",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=144"
+      }
+    ],
+    "food": [
+      {
+        "name": "Laksam",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=144"
+      },
+      {
+        "name": "Nasi Dagang",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=144"
+      },
+      {
+        "name": "Satar",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=144"
+      },
+      {
+        "name": "Keropok Lekor",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=144"
+      },
+      {
+        "name": "Otak-Otak",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=144"
+      },
+      {
+        "name": "Nekbat",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=144"
+      },
+      {
+        "name": "Laksa Terengganu",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=144"
+      },
+      {
+        "name": "Ketupat Sotong",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=144"
+      }
+    ]
+  }
 }

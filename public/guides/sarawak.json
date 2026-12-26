@@ -1102,5 +1102,111 @@
     "Sarawak laksa",
     "Kek lapis"
   ],
-  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_SARAWAK%20Map%20%26%20Guide%202026.pdf#page=2"
+  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_SARAWAK%20Map%20%26%20Guide%202026.pdf#page=2",
+  "mapGuide": {
+    "places": [
+      {
+        "name": "Fort Margherita",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=181"
+      },
+      {
+        "name": "Bako National Park",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=181"
+      },
+      {
+        "name": "Semenggoh Wildlife Centre",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=188"
+      },
+      {
+        "name": "Gunung Mulu National Park",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=181"
+      },
+      {
+        "name": "Niah National Park",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=181"
+      },
+      {
+        "name": "Kuching Waterfront",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=181"
+      },
+      {
+        "name": "Gunung Gading National Park",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=181"
+      },
+      {
+        "name": "Rainforest World Music Festival",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=183"
+      },
+      {
+        "name": "Similajau National Park",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=181"
+      },
+      {
+        "name": "Orchid Garden",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=181"
+      },
+      {
+        "name": "Lambir Hills National Park",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=181"
+      }
+    ],
+    "culture": [
+      {
+        "name": "Sarawak Cultural Village",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=181"
+      },
+      {
+        "name": "Tua Pek Kong Temple",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=181"
+      },
+      {
+        "name": "Sarawak Museum",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=181"
+      }
+    ],
+    "shopping": [
+      {
+        "name": "Sibu Central Market",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=189"
+      },
+      {
+        "name": "Main Bazaar, Kuching",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=185"
+      },
+      {
+        "name": "India Street, Kuching",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=194"
+      },
+      {
+        "name": "Carpenter Street, Kuching",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_SARAWAK%20Map%20%26%20Guide%202026.pdf#page=1"
+      }
+    ],
+    "food": [
+      {
+        "name": "Sarawak Laksa",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=194"
+      },
+      {
+        "name": "Mee Kolok",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=194"
+      },
+      {
+        "name": "Bubur Pedas",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=194"
+      },
+      {
+        "name": "Manok Pansoh",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=194"
+      },
+      {
+        "name": "Ikan Terubok Masin",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=194"
+      },
+      {
+        "name": "Sarawak Layer Cake",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=194"
+      }
+    ]
+  }
 }

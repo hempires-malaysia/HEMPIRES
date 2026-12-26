@@ -981,5 +981,103 @@
     "Laksa Kedah",
     "Pek nga"
   ],
-  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_KEDAH%20M%26G%202026.pdf#page=2"
+  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_KEDAH%20M%26G%202026.pdf#page=2",
+  "mapGuide": {
+    "places": [
+      {
+        "name": "Gunung Jerai",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=101"
+      },
+      {
+        "name": "Menara Alor Setar (Alor Setar Tower)",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_KEDAH%20M%26G%202026.pdf#page=1"
+      },
+      {
+        "name": "Wat Nikrodharam",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_KEDAH%20M%26G%202026.pdf#page=1"
+      },
+      {
+        "name": "Gunung Raya",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_KEDAH%20M%26G%202026.pdf#page=2"
+      },
+      {
+        "name": "Crocodile Adventureland",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=109"
+      },
+      {
+        "name": "Taman Lagenda",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=109"
+      },
+      {
+        "name": "Underwater World",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=109"
+      },
+      {
+        "name": "Eagle Square",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=109"
+      },
+      {
+        "name": "Langkawi Wildlife Park",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=109"
+      },
+      {
+        "name": "Tanjung Rhu",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_KEDAH%20M%26G%202026.pdf#page=2"
+      },
+      {
+        "name": "Burau Bay",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=103"
+      }
+    ],
+    "culture": [
+      {
+        "name": "Zahir Mosque",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=109"
+      },
+      {
+        "name": "Bujang Valley Archaeological Museum",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=101"
+      },
+      {
+        "name": "Oriental Village",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=103"
+      }
+    ],
+    "shopping": [
+      {
+        "name": "Aman Central",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=110"
+      },
+      {
+        "name": "Pekan Rabu",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=101"
+      },
+      {
+        "name": "City Plaza",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=110"
+      },
+      {
+        "name": "Star Parade",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=110"
+      }
+    ],
+    "food": [
+      {
+        "name": "Laksa Kuala Kedah",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=110"
+      },
+      {
+        "name": "Pekasam",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=110"
+      },
+      {
+        "name": "Nasi Ulam",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=110"
+      },
+      {
+        "name": "Seafood",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=110"
+      }
+    ]
+  }
 }

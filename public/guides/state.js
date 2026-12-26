@@ -41,8 +41,8 @@ export async function renderState({slug,root,request,esc,photo}){
     document.head.append(css)
   })
   const name=esc(d.name)
-  const extra=['map','places','culture','shopping','architecture']
-  const labels={'guide-hotels':'Accommodation',places:'Places of Interest'}
+  const extra=['map','culture','shopping','architecture']
+  const labels={'guide-hotels':'Accommodation',map:'Place of Interest',places:'Places of Interest'}
   const link=k=>`<a href="#${k}">${icon(k==='guide-hotels'?'accommodation':k==='places'?'pin':k)}${labels[k]||title(k)}</a>`
   const stat=(key,label,value,note='')=>`<div>${icon(key)}<span>${label}</span><b>${value}</b><small>${note}</small></div>`
   const source=(url,label)=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`
@@ -111,25 +111,54 @@ const toggle=nav.querySelector('button'),more=nav.querySelector('#guide-more')
   explorer.className='guide-block directory'
   detail.after(explorer)
   const field=(item)=>[item.name,item.addr,item.area,kinds[item.kind]].join(' ').toLowerCase()
-  function browse(key){
-    explorer.classList.toggle('compact-stops',key!=='transport')
-    if(key==='map'){
-      explorer.hidden=false
-      explorer.innerHTML=`<div class="guide-row"><h2>Map of ${name}</h2>${source(d.mapUrl,'Open full PDF ↗')}</div>
+  const mapPanel=document.createElement('section')
+  mapPanel.className='guide-block directory map-panel'
+  detail.before(mapPanel)
+  const mapLabels={places:'Places of Interest',culture:'Culture',shopping:'Shopping',food:'Food'}
+  function showMap(current){
+    mapPanel.hidden=false
+    if(!mapPanel.firstElementChild){
+      mapPanel.innerHTML=`<div class="guide-row"><h2>Place of Interest · ${name}</h2>${source(d.mapUrl,'Open full map ↗')}</div>
         <a class="map-sheet" target="_blank" rel="noopener noreferrer" href="${esc(d.mapUrl)}"><img src="/guides/map-${slug}.webp" alt="Tourism Malaysia map of ${name}"></a>
-        <div class="guide-refs">Map © Tourism Malaysia · ${source(d.mapUrl,'Map & Guide')} · Open the PDF to zoom in.</div>`
-      return
+        <div class="guide-refs">Map © Tourism Malaysia · Open the PDF to zoom in.</div>
+        <div class="map-choices" role="group" aria-label="Browse the map guide">${Object.entries(mapLabels).map(([k,v])=>`<button type="button" data-guide="${k}">${icon(k==='places'?'pin':k)}${v}</button>`).join('')}</div>
+        <div class="map-picks"></div>`
+      mapPanel.querySelectorAll('button').forEach(b=>b.onclick=()=>showMap(b.dataset.guide))
     }
+    mapPanel.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.guide===current)))
+    const picks=d.mapGuide[current]
+    const box=mapPanel.querySelector('.map-picks')
+    box.innerHTML=`<h3>${current==='food'?'Local food & dining':mapLabels[current]}</h3>
+      <p>Tourism Malaysia · ${source(picks[0].url,'Open guide ↗')}</p>
+      <ul>${picks.map(x=>{
+        const local=directory.find(y=>y.name===x.name)
+        const query=local?.pos||[x.name,d.name,'Malaysia'].join(', ')
+        const maps='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(query)
+        return `<li><div><b>${esc(x.name)}</b>${source(x.url,'Guide · p. '+x.url.split('#page=')[1])}</div>${source(maps,current==='food'?'Search Maps ↗':'View Map ↗')}</li>`
+      }).join('')}</ul>`
+    if(current==='food')topicDetail(d.topics.find(t=>t.id==='food'))
+    else detail.hidden=true
+    browse(current,new Set(picks.map(p=>p.name)))
+  }
+  function topicDetail(t){
+    detail.hidden=!t
+    if(!t)return
+    detail.innerHTML=`<img src="${image(t.image)}" alt=""><div><h2>${title(t.id)} in ${name}</h2><h3>${esc(t.heading)}</h3><p>${esc(t.text)}</p><p>${esc(t.tip)}</p>${references(t)}<a href="#overview">‹ Back to overview</a></div>`
+  }
+  function browse(key,excluded){
+    explorer.classList.toggle('compact-stops',key!=='transport')
+
     const filter=Object.hasOwn(sectionFor,key)?sectionFor[key]:null
     let items=directory.filter(x=>x.kind===key||(key==='places'&&x.kind==='activities')||
       (filter&&['places','activities','shopping'].includes(x.kind)&&filter.test(x.name)))
 
+    if(excluded)items=items.filter(x=>!excluded.has(x.name))
     explorer.hidden=!items.length
     explorer.replaceChildren()
     if(explorer.hidden)return
     const areas=[...new Set(items.map(x=>x.area).filter(Boolean))].sort()
     const select=(label,values)=>values.length>1?`<select aria-label="${label}"><option value="">${label}</option>${values.map(([v,t])=>`<option value="${esc(v)}">${esc(t)}</option>`).join('')}</select>`:''
-    explorer.innerHTML=`<h2>${key==='history'?'Related Stops':key==='food'?'Where to Eat':labels[key]||title(key)} · ${name}</h2>
+    explorer.innerHTML=`<h2>${excluded&&key!=='food'?'More '+mapLabels[key]:key==='history'?'Related Stops':key==='food'?'Where to Eat':labels[key]||title(key)} · ${name}</h2>
 
       <div class="find-stops"><input type="search" aria-label="Find a stop" placeholder="Search names, towns or streets">
       <div class="by-kind">${select('All categories',Object.entries(kinds).filter(([k])=>items.some(x=>x.kind===k)))}</div>
@@ -187,16 +216,20 @@ const toggle=nav.querySelector('button'),more=nav.querySelector('#guide-more')
 
 
   function change(scroll){
-    const key=location.hash.slice(1)
+    const key=location.hash==='#places'?'map':location.hash.slice(1)
     const t=d.topics.find(t=>t.id===key)
-    const listing=['places','map','shopping','transport'].includes(key)
+    const listing=['food','map','shopping','transport'].includes(key)
     const stays=key==='guide-hotels'
     expand(extra.includes(key))
     for(const a of nav.querySelectorAll('a'))a.setAttribute('aria-current',a.hash==='#'+(t||listing||stays?key:'overview')?'page':'false')
-    detail.hidden=!t
+    const blank=key==='food'
     root.querySelector('.guide-overview').hidden=!!t||listing
-    browse(key)
-    if(t)detail.innerHTML=`<img src="${image(t.image)}" alt=""><div><h2>${title(key)} in ${name}</h2><h3>${esc(t.heading)}</h3><p>${esc(t.text)}</p><p>${esc(t.tip)}</p>${references(t)}<a href="#overview">‹ Back to overview</a></div>`
+    for(const el of root.querySelectorAll('#guide-hotels,#guide-stories,.guide-credit'))el.hidden=blank
+    mapPanel.hidden=true
+    explorer.hidden=true
+    topicDetail(blank?null:t)
+    if(key==='map')showMap('places')
+    else if(!blank)browse(key)
     if(scroll)(stays?root.querySelector('#guide-hotels'):nav).scrollIntoView({block:'start'})
   }
   change(!!location.hash)

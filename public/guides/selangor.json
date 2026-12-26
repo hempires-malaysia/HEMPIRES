@@ -884,5 +884,87 @@
     "Satay Kajang",
     "Bak kut teh"
   ],
-  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MAPSELANGOR_EN.pdf#page=2"
+  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MAPSELANGOR_EN.pdf#page=2",
+  "mapGuide": {
+    "places": [
+      {
+        "name": "Batu Caves",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=23"
+      },
+      {
+        "name": "Sky Mirror, Kuala Selangor",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=23"
+      },
+      {
+        "name": "FRIM Kepong",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=25"
+      },
+      {
+        "name": "Pulau Ketam",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=23"
+      },
+      {
+        "name": "Firefly Park",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=23"
+      }
+    ],
+    "culture": [
+      {
+        "name": "Sultan Salahuddin Abdul Aziz Shah Mosque",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MAPSELANGOR_EN.pdf#page=1"
+      },
+      {
+        "name": "Laman Seni 7",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=23"
+      },
+      {
+        "name": "Kampung Kuantan Fireflies",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=23"
+      }
+    ],
+    "shopping": [
+      {
+        "name": "Central i-City Mall",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=30"
+      },
+      {
+        "name": "Amcorp Mall",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=30"
+      },
+      {
+        "name": "Sunway Pyramid",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=30"
+      },
+      {
+        "name": "The Curve",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=30"
+      },
+      {
+        "name": "Subang Parade",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=30"
+      }
+    ],
+    "food": [
+      {
+        "name": "Satay Kajang",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=30"
+      },
+      {
+        "name": "Tapioca chips",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=30"
+      },
+      {
+        "name": "Banana chips",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=30"
+      },
+      {
+        "name": "Seafood",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=30"
+      },
+      {
+        "name": "Indian food",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=30"
+      }
+    ]
+  }
 }

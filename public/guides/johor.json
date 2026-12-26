@@ -2634,5 +2634,211 @@
     "Laksa Johor",
     "Mee bandung Muar"
   ],
-  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/JOHOR%20Map%20_%20Guide%20march%202019_NEW.pdf#page=2"
+  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/JOHOR%20Map%20_%20Guide%20march%202019_NEW.pdf#page=2",
+  "mapGuide": {
+    "places": [
+      {
+        "name": "LEGOLAND Malaysia",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=66"
+      },
+      {
+        "name": "Desaru Beach",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/JOHOR%20Map%20_%20Guide%20march%202019_NEW.pdf#page=1"
+      },
+      {
+        "name": "Endau-Rompin National Park",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=65"
+      },
+      {
+        "name": "Johor Bahru City Square",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/JOHOR%20Map%20_%20Guide%20march%202019_NEW.pdf#page=1"
+      },
+      {
+        "name": "Persada Johor International Convention Centre",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=74"
+      },
+      {
+        "name": "Danga Bay",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75"
+      },
+      {
+        "name": "Kota Tinggi Waterfalls",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=74"
+      },
+      {
+        "name": "Johor Public Library",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/JOHOR%20Map%20_%20Guide%20march%202019_NEW.pdf#page=1"
+      },
+      {
+        "name": "Sultan Ismail Library",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/JOHOR%20Map%20_%20Guide%20march%202019_NEW.pdf#page=1"
+      },
+      {
+        "name": "Skyscape",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=74"
+      },
+      {
+        "name": "Kluang Street Art",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=65"
+      },
+      {
+        "name": "UK Farm Agro Resort",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=73"
+      },
+      {
+        "name": "Zenxin Organic Park",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=65"
+      },
+      {
+        "name": "Penggaram Square",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=74"
+      },
+      {
+        "name": "Desaru Fruit Farm",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=65"
+      },
+      {
+        "name": "Koref Desaru Leisure Farm",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=65"
+      },
+      {
+        "name": "Desaru Coast Adventure Waterpark",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=65"
+      },
+      {
+        "name": "Firefly Valley Leisure Park",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/JOHOR%20Map%20_%20Guide%20march%202019_NEW.pdf#page=1"
+      },
+      {
+        "name": "Kota Tinggi Firefly Park",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=73"
+      }
+    ],
+    "culture": [
+      {
+        "name": "Johor Bahru Chinese Heritage Museum",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/JOHOR%20Map%20_%20Guide%20march%202019_NEW.pdf#page=1"
+      },
+      {
+        "name": "Arulmigu Sri Rajakaliamman Glass Temple",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=74"
+      },
+      {
+        "name": "Johor Bahru Old Chinese Temple",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=74"
+      },
+      {
+        "name": "Kota Tinggi Museum",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=65"
+      },
+      {
+        "name": "Johor Craft Complex",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/JOHOR%20Map%20_%20Guide%20march%202019_NEW.pdf#page=1"
+      },
+      {
+        "name": "B5 Johor Street Market",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=74"
+      },
+      {
+        "name": "Kampung Makam",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/JOHOR%20Map%20_%20Guide%20march%202019_NEW.pdf#page=1"
+      }
+    ],
+    "shopping": [
+      {
+        "name": "Johor Premium Outlets",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=65"
+      },
+      {
+        "name": "KOMTAR JBCC",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75"
+      },
+      {
+        "name": "KSL City",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75"
+      },
+      {
+        "name": "AEON Tebrau City",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75"
+      },
+      {
+        "name": "Beletime Danga Bay",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75"
+      },
+      {
+        "name": "Galleria @ Kotaraya",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75"
+      },
+      {
+        "name": "Holiday Plaza",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75"
+      },
+      {
+        "name": "Plaza Larkin",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/JOHOR%20Map%20_%20Guide%20march%202019_NEW.pdf#page=1"
+      },
+      {
+        "name": "Plaza Pelangi",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75"
+      },
+      {
+        "name": "Plaza Sentosa",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/JOHOR%20Map%20_%20Guide%20march%202019_NEW.pdf#page=1"
+      },
+      {
+        "name": "Toppen Shopping Centre",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75"
+      },
+      {
+        "name": "Hiap Joo Bakery",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/JOHOR%20Map%20_%20Guide%20march%202019_NEW.pdf#page=1"
+      },
+      {
+        "name": "Johor Area Rehabilitation Organisation",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/JOHOR%20Map%20_%20Guide%20march%202019_NEW.pdf#page=1"
+      },
+      {
+        "name": "Wetex Parade",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75"
+      },
+      {
+        "name": "The Summit Batu Pahat",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75"
+      },
+      {
+        "name": "SKS City Mall",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75"
+      }
+    ],
+    "food": [
+      {
+        "name": "Laksa Johor",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75"
+      },
+      {
+        "name": "Nasi Briyani Gam",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75"
+      },
+      {
+        "name": "Lontong",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75"
+      },
+      {
+        "name": "Mee Bandung",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75"
+      },
+      {
+        "name": "Mee Rebus",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75"
+      },
+      {
+        "name": "Kacang Pool",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75"
+      },
+      {
+        "name": "Otak-Otak",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75"
+      }
+    ]
+  }
 }

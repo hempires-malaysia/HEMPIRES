@@ -1347,5 +1347,127 @@
     "Ipoh white coffee",
     "Bean sprout chicken"
   ],
-  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_Perak%20M%26G%202026.pdf#page=2"
+  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_Perak%20M%26G%202026.pdf#page=2",
+  "mapGuide": {
+    "places": [
+      {
+        "name": "Malay College Kuala Kangsar",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=79"
+      },
+      {
+        "name": "Dutch Fort",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=80"
+      },
+      {
+        "name": "Birch Memorial Clock Tower",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=79"
+      },
+      {
+        "name": "Labu Sayong",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=79"
+      },
+      {
+        "name": "Little India",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_Perak%20M%26G%202026.pdf#page=1"
+      },
+      {
+        "name": "Perak Tong",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=79"
+      },
+      {
+        "name": "Sam Poh Tong",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=79"
+      },
+      {
+        "name": "Kek Lok Tong",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_Perak%20M%26G%202026.pdf#page=1"
+      },
+      {
+        "name": "Kellie's Castle",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=79"
+      },
+      {
+        "name": "The Lost World of Tambun",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_Perak%20M%26G%202026.pdf#page=1"
+      },
+      {
+        "name": "Gunung Lang",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=79"
+      },
+      {
+        "name": "Matang Mangrove Forest Reserve",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_Perak%20M%26G%202026.pdf#page=2"
+      },
+      {
+        "name": "Ulu Kenas Waterfall",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=79"
+      },
+      {
+        "name": "Pulau Sembilan",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=79"
+      },
+      {
+        "name": "Marina Island Pangkor",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_Perak%20M%26G%202026.pdf#page=1"
+      }
+    ],
+    "culture": [
+      {
+        "name": "Sultan Azlan Shah Gallery",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=79"
+      },
+      {
+        "name": "Darul Ridzuan Museum",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=79"
+      },
+      {
+        "name": "Ubudiah Mosque",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=79"
+      }
+    ],
+    "shopping": [
+      {
+        "name": "AEON Mall Kinta City",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=86"
+      },
+      {
+        "name": "Memory Lane",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=86"
+      },
+      {
+        "name": "Gerbang Malam",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=86"
+      },
+      {
+        "name": "AEON Station 18",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_Perak%20M%26G%202026.pdf#page=1"
+      }
+    ],
+    "food": [
+      {
+        "name": "Ipoh White Coffee",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=86"
+      },
+      {
+        "name": "Ikan Pekasam",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=86"
+      },
+      {
+        "name": "Sar Hor Fun",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=86"
+      },
+      {
+        "name": "Hor Hee",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=86"
+      },
+      {
+        "name": "Dim Sum",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=86"
+      },
+      {
+        "name": "Chicken Rice with Bean Sprouts",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=86"
+      }
+    ]
+  }
 }

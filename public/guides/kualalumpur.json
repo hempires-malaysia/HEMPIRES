@@ -1710,5 +1710,227 @@
     "Nasi lemak",
     "Hokkien mee"
   ],
-  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_KL%20Map%20%26%20Guide.pdf#page=1"
+  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_KL%20Map%20%26%20Guide.pdf#page=1",
+  "mapGuide": {
+    "places": [
+      {
+        "name": "Petronas Twin Towers",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=5"
+      },
+      {
+        "name": "KLCC Park",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=7"
+      },
+      {
+        "name": "Merdeka Square",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=13"
+      },
+      {
+        "name": "Sultan Abdul Samad Building",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=7"
+      },
+      {
+        "name": "Buddhist Maha Vihara",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_KL%20Map%20%26%20Guide.pdf#page=1"
+      },
+      {
+        "name": "Aquaria KLCC",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=7"
+      },
+      {
+        "name": "Berjaya Times Square Theme Park",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=7"
+      },
+      {
+        "name": "KL Forest Eco Park",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=7"
+      },
+      {
+        "name": "Petronas Philharmonic Hall",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=7"
+      },
+      {
+        "name": "Merdeka 118",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=6"
+      },
+      {
+        "name": "Stadium Merdeka",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=7"
+      },
+      {
+        "name": "Stadium Negara",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_KL%20Map%20%26%20Guide.pdf#page=1"
+      },
+      {
+        "name": "Victoria Institution",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_KL%20Map%20%26%20Guide.pdf#page=1"
+      },
+      {
+        "name": "Royal Selangor Club",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=7"
+      },
+      {
+        "name": "Titiwangsa Lake Gardens",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=7"
+      },
+      {
+        "name": "Little India",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=7"
+      },
+      {
+        "name": "Taman Dusun Bandar",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=7"
+      },
+      {
+        "name": "Petrosains",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=7"
+      },
+      {
+        "name": "Kwai Chai Hong",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=17"
+      },
+      {
+        "name": "Chin Woo Stadium",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_KL%20Map%20%26%20Guide.pdf#page=1"
+      }
+    ],
+    "culture": [
+      {
+        "name": "Masjid Jamek",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=7"
+      },
+      {
+        "name": "Muzium Diraja",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=7"
+      },
+      {
+        "name": "Thean Hou Temple",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=7"
+      },
+      {
+        "name": "Sri Maha Mariamman Temple",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=7"
+      },
+      {
+        "name": "Sin Sze Si Ya Temple",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=7"
+      },
+      {
+        "name": "Istana Budaya",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=7"
+      },
+      {
+        "name": "Galeria Sri Perdana",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=17"
+      }
+    ],
+    "shopping": [
+      {
+        "name": "Bukit Bintang",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=7"
+      },
+      {
+        "name": "Petaling Street",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=7"
+      },
+      {
+        "name": "Central Market, Kuala Lumpur",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=7"
+      },
+      {
+        "name": "Pavilion Kuala Lumpur",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=18"
+      },
+      {
+        "name": "The Exchange TRX",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_KL%20Map%20%26%20Guide.pdf#page=2"
+      },
+      {
+        "name": "Berjaya Times Square",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=7"
+      },
+      {
+        "name": "Fahrenheit 88",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=18"
+      },
+      {
+        "name": "Plaza Low Yat",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=18"
+      },
+      {
+        "name": "Starhill Gallery",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=18"
+      },
+      {
+        "name": "Sungei Wang Plaza",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=18"
+      },
+      {
+        "name": "Suria KLCC",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=7"
+      },
+      {
+        "name": "Sunway Putra Mall",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=18"
+      },
+      {
+        "name": "Quill City Mall",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=18"
+      },
+      {
+        "name": "Nu Sentral",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=18"
+      },
+      {
+        "name": "Bangsar Village II",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=18"
+      },
+      {
+        "name": "Bangsar Shopping Centre",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=18"
+      },
+      {
+        "name": "Avenue K",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=18"
+      },
+      {
+        "name": "Mydin Wholesale Emporium",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_KL%20Map%20%26%20Guide.pdf#page=1"
+      },
+      {
+        "name": "Semua House",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_KL%20Map%20%26%20Guide.pdf#page=1"
+      },
+      {
+        "name": "Pertama Complex",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_KL%20Map%20%26%20Guide.pdf#page=1"
+      },
+      {
+        "name": "Maju Junction",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_KL%20Map%20%26%20Guide.pdf#page=1"
+      }
+    ],
+    "food": [
+      {
+        "name": "Kampung Baru",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=19"
+      },
+      {
+        "name": "Jalan Alor",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=19"
+      },
+      {
+        "name": "Petaling Street",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=19"
+      },
+      {
+        "name": "Little India Brickfields",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=19"
+      },
+      {
+        "name": "Bukit Bintang",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=19"
+      }
+    ]
+  }
 }

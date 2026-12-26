@@ -691,5 +691,71 @@
     "Laksa Perlis",
     "Harumanis mango"
   ],
-  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_Perlis%20M%26G%202026.pdf#page=2"
+  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_Perlis%20M%26G%202026.pdf#page=2",
+  "mapGuide": {
+    "places": [
+      {
+        "name": "Gua Kelam",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=113"
+      },
+      {
+        "name": "Perlis State Park",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=113"
+      },
+      {
+        "name": "Timah Tasoh Lake",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_Perlis%20M%26G%202026.pdf#page=2"
+      },
+      {
+        "name": "Wang Kelian View Point",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=113"
+      },
+      {
+        "name": "Tasik Melati",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=113"
+      },
+      {
+        "name": "Bukit Keteri",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=113"
+      }
+    ],
+    "culture": [
+      {
+        "name": "Alwi Mosque",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=112"
+      },
+      {
+        "name": "Kota Kayang Museum",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=113"
+      }
+    ],
+    "shopping": [
+      {
+        "name": "Padang Besar Arcade",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=114"
+      },
+      {
+        "name": "Wang Kelian",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=113"
+      },
+      {
+        "name": "The Zon Duty Free, Padang Besar",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=117"
+      }
+    ],
+    "food": [
+      {
+        "name": "Laksa Perlis",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=118"
+      },
+      {
+        "name": "Grilled Catfish",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=118"
+      },
+      {
+        "name": "Seafood",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=118"
+      }
+    ]
+  }
 }

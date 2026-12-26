@@ -1270,5 +1270,139 @@
     "Hinava",
     "Tuaran mee"
   ],
-  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/SabahMapGuide_English_Oct2016_Ebrochures.pdf#page=2"
+  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/SabahMapGuide_English_Oct2016_Ebrochures.pdf#page=2",
+  "mapGuide": {
+    "places": [
+      {
+        "name": "Kinabalu Park",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=159"
+      },
+      {
+        "name": "Tunku Abdul Rahman Park",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=161"
+      },
+      {
+        "name": "Sepilok Orangutan Rehabilitation Centre",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=161"
+      },
+      {
+        "name": "Poring Hot Spring",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=161"
+      },
+      {
+        "name": "Sipadan Island",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/SabahMapGuide_English_Oct2016_Ebrochures.pdf#page=2"
+      },
+      {
+        "name": "Gomantong Caves",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=161"
+      },
+      {
+        "name": "Double Six Monument",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/SabahMapGuide_English_Oct2016_Ebrochures.pdf#page=1"
+      },
+      {
+        "name": "Perdana Park",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/SabahMapGuide_English_Oct2016_Ebrochures.pdf#page=1"
+      },
+      {
+        "name": "Tanjung Aru Beach",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=161"
+      },
+      {
+        "name": "Kota Kinabalu Wetland Centre",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/SabahMapGuide_English_Oct2016_Ebrochures.pdf#page=1"
+      },
+      {
+        "name": "Lok Kawi Wildlife Park",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=161"
+      },
+      {
+        "name": "Crocker Range National Park",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=161"
+      },
+      {
+        "name": "Sandakan Memorial Park",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=161"
+      },
+      {
+        "name": "Labuk Bay Proboscis Monkey Sanctuary",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=161"
+      }
+    ],
+    "culture": [
+      {
+        "name": "Sabah State Museum",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=166"
+      },
+      {
+        "name": "Sacred Heart Cathedral",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/SabahMapGuide_English_Oct2016_Ebrochures.pdf#page=1"
+      },
+      {
+        "name": "Sabah State Mosque",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/SabahMapGuide_English_Oct2016_Ebrochures.pdf#page=1"
+      },
+      {
+        "name": "Kota Kinabalu City Mosque",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=177"
+      },
+      {
+        "name": "Mari Mari Cultural Village",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=161"
+      }
+    ],
+    "shopping": [
+      {
+        "name": "Gaya Street Sunday Market",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/SabahMapGuide_English_Oct2016_Ebrochures.pdf#page=1"
+      },
+      {
+        "name": "Handicraft Market, Kota Kinabalu",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/SabahMapGuide_English_Oct2016_Ebrochures.pdf#page=1"
+      },
+      {
+        "name": "1Borneo Hypermall",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/SabahMapGuide_English_Oct2016_Ebrochures.pdf#page=1"
+      },
+      {
+        "name": "Sunday market",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/SabahMapGuide_English_Oct2016_Ebrochures.pdf#page=1"
+      },
+      {
+        "name": "Suria Sabah",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=178"
+      },
+      {
+        "name": "Wisma Merdeka",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=178"
+      },
+      {
+        "name": "Centre Point Sabah",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/SabahMapGuide_English_Oct2016_Ebrochures.pdf#page=1"
+      }
+    ],
+    "food": [
+      {
+        "name": "Tuaran Mee",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=178"
+      },
+      {
+        "name": "Ambuyat",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=178"
+      },
+      {
+        "name": "Hinava",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=178"
+      },
+      {
+        "name": "Tuhau",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=178"
+      },
+      {
+        "name": "Kelupis",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=178"
+      }
+    ]
+  }
 }

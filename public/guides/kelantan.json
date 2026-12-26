@@ -813,5 +813,79 @@
     "Ayam percik",
     "Akok"
   ],
-  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_Kelantan%20M%26G%202026.pdf#page=2"
+  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_Kelantan%20M%26G%202026.pdf#page=2",
+  "mapGuide": {
+    "places": [
+      {
+        "name": "Pantai Cahaya Bulan",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=147"
+      },
+      {
+        "name": "Gunung Stong State Park",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=147"
+      },
+      {
+        "name": "Pantai Irama",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=147"
+      },
+      {
+        "name": "Wat Mai Suwan Khiri",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=151"
+      }
+    ],
+    "culture": [
+      {
+        "name": "Istana Jahar",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=149"
+      },
+      {
+        "name": "Gelanggang Seni",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=152"
+      }
+    ],
+    "shopping": [
+      {
+        "name": "Siti Khadijah Market",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=147"
+      },
+      {
+        "name": "Lotus’s",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_Kelantan%20M%26G%202026.pdf#page=1"
+      },
+      {
+        "name": "Tok Guru Bazaar",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=157"
+      },
+      {
+        "name": "Tengku Anis Bazaar",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=157"
+      },
+      {
+        "name": "Wakaf Che Yeh Night Market",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=157"
+      }
+    ],
+    "food": [
+      {
+        "name": "Ayam Percik",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=157"
+      },
+      {
+        "name": "Nasi Kerabu",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=157"
+      },
+      {
+        "name": "Nasi Dagang",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=157"
+      },
+      {
+        "name": "Budu",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=157"
+      },
+      {
+        "name": "Serunding",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=157"
+      }
+    ]
+  }
 }

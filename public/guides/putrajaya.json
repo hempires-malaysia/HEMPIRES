@@ -443,5 +443,79 @@
     "Satay",
     "Nasi lemak"
   ],
-  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MAPPUTRA_EN.pdf#page=2"
+  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MAPPUTRA_EN.pdf#page=2",
+  "mapGuide": {
+    "places": [
+      {
+        "name": "Putrajaya Lake",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=33"
+      },
+      {
+        "name": "Perdana Putra",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=33"
+      },
+      {
+        "name": "Seri Wawasan Bridge",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=33"
+      },
+      {
+        "name": "Moroccan Pavilion",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=33"
+      },
+      {
+        "name": "Putrajaya International Convention Centre",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=33"
+      },
+      {
+        "name": "Seri Perdana",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=33"
+      },
+      {
+        "name": "Millennium Monument",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=33"
+      }
+    ],
+    "culture": [
+      {
+        "name": "Putra Mosque",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=32"
+      },
+      {
+        "name": "Tuanku Mizan Zainal Abidin Mosque",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=33"
+      }
+    ],
+    "shopping": [
+      {
+        "name": "Alamanda Putrajaya",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=39"
+      },
+      {
+        "name": "Ayer8",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=39"
+      }
+    ],
+    "food": [
+      {
+        "name": "Selera Putra",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=39"
+      },
+      {
+        "name": "Seri Empangan",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=39"
+      },
+      {
+        "name": "Marina Putrajaya",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=39"
+      },
+      {
+        "name": "Ayer8",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=39"
+      },
+      {
+        "name": "Pasar Malam",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=39"
+      }
+    ]
+  }
 }

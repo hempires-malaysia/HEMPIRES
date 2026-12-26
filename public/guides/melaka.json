@@ -1332,5 +1332,143 @@
     "Chicken rice balls",
     "Nyonya laksa"
   ],
-  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/Melaka_Map_Guide_IDB_small.pdf#page=2"
+  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/Melaka_Map_Guide_IDB_small.pdf#page=2",
+  "mapGuide": {
+    "places": [
+      {
+        "name": "Porta de Santiago",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=53"
+      },
+      {
+        "name": "Gadek Hot Springs",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=61"
+      },
+      {
+        "name": "Tanjung Bidara Beach",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=53"
+      },
+      {
+        "name": "Stadthuys",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=53"
+      },
+      {
+        "name": "Jonker, Heeren and adjacent streets",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=53"
+      },
+      {
+        "name": "Taming Sari Tower",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=56"
+      },
+      {
+        "name": "Melaka Bird Park",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=53"
+      },
+      {
+        "name": "Melaka Botanical Garden",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=53"
+      },
+      {
+        "name": "Melaka Zoo",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=53"
+      },
+      {
+        "name": "Melaka Wonderland",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=53"
+      },
+      {
+        "name": "Dutch Square",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=53"
+      },
+      {
+        "name": "The Shore Oceanarium",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=61"
+      },
+      {
+        "name": "Pulau Besar",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=53"
+      },
+      {
+        "name": "Tanjung Bidara",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=53"
+      }
+    ],
+    "culture": [
+      {
+        "name": "Poh San Teng Temple",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/Melaka_Map_Guide_IDB_small.pdf#page=1"
+      },
+      {
+        "name": "Cheng Hoon Teng Temple",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=53"
+      },
+      {
+        "name": "Christ Church",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=55"
+      },
+      {
+        "name": "Baba Nyonya Heritage Museum",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=56"
+      },
+      {
+        "name": "Maritime Museum",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/Melaka_Map_Guide_IDB_small.pdf#page=1"
+      },
+      {
+        "name": "Melaka Islamic Museum",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/Melaka_Map_Guide_IDB_small.pdf#page=2"
+      },
+      {
+        "name": "Melaka Sultanate Palace Museum",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/Melaka_Map_Guide_IDB_small.pdf#page=1"
+      },
+      {
+        "name": "Melaka Stamp Museum",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/Melaka_Map_Guide_IDB_small.pdf#page=2"
+      },
+      {
+        "name": "Melaka Straits Mosque",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=53"
+      },
+      {
+        "name": "Masjid Kampung Hulu",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/Melaka_Map_Guide_IDB_small.pdf#page=1"
+      }
+    ],
+    "shopping": [
+      {
+        "name": "Jonker Street",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=53"
+      },
+      {
+        "name": "Dataran Pahlawan Melaka Megamall",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=60"
+      },
+      {
+        "name": "Mahkota Parade",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=56"
+      }
+    ],
+    "food": [
+      {
+        "name": "Satay Celup",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=62"
+      },
+      {
+        "name": "Chicken Rice Balls",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=62"
+      },
+      {
+        "name": "Nyonya food",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=62"
+      },
+      {
+        "name": "Portuguese food",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=62"
+      },
+      {
+        "name": "Seafood",
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=62"
+      }
+    ]
+  }
 }
