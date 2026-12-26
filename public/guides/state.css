@@ -190,3 +190,6 @@ body.refresh.state-view{--paper:#fffaf6;--accent:#f54a05;--gutter:clamp(16px,3.6
  .map-choices button:last-child{grid-column:1/-1}
  .guide .compact-stops .stop-actions{flex-wrap:wrap}
 }
+.guide .guide-infopack{display:flex;align-items:center;justify-content:center;gap:9px;width:fit-content;min-height:44px;margin:-8px auto 0;padding:0 18px;border:1px solid #d84a13;border-radius:24px;font-size:15px;font-weight:750;color:#a43300;background:white}
+.guide-infopack small{font-size:11px;letter-spacing:.06em}
+.guide .guide-infopack:hover,.guide .guide-infopack:focus-visible{background:#a43300;color:white}

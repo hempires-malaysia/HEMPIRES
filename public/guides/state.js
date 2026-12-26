@@ -87,6 +87,7 @@ export async function renderState({slug,root,request,esc,photo}){
     if(!mapPanel.firstElementChild){
       mapPanel.innerHTML=`<div class="guide-row"><h2>Place of Interest · ${name}</h2>${source(d.mapUrl,'Open full map ↗')}</div>
         <a class="map-sheet" target="_blank" rel="noopener noreferrer" href="${esc(d.mapUrl)}"><img src="/guides/map-${slug}.webp" alt="Tourism Malaysia map of ${name}"></a>
+        <a class="guide-infopack" href="${esc(d.mapUrl.split('#')[0])}" target="_blank" rel="noopener noreferrer" aria-label="Infopack for ${name} (PDF, opens in a new tab)">${icon('history')} Infopack <small>PDF</small><span aria-hidden="true">↗</span></a>
 
         <div class="map-choices" role="group" aria-label="Browse the map guide">${Object.entries(mapLabels).map(([k,v])=>`<button type="button" data-guide="${k}">${icon(k==='places'?'pin':k)}${v}</button>`).join('')}</div>
         `
