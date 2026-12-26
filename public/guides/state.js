@@ -41,7 +41,6 @@ export async function renderState({slug,root,request,esc,photo}){
     document.head.append(css)
   })
   const name=esc(d.name)
-  const extra=['map','architecture']
   const labels={'guide-hotels':'Accommodation',map:'Place of Interest',places:'Places of Interest'}
   const link=k=>`<a href="#${k}">${icon(k==='guide-hotels'?'accommodation':k==='places'?'pin':k)}${labels[k]||title(k)}</a>`
   const stat=(key,label,value,note='')=>`<div>${icon(key)}<span>${label}</span><b>${value}</b><small>${note}</small></div>`
@@ -70,10 +69,8 @@ export async function renderState({slug,root,request,esc,photo}){
       <p>${esc(d.tagline)}</p></div>
     </section>
     <nav class="guide-tabs" aria-label="Explore ${name}">
-      <div class="guide-first">${['overview','history','food','guide-hotels','transport'].map(link).join('')}
-        <button type="button" aria-controls="guide-more" aria-expanded="false"><span>Show more</span>${icon('down')}</button>
+      <div class="guide-first">${['overview','history','food','guide-hotels','transport','map'].map(link).join('')}
       </div>
-      <div id="guide-more" inert><div>${extra.map(link).join('')}</div></div>
     </nav>
     <div class="guide-main">
       <section class="guide-overview">
@@ -90,17 +87,7 @@ export async function renderState({slug,root,request,esc,photo}){
   root.hidden=false
   const nav=root.querySelector('.guide-tabs')
   const detail=root.querySelector('.guide-detail')
-const toggle=nav.querySelector('button'),more=nav.querySelector('#guide-more')
-  function expand(open){
-    toggle.setAttribute('aria-expanded',String(open))
-    toggle.querySelector('span').textContent=open?'Show less':'Show more'
-    more.toggleAttribute('inert',!open)
-  }
-  toggle.onclick=()=>expand(more.hasAttribute('inert'))
-  nav.addEventListener('keydown',e=>{
-    if(e.key==='Escape'&&!more.hasAttribute('inert')){expand(false);toggle.focus()}
-  })
-  const kinds={places:'Sights',activities:'Activities',shopping:'Shopping',transport:'Transport',food:'Food'}
+  const kinds={architecture:'Architecture',culture:'Culture',places:'Sights',activities:'Activities',shopping:'Shopping',transport:'Transport',food:'Food'}
   const directory=d.directory||[]
   const sectionFor={
     history:/museum|fort\b|memorial|heritage|historic|muzium|mausoleum|cemetery|war |perdana putra|millennium monument|kota /i,
@@ -110,11 +97,11 @@ const toggle=nav.querySelector('button'),more=nav.querySelector('#guide-more')
   const explorer=document.createElement('section')
   explorer.className='guide-block directory'
   detail.after(explorer)
-  const field=(item)=>[item.name,item.addr,item.area,kinds[item.kind]].join(' ').toLowerCase()
+  const field=(item)=>[item.name,item.addr,item.area,item.story?.text,kinds[item.kind]].join(' ').toLowerCase()
   const mapPanel=document.createElement('section')
   mapPanel.className='guide-block directory map-panel'
   detail.before(mapPanel)
-  const mapLabels={places:'Places of Interest',culture:'Culture',shopping:'Shopping',food:'Food'}
+  const mapLabels={places:'Places of Interest',culture:'Culture',shopping:'Shopping',food:'Food',architecture:'Architecture'}
   function showMap(current){
     mapPanel.hidden=false
     if(!mapPanel.firstElementChild){
@@ -122,7 +109,7 @@ const toggle=nav.querySelector('button'),more=nav.querySelector('#guide-more')
         <a class="map-sheet" target="_blank" rel="noopener noreferrer" href="${esc(d.mapUrl)}"><img src="/guides/map-${slug}.webp" alt="Tourism Malaysia map of ${name}"></a>
         <div class="guide-refs">Map © Tourism Malaysia · Open the PDF to zoom in.</div>
         <div class="map-choices" role="group" aria-label="Browse the map guide">${Object.entries(mapLabels).map(([k,v])=>`<button type="button" data-guide="${k}">${icon(k==='places'?'pin':k)}${v}</button>`).join('')}</div>
-        <div class="map-picks"></div>`
+        `
       mapPanel.querySelectorAll('button').forEach(b=>b.onclick=()=>{
         const group=b.dataset.guide
         history.replaceState(history.state,'',group==='food'?'#map-food':group==='places'?'#map':'#'+group)
@@ -130,39 +117,40 @@ const toggle=nav.querySelector('button'),more=nav.querySelector('#guide-more')
       })
     }
     mapPanel.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.guide===current)))
-    const picks=d.mapGuide[current]
-    const box=mapPanel.querySelector('.map-picks')
-    box.innerHTML=`<h3>${current==='food'?'Local food & dining':mapLabels[current]}</h3>
-      <p>Tourism Malaysia · ${source(picks[0].url,'Open guide ↗')}</p>
-      <ul>${picks.map(x=>{
-        const local=directory.find(y=>y.name===x.name)
-        const query=local?.pos||[x.name,d.name,'Malaysia'].join(', ')
-        const maps='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(query)
-        return `<li><div><b>${esc(x.name)}</b>${source(x.url,'Guide · p. '+x.url.split('#page=')[1])}</div>${source(maps,current==='food'?'Search Maps ↗':'View Map ↗')}</li>`
-      }).join('')}</ul>`
-    if(current==='food'||current==='culture')topicDetail(d.topics.find(t=>t.id===current))
-    else detail.hidden=true
-    browse(current,new Set(picks.map(p=>p.name)))
+    detail.hidden=true
+    browse(current,true)
   }
   function topicDetail(t){
     detail.hidden=!t
     if(!t)return
     detail.innerHTML=`<img src="${image(t.image)}" alt=""><div><h2>${title(t.id)} in ${name}</h2><h3>${esc(t.heading)}</h3><p>${esc(t.text)}</p><p>${esc(t.tip)}</p>${references(t)}<a href="#overview">‹ Back to overview</a></div>`
   }
-  function browse(key,excluded){
+  function browse(key,inMap=false){
     explorer.classList.toggle('compact-stops',key!=='transport')
 
     const filter=Object.hasOwn(sectionFor,key)?sectionFor[key]:null
     let items=directory.filter(x=>x.kind===key||(key==='places'&&x.kind==='activities')||
       (filter&&['places','activities','shopping'].includes(x.kind)&&filter.test(x.name)))
 
-    if(excluded)items=items.filter(x=>!excluded.has(x.name))
+    if(inMap){
+      const picks=key==='architecture' ? Object.values(d.mapGuide).flat().filter(x=>sectionFor.architecture.test(x.name)) : d.mapGuide[key]
+      const entries=new Map()
+      const identity=x=>x.name.toLowerCase().trim()
+      for(const pick of picks){
+        const local=directory.find(x=>x.name===pick.name)
+        entries.set(identity(pick),{kind:key,...local,name:pick.name,guide:pick.url})
+      }
+      for(const x of items)if(!entries.has(identity(x)))entries.set(identity(x),x)
+      items=[...entries.values()]
+      const story=d.topics.find(t=>t.id===key)
+      if(story)items.splice(1,0,{kind:key,name:story.heading,story})
+    }
     explorer.hidden=!items.length
     explorer.replaceChildren()
     if(explorer.hidden)return
     const areas=[...new Set(items.map(x=>x.area).filter(Boolean))].sort()
     const select=(label,values)=>values.length>1?`<select aria-label="${label}"><option value="">${label}</option>${values.map(([v,t])=>`<option value="${esc(v)}">${esc(t)}</option>`).join('')}</select>`:''
-    explorer.innerHTML=`<h2>${excluded&&key!=='food'?'More '+mapLabels[key]:key==='history'?'Related Stops':key==='food'?'Where to Eat':labels[key]||title(key)} · ${name}</h2>
+    explorer.innerHTML=`${inMap?'':'<h2>'+(key==='history'?'Related Stops':title(key))+' · '+name+'</h2>'}
 
       <div class="find-stops"><input type="search" aria-label="Find a stop" placeholder="Search names, towns or streets">
       <div class="by-kind">${select('All categories',Object.entries(kinds).filter(([k])=>items.some(x=>x.kind===k)))}</div>
@@ -171,6 +159,7 @@ const toggle=nav.querySelector('button'),more=nav.querySelector('#guide-more')
       <div class="guide-refs">Regional guide · ${source(d.sources.tourism,'Tourism Malaysia')} · Directory adapted from linked Wikivoyage contributors (${source('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA 4.0')}). ${[...new Set(items.map(x=>x.source).filter(Boolean))].map(url=>source(url,decodeURIComponent(url.split("/").pop()).replaceAll("_"," "))).join(" · ")}. Map links without confirmed coordinates search by name and area. Check the result before travelling. Location checks © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> and Wikipedia. ${key==='transport'?'Regional images illustrate the area.':''}</div>`
     const find=q=>explorer.querySelector(q),grid=find('.stops'),next=find('button')
     function tile(x,i){
+      if(x.story)return `<article class="stop"><div class="stop-copy"><h3>${esc(x.name)}</h3><details><summary>Read More</summary><p>${esc(x.story.text)}</p><p>${esc(x.story.tip)}</p></details></div></article>`
       const transit=x.kind==='transport'
       const affiliate=transit&&d.visitor.transport.find(a=>a.name===x.name)?.affiliateUrl
       const query=encodeURIComponent(x.pos||[x.name,x.addr?.length<=80?x.addr:null,x.area,d.name,'Malaysia'].filter(Boolean).join(', '))
@@ -178,8 +167,8 @@ const toggle=nav.querySelector('button'),more=nav.querySelector('#guide-more')
       if(!transit){
         const read=x.wiki||x.source||d.sources.tourism
         return `<article class="stop"><div class="stop-copy"><h3>${esc(x.name)}</h3>
-          ${key==='history'||key==='food'?'':'<p>'+esc(x.summary)+'</p>'}</div>
-          <div class="stop-actions">${key==='history'?source(read,'Read More'):''}${source(maps,'View Map')}</div></article>`
+          ${key==='history'||key==='food'||!x.summary?'':'<p>'+esc(x.summary)+'</p>'}</div>
+          <div class="stop-actions">${key==='history'?source(read,'Read More'):x.guide?source(x.guide,'Guide · p. '+x.guide.split('#page=')[1]):''}${source(maps,'View Map')}</div></article>`
       }
       const regional=[d.hero,...d.topics.filter(t=>t.id!=='food').map(t=>t.image)]
       const pic=x.image||(x.kind==='food'?d.topics.find(t=>t.id==='food').image:regional[i%regional.length])
@@ -221,12 +210,12 @@ const toggle=nav.querySelector('button'),more=nav.querySelector('#guide-more')
 
   function change(scroll){
     const hash=location.hash.slice(1)
-    const key=['places','culture','shopping','map-food'].includes(hash)?'map':hash
-    const group=hash==='map-food'?'food':['culture','shopping'].includes(hash)?hash:'places'
+    const key=['places','culture','shopping','architecture','map-food'].includes(hash)?'map':hash
+    const group=hash==='map-food'?'food':['culture','shopping','architecture'].includes(hash)?hash:'places'
     const t=d.topics.find(t=>t.id===key)
     const listing=['food','map','transport'].includes(key)
     const stays=key==='guide-hotels'
-    expand(extra.includes(key))
+
     for(const a of nav.querySelectorAll('a'))a.setAttribute('aria-current',a.hash==='#'+(t||listing||stays?key:'overview')?'page':'false')
     const blank=key==='food'
     root.querySelector('.guide-overview').hidden=!!t||listing
