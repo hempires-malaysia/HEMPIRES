@@ -88,7 +88,7 @@ function form(kind){
    }
    const res=await fetch('/api/community',{method:'POST',body:data}),d=await res.json()
    if(!res.ok||!d.received)throw Error(d.error||'Please try again.')
-   discard();sheet.innerHTML=close+'<h2 id="formTitle">Thank you</h2><p>Your submission has been received for review.</p>'+(d.mailSent?'':'<p>Your submission is saved in HEMPIRES. Email notification is unavailable. For urgent follow-up, contact <a href="mailto:hempires.support@gmail.com">hempires.support@gmail.com</a>.</p>')
+   discard();sheet.innerHTML=close+'<h2 id="formTitle">Thank you</h2><p>Your submission has been received for review.</p>'
   }catch(err){status.textContent=err.message;busy=false;refresh()}
  }
  sheet.scrollTop=0

@@ -18,13 +18,6 @@ function detect(b){
  if(tag(0,4)==='RIFF'&&tag(8,4)==='WEBP'&&new DataView(b.buffer).getUint32(4,true)===b.length-8)return 'image/webp'
  return ''
 }
-const recipient='hempires.support@gmail.com'
-const mailReady=env=>Boolean(env.RESEND_API_KEY&&env.SHARE_FROM)
-async function notify(env,id,kind,origin,data,count){
- if(!mailReady(env))return 'unconfigured'
- const r=await fetch('https://api.resend.com/emails',{method:'POST',headers:{Authorization:`Bearer ${env.RESEND_API_KEY}`,'Content-Type':'application/json','Idempotency-Key':id},body:JSON.stringify({from:env.SHARE_FROM,to:[recipient],reply_to:data.email,subject:`HEMPIRES · New ${kind==='story'?'travel story':'feedback'}`,text:`Name: ${data.name}\nEmail: ${data.email}\nProfile: ${data.platform} · ${data.account}\n\n${data.content}\n\nPhotos: ${count} · Open the private submission to review the original and any photos.\n${origin}/builder?submission=${id}`})})
- return r.ok?'sent':'failed'
-}
 export async function community(req,env,authorized){
  const u=new URL(req.url),db=env.DB,[,,scope,id,which,index]=u.pathname.split('/'),admin=scope==='community-admin'
  if(admin&&!authorized)return fail('Unauthorized',401)
@@ -33,7 +26,6 @@ export async function community(req,env,authorized){
  if(!ready.has(db)){await db.batch(schema.map(s=>db.prepare(s)));ready.add(db)}
  const q=(s,...a)=>a.length?db.prepare(s).bind(...a):db.prepare(s)
  if(req.method==='GET'){
-  if(!admin&&id==='contact-options')return reply({emailNotifications:mailReady(env)})
   if(id&&which==='photos'&&/^[0-4]$/.test(index)){
    const found=await q(`SELECT id FROM community_submissions WHERE id=? ${admin?'':'AND '+publicWhere}`,id,...(admin?[]:[now()])).first()
    if(!found)return fail('Not found',404)
@@ -93,11 +85,9 @@ export async function community(req,env,authorized){
   if(!detect(bytes)||detect(bytes)!==file.type)return fail('Invalid image format.')
   for(let k=0;k<bytes.length;k+=524288)batch.push(q('INSERT INTO community_photos VALUES(?,?,?,?,?)',uid,j,k/524288,file.type,bytes.slice(k,k+524288).buffer))
  }
- batch.push(q('INSERT INTO community_submissions(id,kind,original,consent,created,photos) VALUES(?,?,?,?,?,?)',uid,kind,JSON.stringify(data),JSON.stringify({version:'HEM-1',checks,time}),time,files.length))
+ batch.push(q('INSERT INTO community_submissions(id,kind,original,consent,created,photos,mail) VALUES(?,?,?,?,?,?,?)',uid,kind,JSON.stringify(data),JSON.stringify({version:'HEM-1',checks,time}),time,files.length,'studio'))
  await db.batch(batch)
- const mail=await notify(env,uid,kind,u.origin,data,files.length).catch(()=> 'failed')
- await q('UPDATE community_submissions SET mail=? WHERE id=?',mail,uid).run()
- return reply({received:true,mailSent:mail==='sent'},201)
+ return reply({received:true},201)
 }
 
 

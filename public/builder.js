@@ -82,7 +82,7 @@ async function listInbox(){
 async function openReview(id){
  try{
  const {item:x,log}=await request(base+'/'+encodeURIComponent(id)),data=JSON.parse(x.original)
- review.replaceChildren(make('h3',x.kind==='story'?'Travel Story':'Feedback'),make('p',`${x.status} · Email ${x.mail}`),make('p',[data.name,data.email,data.platform,data.account].join(' · ')),make('pre',data.content),make('small',x.consent))
+ review.replaceChildren(make('h3',x.kind==='story'?'Travel Story':'Feedback'),make('p',x.mail==='studio'?x.status+' · Studio only':x.status+' · Email '+x.mail),make('p',[data.name,data.email,data.platform,data.account].join(' · ')),make('pre',data.content),make('small',x.consent))
  for(let i=0;i<x.photos;i++){
   const a=make('a',''),img=make('img','')
   img.src=base+'/'+x.id+'/photos/'+i;img.alt=`Submitted photo ${i+1}`;a.href=img.src;a.target='_blank';a.rel='noopener';a.append(img);review.append(a)
