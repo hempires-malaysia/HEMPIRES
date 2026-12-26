@@ -618,12 +618,14 @@
     {
       "kind": "places",
       "name": "Cameron Highlands",
-      "image": "pahang2"
+      "image": "pahang2",
+      "summary": "Highland towns surrounded by tea estates, vegetable farms and forest trails."
     },
     {
       "kind": "places",
       "name": "Taman Negara, Kuala Tahan",
-      "image": "pahang6"
+      "image": "pahang6",
+      "summary": "A green space for exploring the local landscape and observing plants and wildlife."
     },
     {
       "kind": "activities",
@@ -632,7 +634,8 @@
       "pos": "3.4226,101.7957",
       "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
       "wiki": "https://en.wikipedia.org/wiki/Genting_SkyWorlds",
-      "image": "spot4e3633338e2b"
+      "image": "spot4e3633338e2b",
+      "summary": "features various themed rides, suitable for adults and children."
     },
     {
       "kind": "activities",
@@ -642,11 +645,13 @@
       "pos": "3.4247,101.7952",
       "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
       "wiki": "https://en.wikipedia.org/wiki/Skytropolis_Funland",
-      "image": "spot4e3633338e2b"
+      "image": "spot4e3633338e2b",
+      "summary": "Indoor theme park located inside First World Plaza."
     },
     {
       "kind": "places",
-      "name": "Teluk Chempedak"
+      "name": "Teluk Chempedak",
+      "summary": "A coastal stop for a shoreline walk and views across the water."
     },
     {
       "kind": "shopping",
@@ -654,7 +659,8 @@
       "area": "Kuantan",
       "addr": "Jalan Putra Square 6",
       "pos": "3.8186,103.3260",
-      "source": "https://en.wikivoyage.org/wiki/Kuantan"
+      "source": "https://en.wikivoyage.org/wiki/Kuantan",
+      "summary": "An indoor shopping centre with retail outlets and places to eat."
     },
     {
       "kind": "transport",
@@ -678,7 +684,8 @@
       "area": "Cameron Highlands",
       "pos": "4.4503,101.5853",
       "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
-      "wiki": "https://en.wikipedia.org/wiki/Ulu_Jelai_Power_Station"
+      "wiki": "https://en.wikipedia.org/wiki/Ulu_Jelai_Power_Station",
+      "summary": "An interesting dam and to its feet an impressive rainforest hillside."
     },
     {
       "kind": "places",
@@ -686,7 +693,8 @@
       "area": "Cameron Highlands",
       "pos": "4.4167,101.4000",
       "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
-      "wiki": "https://en.wikipedia.org/wiki/Bertam_Valley"
+      "wiki": "https://en.wikipedia.org/wiki/Bertam_Valley",
+      "summary": "A chance to see local plant life and explore the surrounding countryside."
     },
     {
       "kind": "transport",
@@ -710,7 +718,8 @@
       "area": "Genting Highlands",
       "pos": "3.4132,101.7884",
       "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
-      "wiki": "https://en.wikipedia.org/wiki/Chin_Swee_Caves_Temple"
+      "wiki": "https://en.wikipedia.org/wiki/Chin_Swee_Caves_Temple",
+      "summary": "A grand religious site located on a sharp, rocky slope near the peak of Resorts World Genting."
     },
     {
       "kind": "places",
@@ -718,7 +727,8 @@
       "area": "Genting Highlands",
       "pos": "3.4022,101.7802",
       "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
-      "wiki": "https://en.wikipedia.org/wiki/Mohamed_Noah_Foundation_Mosque"
+      "wiki": "https://en.wikipedia.org/wiki/Mohamed_Noah_Foundation_Mosque",
+      "summary": "A mosque established in 1981 named after the Malaysian politician Tan Sri Mohammad Noah, one of the founders of the Genting Highlands."
     },
     {
       "kind": "activities",
@@ -726,7 +736,8 @@
       "area": "Genting Highlands",
       "pos": "3.4226,101.7940",
       "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
-      "wiki": "https://en.wikipedia.org/wiki/Arena_of_Stars"
+      "wiki": "https://en.wikipedia.org/wiki/Arena_of_Stars",
+      "summary": "Hosts music concerts and shows most weekends."
     },
     {
       "kind": "shopping",
@@ -734,7 +745,8 @@
       "area": "Genting Highlands",
       "pos": "3.4254,101.7942",
       "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
-      "wiki": "https://en.wikipedia.org/wiki/First_World_Plaza"
+      "wiki": "https://en.wikipedia.org/wiki/First_World_Plaza",
+      "summary": "The First World Plaza has to be the coolest, if not the highest shopping destination in Malaysia."
     },
     {
       "kind": "food",
@@ -773,7 +785,8 @@
       "area": "Kuantan",
       "addr": "Jalan Besar",
       "pos": "3.8040,103.3275",
-      "source": "https://en.wikivoyage.org/wiki/Kuantan"
+      "source": "https://en.wikivoyage.org/wiki/Kuantan",
+      "summary": "A riverside observation tower overlooking the city and the Kuantan River."
     },
     {
       "kind": "shopping",
@@ -781,7 +794,8 @@
       "area": "Kuantan",
       "addr": "Jalan Tun Ismail",
       "pos": "3.8151,103.3300",
-      "source": "https://en.wikivoyage.org/wiki/Kuantan"
+      "source": "https://en.wikivoyage.org/wiki/Kuantan",
+      "summary": "It was among Kuantan's first batch of \"big\" shopping malls."
     },
     {
       "kind": "shopping",
@@ -789,154 +803,176 @@
       "area": "Kuantan",
       "addr": "Jalan Haji Abdul Rahman",
       "pos": "3.8046,103.3232",
-      "source": "https://en.wikivoyage.org/wiki/Kuantan"
+      "source": "https://en.wikivoyage.org/wiki/Kuantan",
+      "summary": "Anchored by The Store supermarket."
     },
     {
       "kind": "places",
       "name": "Gunung (Mount) Brinchang",
       "area": "Cameron Highlands",
       "pos": "4.5174,101.3831",
-      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+      "summary": "At 6,666 ft (2,032 m) above sea level, this is the highest point in Malaysia which is accessible by car."
     },
     {
       "kind": "places",
       "name": "Mossy Forest",
       "area": "Cameron Highlands",
       "pos": "4.5253,101.3805",
-      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+      "summary": "This reserve is unlike any other in peninsular Malaysia: its base is covered with a thick carpet of moss."
     },
     {
       "kind": "places",
       "name": "Parit Waterfall",
       "area": "Cameron Highlands",
       "pos": "4.4753,101.3815",
-      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+      "summary": "Terrible view, all the river is full of rubbish."
     },
     {
       "kind": "places",
       "name": "Robinson Waterfall",
       "area": "Cameron Highlands",
       "pos": "4.4647,101.3867",
-      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+      "summary": "The falls are a short distance from Tanah Rata."
     },
     {
       "kind": "places",
       "name": "Boh Tea Centre and Sg Palas Plantation",
       "area": "Cameron Highlands",
       "pos": "4.4484,101.4231",
-      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+      "summary": "Operated by Malaysia's largest tea company."
     },
     {
       "kind": "places",
       "name": "Sam Poh Temple",
       "area": "Cameron Highlands",
       "pos": "4.4885,101.3907",
-      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+      "summary": "Built in 1972, it is the 4th largest Buddhist temple in the country."
     },
     {
       "kind": "places",
       "name": "Time Tunnel – The Local Museum",
       "area": "Cameron Highlands",
       "pos": "4.4972,101.3952",
-      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+      "summary": "The Time Tunnel is Malaysia's first memorabilia \"museum\"."
     },
     {
       "kind": "places",
       "name": "Malaysian Agriculture Research and Development Institute (MARDI)",
       "area": "Cameron Highlands",
       "pos": "4.4679,101.3850",
-      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+      "summary": "Research and educational center."
     },
     {
       "kind": "activities",
       "name": "Trail 1",
       "area": "Cameron Highlands",
       "pos": "4.5046,101.3879",
-      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+      "summary": "The peak at 2,032 m, which can be reached by walking 'Trail 1' from Brinchang."
     },
     {
       "kind": "activities",
       "name": "Trail 2",
       "area": "Cameron Highlands",
       "pos": "4.4893,101.3911",
-      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+      "summary": "The trail merges later with Trail 3."
     },
     {
       "kind": "activities",
       "name": "Trail 3: Gunung Berembun",
       "area": "Cameron Highlands",
       "pos": "4.4828,101.3850",
-      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+      "summary": "The Gunung Berembun at 1,840 m is overgrown and offers little view over the valley."
     },
     {
       "kind": "activities",
       "name": "Trail 4: Parit Waterfall",
       "area": "Cameron Highlands",
       "pos": "4.4793,101.3828",
-      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+      "summary": "Easy and mostly paved trail to the Parit Waterfall, though as of May 2019 there were a few small fallen trees across the path."
     },
     {
       "kind": "activities",
       "name": "Trail 5",
       "area": "Cameron Highlands",
       "pos": "4.4703,101.3867",
-      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+      "summary": "Trail 5 merges with Trail 3 on the way up to Gunung Berembun or down to the golf course."
     },
     {
       "kind": "activities",
       "name": "Trail 6",
       "area": "Cameron Highlands",
       "pos": "4.4799,101.3851",
-      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+      "summary": "The one on tourist maps runs between Bharat Tea Plantation and the summit of Gunung Jasar, but the maps themselves say it's not well marked."
     },
     {
       "kind": "activities",
       "name": "Trail 7: Gunung Berembun",
       "area": "Cameron Highlands",
       "pos": "4.4693,101.3871",
-      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+      "summary": "The first 300 m are very overgrown (watch out for ticks)."
     },
     {
       "kind": "activities",
       "name": "Trail 8: Gunung Berembun",
       "area": "Cameron Highlands",
       "pos": "4.4641,101.3880",
-      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+      "summary": "Very difficult trail (climb?) until it merges with trail 3 and 7 to the summit of Gunung Berembun."
     },
     {
       "kind": "activities",
       "name": "Trail 9 and 9A: Bharat Plantations",
       "area": "Cameron Highlands",
       "pos": "4.4657,101.3858",
-      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+      "summary": "This trail is not recommended as robberies have been reported in 2016 (stopped apparently in 2017?) See #Stay Safe for more information."
     },
     {
       "kind": "activities",
       "name": "Trail 14: Gunung Irau",
       "area": "Cameron Highlands",
       "pos": "4.5254,101.3802",
-      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+      "summary": "Gunung Irau is the highest peak of the Cameron Highlands."
     },
     {
       "kind": "activities",
       "name": "Cameron Highlands Golf Course",
       "area": "Cameron Highlands",
       "pos": "4.4858,101.3805",
-      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+      "summary": "Highland towns surrounded by tea estates, vegetable farms and forest trails."
     },
     {
       "kind": "shopping",
       "name": "Open Air Market - Kea Farm",
       "area": "Cameron Highlands",
       "pos": "4.5035,101.4072",
-      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+      "summary": "Well-known place to get fresh vegetables and fruits including strawberries and sweet corn."
     },
     {
       "kind": "shopping",
       "name": "Night Market (Pasar Malam)",
       "area": "Cameron Highlands",
       "pos": "4.4946,101.3894",
-      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+      "summary": "Open on Friday and Saturday nights (open every day on holiday season and public holiday)."
     },
     {
       "kind": "shopping",
@@ -944,14 +980,16 @@
       "area": "Cameron Highlands",
       "addr": "75, Batu 43, Green Cow, Kea Farm, Brinchang",
       "pos": "4.5090,101.4085",
-      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+      "summary": "This farm has been around for ages."
     },
     {
       "kind": "shopping",
       "name": "Cactus Point",
       "area": "Cameron Highlands",
       "pos": "4.5016,101.4033",
-      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+      "summary": "Situated on a hill slope, this establishment sells practically every type of cactus imaginable."
     },
     {
       "kind": "shopping",
@@ -959,21 +997,24 @@
       "area": "Cameron Highlands",
       "addr": "Pekan Lama, Brinchang",
       "pos": "4.4950,101.3867",
-      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+      "summary": "This nursery has one of the best collections of cactus in Malaysia."
     },
     {
       "kind": "shopping",
       "name": "Rose Centre",
       "area": "Cameron Highlands",
       "pos": "4.5029,101.4122",
-      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+      "summary": "More than a 100 varieties of roses are grown here."
     },
     {
       "kind": "shopping",
       "name": "Big Red Strawberry Farm",
       "area": "Cameron Highlands",
       "pos": "4.4955,101.3866",
-      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+      "summary": "The Big Red Strawberry Farm is one of the largest Agro-Tourism Farms in Malaysia."
     },
     {
       "kind": "shopping",
@@ -981,7 +1022,8 @@
       "area": "Cameron Highlands",
       "addr": "43rd Milestone, Kea Farm, Brinchang",
       "pos": "4.5041,101.4111",
-      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+      "summary": "The Butterfly Garden and Butterfly Farm are next to each other."
     },
     {
       "kind": "food",
@@ -997,14 +1039,16 @@
       "area": "Genting Highlands",
       "addr": "Gohtong Jaya, 69000",
       "pos": "3.4006,101.7706",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "A place of worship where the entrance and decorative details reflect local religious traditions."
     },
     {
       "kind": "places",
       "name": "Cradle Rock",
       "area": "Genting Highlands",
       "pos": "3.4186,101.7896",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "Located along the road side along the road up to Resorts World Genting, this special large rock has been standing in a perfect balance on top of other rocks below."
     },
     {
       "kind": "places",
@@ -1012,7 +1056,8 @@
       "area": "Genting Highlands",
       "addr": "No. 1, Lot 3707, Jalan Jati 2, Gohtong Jaya",
       "pos": "3.3991,101.7665",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "The farm consists of strawberry farm, lavender garden, hydrangea garden and mushroom farm."
     },
     {
       "kind": "places",
@@ -1020,7 +1065,8 @@
       "area": "Genting Highlands",
       "addr": "Lot 6452, Genting View Resorts, KM 11-3, 69000",
       "pos": "3.3816,101.7734",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "A chance to see local plant life and explore the surrounding countryside."
     },
     {
       "kind": "places",
@@ -1028,21 +1074,24 @@
       "area": "Genting Highlands",
       "addr": "Level 1, SkyAvenue",
       "pos": "3.4249,101.7962",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "An extraordinary orchestra of audio, visual and motion graphics programming through a dynamic transformation of 1,001 winch balls suspended from a four-story high ceiling."
     },
     {
       "kind": "places",
       "name": "Talking Garden",
       "area": "Genting Highlands",
       "pos": "3.4214,101.7933",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "A small outdoor garden behind Genting SkyWorlds Hotel facing down towards Kuala Lumpur."
     },
     {
       "kind": "places",
       "name": "Tan Sri (Dr) Lim Goh Tong Memorial Hall",
       "area": "Genting Highlands",
       "pos": "3.4021,101.7756",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "The memorial park for the founder of Tan Sri Lim Goh Tong Resorts World Genting and Genting Berhad."
     },
     {
       "kind": "activities",
@@ -1050,7 +1099,8 @@
       "area": "Genting Highlands",
       "addr": "Genting Grand/Highlands Hotel",
       "pos": "3.4231,101.7923",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "It also houses the Genting Club for Genting Rewards Gold and above members."
     },
     {
       "kind": "activities",
@@ -1058,7 +1108,8 @@
       "area": "Genting Highlands",
       "addr": "Level 1-3, SkyAvenue",
       "pos": "3.4251,101.7969",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "The main casino area spans over two floors on 1st and 2nd floor."
     },
     {
       "kind": "activities",
@@ -1066,7 +1117,8 @@
       "area": "Genting Highlands",
       "addr": "Level 1, SkyAvenue",
       "pos": "3.4234,101.7959",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "This only theatre in Genting Highlands features an IMAX cinema."
     },
     {
       "kind": "activities",
@@ -1074,7 +1126,8 @@
       "area": "Genting Highlands",
       "addr": "First World Plaza",
       "pos": "3.4250,101.7937",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "Convention centre with various halls capable of hosting events, concerts and performances for up to 2,000 people."
     },
     {
       "kind": "activities",
@@ -1082,14 +1135,16 @@
       "area": "Genting Highlands",
       "addr": "Genting Grand Complex",
       "pos": "3.4237,101.7928",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "Show and concert venue with weekly performances from various shows and artists."
     },
     {
       "kind": "activities",
       "name": "Awana Bio Park",
       "area": "Genting Highlands",
       "pos": "3.3959,101.7854",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "Explore the virgin jungle of Genting Highlands through jungle trekking which are divided into three trails: biodiversity trail (2.7 km), conservation trail (800 m) and herb forest trail (1.7 km)."
     },
     {
       "kind": "activities",
@@ -1097,7 +1152,8 @@
       "area": "Genting Highlands",
       "addr": "Resorts World Awana",
       "pos": "3.3971,101.7795",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "18-hole golf course surrounded by lush greens and year-long crisp mountain breeze."
     },
     {
       "kind": "activities",
@@ -1105,7 +1161,8 @@
       "area": "Genting Highlands",
       "addr": "Level 4, SkyAvenue",
       "pos": "3.4250,101.7964",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "Mini Formula ride for children."
     },
     {
       "kind": "activities",
@@ -1113,7 +1170,8 @@
       "area": "Genting Highlands",
       "addr": "Level 3, First World Plaza",
       "pos": "3.4253,101.7952",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "A sports venue in the area. Check the event calendar and public session times."
     },
     {
       "kind": "activities",
@@ -1121,7 +1179,8 @@
       "area": "Genting Highlands",
       "addr": "Gohtong Jaya",
       "pos": "3.3979,101.7666",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "Centre for tennis, gymnasium, swimming pool, badminton, squash and tai chi."
     },
     {
       "kind": "activities",
@@ -1129,7 +1188,8 @@
       "area": "Genting Highlands",
       "addr": "Level 4, SkyAvenue",
       "pos": "3.4252,101.7966",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "An amusement centre with thrilling experiences which consists of 4D Trick Art Museum, Infinity, Jurassic Research Centre, Ripley's Believe It or Not!"
     },
     {
       "kind": "activities",
@@ -1137,14 +1197,16 @@
       "area": "Genting Highlands",
       "addr": "Level 2, First World Plaza",
       "pos": "3.4241,101.7942",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "Cross the boundaries of time, distance and physical limitations with cutting-edge virtual reality technology."
     },
     {
       "kind": "shopping",
       "name": "SkyAvenue",
       "area": "Genting Highlands",
       "pos": "3.4242,101.7958",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "This 4-story shopping mall features the SkyCasino and the upper station of Awana Skyway."
     },
     {
       "kind": "shopping",
@@ -1152,14 +1214,16 @@
       "area": "Genting Highlands",
       "addr": "Genting Grand Hotel, Highlands Hotel, Resort Hotel",
       "pos": "3.4231,101.7922",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "Experience the shopping experience at this shopping mall which spans over the three ground floor area of three hotels, namely Genting Grand, Highlands and Resort Hotel."
     },
     {
       "kind": "shopping",
       "name": "Awana SkyCentral",
       "area": "Genting Highlands",
       "pos": "3.4044,101.7832",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "This shopping mall houses more than 20 dining, retail and service outlets."
     },
     {
       "kind": "shopping",
@@ -1167,7 +1231,8 @@
       "area": "Genting Highlands",
       "addr": "KM13, Genting Highlands Resorts",
       "pos": "3.4033,101.7829",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "An outlet with various choices of designer fashions and sportswear, fine leather and luggage, houseware and home furnishings, accessories and jewelry, gifts and special items and shoes."
     },
     {
       "kind": "food",
@@ -1327,7 +1392,8 @@
       "area": "Tioman",
       "addr": "Salang Village",
       "pos": "2.8760,104.1545",
-      "source": "https://en.wikivoyage.org/wiki/Tioman"
+      "source": "https://en.wikivoyage.org/wiki/Tioman",
+      "summary": "Has two full-service dive shops, at Air Batang and Salang."
     },
     {
       "kind": "activities",
@@ -1335,7 +1401,8 @@
       "area": "Tioman",
       "addr": "Air Batang",
       "pos": "2.8453,104.1596",
-      "source": "https://en.wikivoyage.org/wiki/Tioman"
+      "source": "https://en.wikivoyage.org/wiki/Tioman",
+      "summary": "A base for water activities. Ask about local conditions and availability."
     },
     {
       "kind": "activities",
@@ -1343,7 +1410,8 @@
       "area": "Tioman",
       "addr": "Juara",
       "pos": "2.7971,104.2017",
-      "source": "https://en.wikivoyage.org/wiki/Tioman"
+      "source": "https://en.wikivoyage.org/wiki/Tioman",
+      "summary": "A small diving centre with limited equipment and good diving courses."
     },
     {
       "kind": "activities",
@@ -1351,7 +1419,8 @@
       "area": "Tioman",
       "addr": "Air Batang",
       "pos": "2.8380,104.1601",
-      "source": "https://en.wikivoyage.org/wiki/Tioman"
+      "source": "https://en.wikivoyage.org/wiki/Tioman",
+      "summary": "Dive with local guided Shamrock to explore underwater world."
     },
     {
       "kind": "activities",
@@ -1359,7 +1428,8 @@
       "area": "Tioman",
       "addr": "Lot 423A",
       "pos": "2.7882,104.2033",
-      "source": "https://en.wikivoyage.org/wiki/Tioman"
+      "source": "https://en.wikivoyage.org/wiki/Tioman",
+      "summary": "provides scuba diving courses including Open Water, Advanced Open Water, Nitrox, Rescue, Divemaster and Instructor."
     },
     {
       "kind": "activities",
@@ -1367,28 +1437,32 @@
       "area": "Tioman",
       "addr": "Juara",
       "pos": "2.7851,104.2036",
-      "source": "https://en.wikivoyage.org/wiki/Tioman"
+      "source": "https://en.wikivoyage.org/wiki/Tioman",
+      "summary": "A coastal stop for a shoreline walk and views across the water."
     },
     {
       "kind": "activities",
       "name": "Tekek – Juara jungle trek",
       "area": "Tioman",
       "pos": "2.8223,104.1658",
-      "source": "https://en.wikivoyage.org/wiki/Tioman"
+      "source": "https://en.wikivoyage.org/wiki/Tioman",
+      "summary": "Go around the power station fence on an uncleared path and spot the red and white plastic stripes knotted to the trees that mark the track."
     },
     {
       "kind": "activities",
       "name": "Waterfall trail",
       "area": "Tioman",
       "pos": "2.7770,104.1928",
-      "source": "https://en.wikivoyage.org/wiki/Tioman"
+      "source": "https://en.wikivoyage.org/wiki/Tioman",
+      "summary": "To reach the waterfalls, just follow a marked path for about 30 min."
     },
     {
       "kind": "activities",
       "name": "Juara Turtle Project",
       "area": "Tioman",
       "pos": "2.7818,104.2048",
-      "source": "https://en.wikivoyage.org/wiki/Tioman"
+      "source": "https://en.wikivoyage.org/wiki/Tioman",
+      "summary": "A conservation site focused on protecting sea turtles and their nesting habitat."
     },
     {
       "kind": "shopping",
@@ -1396,15 +1470,8 @@
       "area": "Tioman",
       "addr": "Lot 90, Tekek",
       "pos": "2.8167,104.1573",
-      "source": "https://en.wikivoyage.org/wiki/Tioman"
-    },
-    {
-      "kind": "shopping",
-      "name": "Bank Simpanan Nasional",
-      "area": "Tioman",
-      "addr": "Tekek",
-      "pos": "2.8193,104.1593",
-      "source": "https://en.wikivoyage.org/wiki/Tioman"
+      "source": "https://en.wikivoyage.org/wiki/Tioman",
+      "summary": "Chang or Skol beer, Heineken, Absolut Vodka, local gin or vodka, duty-free chocolate boxes."
     },
     {
       "kind": "food",
@@ -1537,7 +1604,8 @@
       "name": "Clock Tower",
       "area": "Fraser's Hill",
       "pos": "3.7122,101.7347",
-      "source": "https://en.wikivoyage.org/wiki/Fraser%27s_Hill"
+      "source": "https://en.wikivoyage.org/wiki/Fraser%27s_Hill",
+      "summary": "The clock tower was designed by Malaysian Landscape Architect Z."
     },
     {
       "kind": "food",
@@ -1567,5 +1635,6 @@
   "tastes": [
     "Ikan patin tempoyak",
     "Gulai asam rong"
-  ]
+  ],
+  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_PAHANG%20M%26G%202026.pdf#page=2"
 }

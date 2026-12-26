@@ -621,39 +621,48 @@
     {
       "kind": "places",
       "name": "Istana Jahar",
-      "image": "kotabharu3"
+      "image": "kotabharu3",
+      "summary": "A former Kelantan royal residence with displays on court traditions and ceremonies."
     },
     {
       "kind": "places",
-      "name": "Pantai Cahaya Bulan"
+      "name": "Pantai Cahaya Bulan",
+      "summary": "A coastal stop for a shoreline walk and views across the water."
     },
     {
       "kind": "places",
-      "name": "Gunung Stong State Park"
+      "name": "Gunung Stong State Park",
+      "summary": "An upland destination for hillside scenery and views of the surrounding landscape."
     },
     {
       "kind": "places",
-      "name": "Pantai Irama"
+      "name": "Pantai Irama",
+      "summary": "A coastal stop for a shoreline walk and views across the water."
     },
     {
       "kind": "places",
-      "name": "Gelanggang Seni"
+      "name": "Gelanggang Seni",
+      "summary": "A venue for traditional Kelantan performances and demonstrations of local games."
     },
     {
       "kind": "shopping",
-      "name": "Siti Khadijah Market"
+      "name": "Siti Khadijah Market",
+      "summary": "A local trading spot with stalls selling a changing selection of goods."
     },
     {
       "kind": "shopping",
-      "name": "Bazar Buluh Kubu"
+      "name": "Bazar Buluh Kubu",
+      "summary": "Browse local crafts and textiles and look for patterns associated with the region."
     },
     {
       "kind": "shopping",
-      "name": "Pasar Wakaf Che Yeh"
+      "name": "Pasar Wakaf Che Yeh",
+      "summary": "A local trading spot with stalls selling a changing selection of goods."
     },
     {
       "kind": "shopping",
-      "name": "Pasar Terapung Pulau Suri"
+      "name": "Pasar Terapung Pulau Suri",
+      "summary": "A local trading spot with stalls selling a changing selection of goods."
     },
     {
       "kind": "transport",
@@ -675,7 +684,8 @@
       "area": "Tumpat",
       "pos": "6.1316,102.2359",
       "source": "https://en.wikivoyage.org/wiki/Tumpat",
-      "wiki": "https://en.wikipedia.org/wiki/Kelantan_Islamic_Museum"
+      "wiki": "https://en.wikipedia.org/wiki/Kelantan_Islamic_Museum",
+      "summary": "Exhibits bring together objects and stories connected to the area’s heritage."
     },
     {
       "kind": "places",
@@ -683,7 +693,8 @@
       "area": "Tumpat",
       "pos": "6.1316,102.2371",
       "source": "https://en.wikivoyage.org/wiki/Tumpat",
-      "wiki": "https://en.wikipedia.org/wiki/Istana_Jahar"
+      "wiki": "https://en.wikipedia.org/wiki/Istana_Jahar",
+      "summary": "Museum of Royal Kelantanese Traditions, which contains interesting artifacts and exhibits for those interested in cultural history"
     },
     {
       "kind": "activities",
@@ -691,7 +702,8 @@
       "area": "Tumpat",
       "pos": "6.1238,102.2436",
       "source": "https://en.wikivoyage.org/wiki/Tumpat",
-      "wiki": "https://en.wikipedia.org/wiki/Sultan_Muhammad_IV_Stadium"
+      "wiki": "https://en.wikipedia.org/wiki/Sultan_Muhammad_IV_Stadium",
+      "summary": "A sports venue in the area. Check the event calendar and public session times."
     },
     {
       "kind": "transport",
@@ -705,14 +717,16 @@
       "name": "Muzium Kraftangan",
       "area": "Tumpat",
       "pos": "6.1320,102.2379",
-      "source": "https://en.wikivoyage.org/wiki/Tumpat"
+      "source": "https://en.wikivoyage.org/wiki/Tumpat",
+      "summary": "Browse local crafts and textiles and look for patterns associated with the region."
     },
     {
       "kind": "places",
       "name": "Muzium Negeri",
       "area": "Tumpat",
       "pos": "6.1249,102.2382",
-      "source": "https://en.wikivoyage.org/wiki/Tumpat"
+      "source": "https://en.wikivoyage.org/wiki/Tumpat",
+      "summary": "Exhibits bring together objects and stories connected to the area’s heritage."
     },
     {
       "kind": "places",
@@ -720,63 +734,72 @@
       "area": "Tumpat",
       "addr": "Jalan Hospital",
       "pos": "6.1319,102.2355",
-      "source": "https://en.wikivoyage.org/wiki/Tumpat"
+      "source": "https://en.wikivoyage.org/wiki/Tumpat",
+      "summary": "This is not just a memorial but a small museum, housed in a former bank building that was used by the Japanese as a secret police station when they occupied Malaya."
     },
     {
       "kind": "places",
       "name": "Muzium Diraja",
       "area": "Tumpat",
       "pos": "6.1322,102.2373",
-      "source": "https://en.wikivoyage.org/wiki/Tumpat"
+      "source": "https://en.wikivoyage.org/wiki/Tumpat",
+      "summary": "Royal Museum, which contains photos of the current and previous Sultans and such-like"
     },
     {
       "kind": "places",
       "name": "The Kampung Laut Mosque",
       "area": "Tumpat",
       "pos": "6.1544,102.2310",
-      "source": "https://en.wikivoyage.org/wiki/Tumpat"
+      "source": "https://en.wikivoyage.org/wiki/Tumpat",
+      "summary": "The Kampung Laut Mosque, of wooden construction, is said to date back to the 15th century, although it was greatly enlarged in the second half of the 19th century."
     },
     {
       "kind": "places",
       "name": "Wat Pothivihan",
       "area": "Tumpat",
       "pos": "6.1303,102.1374",
-      "source": "https://en.wikivoyage.org/wiki/Tumpat"
+      "source": "https://en.wikivoyage.org/wiki/Tumpat",
+      "summary": "A place of worship where the entrance and decorative details reflect local religious traditions."
     },
     {
       "kind": "places",
       "name": "Wat Mai Suwan Khiri",
       "area": "Tumpat",
       "pos": "6.1780,102.1884",
-      "source": "https://en.wikivoyage.org/wiki/Tumpat"
+      "source": "https://en.wikivoyage.org/wiki/Tumpat",
+      "summary": "Dragon boat & Standing Buddha),"
     },
     {
       "kind": "places",
       "name": "Wat Chonprachumthat",
       "area": "Tumpat",
       "pos": "6.1807,102.1997",
-      "source": "https://en.wikivoyage.org/wiki/Tumpat"
+      "source": "https://en.wikivoyage.org/wiki/Tumpat",
+      "summary": "A place of worship where the entrance and decorative details reflect local religious traditions."
     },
     {
       "kind": "places",
       "name": "Wat Machimarran Varran",
       "area": "Tumpat",
       "pos": "6.1862,102.1087",
-      "source": "https://en.wikivoyage.org/wiki/Tumpat"
+      "source": "https://en.wikivoyage.org/wiki/Tumpat",
+      "summary": "A place of worship where the entrance and decorative details reflect local religious traditions."
     },
     {
       "kind": "places",
       "name": "Wat Phothikyan Phutthaktham",
       "area": "Tumpat",
       "pos": "6.1091,102.3719",
-      "source": "https://en.wikivoyage.org/wiki/Tumpat"
+      "source": "https://en.wikivoyage.org/wiki/Tumpat",
+      "summary": "A place of worship where the entrance and decorative details reflect local religious traditions."
     },
     {
       "kind": "places",
       "name": "Kuan Yin temple facing the South China Sea nearby.",
       "area": "Tumpat",
       "pos": "6.1121,102.3795",
-      "source": "https://en.wikivoyage.org/wiki/Tumpat"
+      "source": "https://en.wikivoyage.org/wiki/Tumpat",
+      "summary": "Kuan Yin temple facing the South China Sea nearby."
     },
     {
       "kind": "shopping",
@@ -784,12 +807,19 @@
       "area": "Tumpat",
       "addr": "Lot 1828, Seksyen 17",
       "pos": "6.1144,102.2317",
-      "source": "https://en.wikivoyage.org/wiki/Tumpat"
+      "source": "https://en.wikivoyage.org/wiki/Tumpat",
+      "summary": "A supermarket for groceries and everyday travel supplies."
+    },
+    {
+      "kind": "food",
+      "name": "Pasar Siti Khadijah Food Court",
+      "area": "Kota Bharu"
     }
   ],
   "tastes": [
     "Nasi kerabu",
     "Ayam percik",
     "Akok"
-  ]
+  ],
+  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_Kelantan%20M%26G%202026.pdf#page=2"
 }

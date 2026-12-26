@@ -617,7 +617,8 @@
     {
       "kind": "places",
       "name": "Seri Menanti Royal Museum",
-      "image": "serimenanti0"
+      "image": "serimenanti0",
+      "summary": "A former royal residence built in timber, with sweeping rooflines and raised living quarters."
     },
     {
       "kind": "places",
@@ -626,51 +627,63 @@
       "addr": "Jalan Sungai Ujong, Bandar Seremban",
       "pos": "2.7179,101.9205",
       "source": "https://en.wikivoyage.org/wiki/Seremban",
-      "image": "negerisembilan18"
+      "image": "negerisembilan18",
+      "summary": "A great museum with a number of collections showing the history of Negeri Sembilan."
     },
     {
       "kind": "places",
-      "name": "Ulu Bendul Recreational Forest"
+      "name": "Ulu Bendul Recreational Forest",
+      "summary": "A riverside forest retreat at the foot of Gunung Angsi, with picnic areas and shaded trails."
     },
     {
       "kind": "places",
-      "name": "Pantai Teluk Kemang"
+      "name": "Pantai Teluk Kemang",
+      "summary": "A coastal stop for a shoreline walk and views across the water."
     },
     {
       "kind": "places",
-      "name": "Seremban Lake Garden"
+      "name": "Seremban Lake Garden",
+      "summary": "Paths through landscaped planting offer a quieter stop for a walk and photographs."
     },
     {
       "kind": "places",
-      "name": "Masjid Sri Sendayan"
+      "name": "Masjid Sri Sendayan",
+      "summary": "An active place of worship. Look for the prayer hall and its distinctive roofline from the public approach."
     },
     {
       "kind": "places",
-      "name": "Gunung Angsi"
+      "name": "Gunung Angsi",
+      "summary": "An upland destination for hillside scenery and views of the surrounding landscape."
     },
     {
       "kind": "places",
-      "name": "Rembau Crystal"
+      "name": "Rembau Crystal",
+      "summary": "A local craft centre focused on decorative crystal and glasswork."
     },
     {
       "kind": "places",
-      "name": "Jelita Ostrich Farm"
+      "name": "Jelita Ostrich Farm",
+      "summary": "A chance to see local plant life and explore the surrounding countryside."
     },
     {
       "kind": "places",
-      "name": "Pusat Edu-Ecotourism Sungai Menyala"
+      "name": "Pusat Edu-Ecotourism Sungai Menyala",
+      "summary": "A green space for exploring the local landscape and observing plants and wildlife."
     },
     {
       "kind": "shopping",
-      "name": "Mydin Mall Seremban 2"
+      "name": "Mydin Mall Seremban 2",
+      "summary": "An indoor shopping centre with retail outlets and places to eat."
     },
     {
       "kind": "shopping",
-      "name": "Pusat Kraftangan Negeri Sembilan, Seremban"
+      "name": "Pusat Kraftangan Negeri Sembilan, Seremban",
+      "summary": "Browse local crafts and textiles and look for patterns associated with the region."
     },
     {
       "kind": "shopping",
-      "name": "Nilai 3 Wholesale Centre"
+      "name": "Nilai 3 Wholesale Centre",
+      "summary": "A wholesale district known for fabrics, home furnishings and wedding supplies."
     },
     {
       "kind": "transport",
@@ -690,7 +703,8 @@
       "area": "Port Dickson",
       "pos": "2.5670,101.8220",
       "source": "https://en.wikivoyage.org/wiki/Port_Dickson",
-      "wiki": "https://en.wikipedia.org/wiki/Lukut_Fort_and_Museum"
+      "wiki": "https://en.wikipedia.org/wiki/Lukut_Fort_and_Museum",
+      "summary": "Raja Jumaat was a 19th-century Bugis warrior."
     },
     {
       "kind": "shopping",
@@ -698,7 +712,8 @@
       "area": "Seremban",
       "addr": "112, Persiaran S2 B1, Seremban 2",
       "pos": "2.7013,101.9120",
-      "source": "https://en.wikivoyage.org/wiki/Seremban"
+      "source": "https://en.wikivoyage.org/wiki/Seremban",
+      "summary": "It has more than 20 shops & western-style department store, AEON."
     },
     {
       "kind": "shopping",
@@ -706,40 +721,51 @@
       "area": "Seremban",
       "addr": "No. 20B, Jalan Lintang, 70200",
       "pos": "2.7221,101.9370",
-      "source": "https://en.wikivoyage.org/wiki/Seremban"
+      "source": "https://en.wikivoyage.org/wiki/Seremban",
+      "summary": "It has 2 anchor tenants: Parkson Grand, and Golden Screen Cinemas, which features 4 screens."
     },
     {
       "kind": "places",
       "name": "Army Museum Port Dickson",
       "area": "Port Dickson",
       "pos": "2.4965,101.8471",
-      "source": "https://en.wikivoyage.org/wiki/Port_Dickson"
+      "source": "https://en.wikivoyage.org/wiki/Port_Dickson",
+      "summary": "This museum is the latest attraction in Port Dickson."
     },
     {
       "kind": "places",
       "name": "Fort Kempas",
       "area": "Port Dickson",
       "pos": "2.4504,102.0149",
-      "source": "https://en.wikivoyage.org/wiki/Port_Dickson"
+      "source": "https://en.wikivoyage.org/wiki/Port_Dickson",
+      "summary": "Next his grave are the famous stone inscriptions or \"Batu Bersurat\" which depict his struggle and victory."
     },
     {
       "kind": "activities",
       "name": "Blue Lagoon",
       "area": "Port Dickson",
       "pos": "2.4150,101.8559",
-      "source": "https://en.wikivoyage.org/wiki/Port_Dickson"
+      "source": "https://en.wikivoyage.org/wiki/Port_Dickson",
+      "summary": "The Blue Lagoon lies about 15 km from Port Dickson town which provides a breathtaking view of the surrounding greenery and the blue open sea and having fun in the sun."
     },
     {
       "kind": "places",
       "name": "Mount Tampin",
       "area": "Tampin",
       "pos": "2.5040,102.2147",
-      "source": "https://en.wikivoyage.org/wiki/Tampin"
+      "source": "https://en.wikivoyage.org/wiki/Tampin",
+      "summary": "An upland destination for hillside scenery and views of the surrounding landscape."
+    },
+    {
+      "kind": "food",
+      "name": "Pasar Besar Seremban Food Court",
+      "area": "Seremban"
     }
   ],
   "tastes": [
     "Apam Johol",
     "Masak lemak cili api",
     "Rendang maman"
-  ]
+  ],
+  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MAPN9_EN.pdf#page=2"
 }

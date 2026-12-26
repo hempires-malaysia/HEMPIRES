@@ -622,7 +622,8 @@
     {
       "kind": "places",
       "name": "Zahir Mosque",
-      "image": "kedah5"
+      "image": "kedah5",
+      "summary": "An active place of worship. Look for the prayer hall and its distinctive roofline from the public approach."
     },
     {
       "kind": "activities",
@@ -631,35 +632,43 @@
       "pos": "6.3864,99.6624",
       "source": "https://en.wikivoyage.org/wiki/Langkawi",
       "wiki": "https://en.wikipedia.org/wiki/Langkawi_Sky_Bridge",
-      "image": "spotee36b8d84be8"
+      "image": "spotee36b8d84be8",
+      "summary": "A curved pedestrian bridge high above the forest on Gunung Mat Cincang."
     },
     {
       "kind": "places",
-      "name": "Langkawi Sky Bridge"
+      "name": "Langkawi Sky Bridge",
+      "summary": "A curved pedestrian bridge high above the forest on Gunung Mat Cincang."
     },
     {
       "kind": "places",
-      "name": "Bujang Valley Archaeological Museum"
+      "name": "Bujang Valley Archaeological Museum",
+      "summary": "Archaeological displays and temple remains trace early trading communities in the valley."
     },
     {
       "kind": "places",
-      "name": "Gunung Jerai"
+      "name": "Gunung Jerai",
+      "summary": "An upland destination for hillside scenery and views of the surrounding landscape."
     },
     {
       "kind": "places",
-      "name": "Kilim Karst Geoforest Park"
+      "name": "Kilim Karst Geoforest Park",
+      "summary": "Limestone cliffs frame mangrove channels that visitors can explore by boat."
     },
     {
       "kind": "shopping",
-      "name": "Aman Central"
+      "name": "Aman Central",
+      "summary": "An indoor shopping centre with retail outlets and places to eat."
     },
     {
       "kind": "shopping",
-      "name": "Pekan Rabu"
+      "name": "Pekan Rabu",
+      "summary": "Browse local crafts and textiles and look for patterns associated with the region."
     },
     {
       "kind": "shopping",
-      "name": "Kuah duty free shops"
+      "name": "Kuah duty free shops",
+      "summary": "A border shopping stop. Check customs allowances before buying."
     },
     {
       "kind": "transport",
@@ -679,7 +688,8 @@
       "area": "Alor Setar",
       "pos": "6.1188,100.3656",
       "source": "https://en.wikivoyage.org/wiki/Alor_Setar",
-      "wiki": "https://en.wikipedia.org/wiki/Kedah_State_Art_Gallery"
+      "wiki": "https://en.wikipedia.org/wiki/Kedah_State_Art_Gallery",
+      "summary": "The Kedah State Art Gallery was set up with the objective of fostering interest in and an appreciation of art in the state."
     },
     {
       "kind": "places",
@@ -687,7 +697,8 @@
       "area": "Alor Setar",
       "pos": "6.1245,100.3673",
       "source": "https://en.wikivoyage.org/wiki/Alor_Setar",
-      "wiki": "https://en.wikipedia.org/wiki/Alor_Setar_Tower"
+      "wiki": "https://en.wikipedia.org/wiki/Alor_Setar_Tower",
+      "summary": "Located in the heart of Alor Setar, this tower, standing at 165.5 metres tall, is a prominent and modern landmark that signifies the rapid development in the state of Kedah."
     },
     {
       "kind": "transport",
@@ -702,35 +713,40 @@
       "name": "Wat Nikrodharam",
       "area": "Alor Setar",
       "pos": "6.1255,100.3717",
-      "source": "https://en.wikivoyage.org/wiki/Alor_Setar"
+      "source": "https://en.wikivoyage.org/wiki/Alor_Setar",
+      "summary": "The capital's biggest, most prominent, and most architecturally impressive Buddhist temple complex strategically located in downtown Alor Setar."
     },
     {
       "kind": "places",
       "name": "Balai Nobat (Nobat Gallery)",
       "area": "Alor Setar",
       "pos": "6.1210,100.3666",
-      "source": "https://en.wikivoyage.org/wiki/Alor_Setar"
+      "source": "https://en.wikivoyage.org/wiki/Alor_Setar",
+      "summary": "This building houses the sacred instruments of the Royal orchestra, played only during royal ceremonies such as inaugurations, weddings and funerals."
     },
     {
       "kind": "places",
       "name": "Balai Besar (Royal Hall)",
       "area": "Alor Setar",
       "pos": "6.1198,100.3665",
-      "source": "https://en.wikivoyage.org/wiki/Alor_Setar"
+      "source": "https://en.wikivoyage.org/wiki/Alor_Setar",
+      "summary": "Located towards the back of the Kota Star Palace complex is the Balai Besar."
     },
     {
       "kind": "places",
       "name": "Kota Kuala Kedah (Kuala Kedah Fort)",
       "area": "Alor Setar",
       "pos": "6.1089,100.2873",
-      "source": "https://en.wikivoyage.org/wiki/Alor_Setar"
+      "source": "https://en.wikivoyage.org/wiki/Alor_Setar",
+      "summary": "Kota Kuala Kedah at the mouth of the Kedah River is also known as Kota Kuala Bahang."
     },
     {
       "kind": "places",
       "name": "Muzium Padi",
       "area": "Alor Setar",
       "pos": "6.1914,100.3260",
-      "source": "https://en.wikivoyage.org/wiki/Alor_Setar"
+      "source": "https://en.wikivoyage.org/wiki/Alor_Setar",
+      "summary": "The main attraction within the museum is the rotating deck, showcasing a large 360-degree mural depicting the four phases from planting to harvesting."
     },
     {
       "kind": "shopping",
@@ -738,7 +754,8 @@
       "area": "Alor Setar",
       "addr": "Jalan Tunku Ibrahim, Bandar",
       "pos": "6.1179,100.3700",
-      "source": "https://en.wikivoyage.org/wiki/Alor_Setar"
+      "source": "https://en.wikivoyage.org/wiki/Alor_Setar",
+      "summary": "The major shopping complex in Alor Setar."
     },
     {
       "kind": "shopping",
@@ -746,21 +763,24 @@
       "area": "Alor Setar",
       "addr": "Jalan Teluk Wanjah",
       "pos": "6.1228,100.3732",
-      "source": "https://en.wikivoyage.org/wiki/Alor_Setar"
+      "source": "https://en.wikivoyage.org/wiki/Alor_Setar",
+      "summary": "Another major shopping spot in Alor Setar."
     },
     {
       "kind": "places",
       "name": "Telaga Tujuh Waterfalls aka Seven Wells",
       "area": "Langkawi",
       "pos": "6.3818,99.6729",
-      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+      "source": "https://en.wikivoyage.org/wiki/Langkawi",
+      "summary": "This waterfall is named after the seven natural pools along its path."
     },
     {
       "kind": "places",
       "name": "Gunung Raya",
       "area": "Langkawi",
       "pos": "6.3689,99.8185",
-      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+      "source": "https://en.wikivoyage.org/wiki/Langkawi",
+      "summary": "The tallest mountain on the island, at 881m, in a rainforest habitat."
     },
     {
       "kind": "places",
@@ -768,42 +788,48 @@
       "area": "Langkawi",
       "addr": "Jalan Datai, Mk. Ayer Hangat",
       "pos": "6.4023,99.7123",
-      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+      "source": "https://en.wikivoyage.org/wiki/Langkawi",
+      "summary": "Over 1,000 crocodiles and alligators."
     },
     {
       "kind": "places",
       "name": "Laman Padi Rice Garden",
       "area": "Langkawi",
       "pos": "6.2986,99.7225",
-      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+      "source": "https://en.wikivoyage.org/wiki/Langkawi",
+      "summary": "Rice fields and nice landscaping."
     },
     {
       "kind": "places",
       "name": "Taman Lagenda",
       "area": "Langkawi",
       "pos": "6.3111,99.8545",
-      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+      "source": "https://en.wikivoyage.org/wiki/Langkawi",
+      "summary": "Beautiful garden on 50 acres (20 hectares), designed based on Langkawi heritage."
     },
     {
       "kind": "places",
       "name": "Underwater World",
       "area": "Langkawi",
       "pos": "6.2880,99.7289",
-      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+      "source": "https://en.wikivoyage.org/wiki/Langkawi",
+      "summary": "Try to attend the feeding times."
     },
     {
       "kind": "places",
       "name": "Eagle Square",
       "area": "Langkawi",
       "pos": "6.3088,99.8514",
-      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+      "source": "https://en.wikivoyage.org/wiki/Langkawi",
+      "summary": "The square, featuring a giant eagle statue, is beautifully landscaped with scenic ponds, bridges and covered terraces and is especially beautiful when illuminated at night."
     },
     {
       "kind": "places",
       "name": "Oriental Village",
       "area": "Langkawi",
       "pos": "6.3710,99.6721",
-      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+      "source": "https://en.wikivoyage.org/wiki/Langkawi",
+      "summary": "Asian-themed village featuring restaurants, an exotic snake charmer, jugglers, silat displays, traditional music, kite flying demonstrations, palmistry, portrait painting and ZON free duty shop."
     },
     {
       "kind": "places",
@@ -811,7 +837,8 @@
       "area": "Langkawi",
       "addr": "Jalan Ayer Hangat",
       "pos": "6.3873,99.8619",
-      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+      "source": "https://en.wikivoyage.org/wiki/Langkawi",
+      "summary": "A green space for exploring the local landscape and observing plants and wildlife."
     },
     {
       "kind": "activities",
@@ -819,70 +846,80 @@
       "area": "Langkawi",
       "addr": "Lot67, Jl Pantai Cenang",
       "pos": "6.3164,99.7245",
-      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+      "source": "https://en.wikivoyage.org/wiki/Langkawi",
+      "summary": "Morac International Karting features a 1,000-m track."
     },
     {
       "kind": "activities",
       "name": "Golf at The Els Club Teluk Datai",
       "area": "Langkawi",
       "pos": "6.4263,99.6859",
-      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+      "source": "https://en.wikivoyage.org/wiki/Langkawi",
+      "summary": "There is a world-class, 18-hole golf course designed by Ernie Els near the Datai resort."
     },
     {
       "kind": "activities",
       "name": "Pantai Cenang",
       "area": "Langkawi",
       "pos": "6.2958,99.7224",
-      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+      "source": "https://en.wikivoyage.org/wiki/Langkawi",
+      "summary": "A coastal stop for a shoreline walk and views across the water."
     },
     {
       "kind": "activities",
       "name": "Pantai Tengah",
       "area": "Langkawi",
       "pos": "6.2817,99.7294",
-      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+      "source": "https://en.wikivoyage.org/wiki/Langkawi",
+      "summary": "A coastal stop for a shoreline walk and views across the water."
     },
     {
       "kind": "activities",
       "name": "Pantai Kok",
       "area": "Langkawi",
       "pos": "6.3665,99.6796",
-      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+      "source": "https://en.wikivoyage.org/wiki/Langkawi",
+      "summary": "A coastal stop for a shoreline walk and views across the water."
     },
     {
       "kind": "activities",
       "name": "Tanjung Rhu",
       "area": "Langkawi",
       "pos": "6.4575,99.8244",
-      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+      "source": "https://en.wikivoyage.org/wiki/Langkawi",
+      "summary": "Northernmost tip of the island."
     },
     {
       "kind": "activities",
       "name": "Datai Bay Beach",
       "area": "Langkawi",
       "pos": "6.4280,99.6737",
-      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+      "source": "https://en.wikivoyage.org/wiki/Langkawi",
+      "summary": "A coastal stop for a shoreline walk and views across the water."
     },
     {
       "kind": "activities",
       "name": "Burau Bay",
       "area": "Langkawi",
       "pos": "6.3648,99.6693",
-      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+      "source": "https://en.wikivoyage.org/wiki/Langkawi",
+      "summary": "Beach lined with rocky outcrops located on the West Coast of Langkawi."
     },
     {
       "kind": "activities",
       "name": "Pantai Pasir Hitam",
       "area": "Langkawi",
       "pos": "6.4277,99.7949",
-      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+      "source": "https://en.wikivoyage.org/wiki/Langkawi",
+      "summary": "A coastal stop for a shoreline walk and views across the water."
     },
     {
       "kind": "activities",
       "name": "Pantai Pasir Tengkorak",
       "area": "Langkawi",
       "pos": "6.4306,99.7265",
-      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+      "source": "https://en.wikivoyage.org/wiki/Langkawi",
+      "summary": "A coastal stop for a shoreline walk and views across the water."
     },
     {
       "kind": "shopping",
@@ -890,21 +927,24 @@
       "area": "Langkawi",
       "addr": "A-14-15 Pokok Asam, Kuah",
       "pos": "6.3272,99.8384",
-      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+      "source": "https://en.wikivoyage.org/wiki/Langkawi",
+      "summary": "One of the largest duty-free shopping complexes in Langkawi."
     },
     {
       "kind": "shopping",
       "name": "The Zon Duty-Free Shopping Complex",
       "area": "Langkawi",
       "pos": "6.2871,99.7294",
-      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+      "source": "https://en.wikivoyage.org/wiki/Langkawi",
+      "summary": "Cheap place to buy cigars, cigarettes, alcoholic beverages, clothing, electronics, chocolates, and biscuits."
     },
     {
       "kind": "shopping",
       "name": "Kompleks Budaya Kraf",
       "area": "Langkawi",
       "pos": "6.4204,99.7804",
-      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+      "source": "https://en.wikivoyage.org/wiki/Langkawi",
+      "summary": "Enormous handicrafts centre built in neo-Islamic style."
     },
     {
       "kind": "food",
@@ -955,5 +995,6 @@
   "tastes": [
     "Laksa Kedah",
     "Pek nga"
-  ]
+  ],
+  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_KEDAH%20M%26G%202026.pdf#page=2"
 }

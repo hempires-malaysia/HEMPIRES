@@ -265,12 +265,14 @@
       "pos": "2.9361,101.6890",
       "source": "https://en.wikivoyage.org/wiki/Putrajaya",
       "wiki": "https://en.wikipedia.org/wiki/Putra_Mosque",
-      "image": "putrajaya1"
+      "image": "putrajaya1",
+      "summary": "Pretty in pink, this mosque built in 1999 has a capacity of 15,000 worshippers and its 116-meter minaret is the tallest in Southeast Asia."
     },
     {
       "kind": "places",
       "name": "Putrajaya Lake",
-      "image": "putrajaya15"
+      "image": "putrajaya15",
+      "summary": "A waterside destination with views across the water and nearby landmarks."
     },
     {
       "kind": "places",
@@ -279,39 +281,48 @@
       "pos": "2.9383,101.6922",
       "source": "https://en.wikivoyage.org/wiki/Putrajaya",
       "wiki": "https://en.wikipedia.org/wiki/Perdana_Putra",
-      "image": "putrajaya0"
+      "image": "putrajaya0",
+      "summary": "The gargantuan complex of the Prime Minister's Office."
     },
     {
       "kind": "places",
-      "name": "Putrajaya Botanical Garden"
+      "name": "Putrajaya Botanical Garden",
+      "summary": "Paths through landscaped planting offer a quieter stop for a walk and photographs."
     },
     {
       "kind": "places",
-      "name": "Putrajaya Wetlands Park"
+      "name": "Putrajaya Wetlands Park",
+      "summary": "A green space for exploring the local landscape and observing plants and wildlife."
     },
     {
       "kind": "places",
-      "name": "Seri Wawasan Bridge"
+      "name": "Seri Wawasan Bridge",
+      "summary": "A crossing with views of the surrounding landscape and a distinctive structural profile."
     },
     {
       "kind": "places",
-      "name": "Moroccan Pavilion"
+      "name": "Moroccan Pavilion",
+      "summary": "A garden pavilion showcasing intricate geometric tilework and carved details."
     },
     {
       "kind": "places",
-      "name": "Tuanku Mizan Zainal Abidin Mosque"
+      "name": "Tuanku Mizan Zainal Abidin Mosque",
+      "summary": "An active place of worship. Look for the prayer hall and its distinctive roofline from the public approach."
     },
     {
       "kind": "shopping",
-      "name": "Alamanda Putrajaya"
+      "name": "Alamanda Putrajaya",
+      "summary": "An indoor shopping centre with retail outlets and places to eat."
     },
     {
       "kind": "shopping",
-      "name": "Souq Putrajaya"
+      "name": "Souq Putrajaya",
+      "summary": "A lakeside shopping arcade beside Putra Mosque with food and souvenir outlets."
     },
     {
       "kind": "shopping",
-      "name": "Ayer@8"
+      "name": "Ayer@8",
+      "summary": "A waterside destination with views across the water and nearby landmarks."
     },
     {
       "kind": "transport",
@@ -331,7 +342,8 @@
       "area": "Putrajaya",
       "pos": "2.8950,101.6767",
       "source": "https://en.wikivoyage.org/wiki/Putrajaya",
-      "wiki": "https://en.wikipedia.org/wiki/Putrajaya_International_Convention_Centre"
+      "wiki": "https://en.wikipedia.org/wiki/Putrajaya_International_Convention_Centre",
+      "summary": "At the end of the Putrajaya Boulevard, this showcase squashed UFO of a building, designed to resemble a Malay belt buckle, was built for the Organization of Islamic Countries conference in 2003."
     },
     {
       "kind": "places",
@@ -339,7 +351,8 @@
       "area": "Putrajaya",
       "pos": "2.9516,101.6896",
       "source": "https://en.wikivoyage.org/wiki/Putrajaya",
-      "wiki": "https://en.wikipedia.org/wiki/Seri_Perdana"
+      "wiki": "https://en.wikipedia.org/wiki/Seri_Perdana",
+      "summary": "Enormous official residence of the Prime Minister of Malaysia."
     },
     {
       "kind": "places",
@@ -347,7 +360,8 @@
       "area": "Putrajaya",
       "pos": "2.9257,101.6922",
       "source": "https://en.wikivoyage.org/wiki/Putrajaya",
-      "wiki": "https://en.wikipedia.org/wiki/Wisma_Putra"
+      "wiki": "https://en.wikipedia.org/wiki/Wisma_Putra",
+      "summary": "Houses the Malaysian Foreign Ministry."
     },
     {
       "kind": "places",
@@ -356,7 +370,8 @@
       "addr": "Presint 2",
       "pos": "2.9234,101.6826",
       "source": "https://en.wikivoyage.org/wiki/Putrajaya",
-      "wiki": "https://en.wikipedia.org/wiki/Millennium_Monument_(Malaysia)"
+      "wiki": "https://en.wikipedia.org/wiki/Millennium_Monument_(Malaysia)",
+      "summary": "68-m pillar in the shape of a hibiscus flower, with a walkway around it documenting the history of Malaysia."
     },
     {
       "kind": "places",
@@ -364,7 +379,8 @@
       "area": "Putrajaya",
       "addr": "Presint 1",
       "pos": "2.9408,101.6976",
-      "source": "https://en.wikivoyage.org/wiki/Putrajaya"
+      "source": "https://en.wikivoyage.org/wiki/Putrajaya",
+      "summary": "Pleasantly landscaped (and usually very quiet) hilltop park connecting the Shangri-La towards the Putra Perdana building, with some of the best views in town."
     },
     {
       "kind": "activities",
@@ -372,7 +388,8 @@
       "area": "Putrajaya",
       "addr": "Precinct 5",
       "pos": "2.8975,101.6866",
-      "source": "https://en.wikivoyage.org/wiki/Putrajaya"
+      "source": "https://en.wikivoyage.org/wiki/Putrajaya",
+      "summary": "An equestrian venue for horse riding and related activities."
     },
     {
       "kind": "food",
@@ -433,5 +450,6 @@
   "tastes": [
     "Satay",
     "Nasi lemak"
-  ]
+  ],
+  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MAPPUTRA_EN.pdf#page=2"
 }

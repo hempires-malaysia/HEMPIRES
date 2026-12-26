@@ -77,7 +77,7 @@ export async function renderState({slug,root,request,esc,photo}){
     </nav>
     <div class="guide-main">
       <section class="guide-overview">
-        <div><h2>About ${name}</h2><p>${esc(d.about)}</p>${references()}<a class="all-stops" href="#map">Explore ${d.directory.length} stops on the map →</a></div>
+        <div><h2>About ${name}</h2><p>${esc(d.about)}</p>${references()}<a class="all-stops" href="#map">View the ${name} map →</a></div>
         <aside>${stat('pin',d.territory?'Main city':'Capital',esc(d.capital))}${stat('culture','Population',d.population.toLocaleString('en-GB'),'As at '+d.year)}${stat('area','Area','≈ '+Math.round(d.area).toLocaleString('en-GB')+' km²')}</aside>
       </section>
       <section class="guide-detail" aria-live="polite" hidden></section>
@@ -100,40 +100,54 @@ const toggle=nav.querySelector('button'),more=nav.querySelector('#guide-more')
   nav.addEventListener('keydown',e=>{
     if(e.key==='Escape'&&!more.hasAttribute('inert')){expand(false);toggle.focus()}
   })
-const kinds={places:'Sights',activities:'Activities',shopping:'Shopping',transport:'Transport',food:'Food'}
+  const kinds={places:'Sights',activities:'Activities',shopping:'Shopping',transport:'Transport',food:'Food'}
   const directory=d.directory||[]
   const sectionFor={
-    history:/museum|fort\b|memorial|heritage|historic|muzium|mausoleum|cemetery|war |kota /i,
+    history:/museum|fort\b|memorial|heritage|historic|muzium|mausoleum|cemetery|war |perdana putra|millennium monument|kota /i,
     architecture:/mosque|masjid|church|temple|palace|istana|cathedral|bridge|tower|pagoda|kuil|hall|gurdwara/i,
-    culture:/gallery|galeri|cultural|arts? |craft|batik|theatre|village|kampung|market|pasar|temple/i
+    culture:/moroccan pavilion|souq putrajaya|kraftangan|royal museum|padang besar arcade|gallery|galeri|cultural|arts? |craft|batik|theatre|village|kampung|market|pasar|temple/i
   }
   const explorer=document.createElement('section')
   explorer.className='guide-block directory'
   detail.after(explorer)
   const field=(item)=>[item.name,item.addr,item.area,kinds[item.kind]].join(' ').toLowerCase()
   function browse(key){
-    const filter=sectionFor[key]
-    let items=directory.filter(x=>key==='map'||x.kind===key||(key==='places'&&x.kind==='activities')||
+    explorer.classList.toggle('compact-stops',key!=='transport')
+    if(key==='map'){
+      explorer.hidden=false
+      explorer.innerHTML=`<div class="guide-row"><h2>Map of ${name}</h2>${source(d.mapUrl,'Open full PDF ↗')}</div>
+        <a class="map-sheet" target="_blank" rel="noopener noreferrer" href="${esc(d.mapUrl)}"><img src="/guides/map-${slug}.webp" alt="Tourism Malaysia map of ${name}"></a>
+        <div class="guide-refs">Map © Tourism Malaysia · ${source(d.mapUrl,'Map & Guide'+(slug==='labuan'?' (Mandarin)':''))} · Open the PDF to zoom in.</div>`
+      return
+    }
+    const filter=Object.hasOwn(sectionFor,key)?sectionFor[key]:null
+    let items=directory.filter(x=>x.kind===key||(key==='places'&&x.kind==='activities')||
       (filter&&['places','activities','shopping'].includes(x.kind)&&filter.test(x.name)))
-    const tastes=key==='food'?d.tastes||[]:[]
-    explorer.hidden=!items.length&&!tastes.length
+
+    explorer.hidden=!items.length
     explorer.replaceChildren()
     if(explorer.hidden)return
     const areas=[...new Set(items.map(x=>x.area).filter(Boolean))].sort()
     const select=(label,values)=>values.length>1?`<select aria-label="${label}"><option value="">${label}</option>${values.map(([v,t])=>`<option value="${esc(v)}">${esc(t)}</option>`).join('')}</select>`:''
-    explorer.innerHTML=`<h2>${filter?'Related stops':key==='food'?'Where to eat':key==='map'?'Map directory':labels[key]||title(key)} · ${name}</h2>
-      ${tastes.length?`<p>Look for ${tastes.map(x=>source('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(x+', '+d.name+', Malaysia'),x)).join(' · ')}</p>`:''}
+    explorer.innerHTML=`<h2>${key==='history'?'Related Stops':key==='food'?'Where to Eat':labels[key]||title(key)} · ${name}</h2>
+
       <div class="find-stops"><input type="search" aria-label="Find a stop" placeholder="Search names, towns or streets">
       <div class="by-kind">${select('All categories',Object.entries(kinds).filter(([k])=>items.some(x=>x.kind===k)))}</div>
       <div class="by-area">${select('All areas',areas.map(x=>[x,x]))}</div><output></output></div>
       <div class="stops"></div><button type="button">Show more stops</button>
-      <div class="guide-refs">Regional guide · ${source(d.sources.tourism,'Tourism Malaysia')} · Directory adapted from linked Wikivoyage contributors (${source('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA 4.0')}). Check opening hours and exact locations before visiting. Regional images illustrate the area.</div>`
+      <div class="guide-refs">Regional guide · ${source(d.sources.tourism,'Tourism Malaysia')} · Directory adapted from linked Wikivoyage contributors (${source('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA 4.0')}). ${[...new Set(items.map(x=>x.source).filter(Boolean))].map(url=>source(url,decodeURIComponent(url.split("/").pop()).replaceAll("_"," "))).join(" · ")}. Check opening hours and exact locations before visiting. ${key==='transport'?'Regional images illustrate the area.':''}</div>`
     const find=q=>explorer.querySelector(q),grid=find('.stops'),next=find('button')
     function tile(x,i){
       const transit=x.kind==='transport'
       const affiliate=transit&&d.visitor.transport.find(a=>a.name===x.name)?.affiliateUrl
       const query=encodeURIComponent(x.pos||[x.name,x.area,d.name,'Malaysia'].filter(Boolean).join(', '))
       const maps='https://www.google.com/maps/'+(transit?'dir/?api=1&destination=':'search/?api=1&query=')+query
+      if(!transit){
+        const read=x.wiki||x.source||d.sources.tourism
+        return `<article class="stop"><div class="stop-copy"><h3>${esc(x.name)}</h3>
+          ${key==='history'||key==='food'?'':'<p>'+esc(x.summary)+'</p>'}</div>
+          <div class="stop-actions">${key==='history'?source(read,'Read More'):''}${source(maps,'View Map')}</div></article>`
+      }
       const regional=[d.hero,...d.topics.filter(t=>t.id!=='food').map(t=>t.image)]
       const pic=x.image||(x.kind==='food'?d.topics.find(t=>t.id==='food').image:regional[i%regional.length])
       return `<article class="stop"><div class="stop-picture"><img loading="lazy" src="${image(pic)}" alt="${x.image?esc(x.name):''}"><small>${x.image?kinds[x.kind]:name+' · Regional image'}</small></div>

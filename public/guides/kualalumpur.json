@@ -658,7 +658,8 @@
       "pos": "3.1578,101.7117",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
       "wiki": "https://en.wikipedia.org/wiki/Petronas_Towers",
-      "image": "spot7436a0808f6d"
+      "image": "spot7436a0808f6d",
+      "summary": "Twin skyscrapers linked by a skybridge above the KLCC precinct."
     },
     {
       "kind": "places",
@@ -667,13 +668,15 @@
       "pos": "3.1556,101.7150",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
       "wiki": "https://en.wikipedia.org/wiki/KLCC_Park",
-      "image": "spot5e1254e2a357"
+      "image": "spot5e1254e2a357",
+      "summary": "A landscaped park beneath the twin towers with lakeside paths and views of the city skyline."
     },
     {
       "kind": "shopping",
       "name": "Bukit Bintang",
       "wiki": "https://en.wikipedia.org/wiki/Bukit_Bintang",
-      "image": "spot36f864e1bd3c"
+      "image": "spot36f864e1bd3c",
+      "summary": "A walkable shopping district where large malls line Jalan Bukit Bintang."
     },
     {
       "kind": "transport",
@@ -692,7 +695,8 @@
       "pos": "3.1340,101.6934",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Brickfields",
       "wiki": "https://en.wikipedia.org/wiki/Sri_Kandaswamy_Kovil,_Brickfields",
-      "image": "spot6e5aee69411d"
+      "image": "spot6e5aee69411d",
+      "summary": "Opened in 1890 this Tamil temple is in at the eastern end of Jalan Scott."
     },
     {
       "kind": "places",
@@ -702,7 +706,8 @@
       "pos": "3.1528,101.7039",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
       "wiki": "https://en.wikipedia.org/wiki/Kuala_Lumpur_Tower",
-      "image": "spot866728ad6c59"
+      "image": "spot866728ad6c59",
+      "summary": "For a free bonus, check out the wonderfully bombastic free film on the tower's construction, screened in a little cinema on the tower ground floor."
     },
     {
       "kind": "places",
@@ -711,7 +716,8 @@
       "pos": "3.1489,101.6960",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
       "wiki": "https://en.wikipedia.org/wiki/Jamek_Mosque",
-      "image": "spota6a39fa7bb71"
+      "image": "spota6a39fa7bb71",
+      "summary": "It's at the convergence of the Klang and Gombak rivers."
     },
     {
       "kind": "places",
@@ -720,7 +726,8 @@
       "pos": "3.1488,101.6936",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
       "wiki": "https://en.wikipedia.org/wiki/Independence_Square_(Kuala_Lumpur)",
-      "image": "spotd4ac8abff6d5"
+      "image": "spotd4ac8abff6d5",
+      "summary": "The former parade ground opposite the Sultan Abdul Samad Building marks a key site in Malaysia’s independence story."
     },
     {
       "kind": "places",
@@ -730,7 +737,8 @@
       "pos": "3.1486,101.6944",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
       "wiki": "https://en.wikipedia.org/wiki/Sultan_Abdul_Samad_Building",
-      "image": "kualalumpur2"
+      "image": "kualalumpur2",
+      "summary": "Fronting the Merdeka Square, the Sultan Abdul Samad Building was built as the offices of the Colonial Secretariat, and later served as the first administrative centre of the Malayan government."
     },
     {
       "kind": "shopping",
@@ -740,7 +748,8 @@
       "pos": "3.1444,101.6976",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
       "wiki": "https://en.wikipedia.org/wiki/Petaling_Street",
-      "image": "kualalumpur3"
+      "image": "kualalumpur3",
+      "summary": "The bustling centre of this district."
     },
     {
       "kind": "shopping",
@@ -749,7 +758,8 @@
       "addr": "Cnr Jl Hang Kasturi & Jl Tun Tan Cheng Lock",
       "pos": "3.1458,101.6956",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
-      "wiki": "https://en.wikipedia.org/wiki/Central_Market,_Kuala_Lumpur"
+      "wiki": "https://en.wikipedia.org/wiki/Central_Market,_Kuala_Lumpur",
+      "summary": "Browse local crafts and textiles and look for patterns associated with the region."
     },
     {
       "kind": "transport",
@@ -767,7 +777,8 @@
       "addr": "123 Jalan Berhala",
       "pos": "3.1281,101.6867",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Brickfields",
-      "wiki": "https://en.wikipedia.org/wiki/Buddhist_Maha_Vihara,_Brickfields"
+      "wiki": "https://en.wikipedia.org/wiki/Buddhist_Maha_Vihara,_Brickfields",
+      "summary": "A religious landmark with decorative details associated with local worship."
     },
     {
       "kind": "places",
@@ -776,7 +787,8 @@
       "addr": "Jalan Istana",
       "pos": "3.1325,101.6957",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Brickfields",
-      "wiki": "https://en.wikipedia.org/wiki/Istana_Negara,_Jalan_Istana"
+      "wiki": "https://en.wikipedia.org/wiki/Istana_Negara,_Jalan_Istana",
+      "summary": "The former palace of the electoral king of Malaysia, complete with all the royal splendor one might expect."
     },
     {
       "kind": "places",
@@ -785,7 +797,8 @@
       "addr": "65 Persiaran Endah",
       "pos": "3.1217,101.6880",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Brickfields",
-      "wiki": "https://en.wikipedia.org/wiki/Thean_Hou_Temple"
+      "wiki": "https://en.wikipedia.org/wiki/Thean_Hou_Temple",
+      "summary": "One of the largest and most ornate Chinese temples in the region."
     },
     {
       "kind": "shopping",
@@ -793,7 +806,8 @@
       "area": "Brickfields",
       "pos": "3.1180,101.6766",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Brickfields",
-      "wiki": "https://en.wikipedia.org/wiki/Mid_Valley_Megamall"
+      "wiki": "https://en.wikipedia.org/wiki/Mid_Valley_Megamall",
+      "summary": "This really is \"mega\" with over 430 shops crammed into what claims to be one of South-East Asia's largest shopping malls."
     },
     {
       "kind": "places",
@@ -802,7 +816,8 @@
       "addr": "Kuala Lumpur Convention Centre, Jl Pinang",
       "pos": "3.1534,101.7131",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
-      "wiki": "https://en.wikipedia.org/wiki/Aquaria_KLCC"
+      "wiki": "https://en.wikipedia.org/wiki/Aquaria_KLCC",
+      "summary": "A gigantic aquarium housing over 5,000 aquatic and terrestrial species."
     },
     {
       "kind": "places",
@@ -811,7 +826,8 @@
       "addr": "2 Jl Stoner",
       "pos": "3.1505,101.7169",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
-      "wiki": "https://en.wikipedia.org/wiki/Badan_Warisan_Malaysia"
+      "wiki": "https://en.wikipedia.org/wiki/Badan_Warisan_Malaysia",
+      "summary": "A non-profit organisation for the conservation and promotion of Malaysia's heritage and has various exhibits and seminars about Malaysia and its history."
     },
     {
       "kind": "places",
@@ -820,7 +836,8 @@
       "addr": "Jalan Raja Chulan",
       "pos": "3.1489,101.6991",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
-      "wiki": "https://en.wikipedia.org/wiki/Telekom_Museum"
+      "wiki": "https://en.wikipedia.org/wiki/Telekom_Museum",
+      "summary": "Built in 1928 as the Central Battery Telephone Exchange, converted into the Telecommunications Museum in 1994, showing the growth of communications technology in Malaysia."
     },
     {
       "kind": "places",
@@ -828,7 +845,8 @@
       "area": "Golden Triangle",
       "pos": "3.1572,101.7161",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
-      "wiki": "https://en.wikipedia.org/wiki/As_Syakirin_Mosque"
+      "wiki": "https://en.wikipedia.org/wiki/As_Syakirin_Mosque",
+      "summary": "An active place of worship. Look for the prayer hall and its distinctive roofline from the public approach."
     },
     {
       "kind": "activities",
@@ -837,7 +855,8 @@
       "addr": "Levels 5 & 7, 1 Jl Imbi",
       "pos": "3.1422,101.7110",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
-      "wiki": "https://en.wikipedia.org/wiki/Berjaya_Times_Square_Theme_Park"
+      "wiki": "https://en.wikipedia.org/wiki/Berjaya_Times_Square_Theme_Park",
+      "summary": "Malaysia's largest indoor theme park, located on the upper floors of the giant Berjaya Times Square mall and particularly notable for its hair-raising seven-story indoor roller coaster."
     },
     {
       "kind": "activities",
@@ -845,7 +864,8 @@
       "area": "Golden Triangle",
       "pos": "3.1528,101.7025",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
-      "wiki": "https://en.wikipedia.org/wiki/Bukit_Nanas"
+      "wiki": "https://en.wikipedia.org/wiki/Bukit_Nanas",
+      "summary": "The trails are not that challenging but be sure to bring comfortable shoes, water and even some repellent can come in handy."
     },
     {
       "kind": "activities",
@@ -853,7 +873,8 @@
       "area": "Golden Triangle",
       "pos": "3.1581,101.7122",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
-      "wiki": "https://en.wikipedia.org/wiki/Petronas_Filharmonik_Hall"
+      "wiki": "https://en.wikipedia.org/wiki/Petronas_Filharmonik_Hall",
+      "summary": "Advance bookings are possible online."
     },
     {
       "kind": "shopping",
@@ -862,7 +883,8 @@
       "addr": "168 Jl Bukit Bintang",
       "pos": "3.1484,101.7131",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
-      "wiki": "https://en.wikipedia.org/wiki/Pavilion_Kuala_Lumpur"
+      "wiki": "https://en.wikipedia.org/wiki/Pavilion_Kuala_Lumpur",
+      "summary": "This luxury megamall is an anchor piece of the world-class urban development comprising two luxury residential towers, a corporate office."
     },
     {
       "kind": "shopping",
@@ -871,7 +893,8 @@
       "addr": "Persiaran TRX",
       "pos": "3.1436,101.7167",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
-      "wiki": "https://en.wikipedia.org/wiki/The_Exchange_TRX"
+      "wiki": "https://en.wikipedia.org/wiki/The_Exchange_TRX",
+      "summary": "It has a beautiful outdoor garden and the only Apple store in Malaysia on its rooftop."
     },
     {
       "kind": "shopping",
@@ -880,7 +903,8 @@
       "addr": "2, Jalan Hang Tuah",
       "pos": "3.1415,101.7079",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
-      "wiki": "https://en.wikipedia.org/wiki/LaLaport_Bukit_Bintang_City_Centre"
+      "wiki": "https://en.wikipedia.org/wiki/LaLaport_Bukit_Bintang_City_Centre",
+      "summary": "A walkable shopping district where large malls line Jalan Bukit Bintang."
     },
     {
       "kind": "shopping",
@@ -889,7 +913,8 @@
       "addr": "1 Jl Imbi",
       "pos": "3.1422,101.7106",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
-      "wiki": "https://en.wikipedia.org/wiki/Berjaya_Times_Square"
+      "wiki": "https://en.wikipedia.org/wiki/Berjaya_Times_Square",
+      "summary": "It has 12 levels of retail with a total of 320,000 m² (3.5 million ft²)."
     },
     {
       "kind": "shopping",
@@ -898,7 +923,8 @@
       "addr": "179 Jl Bukit Bintang",
       "pos": "3.1475,101.7125",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
-      "wiki": "https://en.wikipedia.org/wiki/Fahrenheit_88"
+      "wiki": "https://en.wikipedia.org/wiki/Fahrenheit_88",
+      "summary": "300,000 ft² (28,000 m2) of lettable space spread over 5 levels of zoned shopping space."
     },
     {
       "kind": "shopping",
@@ -907,7 +933,8 @@
       "addr": "Cnr Jl Bukit Bintang & Jl Sultan Ismail",
       "pos": "3.1463,101.7120",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
-      "wiki": "https://en.wikipedia.org/wiki/Lot_10"
+      "wiki": "https://en.wikipedia.org/wiki/Lot_10",
+      "summary": "When opened in 1991, it was considered the Harrods-equivalent of Malaysia housing designer outlets like Aigner and Versace."
     },
     {
       "kind": "shopping",
@@ -916,7 +943,8 @@
       "addr": "7 Jl Bintang",
       "pos": "3.1440,101.7105",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
-      "wiki": "https://en.wikipedia.org/wiki/Plaza_Low_Yat"
+      "wiki": "https://en.wikipedia.org/wiki/Plaza_Low_Yat",
+      "summary": "A good place for computer hardware, game consoles and handphones."
     },
     {
       "kind": "shopping",
@@ -925,7 +953,8 @@
       "addr": "181 Jl Bukit Bintang",
       "pos": "3.1477,101.7130",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
-      "wiki": "https://en.wikipedia.org/wiki/Starhill_Gallery"
+      "wiki": "https://en.wikipedia.org/wiki/Starhill_Gallery",
+      "summary": "Adjoining the JW Marriott Hotel."
     },
     {
       "kind": "shopping",
@@ -934,7 +963,8 @@
       "addr": "Jl Bukit Bintang",
       "pos": "3.1446,101.7108",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
-      "wiki": "https://en.wikipedia.org/wiki/Sungei_Wang_Plaza"
+      "wiki": "https://en.wikipedia.org/wiki/Sungei_Wang_Plaza",
+      "summary": "A popular place among local teenagers where fashion clothes, shoes, accessories and other trinkets and local designer clothes can be found with affordable price."
     },
     {
       "kind": "shopping",
@@ -943,7 +973,8 @@
       "addr": "Cnr Jl P Ramlee & Jl Ampang",
       "pos": "3.1567,101.7120",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
-      "wiki": "https://en.wikipedia.org/wiki/Suria_KLCC"
+      "wiki": "https://en.wikipedia.org/wiki/Suria_KLCC",
+      "summary": "Suria KLCC is one of Malaysia's premier shopping destinations due to its location beneath the Petronas Twin Towers in Kuala Lumpur City Centre."
     },
     {
       "kind": "food",
@@ -960,7 +991,8 @@
       "area": "Old City Centre",
       "pos": "3.1394,101.6933",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
-      "wiki": "https://en.wikipedia.org/wiki/Kuala_Lumpur_railway_station"
+      "wiki": "https://en.wikipedia.org/wiki/Kuala_Lumpur_railway_station",
+      "summary": "A Moorish-style masterpiece designed by Arthur Benison Hubback, a British Architectural Assistant to the Director of Public Works."
     },
     {
       "kind": "places",
@@ -969,7 +1001,8 @@
       "addr": "Jalan Tun HS Lee",
       "pos": "3.1434,101.6965",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
-      "wiki": "https://en.wikipedia.org/wiki/Sri_Mahamariamman_Temple,_Kuala_Lumpur"
+      "wiki": "https://en.wikipedia.org/wiki/Sri_Mahamariamman_Temple,_Kuala_Lumpur",
+      "summary": "An elaborate Hindu temple known as the starting point of the yearly Thaipusam pilgrimage to the Batu Caves, where Hindu devotees haul portable altars pierced to their skin with 108 lances."
     },
     {
       "kind": "places",
@@ -978,7 +1011,8 @@
       "addr": "Lebuh Pudu",
       "pos": "3.1455,101.6963",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
-      "wiki": "https://en.wikipedia.org/wiki/Sin_Sze_Si_Ya_Temple"
+      "wiki": "https://en.wikipedia.org/wiki/Sin_Sze_Si_Ya_Temple",
+      "summary": "The oldest Chinese temple in Kuala Lumpur built in 1882."
     },
     {
       "kind": "places",
@@ -986,7 +1020,8 @@
       "area": "Old City Centre",
       "pos": "3.1417,101.7007",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
-      "wiki": "https://en.wikipedia.org/wiki/Merdeka_118"
+      "wiki": "https://en.wikipedia.org/wiki/Merdeka_118",
+      "summary": "There are offices and a Park Hyatt hotel in the superstructure and an observation deck at the top is also being set up."
     },
     {
       "kind": "places",
@@ -995,7 +1030,8 @@
       "addr": "Jalan Stadium",
       "pos": "3.1391,101.7006",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
-      "wiki": "https://en.wikipedia.org/wiki/Independence_Stadium_(Malaysia)"
+      "wiki": "https://en.wikipedia.org/wiki/Independence_Stadium_(Malaysia)",
+      "summary": "Tunku Abdul Rahman proclaimed the independence of the Federation of Malaya (Peninsular Malaysia) from British rule here on 31 August 1957."
     },
     {
       "kind": "places",
@@ -1004,7 +1040,8 @@
       "addr": "Jalan Hang Jebat",
       "pos": "3.1406,101.7028",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
-      "wiki": "https://en.wikipedia.org/wiki/Stadium_Negara"
+      "wiki": "https://en.wikipedia.org/wiki/Stadium_Negara",
+      "summary": "Malaya's first sheltered stadium, it was built in the 1960s to somewhat complement the adjacent Merdeka Stadium."
     },
     {
       "kind": "places",
@@ -1013,7 +1050,8 @@
       "addr": "Jalan Hang Tuah",
       "pos": "3.1387,101.7020",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
-      "wiki": "https://en.wikipedia.org/wiki/Victoria_Institution"
+      "wiki": "https://en.wikipedia.org/wiki/Victoria_Institution",
+      "summary": "Named after the reigning British queen during its founding, the all-boys school had produced its share of celebrities that had contributed to the country in various fields."
     },
     {
       "kind": "places",
@@ -1022,7 +1060,8 @@
       "addr": "1, Jalan Hang Tuah",
       "pos": "3.1393,101.7050",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
-      "wiki": "https://en.wikipedia.org/wiki/Albukhary_Mosque_(Kuala_Lumpur)"
+      "wiki": "https://en.wikipedia.org/wiki/Albukhary_Mosque_(Kuala_Lumpur)",
+      "summary": "Beautiful mosque well worth a visit."
     },
     {
       "kind": "activities",
@@ -1030,7 +1069,8 @@
       "area": "Old City Centre",
       "pos": "3.1492,101.6928",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
-      "wiki": "https://en.wikipedia.org/wiki/Royal_Selangor_Club"
+      "wiki": "https://en.wikipedia.org/wiki/Royal_Selangor_Club",
+      "summary": "Founded by the British in 1884."
     },
     {
       "kind": "transport",
@@ -1047,7 +1087,8 @@
       "addr": "Istana Budaya, Jalan Tun Razak",
       "pos": "3.1744,101.7037",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre",
-      "wiki": "https://en.wikipedia.org/wiki/Istana_Budaya"
+      "wiki": "https://en.wikipedia.org/wiki/Istana_Budaya",
+      "summary": "Istana Budaya (meaning Palace of Culture) is home to the National Theatre and is equipped with cutting edge stage, sound and lighting equipment on par with the top theatres around the world."
     },
     {
       "kind": "places",
@@ -1056,7 +1097,8 @@
       "addr": "2 Jalan Temerloh, off Jalan Tun Razak",
       "pos": "3.1735,101.7050",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre",
-      "wiki": "https://en.wikipedia.org/wiki/National_Visual_Arts_Gallery_(Malaysia)"
+      "wiki": "https://en.wikipedia.org/wiki/National_Visual_Arts_Gallery_(Malaysia)",
+      "summary": "Exhibition of all kinds of art."
     },
     {
       "kind": "places",
@@ -1064,7 +1106,8 @@
       "area": "North of City Centre",
       "pos": "3.1795,101.7050",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre",
-      "wiki": "https://en.wikipedia.org/wiki/Titiwangsa_Lake_Gardens"
+      "wiki": "https://en.wikipedia.org/wiki/Titiwangsa_Lake_Gardens",
+      "summary": "Paths through landscaped planting offer a quieter stop for a walk and photographs."
     },
     {
       "kind": "activities",
@@ -1072,7 +1115,8 @@
       "area": "North of City Centre",
       "pos": "3.1655,101.7098",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre",
-      "wiki": "https://en.wikipedia.org/wiki/Kampung_Baru,_Kuala_Lumpur"
+      "wiki": "https://en.wikipedia.org/wiki/Kampung_Baru,_Kuala_Lumpur",
+      "summary": "One of the most fascinating neighbourhoods of the whole city."
     },
     {
       "kind": "activities",
@@ -1080,7 +1124,8 @@
       "area": "North of City Centre",
       "pos": "3.1531,101.6844",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre",
-      "wiki": "https://en.wikipedia.org/wiki/Taman_Tugu"
+      "wiki": "https://en.wikipedia.org/wiki/Taman_Tugu",
+      "summary": "Some beautiful rain forest pathways."
     },
     {
       "kind": "shopping",
@@ -1089,7 +1134,8 @@
       "addr": "No. 100, Jalan Putra",
       "pos": "3.1664,101.6924",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre",
-      "wiki": "https://en.wikipedia.org/wiki/Sunway_Putra_Mall"
+      "wiki": "https://en.wikipedia.org/wiki/Sunway_Putra_Mall",
+      "summary": "There is a Cold Storage supermarket on the basement floor, as well as a Burger King."
     },
     {
       "kind": "shopping",
@@ -1098,7 +1144,8 @@
       "addr": "1018, Jalan Sultan Ismail",
       "pos": "3.1601,101.7005",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre",
-      "wiki": "https://en.wikipedia.org/wiki/Quill_City"
+      "wiki": "https://en.wikipedia.org/wiki/Quill_City",
+      "summary": "A shopping mall in downtown KL, it is about 3 to 5 minutes' walk from Jalan Tuanku Abdul Rahman itself."
     },
     {
       "kind": "transport",
@@ -1136,7 +1183,8 @@
       "name": "Little India",
       "area": "Brickfields",
       "pos": "3.1294,101.6841",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Brickfields"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Brickfields",
+      "summary": "Beautifully restored street with all types of Indian shops and restaurants."
     },
     {
       "kind": "places",
@@ -1144,35 +1192,40 @@
       "area": "Brickfields",
       "addr": "Lorong Bellamy",
       "pos": "3.1305,101.6951",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Brickfields"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Brickfields",
+      "summary": "An urban orchard park, near Muzium Diraja"
     },
     {
       "kind": "places",
       "name": "Galeria Sri Perdana",
       "area": "Brickfields",
       "pos": "3.1445,101.6744",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Brickfields"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Brickfields",
+      "summary": "The building, where this museum is housed, was the official residence of Tun Dr."
     },
     {
       "kind": "activities",
       "name": "Cycle or hike on SWBC",
       "area": "Brickfields",
       "pos": "3.1362,101.6943",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Brickfields"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Brickfields",
+      "summary": "An urban route for exploring the neighbourhood on foot or by bicycle."
     },
     {
       "kind": "shopping",
       "name": "Nu Sentral",
       "area": "Brickfields",
       "pos": "3.1334,101.6873",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Brickfields"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Brickfields",
+      "summary": "An indoor shopping centre with retail outlets and places to eat."
     },
     {
       "kind": "shopping",
       "name": "little Indian shops",
       "area": "Brickfields",
       "pos": "3.1290,101.6840",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Brickfields"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Brickfields",
+      "summary": "A cluster of small businesses in the Indian shopping district."
     },
     {
       "kind": "shopping",
@@ -1180,7 +1233,8 @@
       "area": "Brickfields",
       "addr": "1, Jalan Telawi 3",
       "pos": "3.1308,101.6712",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Brickfields"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Brickfields",
+      "summary": "This is another favourite with those staying around Bangsar & Damansara Heights neighbourhood."
     },
     {
       "kind": "shopping",
@@ -1188,7 +1242,8 @@
       "area": "Brickfields",
       "addr": "Jalan Maarof",
       "pos": "3.1427,101.6674",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Brickfields"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Brickfields",
+      "summary": "Better known as BSC, this mini shopping centre is a favourite among expats and the locals staying around the Bangsar & Damansara Heights neighbourhood."
     },
     {
       "kind": "food",
@@ -1220,7 +1275,8 @@
       "area": "Golden Triangle",
       "addr": "Lvl 4, Suria KLCC",
       "pos": "3.1584,101.7127",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
+      "summary": "An exhibit of the science and technology behind the petroleum industry, mainly aimed for children and sponsored by the Petronas oil company."
     },
     {
       "kind": "activities",
@@ -1228,7 +1284,8 @@
       "area": "Golden Triangle",
       "addr": "Seksyen 63, Jl Conlay",
       "pos": "3.1493,101.7185",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
+      "summary": "Part of a government-owned organisation which was set up to showcase Malaysian art and craft."
     },
     {
       "kind": "activities",
@@ -1236,7 +1293,8 @@
       "area": "Golden Triangle",
       "addr": "181 Jl Bukit Bintang",
       "pos": "3.1472,101.7140",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
+      "summary": "A stop for spa and personal care treatments."
     },
     {
       "kind": "shopping",
@@ -1244,7 +1302,8 @@
       "area": "Golden Triangle",
       "addr": "156 Jl Ampang",
       "pos": "3.1591,101.7136",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
+      "summary": "Opposite Kuala Lumpur City Centre."
     },
     {
       "kind": "food",
@@ -1306,7 +1365,8 @@
       "name": "Taman Budaya Kuala Lumpur",
       "area": "Old City Centre",
       "pos": "3.1410,101.6958",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
+      "summary": "It is used as a theatre and arts centre."
     },
     {
       "kind": "places",
@@ -1314,7 +1374,8 @@
       "area": "Old City Centre",
       "addr": "Medan Pasar",
       "pos": "3.1474,101.6959",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
+      "summary": "Art-Deco clock tower built in 1936/37 to commemorate the coronation of King George VI."
     },
     {
       "kind": "places",
@@ -1322,7 +1383,8 @@
       "area": "Old City Centre",
       "addr": "Jalan Melaka",
       "pos": "3.1493,101.6966",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
+      "summary": "Stately Art Deco building towering above the Masjid Jamek metro station."
     },
     {
       "kind": "places",
@@ -1330,7 +1392,8 @@
       "area": "Old City Centre",
       "addr": "Jalan Petaling",
       "pos": "3.1402,101.6983",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
+      "summary": "The clan house (kongsi) of the Chen (陳) family, this is the largest and oldest in KL, with the present version completed in 1906."
     },
     {
       "kind": "places",
@@ -1338,14 +1401,16 @@
       "area": "Old City Centre",
       "addr": "Jalan Tun HS Lee",
       "pos": "3.1440,101.6967",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
+      "summary": "Located across the road from the Sri Mahariamman Temple, this is one of two 19th-century Chinese temples in the district."
     },
     {
       "kind": "places",
       "name": "Kwai Chai Hong",
       "area": "Old City Centre",
       "pos": "3.1415,101.6976",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
+      "summary": "A back alley with beautiful murals depicting historic life in Chinatown."
     },
     {
       "kind": "activities",
@@ -1353,14 +1418,16 @@
       "area": "Old City Centre",
       "addr": "Jalan Hang Jebat",
       "pos": "3.1412,101.6994",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
+      "summary": "Not quite a stadium, but more of a sports hall/badminton court and community centre for the local Chinese community."
     },
     {
       "kind": "shopping",
       "name": "Second-hand/out-of-season cloths",
       "area": "Old City Centre",
       "pos": "3.1433,101.6978",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
+      "summary": "A shopping stop for pre-owned clothing and discounted fashion."
     },
     {
       "kind": "shopping",
@@ -1368,7 +1435,8 @@
       "area": "Old City Centre",
       "addr": "Bangunan Sinar Kota Jalan Tun Perak",
       "pos": "3.1467,101.6964",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
+      "summary": "Has a supermarket on the 3rd floor."
     },
     {
       "kind": "shopping",
@@ -1376,7 +1444,8 @@
       "area": "Old City Centre",
       "addr": "34 G Jalan Hang Kasturi City Center",
       "pos": "3.1453,101.6959",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
+      "summary": "There are many 99 Speed Marts around KL."
     },
     {
       "kind": "shopping",
@@ -1384,7 +1453,8 @@
       "area": "Old City Centre",
       "addr": "4, Jalan Hang Lekir",
       "pos": "3.1443,101.6960",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
+      "summary": "There is another store at Jalan Sultan."
     },
     {
       "kind": "shopping",
@@ -1392,7 +1462,8 @@
       "area": "Old City Centre",
       "addr": "Wisma Hangsam, No. 1, Jalan Hang Lekir",
       "pos": "3.1442,101.6958",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
+      "summary": "Discount store selling household items."
     },
     {
       "kind": "food",
@@ -1491,7 +1562,8 @@
       "name": "Art Deco architecture",
       "area": "North of City Centre",
       "pos": "3.1559,101.6961",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre",
+      "summary": "Check out for the pink Euro Moda building, the pink-and-yellow Aidijuma store, the green Gulati's store and the Odeon Cinema."
     },
     {
       "kind": "shopping",
@@ -1499,7 +1571,8 @@
       "area": "North of City Centre",
       "addr": "469-473 Jl Tuanku Abdul Rahman",
       "pos": "3.1638,101.6992",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre",
+      "summary": "Boasting the title as the largest wet market in Kuala Lumpur this market gives a glimpse of how ordinary Malaysians do their daily shopping."
     },
     {
       "kind": "shopping",
@@ -1507,7 +1580,8 @@
       "area": "North of City Centre",
       "addr": "Jalan Melayu",
       "pos": "3.1504,101.6964",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre",
+      "summary": "An active place of worship. Look for the prayer hall and its distinctive roofline from the public approach."
     },
     {
       "kind": "shopping",
@@ -1515,28 +1589,32 @@
       "area": "North of City Centre",
       "addr": "Along Lorong Tuanku Abdul Rahman",
       "pos": "3.1540,101.6970",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre",
+      "summary": "A long night market spanning the entire length of the 'lorong'."
     },
     {
       "kind": "shopping",
       "name": "Campbell Complex",
       "area": "North of City Centre",
       "pos": "3.1567,101.6967",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre",
+      "summary": "Great shopping centre to buy textiles."
     },
     {
       "kind": "shopping",
       "name": "Plaza City One",
       "area": "North of City Centre",
       "pos": "3.1553,101.6975",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre",
+      "summary": "Textile and fashion stores congregate here."
     },
     {
       "kind": "shopping",
       "name": "Semua House",
       "area": "North of City Centre",
       "pos": "3.1552,101.6973",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre",
+      "summary": "Fashion, cosmetics, perfume, and jewellery."
     },
     {
       "kind": "shopping",
@@ -1544,7 +1622,8 @@
       "area": "North of City Centre",
       "addr": "9th Floor, Wisma Harwant, 106 Jalan Tuanku Adbul Rahman",
       "pos": "3.1539,101.6964",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre",
+      "summary": "The top sporting goods distributes in Mayalsia, carrying all sorts of sporting equipment and attire."
     },
     {
       "kind": "shopping",
@@ -1552,7 +1631,8 @@
       "area": "North of City Centre",
       "addr": "1222 Jalan Tuanku Abdul Rahman",
       "pos": "3.1573,101.6951",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre",
+      "summary": "Opened in 1976 as Kuala Lumpur's third shopping mall, and still good for cheap shoes, leather ware and other knick-knacks."
     },
     {
       "kind": "shopping",
@@ -1560,7 +1640,8 @@
       "area": "North of City Centre",
       "addr": "190 Jalan Tuanku Abdul Rahman",
       "pos": "3.1562,101.6954",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre",
+      "summary": "An indoor shopping centre with retail outlets and places to eat."
     },
     {
       "kind": "shopping",
@@ -1568,7 +1649,8 @@
       "area": "North of City Centre",
       "addr": "149 Jalan Masjid India",
       "pos": "3.1542,101.6973",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre",
+      "summary": "StarPoints Hotel occupies the upper floors of the building."
     },
     {
       "kind": "shopping",
@@ -1576,7 +1658,8 @@
       "area": "North of City Centre",
       "addr": "Lot 159 Persiaran CapSquare Off Jalan Munshi Abdullah",
       "pos": "3.1546,101.6995",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre",
+      "summary": "Arab-owned LuLu Hypermarket opened its first store in Malaysia here."
     },
     {
       "kind": "shopping",
@@ -1584,14 +1667,16 @@
       "area": "North of City Centre",
       "addr": "Menara MARA, Lot C, 232, Jalan Tuanku Abdul Rahman",
       "pos": "3.1579,101.6951",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre",
+      "summary": "State-owned commercial centre featuring Malay textile, fashion, arts and crafts stores."
     },
     {
       "kind": "shopping",
       "name": "Maju Junction",
       "area": "North of City Centre",
       "pos": "3.1593,101.6962",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre",
+      "summary": "This vacant shopping mall is a pit stop for pedestrians walking from Jalan Tuanku Abdul Rahman to Quill City Mall and the Sultan Ismail metro station."
     },
     {
       "kind": "food",
@@ -1661,5 +1746,6 @@
   "tastes": [
     "Nasi lemak",
     "Hokkien mee"
-  ]
+  ],
+  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_KL%20Map%20%26%20Guide.pdf#page=1"
 }

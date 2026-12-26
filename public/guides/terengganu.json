@@ -626,7 +626,8 @@
     {
       "kind": "places",
       "name": "Crystal Mosque",
-      "image": "terengganu3"
+      "image": "terengganu3",
+      "summary": "An active place of worship. Look for the prayer hall and its distinctive roofline from the public approach."
     },
     {
       "kind": "places",
@@ -635,18 +636,21 @@
       "pos": "5.3361,103.1374",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Terengganu",
       "wiki": "https://en.wikipedia.org/wiki/Istana_Maziah",
-      "image": "spot7fa207bd3f50"
+      "image": "spot7fa207bd3f50",
+      "summary": "A well known palace, standing strong at the foot of Bukit Puteri."
     },
     {
       "kind": "places",
       "name": "Terengganu State Museum",
       "area": "Kuala Terengganu",
       "pos": "5.3186,103.1021",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Terengganu"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Terengganu",
+      "summary": "The largest museum complex in Malaysia, with detailed exhibits on textiles, the history of the petroleum industry and nature."
     },
     {
       "kind": "places",
-      "name": "Kenyir Lake"
+      "name": "Kenyir Lake",
+      "summary": "A waterside destination with views across the water and nearby landmarks."
     },
     {
       "kind": "places",
@@ -654,27 +658,33 @@
       "area": "Kuala Terengganu",
       "pos": "5.3219,103.1166",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Terengganu",
-      "wiki": "https://en.wikipedia.org/wiki/Islamic_Heritage_Park"
+      "wiki": "https://en.wikipedia.org/wiki/Islamic_Heritage_Park",
+      "summary": "An Islamic-themed recreational park near the state museum."
     },
     {
       "kind": "places",
-      "name": "Rantau Abang"
+      "name": "Rantau Abang",
+      "summary": "A coastal stop for a shoreline walk and views across the water."
     },
     {
       "kind": "places",
-      "name": "Pulau Kapas"
+      "name": "Pulau Kapas",
+      "summary": "A coastal stop for a shoreline walk and views across the water."
     },
     {
       "kind": "shopping",
-      "name": "Pasar Payang"
+      "name": "Pasar Payang",
+      "summary": "Browse local crafts and textiles and look for patterns associated with the region."
     },
     {
       "kind": "shopping",
-      "name": "Waterfront Heritage Bazaar"
+      "name": "Waterfront Heritage Bazaar",
+      "summary": "Browse local crafts and textiles and look for patterns associated with the region."
     },
     {
       "kind": "shopping",
-      "name": "Noor Arfa Craft Complex"
+      "name": "Noor Arfa Craft Complex",
+      "summary": "Browse local crafts and textiles and look for patterns associated with the region."
     },
     {
       "kind": "transport",
@@ -694,7 +704,8 @@
       "area": "Kuala Terengganu",
       "pos": "5.3223,103.1207",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Terengganu",
-      "wiki": "https://en.wikipedia.org/wiki/Crystal_Mosque"
+      "wiki": "https://en.wikipedia.org/wiki/Crystal_Mosque",
+      "summary": "Unique looking mosque for 1500 worshippers."
     },
     {
       "kind": "places",
@@ -703,7 +714,8 @@
       "addr": "Jalan Batu Buruk",
       "pos": "5.2838,103.1706",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Terengganu",
-      "wiki": "https://en.wikipedia.org/wiki/Tengku_Tengah_Zaharah_Mosque"
+      "wiki": "https://en.wikipedia.org/wiki/Tengku_Tengah_Zaharah_Mosque",
+      "summary": "This beautiful, simple white mosque built on the created lake flowing from the Ibai river attracts locals, especially in the late afternoon and weekends, for family activities."
     },
     {
       "kind": "places",
@@ -711,7 +723,8 @@
       "area": "Kuala Terengganu",
       "pos": "5.3366,103.1372",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Terengganu",
-      "wiki": "https://en.wikipedia.org/wiki/Bukit_Puteri"
+      "wiki": "https://en.wikipedia.org/wiki/Bukit_Puteri",
+      "summary": "A hill fort behind the Bazar Warisan."
     },
     {
       "kind": "places",
@@ -719,7 +732,8 @@
       "area": "Kuala Terengganu",
       "pos": "5.3329,103.1246",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Terengganu",
-      "wiki": "https://en.wikipedia.org/wiki/Duyong_Island"
+      "wiki": "https://en.wikipedia.org/wiki/Duyong_Island",
+      "summary": "In the middle of the estuary, has some interesting shipyards and an old wooden mansion (kota lama)."
     },
     {
       "kind": "places",
@@ -727,7 +741,8 @@
       "area": "Kuala Terengganu",
       "pos": "5.3398,103.1448",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Terengganu",
-      "wiki": "https://en.wikipedia.org/wiki/Kuala_Terengganu_Drawbridge"
+      "wiki": "https://en.wikipedia.org/wiki/Kuala_Terengganu_Drawbridge",
+      "summary": "The first drawbridge built in Malaysia and Southeast Asia."
     },
     {
       "kind": "transport",
@@ -756,35 +771,40 @@
       "name": "Seberang Takir",
       "area": "Kuala Terengganu",
       "pos": "5.3462,103.1357",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Terengganu"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Terengganu",
+      "summary": "Across from the market jetty, has some interesting cottage industries ranging from keropok lekor to batik."
     },
     {
       "kind": "places",
       "name": "Chinatown",
       "area": "Kuala Terengganu",
       "pos": "5.3330,103.1327",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Terengganu"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Terengganu",
+      "summary": "A historic commercial street with rows of shophouses and small independent businesses."
     },
     {
       "kind": "activities",
       "name": "Panorama Divers",
       "area": "Perhentian Islands",
       "pos": "5.9197,102.7220",
-      "source": "https://en.wikivoyage.org/wiki/Perhentian_Islands"
+      "source": "https://en.wikivoyage.org/wiki/Perhentian_Islands",
+      "summary": "French, English, German, Spanish, Malay spoken."
     },
     {
       "kind": "activities",
       "name": "Turtle Bay Divers",
       "area": "Perhentian Islands",
       "pos": "5.9189,102.7219",
-      "source": "https://en.wikivoyage.org/wiki/Perhentian_Islands"
+      "source": "https://en.wikivoyage.org/wiki/Perhentian_Islands",
+      "summary": "English, French, German, Polish, Chinese and Malay spoken."
     },
     {
       "kind": "activities",
       "name": "Quiver Dive Team",
       "area": "Perhentian Islands",
       "pos": "5.9152,102.7166",
-      "source": "https://en.wikivoyage.org/wiki/Perhentian_Islands"
+      "source": "https://en.wikivoyage.org/wiki/Perhentian_Islands",
+      "summary": "A PADI 5-star IDC and the only National Geographic centre in the Perhentian."
     },
     {
       "kind": "activities",
@@ -792,7 +812,8 @@
       "area": "Perhentian Islands",
       "addr": "Teluk Pauh",
       "pos": "5.9021,102.7418",
-      "source": "https://en.wikivoyage.org/wiki/Perhentian_Islands"
+      "source": "https://en.wikivoyage.org/wiki/Perhentian_Islands",
+      "summary": "A small and friendly dive centre on the same beach as Perhentian Island Resort."
     },
     {
       "kind": "food",
@@ -813,18 +834,21 @@
       "name": "Pantai Timor",
       "area": "Kuala Besut",
       "pos": "5.8298,102.5528",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Besut"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Besut",
+      "summary": "A coastal stop for a shoreline walk and views across the water."
     },
     {
       "kind": "shopping",
       "name": "7-Eleven",
       "area": "Kuala Besut",
       "pos": "5.8318,102.5574",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Besut"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Besut",
+      "summary": "A convenience store for snacks, drinks and travel essentials."
     }
   ],
   "tastes": [
     "Keropok lekor",
     "Nasi dagang"
-  ]
+  ],
+  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_TERENGGANU%20M%26G%202026.pdf#page=2"
 }

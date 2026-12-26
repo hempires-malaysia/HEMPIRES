@@ -616,7 +616,8 @@
     {
       "kind": "places",
       "name": "Batu Caves",
-      "image": "batucaves0"
+      "image": "batucaves0",
+      "summary": "A limestone hill with Hindu shrines reached by a brightly painted staircase."
     },
     {
       "kind": "places",
@@ -625,27 +626,33 @@
       "addr": "Persiaran Masjid St",
       "pos": "3.0787,101.5206",
       "source": "https://en.wikivoyage.org/wiki/Shah_Alam",
-      "image": "selangor6"
+      "image": "selangor6",
+      "summary": "The state mosque of Selangor and possibly the most significant tourist attraction of Shah Alam."
     },
     {
       "kind": "places",
-      "name": "Laman Seni 7"
+      "name": "Laman Seni 7",
+      "summary": "A public art project that turns back lanes into an open-air gallery of murals."
     },
     {
       "kind": "places",
-      "name": "Sky Mirror, Kuala Selangor"
+      "name": "Sky Mirror, Kuala Selangor",
+      "summary": "A tidal sandbank where shallow water reflects the sky. Boat trips depend on the tide."
     },
     {
       "kind": "places",
-      "name": "Kampung Kuantan Fireflies"
+      "name": "Kampung Kuantan Fireflies",
+      "summary": "A riverside village known for evening boat trips to see fireflies in the mangroves."
     },
     {
       "kind": "places",
-      "name": "FRIM Kepong"
+      "name": "FRIM Kepong",
+      "summary": "A forest research campus with tropical trees and nature trails. Check access before visiting."
     },
     {
       "kind": "shopping",
-      "name": "Central i-City Mall"
+      "name": "Central i-City Mall",
+      "summary": "An indoor shopping centre with retail outlets and places to eat."
     },
     {
       "kind": "shopping",
@@ -653,11 +660,13 @@
       "area": "Petaling Jaya",
       "addr": "18 Persiaran Barat",
       "pos": "3.1046,101.6470",
-      "source": "https://en.wikivoyage.org/wiki/Petaling_Jaya"
+      "source": "https://en.wikivoyage.org/wiki/Petaling_Jaya",
+      "summary": "Mall with lots of mini-anchor tenants and a great weekend flea market on the Lower Ground floor."
     },
     {
       "kind": "shopping",
-      "name": "Sunway Pyramid"
+      "name": "Sunway Pyramid",
+      "summary": "An indoor shopping centre with retail outlets and places to eat."
     },
     {
       "kind": "transport",
@@ -674,7 +683,8 @@
       "addr": "No. 6 Jalan PJU 7/3, Mutiara Damansara",
       "pos": "3.1577,101.6119",
       "source": "https://en.wikivoyage.org/wiki/Petaling_Jaya",
-      "wiki": "https://en.wikipedia.org/wiki/The_Curve_(shopping_mall)"
+      "wiki": "https://en.wikipedia.org/wiki/The_Curve_(shopping_mall)",
+      "summary": "This very popular lifestyle and fashion mall forms the centrepiece of the Mutiara Damansara commercial precinct (see above)."
     },
     {
       "kind": "shopping",
@@ -683,7 +693,8 @@
       "addr": "IPC Shopping Centre No 2, Jalan PJU 7/2, Mutiara Damansara",
       "pos": "3.1561,101.6116",
       "source": "https://en.wikivoyage.org/wiki/Petaling_Jaya",
-      "wiki": "https://en.wikipedia.org/wiki/IPC_Shopping_Centre"
+      "wiki": "https://en.wikipedia.org/wiki/IPC_Shopping_Centre",
+      "summary": "It is a mega mall in Mutiara Damansara."
     },
     {
       "kind": "places",
@@ -691,7 +702,8 @@
       "area": "Klang",
       "pos": "3.0364,101.4444",
       "source": "https://en.wikivoyage.org/wiki/Klang",
-      "wiki": "https://en.wikipedia.org/wiki/Tugu_Keris"
+      "wiki": "https://en.wikipedia.org/wiki/Tugu_Keris",
+      "summary": "The monument, a towering silver keris (the Malay crooked dagger), was erected to celebrate the Silver Jubilee of the Sultan of Selangor's installation in 1985."
     },
     {
       "kind": "places",
@@ -699,7 +711,8 @@
       "area": "Klang",
       "pos": "3.0333,101.2500",
       "source": "https://en.wikivoyage.org/wiki/Klang",
-      "wiki": "https://en.wikipedia.org/wiki/Pulau_Ketam"
+      "wiki": "https://en.wikipedia.org/wiki/Pulau_Ketam",
+      "summary": "Seafood can also be found fresh from here as the people here mostly work as fishermen."
     },
     {
       "kind": "places",
@@ -707,7 +720,8 @@
       "area": "Klang",
       "pos": "3.0413,101.4492",
       "source": "https://en.wikivoyage.org/wiki/Klang",
-      "wiki": "https://en.wikipedia.org/wiki/Sultan_Abdul_Aziz_Royal_Gallery"
+      "wiki": "https://en.wikipedia.org/wiki/Sultan_Abdul_Aziz_Royal_Gallery",
+      "summary": "Exhibits bring together objects and stories connected to the area’s heritage."
     },
     {
       "kind": "shopping",
@@ -715,7 +729,8 @@
       "area": "Klang",
       "pos": "2.9943,101.4444",
       "source": "https://en.wikivoyage.org/wiki/Klang",
-      "wiki": "https://en.wikipedia.org/wiki/ÆON_Bukit_Tinggi_Shopping_Centre"
+      "wiki": "https://en.wikipedia.org/wiki/ÆON_Bukit_Tinggi_Shopping_Centre",
+      "summary": "Over a million square feet of shopping area and over 160 specialty stores, including a 10-screen cinema."
     },
     {
       "kind": "shopping",
@@ -724,7 +739,8 @@
       "addr": "No 2112 KM2, Jalan Meru",
       "pos": "3.0644,101.4512",
       "source": "https://en.wikivoyage.org/wiki/Klang",
-      "wiki": "https://en.wikipedia.org/wiki/Klang_Parade"
+      "wiki": "https://en.wikipedia.org/wiki/Klang_Parade",
+      "summary": "Klang Parade is one of the major shopping complexes in Klang with Parkson Grand departmental store and Giant Hypermarket as its anchor tenants."
     },
     {
       "kind": "shopping",
@@ -732,7 +748,8 @@
       "area": "Klang",
       "pos": "3.0482,101.4482",
       "source": "https://en.wikivoyage.org/wiki/Klang",
-      "wiki": "https://en.wikipedia.org/wiki/Shaw_Centrepoint"
+      "wiki": "https://en.wikipedia.org/wiki/Shaw_Centrepoint",
+      "summary": "Jalan Raja Hassan, in the centre of the city, Shaw Centrepoint is 10 minutes away from the main bus station."
     },
     {
       "kind": "places",
@@ -740,7 +757,8 @@
       "area": "Kuala Selangor",
       "pos": "3.3419,101.2461",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Selangor",
-      "wiki": "https://en.wikipedia.org/wiki/Bukit_Malawati"
+      "wiki": "https://en.wikipedia.org/wiki/Bukit_Malawati",
+      "summary": "Has an indelible mark in the history of Selangor."
     },
     {
       "kind": "shopping",
@@ -749,7 +767,8 @@
       "addr": "SS16",
       "pos": "3.0817,101.5830",
       "source": "https://en.wikivoyage.org/wiki/Subang_Jaya",
-      "wiki": "https://en.wikipedia.org/wiki/Subang_Parade"
+      "wiki": "https://en.wikipedia.org/wiki/Subang_Parade",
+      "summary": "This is one of the oldest malls around."
     },
     {
       "kind": "transport",
@@ -772,7 +791,8 @@
       "name": "Kota Darul Ehsan Arch",
       "area": "Petaling Jaya",
       "pos": "3.1123,101.6566",
-      "source": "https://en.wikivoyage.org/wiki/Petaling_Jaya"
+      "source": "https://en.wikivoyage.org/wiki/Petaling_Jaya",
+      "summary": "This huge marble arch, the gateway into Petaling Jaya, was erected to mark the commemoration of the cession of Kuala Lumpur to the Federal Government to form the Federal Territory."
     },
     {
       "kind": "places",
@@ -780,7 +800,8 @@
       "area": "Petaling Jaya",
       "addr": "Jalan 10/7, Seksyen 10, Taman Jaya, 46000 Petaling Jaya",
       "pos": "3.1052,101.6503",
-      "source": "https://en.wikivoyage.org/wiki/Petaling_Jaya"
+      "source": "https://en.wikivoyage.org/wiki/Petaling_Jaya",
+      "summary": "Exhibits bring together objects and stories connected to the area’s heritage."
     },
     {
       "kind": "shopping",
@@ -788,7 +809,8 @@
       "area": "Petaling Jaya",
       "addr": "Persiaran Surian, Kota Damansara",
       "pos": "3.1487,101.5948",
-      "source": "https://en.wikivoyage.org/wiki/Petaling_Jaya"
+      "source": "https://en.wikivoyage.org/wiki/Petaling_Jaya",
+      "summary": "An indoor shopping centre with retail outlets and places to eat."
     },
     {
       "kind": "activities",
@@ -796,14 +818,16 @@
       "area": "Klang",
       "addr": "Jalan Besar Pandamaran",
       "pos": "2.9780,101.4377",
-      "source": "https://en.wikivoyage.org/wiki/Klang"
+      "source": "https://en.wikivoyage.org/wiki/Klang",
+      "summary": "This occasionally hosts internationals."
     },
     {
       "kind": "activities",
       "name": "Firefly Park",
       "area": "Kuala Selangor",
       "pos": "3.3626,101.3016",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Selangor"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Selangor",
+      "summary": "Go and see the Fireflies Kelip-Kelip in Malaysian at the Firefly Park in Kampung Kuantan and Kampung Bukit Belimbing in the evening."
     },
     {
       "kind": "places",
@@ -811,7 +835,8 @@
       "area": "Subang Jaya",
       "addr": "SS12",
       "pos": "3.0820,101.5950",
-      "source": "https://en.wikivoyage.org/wiki/Subang_Jaya"
+      "source": "https://en.wikivoyage.org/wiki/Subang_Jaya",
+      "summary": "A beautiful 30 acres (12 hectares) lake in the city."
     },
     {
       "kind": "food",
@@ -826,21 +851,24 @@
       "name": "Kajang Mosque",
       "area": "Kajang",
       "pos": "2.9975,101.7883",
-      "source": "https://en.wikivoyage.org/wiki/Kajang"
+      "source": "https://en.wikivoyage.org/wiki/Kajang",
+      "summary": "A distinctive brightly colored mosque."
     },
     {
       "kind": "activities",
       "name": "Kajang Stadium",
       "area": "Kajang",
       "pos": "2.9946,101.7871",
-      "source": "https://en.wikivoyage.org/wiki/Kajang"
+      "source": "https://en.wikivoyage.org/wiki/Kajang",
+      "summary": "A sports venue in the area. Check the event calendar and public session times."
     },
     {
       "kind": "activities",
       "name": "Lotus Five Star Kajang Complex",
       "area": "Kajang",
       "pos": "2.9912,101.7890",
-      "source": "https://en.wikivoyage.org/wiki/Kajang"
+      "source": "https://en.wikivoyage.org/wiki/Kajang",
+      "summary": "A cinema complex for catching local and international films."
     },
     {
       "kind": "food",
@@ -862,5 +890,6 @@
   "tastes": [
     "Satay Kajang",
     "Bak kut teh"
-  ]
+  ],
+  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MAPSELANGOR_EN.pdf#page=2"
 }

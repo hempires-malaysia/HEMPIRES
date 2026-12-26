@@ -628,7 +628,8 @@
       "pos": "4.7663,100.9482",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar",
       "wiki": "https://en.wikipedia.org/wiki/Sultan_Azlan_Shah_Gallery",
-      "image": "spot013b74eecb62"
+      "image": "spot013b74eecb62",
+      "summary": "Displays of local work introduce the techniques and visual traditions of the area."
     },
     {
       "kind": "places",
@@ -638,7 +639,8 @@
       "pos": "4.7603,100.9555",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar",
       "wiki": "https://en.wikipedia.org/wiki/Perak_Royal_Museum",
-      "image": "perak30"
+      "image": "perak30",
+      "summary": "This used to be a royal palace."
     },
     {
       "kind": "places",
@@ -647,7 +649,8 @@
       "pos": "4.7761,100.9382",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar",
       "wiki": "https://en.wikipedia.org/wiki/Malay_College_Kuala_Kangsar",
-      "image": "spot2bfcc132c9f2"
+      "image": "spot2bfcc132c9f2",
+      "summary": "One of the premier schools in Malaysia."
     },
     {
       "kind": "places",
@@ -656,7 +659,8 @@
       "pos": "4.2005,100.5760",
       "source": "https://en.wikivoyage.org/wiki/Pangkor",
       "wiki": "https://en.wikipedia.org/wiki/Dutch_Fort",
-      "image": "perak2"
+      "image": "perak2",
+      "summary": "Originally built by the Dutch in 1670 and destroyed in 1690 by the Malays."
     },
     {
       "kind": "places",
@@ -664,23 +668,28 @@
       "area": "Ipoh",
       "addr": "Jalan Dato Segor",
       "pos": "4.5969,101.0763",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A colonial-era memorial clock tower near the old town’s historic civic buildings."
     },
     {
       "kind": "places",
-      "name": "Darul Ridzuan Museum"
+      "name": "Darul Ridzuan Museum",
+      "summary": "Exhibits bring together objects and stories connected to the area’s heritage."
     },
     {
       "kind": "places",
-      "name": "Royal Belum State Park"
+      "name": "Royal Belum State Park",
+      "summary": "A green space for exploring the local landscape and observing plants and wildlife."
     },
     {
       "kind": "shopping",
-      "name": "AEON Mall Kinta City"
+      "name": "AEON Mall Kinta City",
+      "summary": "An indoor shopping centre with retail outlets and places to eat."
     },
     {
       "kind": "shopping",
-      "name": "Kong Heng Square"
+      "name": "Kong Heng Square",
+      "summary": "A cluster of repurposed old-town buildings with cafés and independent shops."
     },
     {
       "kind": "transport",
@@ -718,7 +727,8 @@
       "area": "Taiping",
       "pos": "4.8539,100.7330",
       "source": "https://en.wikivoyage.org/wiki/Taiping",
-      "wiki": "https://en.wikipedia.org/wiki/Zoo_Taiping"
+      "wiki": "https://en.wikipedia.org/wiki/Zoo_Taiping",
+      "summary": "And Night Safari Taiping - the first zoo to be established in Malaysia."
     },
     {
       "kind": "places",
@@ -726,7 +736,8 @@
       "area": "Kuala Kangsar",
       "pos": "4.7642,100.9509",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar",
-      "wiki": "https://en.wikipedia.org/wiki/Ubudiah_Mosque"
+      "wiki": "https://en.wikipedia.org/wiki/Ubudiah_Mosque",
+      "summary": "The beautiful Ubudiah mosque was designed by Arthur Benison Hubback, a government architect who is notably credited for the design of the Ipoh railway station and the Kuala Lumpur railway station."
     },
     {
       "kind": "places",
@@ -734,7 +745,8 @@
       "area": "Kuala Kangsar",
       "pos": "4.7620,100.9548",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar",
-      "wiki": "https://en.wikipedia.org/wiki/Istana_Iskandariah"
+      "wiki": "https://en.wikipedia.org/wiki/Istana_Iskandariah",
+      "summary": "The Sultan's Palace, Istana Iskandariah is another legacy of British architect serving in the then Malaya."
     },
     {
       "kind": "places",
@@ -742,7 +754,8 @@
       "area": "Kuala Kangsar",
       "pos": "4.7786,100.9460",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar",
-      "wiki": "https://en.wikipedia.org/wiki/Sultan_Abdul_Jalil_Shah_Bridge"
+      "wiki": "https://en.wikipedia.org/wiki/Sultan_Abdul_Jalil_Shah_Bridge",
+      "summary": "Connects the town of Kuala Kangsar to Sayong where village craftsmen produce the Labu Sayong."
     },
     {
       "kind": "places",
@@ -750,7 +763,8 @@
       "area": "Kuala Kangsar",
       "pos": "4.7730,100.9560",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar",
-      "wiki": "https://en.wikipedia.org/wiki/Sayong"
+      "wiki": "https://en.wikipedia.org/wiki/Sayong",
+      "summary": "Traditional water pitcher (containers) for storing drinking water are a cottage industry in Kampong Sayong."
     },
     {
       "kind": "places",
@@ -758,7 +772,8 @@
       "area": "Kuala Kangsar",
       "pos": "4.7764,100.9317",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar",
-      "wiki": "https://en.wikipedia.org/wiki/Kuala_Kangsar_railway_station"
+      "wiki": "https://en.wikipedia.org/wiki/Kuala_Kangsar_railway_station",
+      "summary": "A historical and interesting place to visit in this small Royal town."
     },
     {
       "kind": "transport",
@@ -779,7 +794,8 @@
       "name": "Ipoh Town Hall and Law Courts",
       "area": "Ipoh",
       "pos": "4.5979,101.0748",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "The two buildings opposite the Railway Station, in neoclassical style."
     },
     {
       "kind": "places",
@@ -787,14 +803,16 @@
       "area": "Ipoh",
       "addr": "Jalan Panglima Bukit Gantang",
       "pos": "4.6044,101.0780",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "An interesting historical museum of Perak in a former tin-mining tycoon's pretty mansion."
     },
     {
       "kind": "places",
       "name": "Padang Ipoh",
       "area": "Ipoh",
       "pos": "4.5991,101.0765",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "This immaculate lawn near Jalan S.P."
     },
     {
       "kind": "places",
@@ -802,77 +820,80 @@
       "area": "Ipoh",
       "addr": "3 Jalan Bijih Timah",
       "pos": "4.5963,101.0791",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A painstakingly restored Hakka Miners' Club that documents the activities of tin miners far away from home with cash to spend."
     },
     {
       "kind": "places",
       "name": "Kinta Riverfront Walk",
       "area": "Ipoh",
       "pos": "4.6012,101.0793",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "Come here at night, as trees are beautifully lighted up, making it a romantic riverside walk."
     },
     {
       "kind": "places",
       "name": "Little India",
       "area": "Ipoh",
       "pos": "4.3600,101.4000",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "Various Indian related outlets, including clothing and food."
     },
     {
       "kind": "places",
       "name": "Uncle drinking coffee",
       "area": "Ipoh",
       "pos": "4.5979,101.0766",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A sports venue in the area. Check the event calendar and public session times."
     },
     {
       "kind": "places",
       "name": "Paper plane",
       "area": "Ipoh",
       "pos": "4.5979,101.0768",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "Outdoor artwork along the town’s street art trail. Murals can change over time."
     },
     {
       "kind": "places",
       "name": "Five packets of kopi-O",
       "area": "Ipoh",
       "pos": "4.5975,101.0786",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "Outdoor artwork along the town’s street art trail. Murals can change over time."
     },
     {
       "kind": "places",
       "name": "Hummingbird",
       "area": "Ipoh",
       "pos": "4.5966,101.0786",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "Outdoor artwork along the town’s street art trail. Murals can change over time."
     },
     {
       "kind": "places",
       "name": "Evolution",
       "area": "Ipoh",
       "pos": "4.5963,101.0793",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "Outdoor artwork along the town’s street art trail. Murals can change over time."
     },
     {
       "kind": "places",
       "name": "Trishaw garbage collector",
       "area": "Ipoh",
       "pos": "4.5953,101.0791",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
-    },
-    {
-      "kind": "places",
-      "name": "Girl and sparrows (painted over, not existing anymore)",
-      "area": "Ipoh",
-      "pos": "4.5972,101.0783",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "Outdoor artwork along the town’s street art trail. Murals can change over time."
     },
     {
       "kind": "places",
       "name": "Original kopi-o",
       "area": "Ipoh",
       "pos": "4.5964,101.0772",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "Outdoor artwork along the town’s street art trail. Murals can change over time."
     },
     {
       "kind": "places",
@@ -880,7 +901,8 @@
       "area": "Ipoh",
       "addr": "Jalan Masjid, Taman Jubilee",
       "pos": "4.5938,101.0811",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "Mural Art’s Lane lies in Ipoh New Town where all the murals were painted on the back walls of old heritage houses."
     },
     {
       "kind": "places",
@@ -888,14 +910,16 @@
       "area": "Ipoh",
       "addr": "Gunung Tasek",
       "pos": "4.6444,101.0992",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "Houses over 40 Buddha statues and many murals."
     },
     {
       "kind": "places",
       "name": "Sam Poh Tong",
       "area": "Ipoh",
       "pos": "4.5641,101.1155",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "Actually a cluster of three Chinese temples in Gunung Rapat."
     },
     {
       "kind": "places",
@@ -903,7 +927,8 @@
       "area": "Ipoh",
       "addr": "Pesiaran Sepakat 3, Tmn Endah Jaya",
       "pos": "4.5592,101.1294",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "Calm Chinese cave temple with good views on the other side of the same limestone hill as Sam Poh Tong."
     },
     {
       "kind": "places",
@@ -911,14 +936,16 @@
       "area": "Ipoh",
       "addr": "Jalan Sungai Pari, Buntong",
       "pos": "4.5914,101.0663",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "Not only is it religious in nature but also a place for discourses, and on Sundays, children are given an introduction to verses in Tamil."
     },
     {
       "kind": "places",
       "name": "Kellie's Castle",
       "area": "Ipoh",
       "pos": "4.4750,101.0877",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "The deserted mansion of an eccentric Scottish planter, located in Batu Gajah, is half an hour's drive from Ipoh city centre."
     },
     {
       "kind": "places",
@@ -926,21 +953,24 @@
       "area": "Ipoh",
       "addr": "9th Km, Jalan Tanjung Tualang, Batu Gajah",
       "pos": "4.3965,101.0535",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "There is a small museum and tours are available for both the outside and inside of the dredge depending on pricing."
     },
     {
       "kind": "places",
       "name": "Papan",
       "area": "Ipoh",
       "pos": "4.5167,101.0167",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A century-old half-deserted mining town built on a rich deposit of tin that was due to be dug up before the price of the metallic ore halved in the 1980s."
     },
     {
       "kind": "activities",
       "name": "Caving at Gua Tempurung",
       "area": "Ipoh",
       "pos": "4.4160,101.1876",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "Gua Tempurung is the largest limestone cave in Peninsular Malaysia."
     },
     {
       "kind": "activities",
@@ -948,28 +978,32 @@
       "area": "Ipoh",
       "addr": "Menglembu",
       "pos": "4.5763,101.0302",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "If unsure of how to get to these trails, just ask the many locals who trek up daily in the early mornings and late evenings."
     },
     {
       "kind": "activities",
       "name": "Ulu Geroh",
       "area": "Ipoh",
       "pos": "4.4403,101.2533",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "Be an ecotourist and experience the rainforest here."
     },
     {
       "kind": "activities",
       "name": "The Lost World of Tambun",
       "area": "Ipoh",
       "pos": "4.6256,101.1560",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "Ipoh's only water theme park provides great rides and entertainment for families and also organizes tours into the nearby limestone caves for those interested in eco-tourism."
     },
     {
       "kind": "activities",
       "name": "Gunung Lang",
       "area": "Ipoh",
       "pos": "4.6279,101.0908",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A general recreational park with a man-made waterfall and a long waterfront boardwalk."
     },
     {
       "kind": "shopping",
@@ -977,7 +1011,8 @@
       "area": "Ipoh",
       "addr": "177 Lorong Gunung Rapat 3",
       "pos": "4.5758,101.1199",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "Still making heong pang in the traditional manner in the backyard of their house, and worth a look just to see the masters at work."
     },
     {
       "kind": "shopping",
@@ -985,7 +1020,8 @@
       "area": "Ipoh",
       "addr": "151 Jln Sultan Iskandar",
       "pos": "4.5935,101.0838",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "The family-operated business started at home in the 1980s, before becoming a corporate company pumping out biscuits by the truckload from industrial sized electric ovens."
     },
     {
       "kind": "shopping",
@@ -993,7 +1029,8 @@
       "area": "Ipoh",
       "addr": "14, Jalan Dato Onn Jaafar",
       "pos": "4.5945,101.0803",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "Family business famous for their Cantonese-style egg tarts."
     },
     {
       "kind": "shopping",
@@ -1001,14 +1038,16 @@
       "area": "Ipoh",
       "addr": "158258A Jln Ampang",
       "pos": "4.5963,101.1444",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "There are two types of pomelo to try, sweet (pale cream flesh) or sour (pink flesh)."
     },
     {
       "kind": "shopping",
       "name": "Memory Lane",
       "area": "Ipoh",
       "pos": "4.6006,101.0839",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A flea market along Jalan Lim Bo Seng that takes places every Sunday morning."
     },
     {
       "kind": "shopping",
@@ -1016,35 +1055,40 @@
       "area": "Ipoh",
       "addr": "21 7, Jalan Dato Tahwil Azhar",
       "pos": "4.5944,101.0842",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A popular night market among locals ."
     },
     {
       "kind": "shopping",
       "name": "Kinta City Shopping Centre (Jusco)",
       "area": "Ipoh",
       "pos": "4.6138,101.1188",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "An indoor shopping centre with retail outlets and places to eat."
     },
     {
       "kind": "shopping",
       "name": "Ipoh Parade (Parkson Grand)",
       "area": "Ipoh",
       "pos": "4.5969,101.0897",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A green space for exploring the local landscape and observing plants and wildlife."
     },
     {
       "kind": "shopping",
       "name": "AEON Station 18",
       "area": "Ipoh",
       "pos": "4.5460,101.0708",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "An indoor shopping centre with retail outlets and places to eat."
     },
     {
       "kind": "shopping",
       "name": "AEON Ipoh Klebang",
       "area": "Ipoh",
       "pos": "4.6779,101.1244",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "An indoor shopping centre with retail outlets and places to eat."
     },
     {
       "kind": "food",
@@ -1258,42 +1302,48 @@
       "name": "Matang Mangrove Forest Reserve",
       "area": "Taiping",
       "pos": "4.7000,100.6333",
-      "source": "https://en.wikivoyage.org/wiki/Taiping"
+      "source": "https://en.wikivoyage.org/wiki/Taiping",
+      "summary": "Forty acres of mangrove forest reserve."
     },
     {
       "kind": "places",
       "name": "Kuala Kangsar Clock Tower",
       "area": "Kuala Kangsar",
       "pos": "4.7721,100.9422",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar",
+      "summary": "Right in the middle of the town, which serves as the round-about for traffic management."
     },
     {
       "kind": "places",
       "name": "Oldest rubber tree in Malaysia",
       "area": "Kuala Kangsar",
       "pos": "4.7745,100.9411",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar",
+      "summary": "The first rubber tree was planted in 1877 near the Kuala Kangsar District Office."
     },
     {
       "kind": "activities",
       "name": "Ulu Kenas Waterfall",
       "area": "Kuala Kangsar",
       "pos": "4.6859,100.8805",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar",
+      "summary": "Have a family picnic at this waterfall which is in the Ulu Kenas Forest Reserve."
     },
     {
       "kind": "activities",
       "name": "Try the local speciality: Laksa",
       "area": "Kuala Kangsar",
       "pos": "4.7733,100.9438",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar",
+      "summary": "Plenty of stalls and restaurants can be found right next to the jetty."
     },
     {
       "kind": "activities",
       "name": "Ferry ride",
       "area": "Kuala Kangsar",
       "pos": "4.7730,100.9446",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar",
+      "summary": "Take a ferry ride across Perak River in the passenger ferry boats plying very frequently between the town and Kampong Sayong Tebing."
     },
     {
       "kind": "food",
@@ -1307,39 +1357,45 @@
       "name": "Pangkor Fishing Villages",
       "area": "Pangkor",
       "pos": "4.2266,100.5749",
-      "source": "https://en.wikivoyage.org/wiki/Pangkor"
+      "source": "https://en.wikivoyage.org/wiki/Pangkor",
+      "summary": "On the east side of Pangkor Island there are three fishing villages facing the mainland: Sungai Pinang Kecil, Sungai Pinang Besar and Kampong Teluk Kecil."
     },
     {
       "kind": "places",
       "name": "Pangkor Town",
       "area": "Pangkor",
       "pos": "4.2125,100.5751",
-      "source": "https://en.wikivoyage.org/wiki/Pangkor"
+      "source": "https://en.wikivoyage.org/wiki/Pangkor",
+      "summary": "The main town on Pangkor Island, is on the east coast."
     },
     {
       "kind": "places",
       "name": "Sri Pathira Kaliamman Temple",
       "area": "Pangkor",
       "pos": "4.2105,100.5582",
-      "source": "https://en.wikivoyage.org/wiki/Pangkor"
+      "source": "https://en.wikivoyage.org/wiki/Pangkor",
+      "summary": "This is the largest and the only Indian temple of any significance on the island."
     },
     {
       "kind": "places",
       "name": "Pulau Sembilan",
       "area": "Pangkor",
       "pos": "4.0287,100.5482",
-      "source": "https://en.wikivoyage.org/wiki/Pangkor"
+      "source": "https://en.wikivoyage.org/wiki/Pangkor",
+      "summary": "The fishing haven with 13 islands to hunt for all kinds of fishes."
     },
     {
       "kind": "places",
       "name": "Marina Island Pangkor",
       "area": "Pangkor",
       "pos": "4.2125,100.6023",
-      "source": "https://en.wikivoyage.org/wiki/Pangkor"
+      "source": "https://en.wikivoyage.org/wiki/Pangkor",
+      "summary": "A waterfront development with ferry connections to Pangkor Island."
     }
   ],
   "tastes": [
     "Ipoh white coffee",
     "Bean sprout chicken"
-  ]
+  ],
+  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_Perak%20M%26G%202026.pdf#page=2"
 }

@@ -159,3 +159,21 @@ body.refresh.state-view{--paper:#fffaf6;--accent:#f54a05;--gutter:clamp(16px,3.6
 .directory>button{display:block;margin:20px auto;cursor:pointer}
 .guide [hidden]{display:none!important}
 @media(max-width:600px){.find-stops input{flex-basis:100%}.find-stops div{flex:1;min-width:0}.find-stops select{width:100%;font-size:14px}.find-stops output{flex-basis:100%}}
+.compact-stops .stops{grid-template-columns:minmax(0,1fr);gap:14px}
+.compact-stops .stop{max-width:none;flex-direction:row;align-items:center;gap:24px;padding:22px clamp(18px,2.5vw,32px);border:1px solid #efe5dd;box-shadow:0 2px 6px #481d0508}
+.compact-stops .stop-copy{flex:1;min-width:0}
+.compact-stops .stop h3{margin:0;font-size:clamp(17px,1.6vw,21px)}
+.compact-stops .stop p{max-width:72ch;font-size:16px;line-height:1.55;margin-top:8px}
+.compact-stops .stop .stop-actions{flex:none;flex-direction:row;align-items:center;padding:0;gap:12px}
+.compact-stops .stop .stop-actions a{padding:11px 18px;min-height:44px;border-radius:24px;font-size:14px}
+.compact-stops .stop .stop-actions a:not(:last-child){background:transparent;color:#973200}
+.compact-stops .stop .stop-actions a:hover{text-decoration:underline}
+.directory .guide-row>a{font-weight:bold;color:#a53400}
+.map-sheet{display:block;margin:20px 0;background:#fff;border:1px solid #ecdfd6;border-radius:14px;padding:8px;cursor:zoom-in}
+.guide .map-sheet img{width:100%;height:auto;max-height:85vh;object-fit:contain}
+@media(max-width:680px){
+.compact-stops .stop{flex-direction:column;align-items:start;gap:15px;padding:18px}
+.compact-stops .stop .stop-actions{gap:6px;flex-wrap:wrap}
+.compact-stops .stop .stop-actions a{padding:10px 14px}
+.directory .guide-row{flex-wrap:wrap;gap:12px}
+}

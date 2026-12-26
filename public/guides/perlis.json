@@ -535,7 +535,8 @@
       "area": "Padang Besar",
       "pos": "6.6441,100.2017",
       "source": "https://en.wikivoyage.org/wiki/Padang_Besar_(Malaysia)",
-      "image": "perlis4"
+      "image": "perlis4",
+      "summary": "Limestone cave with an old tin mine"
     },
     {
       "kind": "places",
@@ -543,35 +544,43 @@
       "area": "Kuala Perlis",
       "pos": "6.3974,100.1270",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Perlis",
-      "image": "kualaperlis1"
+      "image": "kualaperlis1",
+      "summary": "An active place of worship. Look for the prayer hall and its distinctive roofline from the public approach."
     },
     {
       "kind": "places",
-      "name": "Perlis State Park"
+      "name": "Perlis State Park",
+      "summary": "A green space for exploring the local landscape and observing plants and wildlife."
     },
     {
       "kind": "places",
-      "name": "Timah Tasoh Lake"
+      "name": "Timah Tasoh Lake",
+      "summary": "A waterside destination with views across the water and nearby landmarks."
     },
     {
       "kind": "places",
-      "name": "Wang Kelian View Point"
+      "name": "Wang Kelian View Point",
+      "summary": "A high lookout over the hills and valleys along the northern border."
     },
     {
       "kind": "places",
-      "name": "Tasik Melati"
+      "name": "Tasik Melati",
+      "summary": "A waterside destination with views across the water and nearby landmarks."
     },
     {
       "kind": "shopping",
-      "name": "Padang Besar Arcade"
+      "name": "Padang Besar Arcade",
+      "summary": "A border shopping arcade with clothing, snacks and everyday goods."
     },
     {
       "kind": "shopping",
-      "name": "Wang Kelian"
+      "name": "Wang Kelian",
+      "summary": "A border village set among the limestone hills of northern Perlis."
     },
     {
       "kind": "shopping",
-      "name": "The Zon Duty Free, Padang Besar"
+      "name": "The Zon Duty Free, Padang Besar",
+      "summary": "A border shopping stop. Check customs allowances before buying."
     },
     {
       "kind": "transport",
@@ -591,7 +600,8 @@
       "area": "Kangar",
       "pos": "6.4409,100.1979",
       "source": "https://en.wikivoyage.org/wiki/Kangar",
-      "wiki": "https://en.wikipedia.org/wiki/Alwi_Mosque"
+      "wiki": "https://en.wikipedia.org/wiki/Alwi_Mosque",
+      "summary": "An active place of worship. Look for the prayer hall and its distinctive roofline from the public approach."
     },
     {
       "kind": "places",
@@ -600,7 +610,8 @@
       "addr": "Jalan Besar Arau",
       "pos": "6.4300,100.2700",
       "source": "https://en.wikivoyage.org/wiki/Arau",
-      "wiki": "https://en.wikipedia.org/wiki/Perlis_State_Mosque"
+      "wiki": "https://en.wikipedia.org/wiki/Perlis_State_Mosque",
+      "summary": "An active place of worship. Look for the prayer hall and its distinctive roofline from the public approach."
     },
     {
       "kind": "places",
@@ -608,7 +619,8 @@
       "area": "Kangar",
       "addr": "Jalan Tun Abdul Razak",
       "pos": "6.4391,100.1918",
-      "source": "https://en.wikivoyage.org/wiki/Kangar"
+      "source": "https://en.wikivoyage.org/wiki/Kangar",
+      "summary": "A green space for exploring the local landscape and observing plants and wildlife."
     },
     {
       "kind": "places",
@@ -616,14 +628,16 @@
       "area": "Kangar",
       "addr": "Jalan Penjara",
       "pos": "6.4413,100.1949",
-      "source": "https://en.wikivoyage.org/wiki/Kangar"
+      "source": "https://en.wikivoyage.org/wiki/Kangar",
+      "summary": "A public reading space with books and reference materials."
     },
     {
       "kind": "places",
       "name": "Taman Anggur",
       "area": "Kangar",
       "pos": "6.5183,100.1723",
-      "source": "https://en.wikivoyage.org/wiki/Kangar"
+      "source": "https://en.wikivoyage.org/wiki/Kangar",
+      "summary": "A vineyard where visitors can see grapes growing in a tropical climate."
     },
     {
       "kind": "food",
@@ -645,14 +659,16 @@
       "name": "Royal Mausoleum",
       "area": "Arau",
       "pos": "6.4288,100.2718",
-      "source": "https://en.wikivoyage.org/wiki/Arau"
+      "source": "https://en.wikivoyage.org/wiki/Arau",
+      "summary": "A royal burial site connected with the history of the ruling family."
     },
     {
       "kind": "places",
       "name": "Bukit Keteri",
       "area": "Arau",
       "pos": "6.5186,100.2546",
-      "source": "https://en.wikivoyage.org/wiki/Arau"
+      "source": "https://en.wikivoyage.org/wiki/Arau",
+      "summary": "Limestone hill on the road to Padang Besar."
     },
     {
       "kind": "food",
@@ -667,18 +683,21 @@
       "name": "Kota Kayang Museum",
       "area": "Kuala Perlis",
       "pos": "6.4159,100.1488",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Perlis"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Perlis",
+      "summary": "An archaeological and Perlis royal family gallery."
     },
     {
       "kind": "shopping",
       "name": "Gapura Square",
       "area": "Padang Besar",
       "pos": "6.6618,100.3229",
-      "source": "https://en.wikivoyage.org/wiki/Padang_Besar_(Malaysia)"
+      "source": "https://en.wikivoyage.org/wiki/Padang_Besar_(Malaysia)",
+      "summary": "A public gathering space and a useful starting point for exploring the surrounding streets."
     }
   ],
   "tastes": [
     "Laksa Perlis",
     "Harumanis mango"
-  ]
+  ],
+  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_Perlis%20M%26G%202026.pdf#page=2"
 }

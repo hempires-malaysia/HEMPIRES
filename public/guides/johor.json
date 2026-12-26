@@ -640,7 +640,8 @@
       "pos": "1.4568,103.7703",
       "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
       "wiki": "https://en.wikipedia.org/wiki/Permaisuri_Zarith_Sofiah_Opera_House",
-      "image": "spot274bdf5875da"
+      "image": "spot274bdf5875da",
+      "summary": "Performing arts theater with modern architecture design facing the Tebrau Strait."
     },
     {
       "kind": "places",
@@ -650,7 +651,8 @@
       "pos": "1.4569,103.7512",
       "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
       "wiki": "https://en.wikipedia.org/wiki/Sultan_Abu_Bakar_State_Mosque",
-      "image": "johor45"
+      "image": "johor45",
+      "summary": "Located on top of a small hill and overlooking the Straits of Johor, this state mosque took eight years to construct (1892-1900)."
     },
     {
       "kind": "places",
@@ -660,23 +662,28 @@
       "pos": "1.4561,103.7632",
       "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
       "wiki": "https://en.wikipedia.org/wiki/Johor_Bahru_Chinese_Heritage_Museum",
-      "image": "spot8b3d8f0cd7e5"
+      "image": "spot8b3d8f0cd7e5",
+      "summary": "Housed in a restored 4-storey building."
     },
     {
       "kind": "places",
-      "name": "LEGOLAND Malaysia"
+      "name": "LEGOLAND Malaysia",
+      "summary": "A family theme park with brick-built landmarks, rides and interactive attractions."
     },
     {
       "kind": "places",
-      "name": "Desaru Beach"
+      "name": "Desaru Beach",
+      "summary": "A coastal stop for a shoreline walk and views across the water."
     },
     {
       "kind": "places",
-      "name": "Endau-Rompin National Park"
+      "name": "Endau-Rompin National Park",
+      "summary": "A green space for exploring the local landscape and observing plants and wildlife."
     },
     {
       "kind": "shopping",
-      "name": "Johor Premium Outlets"
+      "name": "Johor Premium Outlets",
+      "summary": "An open-air outlet centre with fashion, footwear and accessories stores."
     },
     {
       "kind": "transport",
@@ -700,7 +707,8 @@
       "addr": "Jalan Masjid",
       "pos": "1.5133,103.7558",
       "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
-      "wiki": "https://en.wikipedia.org/wiki/Majidee_Malay_Village"
+      "wiki": "https://en.wikipedia.org/wiki/Majidee_Malay_Village",
+      "summary": "This Malay community area is located mostly along the Masjid Street."
     },
     {
       "kind": "places",
@@ -709,7 +717,8 @@
       "addr": "Jalan Datuk, Sri Gelam",
       "pos": "1.4601,103.7413",
       "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
-      "wiki": "https://en.wikipedia.org/wiki/Dataran_Bandaraya_Johor_Bahru"
+      "wiki": "https://en.wikipedia.org/wiki/Dataran_Bandaraya_Johor_Bahru",
+      "summary": "Johor Bahru City Square is a public square that was constructed in conjunction with Johor Bahru being granted city status on January 1994."
     },
     {
       "kind": "places",
@@ -718,7 +727,8 @@
       "addr": "Jalan Mahmoodiah, 80100",
       "pos": "1.4652,103.7508",
       "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
-      "wiki": "https://en.wikipedia.org/wiki/Mahmoodiah_Royal_Mausoleum"
+      "wiki": "https://en.wikipedia.org/wiki/Mahmoodiah_Royal_Mausoleum",
+      "summary": "This is a royal mausoleum of Johor state."
     },
     {
       "kind": "places",
@@ -727,7 +737,8 @@
       "addr": "Jalan Abdullah Ibrahim",
       "pos": "1.4618,103.7616",
       "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
-      "wiki": "https://en.wikipedia.org/wiki/Persada_Johor_International_Convention_Centre"
+      "wiki": "https://en.wikipedia.org/wiki/Persada_Johor_International_Convention_Centre",
+      "summary": "Convention centre designed with an architecture that resembles the official hat of Johor Sultanate."
     },
     {
       "kind": "places",
@@ -736,7 +747,8 @@
       "addr": "No. 22, Susur 1, Jalan Tebrau",
       "pos": "1.4685,103.7598",
       "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
-      "wiki": "https://en.wikipedia.org/wiki/Arulmigu_Sri_Rajakaliamman_Glass_Temple"
+      "wiki": "https://en.wikipedia.org/wiki/Arulmigu_Sri_Rajakaliamman_Glass_Temple",
+      "summary": "Inaugurated in 1996 and touted as \"The First Glass Temple in the World\"."
     },
     {
       "kind": "places",
@@ -745,7 +757,8 @@
       "addr": "No. 9, Jalan Gereja, 80100",
       "pos": "1.4652,103.7588",
       "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
-      "wiki": "https://en.wikipedia.org/wiki/Church_of_the_Immaculate_Conception_(Johor)"
+      "wiki": "https://en.wikipedia.org/wiki/Church_of_the_Immaculate_Conception_(Johor)",
+      "summary": "Beige building with a single steeple (with spire) is one of the main Roman Catholic churches in Johor Bahru."
     },
     {
       "kind": "places",
@@ -754,7 +767,8 @@
       "addr": "Lot 653, Jalan Trus, 80000",
       "pos": "1.4606,103.7631",
       "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
-      "wiki": "https://en.wikipedia.org/wiki/Johor_Bahru_Old_Chinese_Temple"
+      "wiki": "https://en.wikipedia.org/wiki/Johor_Bahru_Old_Chinese_Temple",
+      "summary": "It is a Chinese temple believed to be built in 1870 by a group of Chinese community leaders led by Tan Hiok Nee, a famous, local Teochew businessman."
     },
     {
       "kind": "places",
@@ -763,7 +777,8 @@
       "addr": "No. 2, Jalan Dato' Onn 2, Bandar Dato Onn, 81100",
       "pos": "1.5607,103.7372",
       "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
-      "wiki": "https://en.wikipedia.org/wiki/Sultan_Iskandar_Mosque"
+      "wiki": "https://en.wikipedia.org/wiki/Sultan_Iskandar_Mosque",
+      "summary": "Built in 2013, the mosque has been declared as Malaysia's first tourism-friendly mosque after the Malaysia Tourism Quality Assurance certificate issued by the Ministry of Tourism, Arts and Culture."
     },
     {
       "kind": "places",
@@ -771,7 +786,8 @@
       "area": "Johor Bahru",
       "pos": "1.4725,103.7652",
       "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
-      "wiki": "https://en.wikipedia.org/wiki/Figure_Museum"
+      "wiki": "https://en.wikipedia.org/wiki/Figure_Museum",
+      "summary": "The museum is housed in a building constructed in 1893 which was once used as the official residence of the first Chief Minister of Johor."
     },
     {
       "kind": "places",
@@ -780,7 +796,8 @@
       "addr": "Jalan Tun Abdul Razak",
       "pos": "1.4610,103.7653",
       "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
-      "wiki": "https://en.wikipedia.org/wiki/KTM_Museum"
+      "wiki": "https://en.wikipedia.org/wiki/KTM_Museum",
+      "summary": "The museum used to be the main railway station of Johor Bahru."
     },
     {
       "kind": "places",
@@ -789,7 +806,8 @@
       "addr": "Jalan Tampoi, Kawasan Perindustrian Tampoi, 81200",
       "pos": "1.5158,103.7393",
       "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
-      "wiki": "https://en.wikipedia.org/wiki/Glulam_Gallery"
+      "wiki": "https://en.wikipedia.org/wiki/Glulam_Gallery",
+      "summary": "It is a gallery which was opened on 22 May 2012."
     },
     {
       "kind": "places",
@@ -798,7 +816,8 @@
       "addr": "Jalan Datin Halimah, 80200",
       "pos": "1.4795,103.7360",
       "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
-      "wiki": "https://en.wikipedia.org/wiki/Independence_Park_(Johor_Bahru)"
+      "wiki": "https://en.wikipedia.org/wiki/Independence_Park_(Johor_Bahru)",
+      "summary": "Public park surrounding a large lake with pavilions, an open-air theatre, rock sculptures, an independence monument, 2 bridges, two twin 2-storey white buildings, cannons and a clock tower."
     },
     {
       "kind": "places",
@@ -807,7 +826,8 @@
       "addr": "Lebuhraya Sultan Iskandar",
       "pos": "1.4798,103.7203",
       "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
-      "wiki": "https://en.wikipedia.org/wiki/Danga_Bay"
+      "wiki": "https://en.wikipedia.org/wiki/Danga_Bay",
+      "summary": "It is a waterfront development with residential properties, commercial buildings and recreational facilities."
     },
     {
       "kind": "places",
@@ -816,7 +836,8 @@
       "addr": "Jalan Gertak Merah",
       "pos": "1.4575,103.7523",
       "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
-      "wiki": "https://en.wikipedia.org/wiki/Johor_Zoo"
+      "wiki": "https://en.wikipedia.org/wiki/Johor_Zoo",
+      "summary": "This is one of the oldest zoos in Malaysia."
     },
     {
       "kind": "activities",
@@ -825,7 +846,8 @@
       "addr": "Jalan Dato Jaafar, Larkin, 80350",
       "pos": "1.4974,103.7514",
       "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
-      "wiki": "https://en.wikipedia.org/wiki/Tan_Sri_Dato'_Haji_Hassan_Yunos_Stadium"
+      "wiki": "https://en.wikipedia.org/wiki/Tan_Sri_Dato'_Haji_Hassan_Yunos_Stadium",
+      "summary": "The former football stadium for the JDT football team."
     },
     {
       "kind": "activities",
@@ -834,7 +856,8 @@
       "addr": "Jalan Daya, Taman Daya, 81100",
       "pos": "1.5429,103.7607",
       "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
-      "wiki": "https://en.wikipedia.org/wiki/Taman_Daya_Hockey_Stadium"
+      "wiki": "https://en.wikipedia.org/wiki/Taman_Daya_Hockey_Stadium",
+      "summary": "A sports venue in the area. Check the event calendar and public session times."
     },
     {
       "kind": "shopping",
@@ -843,7 +866,8 @@
       "addr": "Johor Bahru City Centre, 80000",
       "pos": "1.4633,103.7632",
       "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
-      "wiki": "https://en.wikipedia.org/wiki/Komtar_JBCC"
+      "wiki": "https://en.wikipedia.org/wiki/Komtar_JBCC",
+      "summary": "KOMTAR JBCC is a four-level shopping mall in the KOMTAR Johor Bahru complex, which consists of KOMTAR JBCC Tower, JLand Tower and Holiday Inn Johor Bahru City Centre."
     },
     {
       "kind": "shopping",
@@ -852,7 +876,8 @@
       "addr": "No. 33, Jalan Seladang, Taman Abad, 80250",
       "pos": "1.4860,103.7624",
       "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
-      "wiki": "https://en.wikipedia.org/wiki/KSL_City"
+      "wiki": "https://en.wikipedia.org/wiki/KSL_City",
+      "summary": "The 4-storey shopping mall that is part of a shopping-residential-hotel complex."
     },
     {
       "kind": "shopping",
@@ -861,7 +886,8 @@
       "addr": "Jalan Bakar Batu, Southkey, 81100",
       "pos": "1.5010,103.7774",
       "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
-      "wiki": "https://en.wikipedia.org/wiki/Mid_Valley_Southkey"
+      "wiki": "https://en.wikipedia.org/wiki/Mid_Valley_Southkey",
+      "summary": "The largest shopping mall in Johor, and home to the most expensive brands in the city."
     },
     {
       "kind": "places",
@@ -869,7 +895,8 @@
       "area": "Muar",
       "pos": "2.0464,102.5585",
       "source": "https://en.wikivoyage.org/wiki/Muar",
-      "wiki": "https://en.wikipedia.org/wiki/Sultan_Ibrahim_Jamek_Mosque"
+      "wiki": "https://en.wikipedia.org/wiki/Sultan_Ibrahim_Jamek_Mosque",
+      "summary": "Completed in 1930 and was officially opened by Johor's Menteri Besar, Dato Mustafa bin Jaafar to replace the old wooden building build in 1887."
     },
     {
       "kind": "shopping",
@@ -878,7 +905,8 @@
       "addr": "Jalan Kluang, Kampung Beroleh",
       "pos": "1.8641,102.9626",
       "source": "https://en.wikivoyage.org/wiki/Batu_Pahat",
-      "wiki": "https://en.wikipedia.org/wiki/Batu_Pahat_Mall"
+      "wiki": "https://en.wikipedia.org/wiki/Batu_Pahat_Mall",
+      "summary": "An indoor shopping centre with retail outlets and places to eat."
     },
     {
       "kind": "places",
@@ -887,7 +915,8 @@
       "addr": "Jalan Kota Tinggi-Pengerang",
       "pos": "1.7372,103.9121",
       "source": "https://en.wikivoyage.org/wiki/Kota_Tinggi",
-      "wiki": "https://en.wikipedia.org/wiki/Kota_Tinggi_Museum"
+      "wiki": "https://en.wikipedia.org/wiki/Kota_Tinggi_Museum",
+      "summary": "The museum traces the history of the Johor Sultanate and exhibits paintings, historical dioramas, weaponry and other objects."
     },
     {
       "kind": "places",
@@ -896,7 +925,8 @@
       "addr": "Sungai Pelepah, Gunung Panti Recreational Forest, 81900",
       "pos": "1.8303,103.8327",
       "source": "https://en.wikivoyage.org/wiki/Kota_Tinggi",
-      "wiki": "https://en.wikipedia.org/wiki/Kota_Tinggi_Waterfalls"
+      "wiki": "https://en.wikipedia.org/wiki/Kota_Tinggi_Waterfalls",
+      "summary": "The waterfalls are 36 m high, and are at the base of the 634-m-high Gunung Muntahak mountain."
     },
     {
       "kind": "transport",
@@ -946,7 +976,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Tan Hiok Nee",
       "pos": "1.4566,103.7641",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "This historical Chinese community area is located mostly along the Tan Hiok Nee Street."
     },
     {
       "kind": "places",
@@ -954,7 +985,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Ungku Puan",
       "pos": "1.4590,103.7639",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "This historical Indian community area is located mostly along the Ungku Puan Street."
     },
     {
       "kind": "places",
@@ -962,7 +994,8 @@
       "area": "Johor Bahru",
       "addr": "No. 71, Jalan Austin Heights 8/2, Taman Mount Austin",
       "pos": "1.5613,103.7759",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "An indoor venue for exhibitions, conventions and public events."
     },
     {
       "kind": "places",
@@ -970,7 +1003,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Tun Abdul Razak, 80000",
       "pos": "1.4646,103.7624",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "An iconic skyscraper with lightshow on its outer glass windows at night."
     },
     {
       "kind": "places",
@@ -978,7 +1012,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Yahya Awal, Kampung Mahmoddiah, 80100",
       "pos": "1.4673,103.7513",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "The main public library of Johor Bahru."
     },
     {
       "kind": "places",
@@ -986,7 +1021,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Permas 5/10, Permas Jaya, 81750",
       "pos": "1.5040,103.8202",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "An open space square which also consists of football field, hockey field, children playground and roof-covered futsal field."
     },
     {
       "kind": "places",
@@ -994,7 +1030,8 @@
       "area": "Johor Bahru",
       "addr": "Lebuhraya Sultan Iskandar",
       "pos": "1.4802,103.7240",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "This is a public square in front of Serene Palace."
     },
     {
       "kind": "places",
@@ -1002,7 +1039,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Datin Halimah, Larkin, 80350",
       "pos": "1.4950,103.7381",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Public library of the Johor Bahru City Council."
     },
     {
       "kind": "places",
@@ -1010,7 +1048,8 @@
       "area": "Johor Bahru",
       "addr": "No. 87, Jalan Rebena, Kebun Teh, 80250",
       "pos": "1.4963,103.7610",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "The names and nationalities of all the 100 victims are inscribed on a less than two-meter-high wall clad with shiny, black stone."
     },
     {
       "kind": "places",
@@ -1018,7 +1057,8 @@
       "area": "Johor Bahru",
       "addr": "No. 4, Jalan Ungku Puan",
       "pos": "1.4593,103.7640",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Everyone has their shoes in the racks beside the gate entrance."
     },
     {
       "kind": "places",
@@ -1026,7 +1066,8 @@
       "area": "Johor Bahru",
       "addr": "No. 1B, Jalan Trus",
       "pos": "1.4598,103.7637",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "This Sikh temple was built on the site of the smaller and older Sikh temple and was inaugurated on 28 August 1992."
     },
     {
       "kind": "places",
@@ -1034,7 +1075,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Duke, 80000",
       "pos": "1.4572,103.7634",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "This mosque has two different minarets and was founded by the city's Indian Muslim community."
     },
     {
       "kind": "places",
@@ -1042,14 +1084,16 @@
       "area": "Johor Bahru",
       "addr": "Jalan Jaya Putra 7, Taman Setia Indah, 81100",
       "pos": "1.5785,103.7520",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "The city's only Thai Buddhist temple."
     },
     {
       "kind": "places",
       "name": "Royal Abu Bakar Museum",
       "area": "Johor Bahru",
       "pos": "1.4551,103.7566",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "The Royal Abu Bakar Museum is one of the oldest buildings in Johor and is one of the main attractions in the state."
     },
     {
       "kind": "places",
@@ -1057,7 +1101,8 @@
       "area": "Johor Bahru",
       "addr": "Hokkien Building, No. 2D, Jalan Yahya Awal, Kampung Kertak Merah, 80000",
       "pos": "1.4649,103.7531",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "The museum showcases the important historical events, such as Malaya during World War 2, cultural relics and the historical development of Fujian."
     },
     {
       "kind": "places",
@@ -1065,7 +1110,8 @@
       "area": "Johor Bahru",
       "addr": "No. 31, Jalan Tan Hiok Nee, 80000",
       "pos": "1.4561,103.7634",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Museum about Chinese drums, located above a cafe."
     },
     {
       "kind": "places",
@@ -1073,7 +1119,8 @@
       "area": "Johor Bahru",
       "addr": "No. 52, Jalan Tan Hiok Nee, 80000",
       "pos": "1.4567,103.7639",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Displays of local work introduce the techniques and visual traditions of the area."
     },
     {
       "kind": "places",
@@ -1081,7 +1128,8 @@
       "area": "Johor Bahru",
       "addr": "No. 24, Jalan Siu Nam",
       "pos": "1.4590,103.7661",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Museum occupies 2 units of adjoining 2-storey shop houses that were completed in 1907."
     },
     {
       "kind": "places",
@@ -1089,7 +1137,8 @@
       "area": "Johor Bahru",
       "addr": "Lot. PTB 2002, Jalan Cenderasari, Larkin 80350",
       "pos": "1.4985,103.7345",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "It also hosts a handicrafts fair on its premises once a year."
     },
     {
       "kind": "places",
@@ -1097,7 +1146,8 @@
       "area": "Johor Bahru",
       "addr": "Lot 888, Jalan Sungai Chat, 80100",
       "pos": "1.4629,103.7414",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Cultural centre for Johor, which consists of Mawar Gallery."
     },
     {
       "kind": "places",
@@ -1105,7 +1155,8 @@
       "area": "Johor Bahru",
       "addr": "Tan Sri Dato' Haji Hassan Yunos Stadium, Jalan Dato’ Jaafar, Larkin 80350",
       "pos": "1.4974,103.7508",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Displays of local work introduce the techniques and visual traditions of the area."
     },
     {
       "kind": "places",
@@ -1113,7 +1164,8 @@
       "area": "Johor Bahru",
       "addr": "33A Jalan Petaling, Kawasan Perindustrian Larkin, 80350",
       "pos": "1.5107,103.7440",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Discover Malay crafts and cultural traditions through demonstrations and exhibits."
     },
     {
       "kind": "places",
@@ -1121,7 +1173,8 @@
       "area": "Johor Bahru",
       "addr": "25 & 25A, Jalan Tan Hiok Nee, 80000",
       "pos": "1.4565,103.7635",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Art gallery with cafe and workshop section."
     },
     {
       "kind": "places",
@@ -1129,7 +1182,8 @@
       "area": "Johor Bahru",
       "addr": "Mount Austin",
       "pos": "1.5442,103.7838",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A green space for exploring the local landscape and observing plants and wildlife."
     },
     {
       "kind": "places",
@@ -1137,7 +1191,8 @@
       "area": "Johor Bahru",
       "addr": "Persiaran Aliff Harmoni Utama, Taman Damansara Aliff, 81200",
       "pos": "1.5118,103.7176",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A green space for exploring the local landscape and observing plants and wildlife."
     },
     {
       "kind": "places",
@@ -1145,7 +1200,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Datin Halimah, Larkin Jaya",
       "pos": "1.4963,103.7387",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A sports venue in the area. Check the event calendar and public session times."
     },
     {
       "kind": "places",
@@ -1153,7 +1209,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Tegap 1, Taman Gaya, 81800 Ulu Tiram",
       "pos": "1.5674,103.8071",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Park with big circular amphitheater and children's playgrounds."
     },
     {
       "kind": "places",
@@ -1161,7 +1218,8 @@
       "area": "Johor Bahru",
       "addr": "No. 10, Jalan Setia 3/1, Taman Setia Indah, 81100",
       "pos": "1.5706,103.7578",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A green space for exploring the local landscape and observing plants and wildlife."
     },
     {
       "kind": "places",
@@ -1169,7 +1227,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Persiaran Setia Tropika, Setia Tropika, 81200",
       "pos": "1.5464,103.7295",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "An urban park with walking path and children's playground."
     },
     {
       "kind": "places",
@@ -1177,7 +1236,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Ekoflora 8, Taman Eko Flora",
       "pos": "1.5886,103.7655",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A green space for exploring the local landscape and observing plants and wildlife."
     },
     {
       "kind": "places",
@@ -1185,7 +1245,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Adda 2/4, Adda Heights, 81100",
       "pos": "1.5535,103.7437",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "An urban park with walking path encircling a lake."
     },
     {
       "kind": "places",
@@ -1193,7 +1254,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Tasek Utara",
       "pos": "1.4805,103.7462",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Maintained by the municipality, this gem of a public recreational park contains seven lakes surrounded by tropical rain forest."
     },
     {
       "kind": "places",
@@ -1201,7 +1263,8 @@
       "area": "Johor Bahru",
       "addr": "Taman Mount Austin, 81100",
       "pos": "1.5482,103.7853",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Lake surrounded by high-rise residential buildings, ideal for relaxing and fishing."
     },
     {
       "kind": "places",
@@ -1209,7 +1272,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Harmoni Utama, Taman Desa Harmoni, 81100",
       "pos": "1.5132,103.7934",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A park with lake in its centre."
     },
     {
       "kind": "places",
@@ -1217,7 +1281,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Seri Austin 1",
       "pos": "1.5845,103.7442",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Urban lake surrounded by residential area, equipped with pedestrian around it."
     },
     {
       "kind": "places",
@@ -1225,7 +1290,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Setia Tropika Utama, Setia Tropika, 81200",
       "pos": "1.5452,103.7204",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Town in the middle of a residential area with lake at its centre, equipped with children playground and picnic site."
     },
     {
       "kind": "places",
@@ -1233,7 +1299,8 @@
       "area": "Johor Bahru",
       "addr": "12-20, Jalan Pesona 1, Taman Pelangi Indah, 81800 Ulu Tiram",
       "pos": "1.5832,103.7956",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A park which consists of 4 different lakes, surrounded by forest vegetation and walking path."
     },
     {
       "kind": "places",
@@ -1241,7 +1308,8 @@
       "area": "Johor Bahru",
       "addr": "Lorong Manggis, Kampung Baru Sri Aman, Kempas 81300",
       "pos": "1.5909,103.7157",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A chance to see local plant life and explore the surrounding countryside."
     },
     {
       "kind": "places",
@@ -1249,7 +1317,8 @@
       "area": "Johor Bahru",
       "addr": "Stulang Laut",
       "pos": "1.4677,103.7798",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A coastal stop for a shoreline walk and views across the water."
     },
     {
       "kind": "places",
@@ -1257,7 +1326,8 @@
       "area": "Johor Bahru",
       "addr": "Pusat Bandar Tampoi, 81200",
       "pos": "1.4966,103.7041",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Pedestrian zone with container as theme."
     },
     {
       "kind": "places",
@@ -1265,7 +1335,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Jaya Putra 1/1, Taman Mount Austin, 81100",
       "pos": "1.5670,103.7770",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A French-themed street with various shop houses, cafes and outdoor eateries, brighten up by lights during evening time."
     },
     {
       "kind": "places",
@@ -1273,7 +1344,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Ekoflora 1, Taman Ekoflora, 81100",
       "pos": "1.5882,103.7613",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Hang out places for colourful eateries and retail in an outdoor pedestrian setting with cafes, convenient store, shops, studios, laundry and playground."
     },
     {
       "kind": "places",
@@ -1281,7 +1353,8 @@
       "area": "Johor Bahru",
       "addr": "Pusat Perniagaan Taman Daya, Jalan Daya, 81100",
       "pos": "1.5666,103.7584",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Outdoor concept of retail and F&B parks, which includes various restaurants and shops."
     },
     {
       "kind": "activities",
@@ -1289,7 +1362,8 @@
       "area": "Johor Bahru",
       "addr": "No. 71, Jalan Austin Heights 8/1, Taman Mount Austin, 81100",
       "pos": "1.5612,103.7750",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Water Park Big Splash, Adventure Park, Jump Street Austin Heights, Drift in Austin, Skating Rink Austin Heights."
     },
     {
       "kind": "activities",
@@ -1297,7 +1371,8 @@
       "area": "Johor Bahru",
       "addr": "Starhill Golf and Country Club, 6.5KM, Jalan Kampung Maju Jaya, Kempas Lama, 81330 Skudai",
       "pos": "1.5662,103.7207",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A green space for exploring the local landscape and observing plants and wildlife."
     },
     {
       "kind": "activities",
@@ -1305,7 +1380,8 @@
       "area": "Johor Bahru",
       "addr": "Today's Mall, Jalan Kota Tinggi, 81800 Ulu Tiram",
       "pos": "1.6081,103.8205",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A green space for exploring the local landscape and observing plants and wildlife."
     },
     {
       "kind": "activities",
@@ -1313,7 +1389,8 @@
       "area": "Johor Bahru",
       "addr": "2nd floor, No. 20A, Jalan Gaya 2, Taman Gaya, 81800 Ulu Tiram",
       "pos": "1.5616,103.8000",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Mini 4WD and radio-controlled drifting."
     },
     {
       "kind": "activities",
@@ -1321,7 +1398,8 @@
       "area": "Johor Bahru",
       "addr": "Level 2, No. 79, Jalan Austin Heights 8/5, Taman Mount Austin, 81100",
       "pos": "1.5624,103.7782",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "An indoor group activity built around themed rooms and challenges."
     },
     {
       "kind": "activities",
@@ -1329,7 +1407,8 @@
       "area": "Johor Bahru",
       "addr": "Level 3, Stellar Walk, Permas Jaya",
       "pos": "1.4869,103.8096",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Commercial airline flight simulator."
     },
     {
       "kind": "activities",
@@ -1337,7 +1416,8 @@
       "area": "Johor Bahru",
       "addr": "No.2 Jalan Austin Heights Utama, Taman Mount Austin, 81100",
       "pos": "1.5611,103.7794",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "An indoor group activity built around themed rooms and challenges."
     },
     {
       "kind": "activities",
@@ -1345,7 +1425,8 @@
       "area": "Johor Bahru",
       "addr": "Lot 1195, Jalan Bunga Matahari, Taman Plentong Baru",
       "pos": "1.5360,103.8529",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Go-kart on dirt and stone track in the middle of palm oil plantation."
     },
     {
       "kind": "activities",
@@ -1353,7 +1434,8 @@
       "area": "Johor Bahru",
       "addr": "R&F Mall, Block G-07",
       "pos": "1.4566,103.7711",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Personal watercraft riding along the Tebrau Strait."
     },
     {
       "kind": "activities",
@@ -1361,7 +1443,8 @@
       "area": "Johor Bahru",
       "addr": "Menara JLand, Jalan Tun Abdul Razak, 80000",
       "pos": "1.4645,103.7624",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Explore the magnificent of Johor Bahru city skyline from the top of JLand Tower at level 34."
     },
     {
       "kind": "activities",
@@ -1369,7 +1452,8 @@
       "area": "Johor Bahru",
       "addr": "No. 115-02, Jalan Adda 3/1, Taman Adda Height, 81100",
       "pos": "1.5472,103.7475",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A hobby stop for enthusiasts looking for recreational activities."
     },
     {
       "kind": "activities",
@@ -1377,7 +1461,8 @@
       "area": "Johor Bahru",
       "addr": "21 Jalan Kekabu 11, Taman Desa Cemerlang, 81800 Ulu Tiram",
       "pos": "1.5646,103.8184",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A green space for exploring the local landscape and observing plants and wildlife."
     },
     {
       "kind": "activities",
@@ -1385,7 +1470,8 @@
       "area": "Johor Bahru",
       "addr": "No. 27, Jalan Austin Heights 8/4, Taman Mount Austin, 81100",
       "pos": "1.5628,103.7778",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "An indoor venue for virtual reality games."
     },
     {
       "kind": "activities",
@@ -1393,7 +1479,8 @@
       "area": "Johor Bahru",
       "addr": "Lot Ptd 58061, Jalan Mutiara Emas 8, Taman Mount Austin, 81100",
       "pos": "1.5614,103.7661",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A golfing venue. Check tee times and visitor access with the club."
     },
     {
       "kind": "activities",
@@ -1401,7 +1488,8 @@
       "area": "Johor Bahru",
       "addr": "No.18, Jalan Pesona, Taman Johor Jaya, 81100",
       "pos": "1.5267,103.8082",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A golfing venue. Check tee times and visitor access with the club."
     },
     {
       "kind": "activities",
@@ -1409,7 +1497,8 @@
       "area": "Johor Bahru",
       "addr": "3211 Jalan Larkin, 80200",
       "pos": "1.4852,103.7312",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A golfing venue. Check tee times and visitor access with the club."
     },
     {
       "kind": "activities",
@@ -1417,7 +1506,8 @@
       "area": "Johor Bahru",
       "addr": "No. 3, Jalan Ponderosa 1, Taman Ponderosa, 81100",
       "pos": "1.5123,103.7855",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A golfing venue. Check tee times and visitor access with the club."
     },
     {
       "kind": "activities",
@@ -1425,7 +1515,8 @@
       "area": "Johor Bahru",
       "addr": "6 Bandar Baru, Jalan Permas Selatan, Permas Jaya",
       "pos": "1.4913,103.8121",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A golfing venue. Check tee times and visitor access with the club."
     },
     {
       "kind": "activities",
@@ -1433,7 +1524,8 @@
       "area": "Johor Bahru",
       "addr": "6.5KM, Jalan Kampung Maju Jaya, Kempas Lama, 81330",
       "pos": "1.5640,103.7212",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A golfing venue. Check tee times and visitor access with the club."
     },
     {
       "kind": "activities",
@@ -1441,7 +1533,8 @@
       "area": "Johor Bahru",
       "addr": "No. 17-01, Jalan Ponderosa 2/2, Taman Ponderosa, 81100",
       "pos": "1.5175,103.7824",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A golfing venue. Check tee times and visitor access with the club."
     },
     {
       "kind": "activities",
@@ -1449,7 +1542,8 @@
       "area": "Johor Bahru",
       "addr": "No. 1, Jalan Dedap 3, Taman Johor Jaya, 81100",
       "pos": "1.5441,103.8017",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Sports complex with facilities such as swimming pool, badminton court, gymnasium, table tennis and sauna."
     },
     {
       "kind": "activities",
@@ -1457,7 +1551,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Sungai Chat, 80100",
       "pos": "1.4613,103.7409",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A sports venue in the area. Check the event calendar and public session times."
     },
     {
       "kind": "activities",
@@ -1465,7 +1560,8 @@
       "area": "Johor Bahru",
       "addr": "Larkin, 80350",
       "pos": "1.4957,103.7518",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "This 7,000-seating capacity indoor stadium houses facilities for badminton, takraw, basketball etc."
     },
     {
       "kind": "activities",
@@ -1473,7 +1569,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Ekoperniagaan 2/9, Kampung Baru Sri Aman, 81300",
       "pos": "1.5941,103.7296",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Sport area which consists of 5,000-seat track and field athletics stadium, badminton stadium and recreation centre for the general public."
     },
     {
       "kind": "activities",
@@ -1481,7 +1578,8 @@
       "area": "Johor Bahru",
       "addr": "Permas Jaya, 81750",
       "pos": "1.5058,103.8237",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A sports venue in the area. Check the event calendar and public session times."
     },
     {
       "kind": "activities",
@@ -1489,7 +1587,8 @@
       "area": "Johor Bahru",
       "addr": "PTD 64858, Jalan Sri Purnama 4, Perindustrian Sri Purnama, 81100",
       "pos": "1.5291,103.7598",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A sports venue in the area. Check the event calendar and public session times."
     },
     {
       "kind": "activities",
@@ -1497,7 +1596,8 @@
       "area": "Johor Bahru",
       "addr": "PTD85814, Jalan Cantik, Taman Pelangi Indah, Ulu Tiram, 81800",
       "pos": "1.5811,103.8023",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A sports venue in the area. Check the event calendar and public session times."
     },
     {
       "kind": "activities",
@@ -1505,7 +1605,8 @@
       "area": "Johor Bahru",
       "addr": "Lot 7207, Jalan Pasir Pelangi, Pasir Pelangi, 80050",
       "pos": "1.4901,103.7850",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A sports venue in the area. Check the event calendar and public session times."
     },
     {
       "kind": "activities",
@@ -1513,7 +1614,8 @@
       "area": "Johor Bahru",
       "addr": "Lot 432, Jalan Saujana Utama, Taman Saujana, 81750 Plentong",
       "pos": "1.5253,103.8013",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A climbing venue with routes for practising movement and technique."
     },
     {
       "kind": "activities",
@@ -1521,7 +1623,8 @@
       "area": "Johor Bahru",
       "addr": "No. 6, Jalan Perniagaan Setia 4, Setia Business Park II, 81100",
       "pos": "1.5795,103.7290",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A climbing venue with routes for practising movement and technique."
     },
     {
       "kind": "activities",
@@ -1529,7 +1632,8 @@
       "area": "Johor Bahru",
       "addr": "MBJB City Forest, Jalan Tasek Utara",
       "pos": "1.4847,103.7459",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Wall climbing inside the forest, divided into the low wall and high wall."
     },
     {
       "kind": "activities",
@@ -1537,7 +1641,8 @@
       "area": "Johor Bahru",
       "addr": "Lorong Manggis, Kampung Baru Sri Aman, 81300",
       "pos": "1.5900,103.7154",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Open space runway for light aircraft and aeromodellers enthusiasts, suitable for fixed-wing, gliders, helicopters and drones."
     },
     {
       "kind": "activities",
@@ -1545,7 +1650,8 @@
       "area": "Johor Bahru",
       "addr": "3F-30, Paradigm Mall, Jalan Skudai, 81200",
       "pos": "1.5159,103.6855",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A sports venue in the area. Check the event calendar and public session times."
     },
     {
       "kind": "activities",
@@ -1553,7 +1659,8 @@
       "area": "Johor Bahru",
       "addr": "No. 2, Jalan Dedap 3, Taman Johor Jaya, 81100",
       "pos": "1.5450,103.8012",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A sports venue in the area. Check the event calendar and public session times."
     },
     {
       "kind": "activities",
@@ -1561,7 +1668,8 @@
       "area": "Johor Bahru",
       "addr": "Lot 19120, Kampong Sungei Danga, 81200",
       "pos": "1.4710,103.6964",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A sports venue in the area. Check the event calendar and public session times."
     },
     {
       "kind": "activities",
@@ -1569,7 +1677,8 @@
       "area": "Johor Bahru",
       "addr": "PTD 109057, Kampong Plentong Baru, 81750",
       "pos": "1.5120,103.8069",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "An equestrian venue for horse riding and related activities."
     },
     {
       "kind": "activities",
@@ -1577,7 +1686,8 @@
       "area": "Johor Bahru",
       "addr": "Larkin Jaya 80350",
       "pos": "1.4948,103.7466",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A sports venue in the area. Check the event calendar and public session times."
     },
     {
       "kind": "activities",
@@ -1585,7 +1695,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Dato Jaafar, Taman Dato Onn, 80350",
       "pos": "1.4974,103.7530",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A sports venue in the area. Check the event calendar and public session times."
     },
     {
       "kind": "activities",
@@ -1593,7 +1704,8 @@
       "area": "Johor Bahru",
       "addr": "No. 41, Jalan Segget, 80000",
       "pos": "1.4588,103.7645",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "This is an old movie theater in the city centre, about 100 m southeast of the Sri Raja Mariamman Hindu temple, that shows only Tamil-language movies."
     },
     {
       "kind": "activities",
@@ -1601,7 +1713,8 @@
       "area": "Johor Bahru",
       "addr": "Level 6, car park, KSL City Mall, Jalan Seladang, Taman Abad, 80250",
       "pos": "1.4858,103.7624",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Large Chinese-style spa with overnight facilities inside KSL City Mall."
     },
     {
       "kind": "activities",
@@ -1609,7 +1722,8 @@
       "area": "Johor Bahru",
       "addr": "Johor Public Library Corporation, Jalan Yahya Awal, Kampung Mahmoddiah, 80100",
       "pos": "1.4674,103.7514",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Hands-on science exhibits invite children to experiment and explore."
     },
     {
       "kind": "shopping",
@@ -1617,7 +1731,8 @@
       "area": "Johor Bahru",
       "addr": "No. 3, Jalan Dato' Onn 3, Bandar Dato' Onn, 81100",
       "pos": "1.5636,103.7346",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Shopping mall with beer garden and small outdoor gym facilities."
     },
     {
       "kind": "shopping",
@@ -1625,7 +1740,8 @@
       "area": "Johor Bahru",
       "addr": "No. 1, Jalan Desa Tebrau, Taman Desa Tebrau, 81100",
       "pos": "1.5491,103.7960",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Almost half of the mall's three-level floor area is occupied by the AEON hypermarket (on all the 3 levels)."
     },
     {
       "kind": "shopping",
@@ -1633,7 +1749,8 @@
       "area": "Johor Bahru",
       "addr": "Tampoi",
       "pos": "1.4955,103.7059",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A shopping mall for traditional clothes and electronic goods hunting, located at the western side of the city."
     },
     {
       "kind": "shopping",
@@ -1641,7 +1758,8 @@
       "area": "Johor Bahru",
       "addr": "Bay Point Persiaran Danga Perdana Country Garden, Danga Bay, 80200",
       "pos": "1.4646,103.7284",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Shopping mall facing the Tebrau Strait."
     },
     {
       "kind": "shopping",
@@ -1649,7 +1767,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Trus, 80000",
       "pos": "1.4594,103.7630",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Shopping mall with UTC Johor, a centralized government-related service centre."
     },
     {
       "kind": "shopping",
@@ -1657,7 +1776,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Dato' Sulaiman, Taman Century",
       "pos": "1.4885,103.7598",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A very long shopping mall built in the early years of the city."
     },
     {
       "kind": "shopping",
@@ -1665,7 +1785,8 @@
       "area": "Johor Bahru",
       "addr": "No.135, Jalan Tampoi, 81100",
       "pos": "1.5148,103.7434",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Train station-themed shopping mall."
     },
     {
       "kind": "shopping",
@@ -1673,7 +1794,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Garuda, Larkin Jaya, 80350",
       "pos": "1.4974,103.7432",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "This is a place for those interested in the latest fashions, with its number of clothing boutiques."
     },
     {
       "kind": "shopping",
@@ -1681,7 +1803,8 @@
       "area": "Johor Bahru",
       "addr": "No. 2, Jalan Kuning, Taman Pelangi, 80400",
       "pos": "1.4802,103.7651",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Shopping mall and centre for computer and IT-related items."
     },
     {
       "kind": "shopping",
@@ -1689,7 +1812,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Sutera, Taman Sentosa, 80150",
       "pos": "1.4922,103.7687",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "The main tenant here is The Store department store, which occupies 4 levels."
     },
     {
       "kind": "shopping",
@@ -1697,7 +1821,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Persiaran Senibong, Permas Jaya, 81750",
       "pos": "1.4867,103.8096",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Shopping mall with focus on education."
     },
     {
       "kind": "shopping",
@@ -1705,7 +1830,8 @@
       "area": "Johor Bahru",
       "addr": "No. 4, Jalan Kota Tinggi, 81800 Ulu Tiram",
       "pos": "1.6082,103.8205",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "The only mall in Ulu Tiram area of Johor Bahru."
     },
     {
       "kind": "shopping",
@@ -1713,7 +1839,8 @@
       "area": "Johor Bahru",
       "addr": "Taman Desa Tebrau, 81100",
       "pos": "1.5529,103.7978",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Shopping mall, adjacent to IKEA Tebrau."
     },
     {
       "kind": "shopping",
@@ -1721,7 +1848,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Ibrahim Sultan",
       "pos": "1.4716,103.7824",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "The ZON Duty Free is a shopping mall which has several duty-free (chocolate, alcohol and tobacco) specialty outlets."
     },
     {
       "kind": "shopping",
@@ -1729,7 +1857,8 @@
       "area": "Johor Bahru",
       "addr": "No. 3, Jalan Suria 19, Taman Suria, 81100",
       "pos": "1.5037,103.7606",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Supermarket with Giant as the main anchor."
     },
     {
       "kind": "shopping",
@@ -1737,7 +1866,8 @@
       "area": "Johor Bahru",
       "addr": "Taman Johor Jaya",
       "pos": "1.5438,103.7999",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A local trading spot with stalls selling a changing selection of goods."
     },
     {
       "kind": "shopping",
@@ -1745,7 +1875,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Kenyalang, Kampung Dato Onn Jaafar, 80350",
       "pos": "1.4959,103.7437",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A local trading spot with stalls selling a changing selection of goods."
     },
     {
       "kind": "shopping",
@@ -1753,7 +1884,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Masjid, Kampung Melayu Majidee",
       "pos": "1.5142,103.7568",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A local trading spot with stalls selling a changing selection of goods."
     },
     {
       "kind": "shopping",
@@ -1761,7 +1893,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Suria 18, Taman Suria",
       "pos": "1.5039,103.7621",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Many of the stall operators were transferred from the now defunct Tebrau Market."
     },
     {
       "kind": "shopping",
@@ -1769,7 +1902,8 @@
       "area": "Johor Bahru",
       "addr": "No. 13, Jalan Tan Hiok Nee",
       "pos": "1.4567,103.7644",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "This traditional family-run Chinese bakery has been baking bread and cakes the same way since it was founded in 1919, in a wood-fired oven."
     },
     {
       "kind": "shopping",
@@ -1777,7 +1911,8 @@
       "area": "Johor Bahru",
       "addr": "64, 66 & 68, Jalan Serampang, Taman Pelangi",
       "pos": "1.4840,103.7691",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Flagship branch of a popular citywide bakery chain that has also expanded into Kuala Lumpur and Singapore."
     },
     {
       "kind": "shopping",
@@ -1785,7 +1920,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Segget",
       "pos": "1.4584,103.7648",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Daily open-air bazaar along the street that runs between Jalan Ibrahim and Jalan Wong Ah Fook."
     },
     {
       "kind": "shopping",
@@ -1793,7 +1929,8 @@
       "area": "Johor Bahru",
       "addr": "18 Jalan Sungai Chat, Sri Gelam 80100",
       "pos": "1.4637,103.7408",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "JARO is a charitable organisation that provides vocational training and paid jobs for the physically-disabled."
     },
     {
       "kind": "shopping",
@@ -1801,7 +1938,8 @@
       "area": "Johor Bahru",
       "addr": "Jalan Seri Purnama, Kawasan Perindustrian Seri Pernama, 81100",
       "pos": "1.5243,103.7663",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "Shopping district with various shops and food stalls."
     },
     {
       "kind": "food",
@@ -2009,21 +2147,24 @@
       "area": "Muar",
       "addr": "2700, Pintasan Muar, Kampung Sabak Aur",
       "pos": "2.0803,102.5678",
-      "source": "https://en.wikivoyage.org/wiki/Muar"
+      "source": "https://en.wikivoyage.org/wiki/Muar",
+      "summary": "A chance to see local plant life and explore the surrounding countryside."
     },
     {
       "kind": "places",
       "name": "Tanjung Emas Park",
       "area": "Muar",
       "pos": "2.0473,102.5563",
-      "source": "https://en.wikivoyage.org/wiki/Muar"
+      "source": "https://en.wikivoyage.org/wiki/Muar",
+      "summary": "Tanjung Emas recreational park overlooking Muar River is the place to go."
     },
     {
       "kind": "places",
       "name": "Nan Hai Fei Lai Goddess of Mercy Temple",
       "area": "Muar",
       "pos": "2.0501,102.5700",
-      "source": "https://en.wikivoyage.org/wiki/Muar"
+      "source": "https://en.wikivoyage.org/wiki/Muar",
+      "summary": "A place of worship where the entrance and decorative details reflect local religious traditions."
     },
     {
       "kind": "shopping",
@@ -2031,7 +2172,8 @@
       "area": "Muar",
       "addr": "69, Jalan Ali, Pekan Muar",
       "pos": "2.0442,102.5665",
-      "source": "https://en.wikivoyage.org/wiki/Muar"
+      "source": "https://en.wikivoyage.org/wiki/Muar",
+      "summary": "An indoor shopping centre with retail outlets and places to eat."
     },
     {
       "kind": "shopping",
@@ -2039,7 +2181,8 @@
       "area": "Muar",
       "addr": "Lot 6530 Tanjung Agas, Mukim Kesang",
       "pos": "2.0532,102.5670",
-      "source": "https://en.wikivoyage.org/wiki/Muar"
+      "source": "https://en.wikivoyage.org/wiki/Muar",
+      "summary": "An indoor shopping centre with retail outlets and places to eat."
     },
     {
       "kind": "food",
@@ -2062,7 +2205,8 @@
       "area": "Kluang",
       "addr": "Kompleks Pejabat-Pejabat Kerajaan",
       "pos": "2.0229,103.3181",
-      "source": "https://en.wikivoyage.org/wiki/Kluang"
+      "source": "https://en.wikivoyage.org/wiki/Kluang",
+      "summary": "A waterside destination with views across the water and nearby landmarks."
     },
     {
       "kind": "places",
@@ -2070,7 +2214,8 @@
       "area": "Kluang",
       "addr": "Jalan Merdeka",
       "pos": "2.0326,103.3197",
-      "source": "https://en.wikivoyage.org/wiki/Kluang"
+      "source": "https://en.wikivoyage.org/wiki/Kluang",
+      "summary": "Outdoor artwork along the town’s street art trail. Murals can change over time."
     },
     {
       "kind": "places",
@@ -2078,21 +2223,24 @@
       "area": "Kluang",
       "addr": "Jalan Kampung Melayu",
       "pos": "2.0415,103.3257",
-      "source": "https://en.wikivoyage.org/wiki/Kluang"
+      "source": "https://en.wikivoyage.org/wiki/Kluang",
+      "summary": "A public gathering space and a useful starting point for exploring the surrounding streets."
     },
     {
       "kind": "places",
       "name": "Bandar Seri Impian Lake Park",
       "area": "Kluang",
       "pos": "1.9896,103.3677",
-      "source": "https://en.wikivoyage.org/wiki/Kluang"
+      "source": "https://en.wikivoyage.org/wiki/Kluang",
+      "summary": "Public park with lake at its center."
     },
     {
       "kind": "places",
       "name": "Independence Park",
       "area": "Kluang",
       "pos": "2.0323,103.3192",
-      "source": "https://en.wikivoyage.org/wiki/Kluang"
+      "source": "https://en.wikivoyage.org/wiki/Kluang",
+      "summary": "Public park at the center of the town, equipped with recreational activity facilities and playground."
     },
     {
       "kind": "places",
@@ -2100,7 +2248,8 @@
       "area": "Kluang",
       "addr": "Jalan Pasar",
       "pos": "1.9916,103.2527",
-      "source": "https://en.wikivoyage.org/wiki/Kluang"
+      "source": "https://en.wikivoyage.org/wiki/Kluang",
+      "summary": "A green space for exploring the local landscape and observing plants and wildlife."
     },
     {
       "kind": "places",
@@ -2108,7 +2257,8 @@
       "area": "Kluang",
       "addr": "Jalan Perwira",
       "pos": "2.0086,103.3136",
-      "source": "https://en.wikivoyage.org/wiki/Kluang"
+      "source": "https://en.wikivoyage.org/wiki/Kluang",
+      "summary": "A green space for exploring the local landscape and observing plants and wildlife."
     },
     {
       "kind": "places",
@@ -2116,7 +2266,8 @@
       "area": "Kluang",
       "addr": "Plot 8, Project Pertanian Moden Kluang, KM13 Jalan Batu Pahat",
       "pos": "2.0183,103.2187",
-      "source": "https://en.wikivoyage.org/wiki/Kluang"
+      "source": "https://en.wikivoyage.org/wiki/Kluang",
+      "summary": "A chance to see local plant life and explore the surrounding countryside."
     },
     {
       "kind": "places",
@@ -2124,14 +2275,16 @@
       "area": "Kluang",
       "addr": "47A & 47B, Batu 9 Jalan Batu Pahat",
       "pos": "1.9630,103.2126",
-      "source": "https://en.wikivoyage.org/wiki/Kluang"
+      "source": "https://en.wikivoyage.org/wiki/Kluang",
+      "summary": "A green space for exploring the local landscape and observing plants and wildlife."
     },
     {
       "kind": "activities",
       "name": "Mount Lambak Recreational Forest",
       "area": "Kluang",
       "pos": "2.0215,103.3557",
-      "source": "https://en.wikivoyage.org/wiki/Kluang"
+      "source": "https://en.wikivoyage.org/wiki/Kluang",
+      "summary": "Summit at 510 metres (1,673 feet)."
     },
     {
       "kind": "activities",
@@ -2139,7 +2292,8 @@
       "area": "Kluang",
       "addr": "Jalan Mengkibol",
       "pos": "2.0174,103.3170",
-      "source": "https://en.wikivoyage.org/wiki/Kluang"
+      "source": "https://en.wikivoyage.org/wiki/Kluang",
+      "summary": "Play at Kluang's only golf course. 9 hole, 3017 yards."
     },
     {
       "kind": "activities",
@@ -2147,7 +2301,8 @@
       "area": "Kluang",
       "addr": "Lot 4838, Jalan Padang Tembak",
       "pos": "2.0416,103.3644",
-      "source": "https://en.wikivoyage.org/wiki/Kluang"
+      "source": "https://en.wikivoyage.org/wiki/Kluang",
+      "summary": "A green space for exploring the local landscape and observing plants and wildlife."
     },
     {
       "kind": "shopping",
@@ -2155,7 +2310,8 @@
       "area": "Kluang",
       "addr": "Jalan Rambutan, Taman Suria",
       "pos": "2.0400,103.3204",
-      "source": "https://en.wikivoyage.org/wiki/Kluang"
+      "source": "https://en.wikivoyage.org/wiki/Kluang",
+      "summary": "It is the largest shopping mall in Kluang which was opened in 2008."
     },
     {
       "kind": "shopping",
@@ -2163,7 +2319,8 @@
       "area": "Kluang",
       "addr": "No.1, Jalan 6, Taman Sri Kluang",
       "pos": "2.0279,103.2994",
-      "source": "https://en.wikivoyage.org/wiki/Kluang"
+      "source": "https://en.wikivoyage.org/wiki/Kluang",
+      "summary": "A local trading spot with stalls selling a changing selection of goods."
     },
     {
       "kind": "shopping",
@@ -2171,7 +2328,8 @@
       "area": "Kluang",
       "addr": "No. 38-45, Jalan Intan 2/1, Taman Intan",
       "pos": "2.0182,103.3011",
-      "source": "https://en.wikivoyage.org/wiki/Kluang"
+      "source": "https://en.wikivoyage.org/wiki/Kluang",
+      "summary": "A local trading spot with stalls selling a changing selection of goods."
     },
     {
       "kind": "shopping",
@@ -2179,7 +2337,8 @@
       "area": "Kluang",
       "addr": "Jalan Sentol",
       "pos": "2.0361,103.3206",
-      "source": "https://en.wikivoyage.org/wiki/Kluang"
+      "source": "https://en.wikivoyage.org/wiki/Kluang",
+      "summary": "Opened in 2007 and anchored by a large Parkson Department Store."
     },
     {
       "kind": "places",
@@ -2187,7 +2346,8 @@
       "area": "Batu Pahat",
       "addr": "Kampung Bahagia",
       "pos": "1.8447,102.9334",
-      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat"
+      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat",
+      "summary": "A sports venue in the area. Check the event calendar and public session times."
     },
     {
       "kind": "places",
@@ -2195,7 +2355,8 @@
       "area": "Batu Pahat",
       "addr": "Jalan Rahmat, Kampung Bahagia",
       "pos": "1.8467,102.9345",
-      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat"
+      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat",
+      "summary": "A public gathering space and a useful starting point for exploring the surrounding streets."
     },
     {
       "kind": "places",
@@ -2203,7 +2364,8 @@
       "area": "Batu Pahat",
       "addr": "Jalan Sejati",
       "pos": "1.8430,102.9367",
-      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat"
+      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat",
+      "summary": "Man made recreation lake very popular with the locals."
     },
     {
       "kind": "activities",
@@ -2211,7 +2373,8 @@
       "area": "Batu Pahat",
       "addr": "Jalan Perdana 17, Taman Bukit Perdana",
       "pos": "1.8483,102.9605",
-      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat"
+      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat",
+      "summary": "A green space for exploring the local landscape and observing plants and wildlife."
     },
     {
       "kind": "shopping",
@@ -2219,7 +2382,8 @@
       "area": "Batu Pahat",
       "addr": "36A, Jalan Persiaran Flora Utama, Taman Flora Utama",
       "pos": "1.8662,102.9490",
-      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat"
+      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat",
+      "summary": "An indoor shopping centre with retail outlets and places to eat."
     },
     {
       "kind": "shopping",
@@ -2227,7 +2391,8 @@
       "area": "Batu Pahat",
       "addr": "Jalan Kluang",
       "pos": "1.8712,102.9857",
-      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat"
+      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat",
+      "summary": "A local trading spot with stalls selling a changing selection of goods."
     },
     {
       "kind": "shopping",
@@ -2235,7 +2400,8 @@
       "area": "Batu Pahat",
       "addr": "No. 88, Jalan Bakau Condong, Kampung Pegawai",
       "pos": "1.8574,102.9348",
-      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat"
+      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat",
+      "summary": "An indoor shopping centre with retail outlets and places to eat."
     },
     {
       "kind": "food",
@@ -2322,7 +2488,8 @@
       "area": "Mersing",
       "addr": "Jalan Masjid, Mersing Kechil, 86800",
       "pos": "2.4270,103.8408",
-      "source": "https://en.wikivoyage.org/wiki/Mersing"
+      "source": "https://en.wikivoyage.org/wiki/Mersing",
+      "summary": "A green space for exploring the local landscape and observing plants and wildlife."
     },
     {
       "kind": "places",
@@ -2330,7 +2497,8 @@
       "area": "Mersing",
       "addr": "Jalan Abu Bakar",
       "pos": "2.4322,103.8445",
-      "source": "https://en.wikivoyage.org/wiki/Mersing"
+      "source": "https://en.wikivoyage.org/wiki/Mersing",
+      "summary": "A green space for exploring the local landscape and observing plants and wildlife."
     },
     {
       "kind": "transport",
@@ -2345,7 +2513,8 @@
       "area": "Desaru",
       "addr": "Tanjung Balau",
       "pos": "1.6149,104.2579",
-      "source": "https://en.wikivoyage.org/wiki/Desaru"
+      "source": "https://en.wikivoyage.org/wiki/Desaru",
+      "summary": "Exhibits bring together objects and stories connected to the area’s heritage."
     },
     {
       "kind": "places",
@@ -2353,7 +2522,8 @@
       "area": "Desaru",
       "addr": "Bandar Penawar, 81930",
       "pos": "1.5541,104.2278",
-      "source": "https://en.wikivoyage.org/wiki/Desaru"
+      "source": "https://en.wikivoyage.org/wiki/Desaru",
+      "summary": "A green space for exploring the local landscape and observing plants and wildlife."
     },
     {
       "kind": "places",
@@ -2361,7 +2531,8 @@
       "area": "Desaru",
       "addr": "Bandar Penawar, 81930",
       "pos": "1.5539,104.2311",
-      "source": "https://en.wikivoyage.org/wiki/Desaru"
+      "source": "https://en.wikivoyage.org/wiki/Desaru",
+      "summary": "A sports venue in the area. Check the event calendar and public session times."
     },
     {
       "kind": "places",
@@ -2369,7 +2540,8 @@
       "area": "Desaru",
       "addr": "Bandar Penawar, 82200",
       "pos": "1.5461,104.2633",
-      "source": "https://en.wikivoyage.org/wiki/Desaru"
+      "source": "https://en.wikivoyage.org/wiki/Desaru",
+      "summary": "A coastal stop for a shoreline walk and views across the water."
     },
     {
       "kind": "places",
@@ -2377,14 +2549,16 @@
       "area": "Desaru",
       "addr": "Sungai Cemaran Desaru",
       "pos": "1.5840,104.1935",
-      "source": "https://en.wikivoyage.org/wiki/Desaru"
+      "source": "https://en.wikivoyage.org/wiki/Desaru",
+      "summary": "100 cultivars of fruit and a mini zoo."
     },
     {
       "kind": "places",
       "name": "Koref Desaru Leisure Farm",
       "area": "Desaru",
       "pos": "1.7180,104.1815",
-      "source": "https://en.wikivoyage.org/wiki/Desaru"
+      "source": "https://en.wikivoyage.org/wiki/Desaru",
+      "summary": "An eco resort with outdoor water challenge, tree house & vegetable garden."
     },
     {
       "kind": "places",
@@ -2392,7 +2566,8 @@
       "area": "Desaru",
       "addr": "Bandar Penawar, 81930",
       "pos": "1.5561,104.2286",
-      "source": "https://en.wikivoyage.org/wiki/Desaru"
+      "source": "https://en.wikivoyage.org/wiki/Desaru",
+      "summary": "A green space for exploring the local landscape and observing plants and wildlife."
     },
     {
       "kind": "places",
@@ -2400,7 +2575,8 @@
       "area": "Desaru",
       "addr": "Tanjung Balau",
       "pos": "1.6156,104.2577",
-      "source": "https://en.wikivoyage.org/wiki/Desaru"
+      "source": "https://en.wikivoyage.org/wiki/Desaru",
+      "summary": "A coastal stop for a shoreline walk and views across the water."
     },
     {
       "kind": "activities",
@@ -2408,7 +2584,8 @@
       "area": "Desaru",
       "addr": "Persiaran Damai, Desaru Coast",
       "pos": "1.5399,104.2619",
-      "source": "https://en.wikivoyage.org/wiki/Desaru"
+      "source": "https://en.wikivoyage.org/wiki/Desaru",
+      "summary": "Water theme park with 5 play zones."
     },
     {
       "kind": "activities",
@@ -2416,7 +2593,8 @@
       "area": "Desaru",
       "addr": "Bandar Penawar, 81930",
       "pos": "1.5572,104.2285",
-      "source": "https://en.wikivoyage.org/wiki/Desaru"
+      "source": "https://en.wikivoyage.org/wiki/Desaru",
+      "summary": "A green space for exploring the local landscape and observing plants and wildlife."
     },
     {
       "kind": "activities",
@@ -2424,7 +2602,8 @@
       "area": "Desaru",
       "addr": "Bandar Penawar, 81930",
       "pos": "1.5553,104.2236",
-      "source": "https://en.wikivoyage.org/wiki/Desaru"
+      "source": "https://en.wikivoyage.org/wiki/Desaru",
+      "summary": "A sports venue in the area. Check the event calendar and public session times."
     },
     {
       "kind": "activities",
@@ -2432,7 +2611,8 @@
       "area": "Desaru",
       "addr": "No. 4, Jalan Danau, Desaru Coast, 81930",
       "pos": "1.5272,104.2672",
-      "source": "https://en.wikivoyage.org/wiki/Desaru"
+      "source": "https://en.wikivoyage.org/wiki/Desaru",
+      "summary": "A golfing venue. Check tee times and visitor access with the club."
     },
     {
       "kind": "activities",
@@ -2440,7 +2620,8 @@
       "area": "Desaru",
       "addr": "No. 2, Jalan Pantai 2, Desaru Coast, 81930",
       "pos": "1.5505,104.2561",
-      "source": "https://en.wikivoyage.org/wiki/Desaru"
+      "source": "https://en.wikivoyage.org/wiki/Desaru",
+      "summary": "18-hole golf course which spans over 41 hectares."
     },
     {
       "kind": "shopping",
@@ -2448,7 +2629,8 @@
       "area": "Desaru",
       "addr": "Taman Desaru Utama, Bandar Penawar",
       "pos": "1.5745,104.2069",
-      "source": "https://en.wikivoyage.org/wiki/Desaru"
+      "source": "https://en.wikivoyage.org/wiki/Desaru",
+      "summary": "An indoor shopping centre with retail outlets and places to eat."
     },
     {
       "kind": "food",
@@ -2518,7 +2700,8 @@
       "name": "Kampung Makam",
       "area": "Kota Tinggi",
       "pos": "1.7348,103.9123",
-      "source": "https://en.wikivoyage.org/wiki/Kota_Tinggi"
+      "source": "https://en.wikivoyage.org/wiki/Kota_Tinggi",
+      "summary": "The other tourist attraction of Kota Tinggi."
     },
     {
       "kind": "places",
@@ -2526,14 +2709,16 @@
       "area": "Kota Tinggi",
       "addr": "Jalan Kota Tinggi",
       "pos": "1.7030,103.9130",
-      "source": "https://en.wikivoyage.org/wiki/Kota_Tinggi"
+      "source": "https://en.wikivoyage.org/wiki/Kota_Tinggi",
+      "summary": "A green space for exploring the local landscape and observing plants and wildlife."
     },
     {
       "kind": "places",
       "name": "Johor Elephant Sanctuary",
       "area": "Kota Tinggi",
       "pos": "1.8128,103.8461",
-      "source": "https://en.wikivoyage.org/wiki/Kota_Tinggi"
+      "source": "https://en.wikivoyage.org/wiki/Kota_Tinggi",
+      "summary": "A wildlife attraction with opportunities to observe animals and learn about their habitats."
     },
     {
       "kind": "places",
@@ -2541,7 +2726,8 @@
       "area": "Kota Tinggi",
       "addr": "Jalan Tun Sri Lanang",
       "pos": "1.7302,103.9013",
-      "source": "https://en.wikivoyage.org/wiki/Kota_Tinggi"
+      "source": "https://en.wikivoyage.org/wiki/Kota_Tinggi",
+      "summary": "A public gathering space and a useful starting point for exploring the surrounding streets."
     },
     {
       "kind": "places",
@@ -2549,7 +2735,8 @@
       "area": "Kota Tinggi",
       "addr": "Jalan Niaga 3, 81900",
       "pos": "1.7296,103.9054",
-      "source": "https://en.wikivoyage.org/wiki/Kota_Tinggi"
+      "source": "https://en.wikivoyage.org/wiki/Kota_Tinggi",
+      "summary": "A green space for exploring the local landscape and observing plants and wildlife."
     },
     {
       "kind": "activities",
@@ -2557,7 +2744,8 @@
       "area": "Kota Tinggi",
       "addr": "Jalan Kota Tinggi,81900,Johor",
       "pos": "1.7273,103.9114",
-      "source": "https://en.wikivoyage.org/wiki/Kota_Tinggi"
+      "source": "https://en.wikivoyage.org/wiki/Kota_Tinggi",
+      "summary": "Johor Bahru Kota Tinggi river is a rare breeding ground and habitats for fireflies."
     },
     {
       "kind": "shopping",
@@ -2565,7 +2753,8 @@
       "area": "Kota Tinggi",
       "addr": "Jalan Seri Warisan 2, 81900",
       "pos": "1.7344,103.9047",
-      "source": "https://en.wikivoyage.org/wiki/Kota_Tinggi"
+      "source": "https://en.wikivoyage.org/wiki/Kota_Tinggi",
+      "summary": "An indoor shopping centre with retail outlets and places to eat."
     },
     {
       "kind": "shopping",
@@ -2573,7 +2762,8 @@
       "area": "Kota Tinggi",
       "addr": "No. 1, Jalan Maju, 81900",
       "pos": "1.7331,103.9060",
-      "source": "https://en.wikivoyage.org/wiki/Kota_Tinggi"
+      "source": "https://en.wikivoyage.org/wiki/Kota_Tinggi",
+      "summary": "Supermarket integrated with wet market."
     },
     {
       "kind": "shopping",
@@ -2581,7 +2771,8 @@
       "area": "Kota Tinggi",
       "addr": "Pusat Perdagangan",
       "pos": "1.7279,103.9024",
-      "source": "https://en.wikivoyage.org/wiki/Kota_Tinggi"
+      "source": "https://en.wikivoyage.org/wiki/Kota_Tinggi",
+      "summary": "A local trading spot with stalls selling a changing selection of goods."
     },
     {
       "kind": "shopping",
@@ -2589,11 +2780,13 @@
       "area": "Kota Tinggi",
       "addr": "Jalan Tun Sri Lanang",
       "pos": "1.7309,103.9026",
-      "source": "https://en.wikivoyage.org/wiki/Kota_Tinggi"
+      "source": "https://en.wikivoyage.org/wiki/Kota_Tinggi",
+      "summary": "An indoor shopping centre with retail outlets and places to eat."
     }
   ],
   "tastes": [
     "Laksa Johor",
     "Mee bandung Muar"
-  ]
+  ],
+  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/JOHOR%20Map%20_%20Guide%20march%202019_NEW.pdf#page=2"
 }
