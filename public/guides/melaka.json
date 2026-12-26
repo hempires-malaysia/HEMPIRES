@@ -1171,7 +1171,8 @@
       "name": "Restoran Selvam",
       "area": "Malacca",
       "addr": "No 2 Jalan Temenggong",
-      "source": "https://en.wikivoyage.org/wiki/Malacca"
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "pos": "2.1959,102.2514"
     },
     {
       "kind": "food",

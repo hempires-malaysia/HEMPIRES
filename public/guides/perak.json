@@ -787,14 +787,16 @@
       "kind": "transport",
       "name": "Ipoh Bus Terminal, Medan Kidd",
       "area": "Ipoh",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "pos": "4.594,101.0729"
     },
     {
       "kind": "places",
       "name": "Ipoh Town Hall and Law Courts",
       "area": "Ipoh",
       "source": "https://en.wikivoyage.org/wiki/Ipoh",
-      "summary": "The two buildings opposite the Railway Station, in neoclassical style."
+      "summary": "The two buildings opposite the Railway Station, in neoclassical style.",
+      "pos": "4.5979,101.0748"
     },
     {
       "kind": "places",
@@ -840,7 +842,8 @@
       "name": "Uncle drinking coffee",
       "area": "Ipoh",
       "source": "https://en.wikivoyage.org/wiki/Ipoh",
-      "summary": "A sports venue in the area. Check the event calendar and public session times."
+      "summary": "A sports venue in the area. Check the event calendar and public session times.",
+      "pos": "4.5979,101.0766"
     },
     {
       "kind": "places",
@@ -977,7 +980,8 @@
       "name": "The Lost World of Tambun",
       "area": "Ipoh",
       "source": "https://en.wikivoyage.org/wiki/Ipoh",
-      "summary": "Ipoh's only water theme park provides great rides and entertainment for families and also organizes tours into the nearby limestone caves for those interested in eco-tourism."
+      "summary": "Ipoh's only water theme park provides great rides and entertainment for families and also organizes tours into the nearby limestone caves for those interested in eco-tourism.",
+      "pos": "4.6256,101.156"
     },
     {
       "kind": "activities",

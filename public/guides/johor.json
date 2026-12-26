@@ -1192,7 +1192,6 @@
       "name": "Setia Indah Park",
       "area": "Johor Bahru",
       "addr": "No. 10, Jalan Setia 3/1, Taman Setia Indah, 81100",
-      "pos": "1.5706,103.7578",
       "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
       "summary": "A green space for exploring the local landscape and observing plants and wildlife."
     },
@@ -1234,7 +1233,8 @@
       "area": "Johor Bahru",
       "addr": "Taman Mount Austin, 81100",
       "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
-      "summary": "Lake surrounded by high-rise residential buildings, ideal for relaxing and fishing."
+      "summary": "Lake surrounded by high-rise residential buildings, ideal for relaxing and fishing.",
+      "pos": "1.5482,103.7853"
     },
     {
       "kind": "places",
@@ -1268,7 +1268,8 @@
       "area": "Johor Bahru",
       "addr": "12-20, Jalan Pesona 1, Taman Pelangi Indah, 81800 Ulu Tiram",
       "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
-      "summary": "A park which consists of 4 different lakes, surrounded by forest vegetation and walking path."
+      "summary": "A park which consists of 4 different lakes, surrounded by forest vegetation and walking path.",
+      "pos": "1.5832,103.7956"
     },
     {
       "kind": "places",
@@ -1952,7 +1953,6 @@
       "name": "Restoran Mustika Zam Zam (Setia Tropika)",
       "area": "Johor Bahru",
       "addr": "Jalan Setia Tropika 1/25, Taman Setia Tropika, 81200",
-      "pos": "1.5454,103.7139",
       "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
     },
     {
@@ -2618,7 +2618,8 @@
       "area": "Kota Tinggi",
       "addr": "Pusat Perdagangan",
       "source": "https://en.wikivoyage.org/wiki/Kota_Tinggi",
-      "summary": "A local trading spot with stalls selling a changing selection of goods."
+      "summary": "A local trading spot with stalls selling a changing selection of goods.",
+      "pos": "1.7279,103.9024"
     },
     {
       "kind": "shopping",

@@ -740,7 +740,6 @@
       "kind": "places",
       "name": "Kuala Terengganu Drawbridge",
       "area": "Kuala Terengganu",
-      "pos": "5.3398,103.1448",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Terengganu",
       "wiki": "https://en.wikipedia.org/wiki/Kuala_Terengganu_Drawbridge",
       "summary": "The first drawbridge built in Malaysia and Southeast Asia."
@@ -823,7 +822,6 @@
       "kind": "food",
       "name": "Rosemary Cafe",
       "area": "Perhentian Islands",
-      "pos": "5.9169,102.7166",
       "source": "https://en.wikivoyage.org/wiki/Perhentian_Islands"
     },
     {

@@ -805,7 +805,6 @@
       "kind": "shopping",
       "name": "Megamall & The Gardens",
       "area": "Brickfields",
-      "pos": "3.1180,101.6766",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Brickfields",
       "wiki": "https://en.wikipedia.org/wiki/Mid_Valley_Megamall",
       "summary": "This really is \"mega\" with over 430 shops crammed into what claims to be one of South-East Asia's largest shopping malls."
@@ -1120,7 +1119,6 @@
       "kind": "activities",
       "name": "Hike in Taman Tugu",
       "area": "North of City Centre",
-      "pos": "3.1531,101.6844",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre",
       "wiki": "https://en.wikipedia.org/wiki/Taman_Tugu",
       "summary": "Some beautiful rain forest pathways."
@@ -1165,7 +1163,6 @@
       "kind": "transport",
       "name": "KL Monorail",
       "area": "Brickfields",
-      "pos": "3.1327,101.6879",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Brickfields"
     },
     {
@@ -1179,7 +1176,6 @@
       "kind": "places",
       "name": "Little India",
       "area": "Brickfields",
-      "pos": "3.1294,101.6841",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Brickfields",
       "summary": "Beautifully restored street with all types of Indian shops and restaurants."
     },
@@ -1555,7 +1551,8 @@
       "area": "North of City Centre",
       "addr": "Jalan Melayu",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre",
-      "summary": "An active place of worship. Look for the prayer hall and its distinctive roofline from the public approach."
+      "summary": "An active place of worship. Look for the prayer hall and its distinctive roofline from the public approach.",
+      "pos": "3.1504,101.6964"
     },
     {
       "kind": "shopping",

@@ -82,7 +82,7 @@ export async function renderState({slug,root,request,esc,photo}){
   const explorer=document.createElement('section')
   explorer.className='guide-block directory'
   detail.after(explorer)
-  const field=(item)=>[item.name,item.addr,item.area,item.story?.text,kinds[item.kind]].join(' ').toLowerCase()
+  const field=(item)=>[item.name,item.addr,item.area,d.name,item.story?.text,kinds[item.kind]].join(' ').toLowerCase()
   const mapPanel=document.createElement('section')
   mapPanel.className='guide-block directory map-panel'
   detail.before(mapPanel)
@@ -176,6 +176,12 @@ export async function renderState({slug,root,request,esc,photo}){
     searchAll.type='button'
     searchAll.textContent='Search all HEMPIRES'
     searchAll.onclick=()=>document.dispatchEvent(new CustomEvent('hempires:search',{detail:find('input').value}))
+    find('input').onkeydown=e=>{
+      if(e.key==='Enter'&&!e.isComposing&&e.target.value.trim()){
+        e.preventDefault()
+        searchAll.click()
+      }
+    }
     find('.find-stops').append(searchAll)
     function apply(){
       const q=find('input').value.trim().toLowerCase(),area=find('.by-area select')?.value,kind=find('.by-kind select')?.value

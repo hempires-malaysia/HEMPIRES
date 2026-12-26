@@ -953,7 +953,6 @@
       "name": "Goddess of Mercy Temple",
       "area": "George Town",
       "addr": "Pitt Street",
-      "pos": "5.4186,100.3387",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "Built in 1801, the Goddess of Mercy Temple is one of the oldest Chinese temples in Penang."
     },
@@ -1286,7 +1285,8 @@
       "area": "George Town",
       "addr": "316, Penang Rd.",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
-      "summary": "(新福成) The shop sells more than one hundred different types of biscuit."
+      "summary": "(新福成) The shop sells more than one hundred different types of biscuit.",
+      "pos": "5.417,100.3304"
     },
     {
       "kind": "food",

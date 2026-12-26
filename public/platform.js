@@ -159,7 +159,8 @@ function render(rows,q,partial){
  if(!terms.length){out.replaceChildren();return}
  for(const [type,name,area,href,keywords,img] of rows){
   if(!name||seen.has(href+'|'+name))continue
-  const label=fold(name),text=fold([type,name,area,keywords].join(' '))
+  const alias=({Melaka:'Malacca',Penang:'Pulau Pinang','Kuala Lumpur':'KL','Negeri Sembilan':'N9'})[area]||''
+  const label=fold(name),text=fold([type,name,area,alias,keywords].join(' '))
   if(!terms.every(t=>text.includes(t)))continue
   seen.add(href+'|'+name)
   const score=label===fold(q)?0:label.startsWith(fold(q))?1:terms.every(t=>label.includes(t))?2:3
@@ -200,6 +201,7 @@ input.addEventListener('input',()=>{
  clearTimeout(timer)
  controller?.abort()
  const ticket=++version,q=input.value.trim()
+ searchPanel.scrollTop=0
  if(!q){out.replaceChildren();return}
  out.innerHTML='<p>Searching HEMPIRES…</p>'
  timer=setTimeout(async()=>{
