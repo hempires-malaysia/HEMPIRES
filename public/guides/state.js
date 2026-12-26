@@ -73,6 +73,32 @@ export async function renderState({slug,root,request,esc,photo}){
   const params=new URLSearchParams(location.search)
   let requested=params.get('stop')
   const hotelTarget=params.get('stay')
+  await window.hmDesignReady
+  const records=window.hmPageDesign?.().records||{}
+  if(window.hmCanvas){
+    window.hmCanvas.source=structuredClone(d)
+    window.hmCanvas.version=JSON.stringify(records)
+    parent.hmStudio?.refresh()
+  }
+  for(const [group,keys] of Object.entries({
+    hotels:['name','address','location','image','affiliateUrl','priceMYR','rating','reviews','checked'],
+    topics:['heading','text','tip'],directory:['summary'],transport:['affiliateUrl']
+  })){
+    const items=group==='transport'?d.visitor?.transport:d[group]
+    for(const item of items||[]){
+      const id=group+':'+(item.id??((item.kind||'')+':'+item.name))
+      const patch=records[id]
+      if(!patch)continue
+      for(const key of keys){
+        const v=patch[key]
+        if(v==null)continue
+        if(['image','affiliateUrl'].includes(key)&&v&&!safe(v))continue
+        if(['priceMYR','rating','reviews'].includes(key)&&(!Number.isFinite(v)||v<0))continue
+        item[key]=v
+      }
+    }
+    if(group==='hotels')d.hotels=items.filter(h=>!records['hotels:'+h.id]?.hidden)
+  }
   const directory=d.directory||[]
   const sectionFor={
     history:/museum|fort\b|memorial|heritage|historic|muzium|mausoleum|cemetery|war |perdana putra|millennium monument|kota /i,
