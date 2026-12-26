@@ -188,7 +188,7 @@ export async function renderState({slug,root,request,esc,photo}){
         <div><small>${kinds[x.kind]} · ${esc(x.area||d.name)}</small><h3>${esc(x.name)}</h3>
         ${x.addr?`<p>${esc(x.addr)}</p>`:''}
         <div class="stop-links">${x.wiki?source(x.wiki,'Read more'):''}
-        ${safe(affiliate)?`<a href="${esc(affiliate)}" target="_blank" rel="noopener noreferrer sponsored">Book transport ↗</a>`:''}</div>
+        ${safe(affiliate)?`<a href="${esc(window.hmTripLink(affiliate,'explore'))}" target="_blank" rel="noopener noreferrer sponsored">Book transport ↗</a>`:''}</div>
         ${source(maps,transit?'Get directions ↗':'View map ↗')}</div></article>`
     }
     let hits,shown
@@ -275,14 +275,15 @@ export async function renderState({slug,root,request,esc,photo}){
   function hotel(h){
     let liked=false
     try{liked=localStorage.getItem(favKey(h.id))==='1'}catch{}
-    const partner=safe(h.affiliateUrl)
+    const destination=window.hmTripLink(safe(h.affiliateUrl)?h.affiliateUrl:h.url,'explore')
+    const partner=safe(h.affiliateUrl)||destination!==h.url
     return `<article><img src="${esc(h.image)}" alt="${esc(h.name)}" referrerpolicy="no-referrer" loading="lazy">
       <div class="stay-meta">${h.stars?esc(h.stars)+' ★':''} ${h.tier==='Budget'?' · Budget':''}</div>
       <button type="button" data-fav="${esc(h.id)}" aria-label="Favourite ${esc(h.name)}" aria-pressed="${liked}">${icon('heart')}</button>
       <h3>${esc(h.name)}</h3><details class="stay-address"><summary>${icon('pin')}${esc(h.location)} ▾</summary>${esc(h.address||h.location)}</details>
       ${h.rating!=null?`<span><strong>${esc(h.rating)}/10</strong> ${h.reviews!=null?'('+esc(h.reviews.toLocaleString('en-GB'))+' reviews)':''}</span>`:''}
       <p>${h.priceMYR>0?'From <strong>RM'+esc(h.priceMYR)+'</strong> / night':'Check current rates'}</p>
-      <a href="${esc(partner?h.affiliateUrl:h.url)}" target="_blank" rel="noopener noreferrer${partner?' sponsored':''}">${partner?'Booking Now':'View on Trip.com'} ${icon('next')}</a></article>`
+      <a href="${esc(destination)}" target="_blank" rel="noopener noreferrer${partner?' sponsored':''}">${partner?'Booking Now':'View on Trip.com'} ${icon('next')}</a></article>`
   }
   const stays=d.hotels.filter(h=>safe(h.affiliateUrl)||(safe(h.url)&&new URL(h.url).origin==='https://my.trip.com'&&new URL(h.url).pathname.includes('hotel-detail-'+h.id+'/')))
   const bar=document.createElement('div')

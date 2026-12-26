@@ -1,3 +1,14 @@
+// Preserve each destination, including any booking dates or room selections.
+window.hmTripLink=(href,campaign)=>{
+  let u
+  try{u=new URL(href)}catch{return href}
+  if(u.protocol!=='https:'||!['my.trip.com','www.trip.com','trip.com'].includes(u.hostname))return href
+  for(const key of [...u.searchParams.keys()]){
+    if(['allianceid','sid','trip_sub1','trip_sub3'].includes(key.toLowerCase()))u.searchParams.delete(key)
+  }
+  for(const [key,value] of Object.entries({Allianceid:'11811934',SID:'338953007',trip_sub1:campaign,trip_sub3:'D22734826'}))u.searchParams.set(key,value)
+  return u.href
+};
 (()=>{
   const footer=document.createElement('footer')
   footer.id='hm-footer'
@@ -37,9 +48,9 @@
   const link=(parent,url,label)=>{
     if(!url||!url.startsWith('https://'))return
     const el=create(parent,'a',label)
-    el.href=url
+    el.href=window.hmTripLink(url,'credits')
     el.target='_blank'
-    el.rel='noopener noreferrer'
+    el.rel='noopener noreferrer'+(el.hostname==='my.trip.com'?' sponsored':'')
   }
   const group=(parent,label)=>{
     const block=create(parent,'details')

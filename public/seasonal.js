@@ -7,7 +7,7 @@
  const valid=url=>/^https:\/\//i.test(url)
  function link(label,url,paid=true){
    const a=node('a',label+' ↗','action')
-   a.href=url;a.rel='noopener noreferrer'+(paid?' sponsored nofollow':'');a.target='_blank'
+   a.href=window.hmTripLink(url,'raya2027');a.rel='noopener noreferrer'+(paid?' sponsored nofollow':'');a.target='_blank'
    return a
  }
  function card(title,desc,pic,meta,price,action){
@@ -50,7 +50,7 @@
      grid.replaceChildren()
      if(current==='Transport'){
        $('note').textContent='Check schedules and fares with the operator before travelling.'
-       card('Flights across Malaysia','Choose your departure airport and travel dates on Trip.com.',null,'Balik kampung','',link('Search flights','https://my.trip.com/flights/?Allianceid=11811934&SID=338953007&trip_sub1=&trip_sub3=D22734826'))
+       card('Flights across Malaysia','Choose your departure airport and travel dates on Trip.com.',null,'Balik kampung','',link('Search flights','https://my.trip.com/flights/'))
        for(const t of d.visitor.transport){
          const url=records['transport::'+t.name]?.affiliateUrl??t.affiliateUrl
          card(t.name,'Plan your route to this transport hub.',null,d.name,'',valid(url)?link('View transport',url):link('View on Maps','https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(t.name+', '+d.name+', Malaysia'),false))
@@ -61,9 +61,6 @@
      $('note').textContent='Showing '+Math.min(more,hotels.length)+' of '+hotels.length+' stays. Rates are indicative. Select your Raya dates on Trip.com to check availability and final prices.'
      for(const h of hotels.slice(0,more)){
        const u=new URL(valid(h.affiliateUrl)?h.affiliateUrl:h.url)
-       if(u.hostname==='my.trip.com'&&!valid(h.affiliateUrl)){
-         for(const [k,v] of Object.entries({Allianceid:'11811934',SID:'338953007',trip_sub1:'raya2027',trip_sub3:'D22734826'}))u.searchParams.set(k,v)
-       }
        card(h.name,h.address||h.location,h.image,[h.location,h.rating?h.rating+'/10':'',h.reviews?h.reviews.toLocaleString('en-MY')+' reviews':''].filter(Boolean).join(' · '),h.priceMYR?'From '+money(h.priceMYR)+' / night':'Check rate',link('Check dates',u.href))
        if(h.checked)grid.lastChild.querySelector('strong').after(node('small','Rate checked '+h.checked.slice(0,10)))
      }
