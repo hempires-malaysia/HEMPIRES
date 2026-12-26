@@ -593,5 +593,24 @@
       "author": "Choomengfoo",
       "license": "CC BY-SA 4.0"
     }
+  },
+  "visitor": {
+    "places": [
+      "Zahir Mosque",
+      "Langkawi Sky Bridge"
+    ],
+    "shopping": [
+      "Aman Central"
+    ],
+    "transport": [
+      {
+        "name": "Sultan Abdul Halim Airport",
+        "affiliateUrl": ""
+      },
+      {
+        "name": "Kuala Kedah Jetty",
+        "affiliateUrl": ""
+      }
+    ]
   }
 }

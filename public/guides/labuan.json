@@ -504,5 +504,24 @@
       "author": "CEphoto, Uwe Aranas",
       "license": "CC BY-SA 3.0"
     }
+  },
+  "visitor": {
+    "places": [
+      "Labuan Marine Museum",
+      "Labuan War Cemetery"
+    ],
+    "shopping": [
+      "Financial Park Labuan"
+    ],
+    "transport": [
+      {
+        "name": "Labuan Airport",
+        "affiliateUrl": ""
+      },
+      {
+        "name": "Labuan International Ferry Terminal",
+        "affiliateUrl": ""
+      }
+    ]
   }
 }

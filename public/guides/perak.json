@@ -589,5 +589,24 @@
       "author": "Miss Prema Darshini",
       "license": "CC BY-SA 4.0"
     }
+  },
+  "visitor": {
+    "places": [
+      "Birch Memorial Clock Tower",
+      "Darul Ridzuan Museum"
+    ],
+    "shopping": [
+      "AEON Mall Kinta City"
+    ],
+    "transport": [
+      {
+        "name": "Ipoh Railway Station",
+        "affiliateUrl": ""
+      },
+      {
+        "name": "Terminal Amanjaya",
+        "affiliateUrl": ""
+      }
+    ]
   }
 }

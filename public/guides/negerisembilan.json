@@ -593,5 +593,24 @@
       "author": "Adhmi",
       "license": "CC BY-SA 4.0"
     }
+  },
+  "visitor": {
+    "places": [
+      "Ulu Bendul Recreational Forest",
+      "Seri Menanti Royal Museum"
+    ],
+    "shopping": [
+      "Mydin Mall Seremban 2"
+    ],
+    "transport": [
+      {
+        "name": "Seremban Railway Station",
+        "affiliateUrl": ""
+      },
+      {
+        "name": "Terminal One Bus Station, Seremban",
+        "affiliateUrl": ""
+      }
+    ]
   }
 }

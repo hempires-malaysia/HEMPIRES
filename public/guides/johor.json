@@ -601,5 +601,24 @@
       "author": "Terence Ong",
       "license": "CC BY-SA 3.0"
     }
+  },
+  "visitor": {
+    "places": [
+      "LEGOLAND Malaysia",
+      "Desaru Beach"
+    ],
+    "shopping": [
+      "Johor Premium Outlets"
+    ],
+    "transport": [
+      {
+        "name": "Senai International Airport",
+        "affiliateUrl": ""
+      },
+      {
+        "name": "Larkin Sentral",
+        "affiliateUrl": ""
+      }
+    ]
   }
 }

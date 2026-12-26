@@ -592,5 +592,24 @@
       "author": "Adiput (talk)",
       "license": "Public domain"
     }
+  },
+  "visitor": {
+    "places": [
+      "Gadek Hot Springs",
+      "Tanjung Bidara Beach"
+    ],
+    "shopping": [
+      "Jonker Street"
+    ],
+    "transport": [
+      {
+        "name": "Melaka Sentral",
+        "affiliateUrl": ""
+      },
+      {
+        "name": "Melaka International Airport",
+        "affiliateUrl": ""
+      }
+    ]
   }
 }

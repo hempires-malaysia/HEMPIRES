@@ -597,5 +597,24 @@
       "author": "Nafhatun",
       "license": "CC BY-SA 4.0"
     }
+  },
+  "visitor": {
+    "places": [
+      "Crystal Mosque",
+      "Terengganu State Museum"
+    ],
+    "shopping": [
+      "Pasar Payang"
+    ],
+    "transport": [
+      {
+        "name": "Sultan Mahmud Airport",
+        "affiliateUrl": ""
+      },
+      {
+        "name": "Kuala Besut Jetty",
+        "affiliateUrl": ""
+      }
+    ]
   }
 }

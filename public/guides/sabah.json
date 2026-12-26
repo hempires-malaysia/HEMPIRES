@@ -597,5 +597,24 @@
       "author": "CEphoto, Uwe Aranas",
       "license": "CC BY-SA 3.0"
     }
+  },
+  "visitor": {
+    "places": [
+      "Kinabalu Park",
+      "Tunku Abdul Rahman Park"
+    ],
+    "shopping": [
+      "Gaya Street Sunday Market"
+    ],
+    "transport": [
+      {
+        "name": "Kota Kinabalu International Airport",
+        "affiliateUrl": ""
+      },
+      {
+        "name": "Tawau Airport",
+        "affiliateUrl": ""
+      }
+    ]
   }
 }

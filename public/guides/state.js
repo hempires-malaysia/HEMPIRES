@@ -1,4 +1,9 @@
 const paths = {
+  accommodation:'M2 20V5m0 12h20v3m0-3v-5a3 3 0 0 0-3-3h-8v8M8 11a2 2 0 1 1-4 0 2 2 0 1 1 4 0',
+  transport:'M5 18V6Q5 3 9 3h6q4 0 4 3v12H5Zm0-6h14M8 15h1m6 0h1M8 18l-2 3m10-3 2 3',
+  map:'M2 5l7-3 6 3 7-3v17l-7 3-6-3-7 3ZM9 2v17m6-14v17',
+  shopping:'M4 8h16l1 13H3ZM8 10V6a4 4 0 0 1 8 0v4',
+  down:'m6 9 6 6 6-6',
   overview:'M2 11 12 2l10 9M5 9v12h5v-7h4v7h5V9',
   history:'M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15',
   food:'M3 3v6q0 4 4 4t4-4V3M7 3v19M20 22V2q-6 4-5 12h5',
@@ -36,9 +41,10 @@ export async function renderState({slug,root,request,esc,photo}){
     document.head.append(css)
   })
   const name=esc(d.name)
-  const tabs=['overview',...d.topics.map(t=>t.id)]
+  const extra=['map','places','culture','shopping','architecture']
+  const labels={'guide-hotels':'Accommodation',places:'Places of Interest'}
+  const link=k=>`<a href="#${k}">${icon(k==='guide-hotels'?'accommodation':k==='places'?'pin':k)}${labels[k]||title(k)}</a>`
   const stat=(key,label,value,note='')=>`<div>${icon(key)}<span>${label}</span><b>${value}</b><small>${note}</small></div>`
-  const card=(t)=>`<a href="#${t.id}"><img src="${image(t.image)}" alt=""><span>${icon(t.id)}${title(t.id)}${icon('next')}</span></a>`
   const source=(url,label)=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`
   function references(topic){
     const photo=d.credits[topic?.image||d.hero]
@@ -63,13 +69,17 @@ export async function renderState({slug,root,request,esc,photo}){
       <h1 aria-label="${name}">${name.split(' ')[0]} <img src="/guides/${slug}.png" alt="Flag of ${name}">${name.includes(' ')?'<br>'+name.slice(name.indexOf(' ')+1):''}</h1>
       <p>${esc(d.tagline)}</p></div>
     </section>
-    <nav class="guide-tabs" aria-label="Explore ${name}">${tabs.map(k=>`<a href="#${k}">${icon(k)}${title(k)}</a>`).join('')}</nav>
+    <nav class="guide-tabs" aria-label="Explore ${name}">
+      <div class="guide-first">${['overview','history','food','guide-hotels','transport'].map(link).join('')}
+        <button type="button" aria-controls="guide-more" aria-expanded="false"><span>Show more</span>${icon('down')}</button>
+      </div>
+      <div id="guide-more" inert><div>${extra.map(link).join('')}</div></div>
+    </nav>
     <div class="guide-main">
       <section class="guide-overview">
         <div><h2>About ${name}</h2><p>${esc(d.about)}</p>${references()}</div>
         <aside>${stat('pin',d.territory?'Main city':'Capital',esc(d.capital))}${stat('culture','Population',d.population.toLocaleString('en-GB'),'As at '+d.year)}${stat('area','Area','≈ '+Math.round(d.area).toLocaleString('en-GB')+' km²')}</aside>
       </section>
-      <div class="guide-topics">${d.topics.map(card).join('')}</div>
       <section class="guide-detail" aria-live="polite" hidden></section>
       ${section('guide-hotels','Recommended Hotels in')}
       ${section('guide-stories','Travel Stories in')}
@@ -80,15 +90,45 @@ export async function renderState({slug,root,request,esc,photo}){
   root.hidden=false
   const nav=root.querySelector('.guide-tabs')
   const detail=root.querySelector('.guide-detail')
+const toggle=nav.querySelector('button'),more=nav.querySelector('#guide-more')
+  function expand(open){
+    toggle.setAttribute('aria-expanded',String(open))
+    toggle.querySelector('span').textContent=open?'Show less':'Show more'
+    more.toggleAttribute('inert',!open)
+  }
+  toggle.onclick=()=>expand(more.hasAttribute('inert'))
+  nav.addEventListener('keydown',e=>{
+    if(e.key==='Escape'&&!more.hasAttribute('inert')){expand(false);toggle.focus()}
+  })
+  const {places,shopping,transport}=d.visitor
+  function panel(key,items){
+    return {cards:()=>`<img src="${image(d.hero)}" alt=""><div>
+      <h2>${labels[key]||title(key)} · ${name}</h2>
+      <div class="guide-options">${items.map(item=>{
+        const partner=safe(item.affiliateUrl)
+        const q=encodeURIComponent([item.name,d.name,'Malaysia'].join(', '))
+        const url=partner?item.affiliateUrl:'https://www.google.com/maps/'+(key==='transport'?'dir/?api=1&destination=':'search/?api=1&query=')+q
+        return `<article><h3>${esc(item.name)}</h3><a href="${esc(url)}" rel="noopener noreferrer${partner?' sponsored':''}" target="_blank">${partner?'Book transport':key==='transport'?'Get directions':'View map'} ↗</a></article>`
+      }).join('')}</div>${references()}<a href="#overview">‹ Back to overview</a></div>`}
+  }
+  const local={
+    map:panel('map',[{name:d.capital},...places.map(name=>({name}))]),
+    places:panel('places',places.map(name=>({name}))),
+    shopping:panel('shopping',shopping.map(name=>({name}))),
+    transport:panel('transport',transport)
+  }
+
   function change(scroll){
     const key=location.hash.slice(1)
-    const t=d.topics.find(t=>t.id===key)
-    for(const a of nav.querySelectorAll('a'))a.setAttribute('aria-current',a.hash==='#'+(t?key:'overview')?'page':'false')
+    const t=d.topics.find(t=>t.id===key)||local[key]
+    const stays=key==='guide-hotels'
+    expand(extra.includes(key))
+    for(const a of nav.querySelectorAll('a'))a.setAttribute('aria-current',a.hash==='#'+(t||stays?key:'overview')?'page':'false')
     detail.hidden=!t
     root.querySelector('.guide-overview').hidden=!!t
-    root.querySelector('.guide-topics').hidden=!!t
-    if(t)detail.innerHTML=`<img src="${image(t.image)}" alt=""><div><h2>${title(key)} in ${name}</h2><h3>${esc(t.heading)}</h3><p>${esc(t.text)}</p><p>${esc(t.tip)}</p>${references(t)}<a href="#overview">‹ Back to overview</a></div>`
-    if(scroll)nav.scrollIntoView({block:'start'})
+    if(t?.cards)detail.innerHTML=t.cards()
+    else if(t)detail.innerHTML=`<img src="${image(t.image)}" alt=""><div><h2>${title(key)} in ${name}</h2><h3>${esc(t.heading)}</h3><p>${esc(t.text)}</p><p>${esc(t.tip)}</p>${references(t)}<a href="#overview">‹ Back to overview</a></div>`
+    if(scroll)(stays?root.querySelector('#guide-hotels'):nav).scrollIntoView({block:'start'})
   }
   change(!!location.hash)
   window.addEventListener('hashchange',()=>change(true))

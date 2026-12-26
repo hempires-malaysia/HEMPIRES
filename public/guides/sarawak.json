@@ -593,5 +593,24 @@
       "author": "Yeo Jiun Tzen",
       "license": "CC BY-SA 4.0"
     }
+  },
+  "visitor": {
+    "places": [
+      "Bako National Park",
+      "Sarawak Cultural Village"
+    ],
+    "shopping": [
+      "Sibu Central Market"
+    ],
+    "transport": [
+      {
+        "name": "Kuching International Airport",
+        "affiliateUrl": ""
+      },
+      {
+        "name": "Sibu Airport",
+        "affiliateUrl": ""
+      }
+    ]
   }
 }

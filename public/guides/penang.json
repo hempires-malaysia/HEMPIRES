@@ -601,5 +601,24 @@
       "author": "HundenvonPenang",
       "license": "CC BY-SA 4.0"
     }
+  },
+  "visitor": {
+    "places": [
+      "Penang Hill",
+      "Kek Lok Si Temple"
+    ],
+    "shopping": [
+      "Sunway Carnival Mall"
+    ],
+    "transport": [
+      {
+        "name": "Weld Quay Jetty",
+        "affiliateUrl": ""
+      },
+      {
+        "name": "Penang International Airport",
+        "affiliateUrl": ""
+      }
+    ]
   }
 }

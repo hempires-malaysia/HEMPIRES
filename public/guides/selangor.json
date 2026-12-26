@@ -592,5 +592,24 @@
       "author": "Chainwit.",
       "license": "CC BY-SA 4.0"
     }
+  },
+  "visitor": {
+    "places": [
+      "Batu Caves",
+      "Laman Seni 7"
+    ],
+    "shopping": [
+      "Central i-City Mall"
+    ],
+    "transport": [
+      {
+        "name": "Kuala Lumpur International Airport",
+        "affiliateUrl": ""
+      },
+      {
+        "name": "Sultan Abdul Aziz Shah Airport",
+        "affiliateUrl": ""
+      }
+    ]
   }
 }

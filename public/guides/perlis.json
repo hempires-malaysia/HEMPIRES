@@ -508,5 +508,24 @@
       "author": "DanialNajmi",
       "license": "CC BY-SA 4.0"
     }
+  },
+  "visitor": {
+    "places": [
+      "Gua Kelam",
+      "Perlis State Park"
+    ],
+    "shopping": [
+      "Padang Besar Arcade"
+    ],
+    "transport": [
+      {
+        "name": "Kangar Bus Station",
+        "affiliateUrl": ""
+      },
+      {
+        "name": "Arau Railway Station",
+        "affiliateUrl": ""
+      }
+    ]
   }
 }

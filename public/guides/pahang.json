@@ -589,5 +589,24 @@
       "author": "Tabdulla at English Wikipedia",
       "license": "CC BY-SA 3.0"
     }
+  },
+  "visitor": {
+    "places": [
+      "Teluk Chempedak",
+      "Cameron Highlands"
+    ],
+    "shopping": [
+      "East Coast Mall, Kuantan"
+    ],
+    "transport": [
+      {
+        "name": "Sultan Ahmad Shah Airport",
+        "affiliateUrl": ""
+      },
+      {
+        "name": "Terminal Sentral Kuantan",
+        "affiliateUrl": ""
+      }
+    ]
   }
 }

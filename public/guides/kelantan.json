@@ -597,5 +597,24 @@
       "author": "Mr Aaron",
       "license": "CC BY-SA 2.0"
     }
+  },
+  "visitor": {
+    "places": [
+      "Istana Jahar",
+      "Pantai Cahaya Bulan"
+    ],
+    "shopping": [
+      "Siti Khadijah Market"
+    ],
+    "transport": [
+      {
+        "name": "Sultan Ismail Petra Airport",
+        "affiliateUrl": ""
+      },
+      {
+        "name": "Wakaf Bharu Railway Station",
+        "affiliateUrl": ""
+      }
+    ]
   }
 }

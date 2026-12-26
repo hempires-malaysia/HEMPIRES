@@ -589,5 +589,24 @@
       "author": "Maishootoniphone",
       "license": "CC BY-SA 4.0"
     }
+  },
+  "visitor": {
+    "places": [
+      "Petronas Twin Towers",
+      "Merdeka Square"
+    ],
+    "shopping": [
+      "Bukit Bintang"
+    ],
+    "transport": [
+      {
+        "name": "KL Sentral",
+        "affiliateUrl": ""
+      },
+      {
+        "name": "Terminal Bersepadu Selatan",
+        "affiliateUrl": ""
+      }
+    ]
   }
 }

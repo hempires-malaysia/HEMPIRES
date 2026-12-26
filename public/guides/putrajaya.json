@@ -236,5 +236,24 @@
       "author": "Stefan Fussan",
       "license": "CC BY-SA 4.0"
     }
+  },
+  "visitor": {
+    "places": [
+      "Putra Mosque",
+      "Putrajaya Botanical Garden"
+    ],
+    "shopping": [
+      "Alamanda Putrajaya"
+    ],
+    "transport": [
+      {
+        "name": "Putrajaya Sentral",
+        "affiliateUrl": ""
+      },
+      {
+        "name": "Cruise Tasik Putrajaya Jetty",
+        "affiliateUrl": ""
+      }
+    ]
   }
 }
