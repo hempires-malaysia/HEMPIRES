@@ -41,7 +41,7 @@ export async function renderState({slug,root,request,esc,photo}){
     document.head.append(css)
   })
   const name=esc(d.name)
-  const extra=['map','culture','shopping','architecture']
+  const extra=['map','architecture']
   const labels={'guide-hotels':'Accommodation',map:'Place of Interest',places:'Places of Interest'}
   const link=k=>`<a href="#${k}">${icon(k==='guide-hotels'?'accommodation':k==='places'?'pin':k)}${labels[k]||title(k)}</a>`
   const stat=(key,label,value,note='')=>`<div>${icon(key)}<span>${label}</span><b>${value}</b><small>${note}</small></div>`
@@ -123,7 +123,11 @@ const toggle=nav.querySelector('button'),more=nav.querySelector('#guide-more')
         <div class="guide-refs">Map © Tourism Malaysia · Open the PDF to zoom in.</div>
         <div class="map-choices" role="group" aria-label="Browse the map guide">${Object.entries(mapLabels).map(([k,v])=>`<button type="button" data-guide="${k}">${icon(k==='places'?'pin':k)}${v}</button>`).join('')}</div>
         <div class="map-picks"></div>`
-      mapPanel.querySelectorAll('button').forEach(b=>b.onclick=()=>showMap(b.dataset.guide))
+      mapPanel.querySelectorAll('button').forEach(b=>b.onclick=()=>{
+        const group=b.dataset.guide
+        history.replaceState(history.state,'',group==='food'?'#map-food':group==='places'?'#map':'#'+group)
+        showMap(group)
+      })
     }
     mapPanel.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.guide===current)))
     const picks=d.mapGuide[current]
@@ -136,7 +140,7 @@ const toggle=nav.querySelector('button'),more=nav.querySelector('#guide-more')
         const maps='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(query)
         return `<li><div><b>${esc(x.name)}</b>${source(x.url,'Guide · p. '+x.url.split('#page=')[1])}</div>${source(maps,current==='food'?'Search Maps ↗':'View Map ↗')}</li>`
       }).join('')}</ul>`
-    if(current==='food')topicDetail(d.topics.find(t=>t.id==='food'))
+    if(current==='food'||current==='culture')topicDetail(d.topics.find(t=>t.id===current))
     else detail.hidden=true
     browse(current,new Set(picks.map(p=>p.name)))
   }
@@ -216,9 +220,11 @@ const toggle=nav.querySelector('button'),more=nav.querySelector('#guide-more')
 
 
   function change(scroll){
-    const key=location.hash==='#places'?'map':location.hash.slice(1)
+    const hash=location.hash.slice(1)
+    const key=['places','culture','shopping','map-food'].includes(hash)?'map':hash
+    const group=hash==='map-food'?'food':['culture','shopping'].includes(hash)?hash:'places'
     const t=d.topics.find(t=>t.id===key)
-    const listing=['food','map','shopping','transport'].includes(key)
+    const listing=['food','map','transport'].includes(key)
     const stays=key==='guide-hotels'
     expand(extra.includes(key))
     for(const a of nav.querySelectorAll('a'))a.setAttribute('aria-current',a.hash==='#'+(t||listing||stays?key:'overview')?'page':'false')
@@ -228,7 +234,7 @@ const toggle=nav.querySelector('button'),more=nav.querySelector('#guide-more')
     mapPanel.hidden=true
     explorer.hidden=true
     topicDetail(blank?null:t)
-    if(key==='map')showMap('places')
+    if(key==='map')showMap(group)
     else if(!blank)browse(key)
     if(scroll)(stays?root.querySelector('#guide-hotels'):nav).scrollIntoView({block:'start'})
   }
