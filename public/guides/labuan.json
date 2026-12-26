@@ -523,5 +523,133 @@
         "affiliateUrl": ""
       }
     ]
-  }
+  },
+  "directory": [
+    {
+      "kind": "places",
+      "name": "Labuan War Cemetery",
+      "image": "labuan19"
+    },
+    {
+      "kind": "shopping",
+      "name": "Financial Park Labuan",
+      "image": "labuan0"
+    },
+    {
+      "kind": "places",
+      "name": "The Chimney",
+      "area": "Labuan",
+      "pos": "5.3803,115.2492",
+      "source": "https://en.wikivoyage.org/wiki/Labuan",
+      "image": "labuan18"
+    },
+    {
+      "kind": "places",
+      "name": "Labuan Muzium",
+      "area": "Labuan",
+      "pos": "5.2769,115.2454",
+      "source": "https://en.wikivoyage.org/wiki/Labuan",
+      "image": "labuan21"
+    },
+    {
+      "kind": "places",
+      "name": "Labuan Marine Museum",
+      "area": "Labuan",
+      "pos": "5.2741,115.2550",
+      "source": "https://en.wikivoyage.org/wiki/Labuan"
+    },
+    {
+      "kind": "places",
+      "name": "Layang-Layangan Beach"
+    },
+    {
+      "kind": "places",
+      "name": "Surrender Point"
+    },
+    {
+      "kind": "places",
+      "name": "Peace Park"
+    },
+    {
+      "kind": "places",
+      "name": "Labuan International Sea Sports Complex"
+    },
+    {
+      "kind": "shopping",
+      "name": "Labuan Central Market"
+    },
+    {
+      "kind": "shopping",
+      "name": "Labuan Weekend Market"
+    },
+    {
+      "kind": "transport",
+      "name": "Labuan Airport",
+      "area": "Labuan",
+      "pos": "5.2980,115.2520",
+      "source": "https://en.wikivoyage.org/wiki/Labuan",
+      "wiki": "https://en.wikipedia.org/wiki/Labuan_Airport"
+    },
+    {
+      "kind": "transport",
+      "name": "Labuan International Ferry Terminal",
+      "area": "Labuan",
+      "addr": "Bandar Labuan",
+      "pos": "5.2760,115.2421",
+      "source": "https://en.wikivoyage.org/wiki/Labuan"
+    },
+    {
+      "kind": "places",
+      "name": "Bird Park",
+      "area": "Labuan",
+      "pos": "5.3807,115.2474",
+      "source": "https://en.wikivoyage.org/wiki/Labuan"
+    },
+    {
+      "kind": "places",
+      "name": "Water Village",
+      "area": "Labuan",
+      "pos": "5.2829,115.2338",
+      "source": "https://en.wikivoyage.org/wiki/Labuan"
+    },
+    {
+      "kind": "places",
+      "name": "Jamek An-Nur Mosque",
+      "area": "Labuan",
+      "pos": "5.2835,115.2478",
+      "source": "https://en.wikivoyage.org/wiki/Labuan"
+    },
+    {
+      "kind": "places",
+      "name": "Labuan Square",
+      "area": "Labuan",
+      "pos": "5.2759,115.2454",
+      "source": "https://en.wikivoyage.org/wiki/Labuan"
+    },
+    {
+      "kind": "places",
+      "name": "Botanical Garden",
+      "area": "Labuan",
+      "pos": "5.2897,115.2533",
+      "source": "https://en.wikivoyage.org/wiki/Labuan"
+    },
+    {
+      "kind": "activities",
+      "name": "Labuan International Golf Club",
+      "area": "Labuan",
+      "pos": "5.2758,115.1696",
+      "source": "https://en.wikivoyage.org/wiki/Labuan"
+    },
+    {
+      "kind": "food",
+      "name": "Medan Selera",
+      "area": "Labuan",
+      "pos": "5.2751,115.2482",
+      "source": "https://en.wikivoyage.org/wiki/Labuan"
+    }
+  ],
+  "tastes": [
+    "Ambuyat",
+    "Soto Labuan"
+  ]
 }

@@ -137,3 +137,25 @@ body.refresh.state-view{--paper:#fffaf6;--accent:#f54a05;--gutter:clamp(16px,3.6
 }
 @media(max-width:359px){.guide-first,#guide-more>div{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){#guide-more,.guide-first button svg{transition:none}}
+.guide .all-stops,.guide .directory p a{display:inline-block;color:#a63400;font-weight:750;margin-top:12px}
+.find-stops{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:20px 0}
+.find-stops input,.find-stops select,.directory>button{background:white;color:#222;border:1px solid #e3d8d0;border-radius:13px;padding:12px;min-width:0;max-width:100%;font:inherit}
+.find-stops input{flex:1 1 235px}
+.find-stops div:empty{display:none}
+.find-stops div{max-width:100%}
+.find-stops output{font-size:14px;color:#644d40}
+.stops{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px}
+.stop{display:flex;flex-direction:column;background:white;border-radius:var(--round);overflow:hidden;box-shadow:var(--shade);max-width:540px}
+.stop-picture{position:relative;aspect-ratio:1.85;background:#efdaca}
+.stop-picture img{width:100%;height:100%;position:absolute;inset:0}
+.stop-picture small{position:absolute;left:10px;bottom:10px;background:#171510cf;color:white;font-size:11px;padding:4px 9px;border-radius:14px}
+.stop>div+div{display:flex;flex-direction:column;flex:1;padding:16px}
+.stop>div+div small{color:#a53400;font-weight:700}
+.guide .stop h3{margin:7px 0;font-size:20px}
+.guide .stop p{font-size:14px;color:#554942}
+.stop-links{margin-top:auto;padding:12px 0;display:flex;gap:12px;flex-wrap:wrap}
+.guide .stop-links a{background:none;color:#79380c;padding:0;font-size:13px;text-decoration:underline}
+.guide .stop>div>a{color:white;background:#b63800}
+.directory>button{display:block;margin:20px auto;cursor:pointer}
+.guide [hidden]{display:none!important}
+@media(max-width:600px){.find-stops input{flex-basis:100%}.find-stops div{flex:1;min-width:0}.find-stops select{width:100%;font-size:14px}.find-stops output{flex-basis:100%}}

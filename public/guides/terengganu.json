@@ -596,6 +596,11 @@
       "url": "https://commons.wikimedia.org/wiki/File:Crystal_Mosque.jpg",
       "author": "Nafhatun",
       "license": "CC BY-SA 4.0"
+    },
+    "spot7fa207bd3f50": {
+      "url": "https://commons.wikimedia.org/wiki/File:Maziah_Palace%2C_Kuala_Terengganu.jpg",
+      "author": "Abie Sudiono from Kuala Terengganu, Malaysia",
+      "license": "CC BY 2.0"
     }
   },
   "visitor": {
@@ -616,5 +621,210 @@
         "affiliateUrl": ""
       }
     ]
-  }
+  },
+  "directory": [
+    {
+      "kind": "places",
+      "name": "Crystal Mosque",
+      "image": "terengganu3"
+    },
+    {
+      "kind": "places",
+      "name": "Istana Maziah",
+      "area": "Kuala Terengganu",
+      "pos": "5.3361,103.1374",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Terengganu",
+      "wiki": "https://en.wikipedia.org/wiki/Istana_Maziah",
+      "image": "spot7fa207bd3f50"
+    },
+    {
+      "kind": "places",
+      "name": "Terengganu State Museum",
+      "area": "Kuala Terengganu",
+      "pos": "5.3186,103.1021",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Terengganu"
+    },
+    {
+      "kind": "places",
+      "name": "Kenyir Lake"
+    },
+    {
+      "kind": "places",
+      "name": "Taman Tamadun Islam",
+      "area": "Kuala Terengganu",
+      "pos": "5.3219,103.1166",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Terengganu",
+      "wiki": "https://en.wikipedia.org/wiki/Islamic_Heritage_Park"
+    },
+    {
+      "kind": "places",
+      "name": "Rantau Abang"
+    },
+    {
+      "kind": "places",
+      "name": "Pulau Kapas"
+    },
+    {
+      "kind": "shopping",
+      "name": "Pasar Payang"
+    },
+    {
+      "kind": "shopping",
+      "name": "Waterfront Heritage Bazaar"
+    },
+    {
+      "kind": "shopping",
+      "name": "Noor Arfa Craft Complex"
+    },
+    {
+      "kind": "transport",
+      "name": "Sultan Mahmud Airport",
+      "area": "Kuala Terengganu",
+      "pos": "5.3825,103.1033",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Terengganu",
+      "wiki": "https://en.wikipedia.org/wiki/Sultan_Mahmud_Airport"
+    },
+    {
+      "kind": "transport",
+      "name": "Kuala Besut Jetty"
+    },
+    {
+      "kind": "places",
+      "name": "Masjid Kristal",
+      "area": "Kuala Terengganu",
+      "pos": "5.3223,103.1207",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Terengganu",
+      "wiki": "https://en.wikipedia.org/wiki/Crystal_Mosque"
+    },
+    {
+      "kind": "places",
+      "name": "Masjid Tengku Tengah Zaharah",
+      "area": "Kuala Terengganu",
+      "addr": "Jalan Batu Buruk",
+      "pos": "5.2838,103.1706",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Terengganu",
+      "wiki": "https://en.wikipedia.org/wiki/Tengku_Tengah_Zaharah_Mosque"
+    },
+    {
+      "kind": "places",
+      "name": "Bukit Puteri",
+      "area": "Kuala Terengganu",
+      "pos": "5.3366,103.1372",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Terengganu",
+      "wiki": "https://en.wikipedia.org/wiki/Bukit_Puteri"
+    },
+    {
+      "kind": "places",
+      "name": "Pulau Duyung",
+      "area": "Kuala Terengganu",
+      "pos": "5.3329,103.1246",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Terengganu",
+      "wiki": "https://en.wikipedia.org/wiki/Duyong_Island"
+    },
+    {
+      "kind": "places",
+      "name": "Kuala Terengganu Drawbridge",
+      "area": "Kuala Terengganu",
+      "pos": "5.3398,103.1448",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Terengganu",
+      "wiki": "https://en.wikipedia.org/wiki/Kuala_Terengganu_Drawbridge"
+    },
+    {
+      "kind": "transport",
+      "name": "Redang Airport",
+      "area": "Redang",
+      "pos": "5.7653,103.0069",
+      "source": "https://en.wikivoyage.org/wiki/Redang",
+      "wiki": "https://en.wikipedia.org/wiki/Redang_Airport"
+    },
+    {
+      "kind": "transport",
+      "name": "Terminal Bas MBKT",
+      "area": "Kuala Terengganu",
+      "pos": "5.3320,103.1373",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Terengganu"
+    },
+    {
+      "kind": "transport",
+      "name": "Shahbandar Jetty",
+      "area": "Kuala Terengganu",
+      "pos": "5.3374,103.1373",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Terengganu"
+    },
+    {
+      "kind": "places",
+      "name": "Seberang Takir",
+      "area": "Kuala Terengganu",
+      "pos": "5.3462,103.1357",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Terengganu"
+    },
+    {
+      "kind": "places",
+      "name": "Chinatown",
+      "area": "Kuala Terengganu",
+      "pos": "5.3330,103.1327",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Terengganu"
+    },
+    {
+      "kind": "activities",
+      "name": "Panorama Divers",
+      "area": "Perhentian Islands",
+      "pos": "5.9197,102.7220",
+      "source": "https://en.wikivoyage.org/wiki/Perhentian_Islands"
+    },
+    {
+      "kind": "activities",
+      "name": "Turtle Bay Divers",
+      "area": "Perhentian Islands",
+      "pos": "5.9189,102.7219",
+      "source": "https://en.wikivoyage.org/wiki/Perhentian_Islands"
+    },
+    {
+      "kind": "activities",
+      "name": "Quiver Dive Team",
+      "area": "Perhentian Islands",
+      "pos": "5.9152,102.7166",
+      "source": "https://en.wikivoyage.org/wiki/Perhentian_Islands"
+    },
+    {
+      "kind": "activities",
+      "name": "Perhentian Island Divers",
+      "area": "Perhentian Islands",
+      "addr": "Teluk Pauh",
+      "pos": "5.9021,102.7418",
+      "source": "https://en.wikivoyage.org/wiki/Perhentian_Islands"
+    },
+    {
+      "kind": "food",
+      "name": "Medan Selera Food Court",
+      "area": "Perhentian Islands",
+      "pos": "5.8959,102.7294",
+      "source": "https://en.wikivoyage.org/wiki/Perhentian_Islands"
+    },
+    {
+      "kind": "food",
+      "name": "Rosemary Cafe",
+      "area": "Perhentian Islands",
+      "pos": "5.9169,102.7166",
+      "source": "https://en.wikivoyage.org/wiki/Perhentian_Islands"
+    },
+    {
+      "kind": "shopping",
+      "name": "Pantai Timor",
+      "area": "Kuala Besut",
+      "pos": "5.8298,102.5528",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Besut"
+    },
+    {
+      "kind": "shopping",
+      "name": "7-Eleven",
+      "area": "Kuala Besut",
+      "pos": "5.8318,102.5574",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Besut"
+    }
+  ],
+  "tastes": [
+    "Keropok lekor",
+    "Nasi dagang"
+  ]
 }

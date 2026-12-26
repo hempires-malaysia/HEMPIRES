@@ -591,6 +591,16 @@
       "url": "https://commons.wikimedia.org/wiki/File:Malacca_Sultanate_Palace.JPG",
       "author": "Adiput (talk)",
       "license": "Public domain"
+    },
+    "spot2f23f7626f42": {
+      "url": "https://commons.wikimedia.org/wiki/File:A_Famosa_Fortress.JPG",
+      "author": "Chongkian",
+      "license": "CC BY-SA 4.0"
+    },
+    "spot9fb60b4b4ed6": {
+      "url": "https://commons.wikimedia.org/wiki/File:%E9%A9%AC%E5%85%AD%E7%94%B2%E4%B8%89%E5%AE%9D%E5%BA%99.JPG",
+      "author": "Gisling",
+      "license": "CC BY 3.0"
     }
   },
   "visitor": {
@@ -611,5 +621,692 @@
         "affiliateUrl": ""
       }
     ]
-  }
+  },
+  "directory": [
+    {
+      "kind": "places",
+      "name": "Porta de Santiago",
+      "area": "Malacca",
+      "addr": "Jalan Parameswara",
+      "pos": "2.1918,102.2504",
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "wiki": "https://en.wikipedia.org/wiki/A_Famosa",
+      "image": "spot2f23f7626f42"
+    },
+    {
+      "kind": "places",
+      "name": "Poh San Teng Temple",
+      "area": "Malacca",
+      "pos": "2.1960,102.2553",
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "wiki": "https://en.wikipedia.org/wiki/Poh_San_Teng_Temple",
+      "image": "spot9fb60b4b4ed6"
+    },
+    {
+      "kind": "places",
+      "name": "Gadek Hot Springs"
+    },
+    {
+      "kind": "places",
+      "name": "Tanjung Bidara Beach"
+    },
+    {
+      "kind": "places",
+      "name": "Stadthuys",
+      "area": "Malacca",
+      "addr": "Jalan Gereja",
+      "pos": "2.1941,102.2493",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "shopping",
+      "name": "Jonker Street"
+    },
+    {
+      "kind": "shopping",
+      "name": "Dataran Pahlawan Melaka Megamall"
+    },
+    {
+      "kind": "transport",
+      "name": "Melaka Sentral",
+      "area": "Malacca",
+      "pos": "2.2208,102.2501",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "transport",
+      "name": "Melaka International Airport"
+    },
+    {
+      "kind": "transport",
+      "name": "Malacca International Airport",
+      "area": "Malacca",
+      "pos": "2.2650,102.2510",
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "wiki": "https://en.wikipedia.org/wiki/Malacca_Airport"
+    },
+    {
+      "kind": "places",
+      "name": "Cheng Hoon Teng Temple",
+      "area": "Malacca",
+      "addr": "25, Jalan Tokong",
+      "pos": "2.1975,102.2470",
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "wiki": "https://en.wikipedia.org/wiki/Cheng_Hoon_Teng"
+    },
+    {
+      "kind": "places",
+      "name": "Christ Church",
+      "area": "Malacca",
+      "pos": "2.1943,102.2493",
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "wiki": "https://en.wikipedia.org/wiki/Christ_Church_(Melaka)"
+    },
+    {
+      "kind": "places",
+      "name": "Jonker, Heeren and adjacent streets",
+      "area": "Malacca",
+      "pos": "2.1950,102.2483",
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "wiki": "https://en.wikipedia.org/wiki/Jonker_Walk"
+    },
+    {
+      "kind": "places",
+      "name": "Saint Paul's Church",
+      "area": "Malacca",
+      "addr": "Jalan Kota",
+      "pos": "2.1926,102.2504",
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "wiki": "https://en.wikipedia.org/wiki/Church_of_Saint_Paul,_Malacca"
+    },
+    {
+      "kind": "places",
+      "name": "Baba Nyonya Heritage Museum",
+      "area": "Malacca",
+      "addr": "48-50 Jalan Tun Tan Cheng Lock",
+      "pos": "2.1960,102.2457",
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "wiki": "https://en.wikipedia.org/wiki/Baba_Nyonya_Heritage_Museum"
+    },
+    {
+      "kind": "places",
+      "name": "Malay and Islamic World Museum",
+      "area": "Malacca",
+      "addr": "Jalan Kota",
+      "pos": "2.1917,102.2499",
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "wiki": "https://en.wikipedia.org/wiki/Malay_and_Islamic_World_Museum"
+    },
+    {
+      "kind": "places",
+      "name": "Maritime Museum",
+      "area": "Malacca",
+      "addr": "Jalan Merdeka",
+      "pos": "2.1919,102.2466",
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "wiki": "https://en.wikipedia.org/wiki/Maritime_Museum_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Melaka Islamic Museum",
+      "area": "Malacca",
+      "addr": "Jalan Kota",
+      "pos": "2.1924,102.2488",
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "wiki": "https://en.wikipedia.org/wiki/Melaka_Islamic_Museum"
+    },
+    {
+      "kind": "places",
+      "name": "Melaka Sultanate Palace Museum",
+      "area": "Malacca",
+      "addr": "Jalan Kota",
+      "pos": "2.1928,102.2504",
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "wiki": "https://en.wikipedia.org/wiki/Melaka_Sultanate_Palace_Museum"
+    },
+    {
+      "kind": "places",
+      "name": "Melaka Stamp Museum",
+      "area": "Malacca",
+      "addr": "Jalan Kota",
+      "pos": "2.1915,102.2495",
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "wiki": "https://en.wikipedia.org/wiki/Melaka_Stamp_Museum"
+    },
+    {
+      "kind": "places",
+      "name": "Melaka UMNO Museum",
+      "area": "Malacca",
+      "addr": "Jalan Kota",
+      "pos": "2.1920,102.2489",
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "wiki": "https://en.wikipedia.org/wiki/Melaka_UMNO_Museum"
+    },
+    {
+      "kind": "places",
+      "name": "Youth Museum/Melaka Art Gallery",
+      "area": "Malacca",
+      "addr": "430 Jalan Laksamana",
+      "pos": "2.1946,102.2494",
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "wiki": "https://en.wikipedia.org/wiki/Melaka_Art_Gallery"
+    },
+    {
+      "kind": "places",
+      "name": "Melaka Straits Mosque",
+      "area": "Malacca",
+      "addr": "8 Jalan Pulau Melaka",
+      "pos": "2.1790,102.2490",
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "wiki": "https://en.wikipedia.org/wiki/Melaka_Straits_Mosque"
+    },
+    {
+      "kind": "places",
+      "name": "Macau Gallery",
+      "area": "Malacca",
+      "pos": "2.2214,102.2560",
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "wiki": "https://en.wikipedia.org/wiki/Macau_Gallery_Melaka"
+    },
+    {
+      "kind": "activities",
+      "name": "Taming Sari Tower",
+      "area": "Malacca",
+      "addr": "Jalan Merdeka",
+      "pos": "2.1890,102.2542",
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "wiki": "https://en.wikipedia.org/wiki/Taming_Sari_Tower"
+    },
+    {
+      "kind": "shopping",
+      "name": "Mahkota Parade",
+      "area": "Malacca",
+      "pos": "2.1886,102.2500",
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "wiki": "https://en.wikipedia.org/wiki/Mahkota_Parade"
+    },
+    {
+      "kind": "food",
+      "name": "Portuguese Settlement",
+      "area": "Malacca",
+      "pos": "2.1834,102.2664",
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "wiki": "https://en.wikipedia.org/wiki/Portuguese_Settlement,_Malacca"
+    },
+    {
+      "kind": "places",
+      "name": "Aborigines Museum",
+      "area": "Ayer Keroh",
+      "pos": "2.2787,102.2990",
+      "source": "https://en.wikivoyage.org/wiki/Ayer_Keroh",
+      "wiki": "https://en.wikipedia.org/wiki/Aborigines_Museum"
+    },
+    {
+      "kind": "places",
+      "name": "Melaka Bird Park",
+      "area": "Ayer Keroh",
+      "addr": "Leboh Ayer Keroh",
+      "pos": "2.2847,102.2948",
+      "source": "https://en.wikivoyage.org/wiki/Ayer_Keroh",
+      "wiki": "https://en.wikipedia.org/wiki/Melaka_Bird_Park"
+    },
+    {
+      "kind": "places",
+      "name": "Melaka Botanical Garden",
+      "area": "Ayer Keroh",
+      "pos": "2.2800,102.3000",
+      "source": "https://en.wikivoyage.org/wiki/Ayer_Keroh",
+      "wiki": "https://en.wikipedia.org/wiki/Malacca_Botanical_Garden"
+    },
+    {
+      "kind": "places",
+      "name": "Melaka Butterfly and Reptile Sanctuary",
+      "area": "Ayer Keroh",
+      "pos": "2.2997,102.3120",
+      "source": "https://en.wikivoyage.org/wiki/Ayer_Keroh",
+      "wiki": "https://en.wikipedia.org/wiki/Melaka_Butterfly_and_Reptile_Sanctuary"
+    },
+    {
+      "kind": "places",
+      "name": "Melaka Crocodile Farm",
+      "area": "Ayer Keroh",
+      "pos": "2.2769,102.2978",
+      "source": "https://en.wikivoyage.org/wiki/Ayer_Keroh",
+      "wiki": "https://en.wikipedia.org/wiki/Melaka_Crocodile_Farm"
+    },
+    {
+      "kind": "places",
+      "name": "Melaka Zoo",
+      "area": "Ayer Keroh",
+      "pos": "2.2778,102.3017",
+      "source": "https://en.wikivoyage.org/wiki/Ayer_Keroh",
+      "wiki": "https://en.wikipedia.org/wiki/Malacca_Zoo"
+    },
+    {
+      "kind": "places",
+      "name": "Mini Malaysia and ASEAN Cultural Park",
+      "area": "Ayer Keroh",
+      "addr": "Lebuh Ayer Keroh, 75450",
+      "pos": "2.2807,102.3010",
+      "source": "https://en.wikivoyage.org/wiki/Ayer_Keroh",
+      "wiki": "https://en.wikipedia.org/wiki/Mini_Malaysia_and_ASEAN_Cultural_Park"
+    },
+    {
+      "kind": "activities",
+      "name": "Ayer Keroh Lake",
+      "area": "Ayer Keroh",
+      "addr": "Ayer Keroh",
+      "pos": "2.2743,102.3016",
+      "source": "https://en.wikivoyage.org/wiki/Ayer_Keroh",
+      "wiki": "https://en.wikipedia.org/wiki/Ayer_Keroh_Lake"
+    },
+    {
+      "kind": "activities",
+      "name": "Melaka International Motorsport Circuit",
+      "area": "Ayer Keroh",
+      "addr": "Jalan Durian Tunggal",
+      "pos": "2.2980,102.3070",
+      "source": "https://en.wikivoyage.org/wiki/Ayer_Keroh",
+      "wiki": "https://en.wikipedia.org/wiki/Melaka_International_Motorsport_Circuit"
+    },
+    {
+      "kind": "activities",
+      "name": "Melaka Wonderland",
+      "area": "Ayer Keroh",
+      "addr": "Lebuh Ayer Keroh",
+      "pos": "2.2808,102.2940",
+      "source": "https://en.wikivoyage.org/wiki/Ayer_Keroh",
+      "wiki": "https://en.wikipedia.org/wiki/Melaka_Wonderland"
+    },
+    {
+      "kind": "places",
+      "name": "Alor Gajah Square",
+      "area": "Alor Gajah",
+      "addr": "Jalan Datuk Naning",
+      "pos": "2.3831,102.2097",
+      "source": "https://en.wikivoyage.org/wiki/Alor_Gajah",
+      "wiki": "https://en.wikipedia.org/wiki/Alor_Gajah_Square"
+    },
+    {
+      "kind": "places",
+      "name": "Tradition and Custom Museum",
+      "area": "Alor Gajah",
+      "addr": "Jalan Datuk Naning",
+      "pos": "2.3833,102.2094",
+      "source": "https://en.wikivoyage.org/wiki/Alor_Gajah",
+      "wiki": "https://en.wikipedia.org/wiki/Tradition_and_Custom_Museum"
+    },
+    {
+      "kind": "transport",
+      "name": "Harbour Master's jetty",
+      "area": "Malacca",
+      "pos": "2.1903,102.2449",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "places",
+      "name": "Dutch Square",
+      "area": "Malacca",
+      "pos": "2.1944,102.2492",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "places",
+      "name": "Masjid Kampung Hulu",
+      "area": "Malacca",
+      "addr": "Jalan Hang Lekiu",
+      "pos": "2.1967,102.2473",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "places",
+      "name": "Bukit China",
+      "area": "Malacca",
+      "pos": "2.1986,102.2574",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "places",
+      "name": "St John's Hill and Fort",
+      "area": "Malacca",
+      "pos": "2.1895,102.2645",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "places",
+      "name": "Morten Village",
+      "area": "Malacca",
+      "pos": "2.2039,102.2507",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "places",
+      "name": "The Shore Oceanarium",
+      "area": "Malacca",
+      "addr": "Jalan Persisiran",
+      "pos": "2.2029,102.2498",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "places",
+      "name": "Sea-Turtle Sanctuary",
+      "area": "Malacca",
+      "pos": "2.3081,102.0727",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "places",
+      "name": "Upeh island turtle sanctuary",
+      "area": "Malacca",
+      "pos": "2.1936,102.2040",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "places",
+      "name": "Geok Hu Keng Temple",
+      "area": "Malacca",
+      "addr": "Jalan Pokok Mangga",
+      "pos": "2.2084,102.2167",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "places",
+      "name": "Pulau Besar",
+      "area": "Malacca",
+      "pos": "2.1107,102.3269",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "places",
+      "name": "Tanjung Keling",
+      "area": "Malacca",
+      "pos": "2.2212,102.1703",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "places",
+      "name": "Pantai Kundur",
+      "area": "Malacca",
+      "pos": "2.2331,102.1467",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "places",
+      "name": "Tanjung Bidara",
+      "area": "Malacca",
+      "pos": "2.2915,102.0883",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "activities",
+      "name": "Malacca Duck Tour",
+      "area": "Malacca",
+      "addr": "Malacca Duck Tour, Jalan Merdeka",
+      "pos": "2.1908,102.2475",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "shopping",
+      "name": "Beyond Treasures",
+      "area": "Malacca",
+      "addr": "57 Jalan Hang Jebat",
+      "pos": "2.1963,102.2470",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "shopping",
+      "name": "The Orangutan House",
+      "area": "Malacca",
+      "addr": "59 Lorong Hang Jebat",
+      "pos": "2.1956,102.2490",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "shopping",
+      "name": "Jonker Gallery",
+      "area": "Malacca",
+      "addr": "4 Jalan Tokong",
+      "pos": "2.1980,102.2452",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "shopping",
+      "name": "J. Manik Sdn. Bhd",
+      "area": "Malacca",
+      "addr": "23 Jalan Hang Lekir",
+      "pos": "2.1969,102.2464",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "shopping",
+      "name": "The Eight Immortals House",
+      "area": "Malacca",
+      "addr": "22 Jalan Laksamana",
+      "pos": "2.1947,102.2497",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "shopping",
+      "name": "Jonkers Walk",
+      "area": "Malacca",
+      "pos": "2.1974,102.2459",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "food",
+      "name": "Jalan Kee Ann",
+      "area": "Malacca",
+      "pos": "2.1986,102.2500",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "food",
+      "name": "Ee Ji Ban Chicken Rice Ball",
+      "area": "Malacca",
+      "addr": "275, Jalan Melaka Raya 3",
+      "pos": "2.1882,102.2536",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "food",
+      "name": "My Chicken Rice",
+      "area": "Malacca",
+      "addr": "47A Jalan Hang Jebat",
+      "pos": "2.1963,102.2469",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "food",
+      "name": "Hing Loong Taiwanese Noodle",
+      "area": "Malacca",
+      "addr": "11-J, Jalan Bachang",
+      "pos": "2.2096,102.2426",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "food",
+      "name": "Tengkera Mee Soup",
+      "area": "Malacca",
+      "addr": "Jl Tengkera",
+      "pos": "2.2037,102.2334",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "food",
+      "name": "Pak Putra Tandoori",
+      "area": "Malacca",
+      "addr": "56 & 58, Jalan Laksmana 4",
+      "pos": "2.1952,102.2436",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "food",
+      "name": "Restoran Selvam",
+      "area": "Malacca",
+      "addr": "No 2 Jalan Temenggong",
+      "pos": "2.1959,102.2514",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "food",
+      "name": "The Baboon House",
+      "area": "Malacca",
+      "addr": "No. 89, Jalan Tun Tan Cheng Lock, Taman Kota Laksamana",
+      "pos": "2.1958,102.2459",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "food",
+      "name": "Restoran Baba Ang",
+      "area": "Malacca",
+      "addr": "310, Jln Parameswara, Kampung Bandar Hilir",
+      "pos": "2.1887,102.2618",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "food",
+      "name": "LVC Vege Restaurant",
+      "area": "Malacca",
+      "addr": "79, 81, 83, 85, 87, Jalan KSB 14, Taman Kota Syahbandar",
+      "pos": "2.1952,102.2334",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "food",
+      "name": "Restoran Nyonya Makko",
+      "area": "Malacca",
+      "addr": "123, Jalan Melaka Raya",
+      "pos": "2.1888,102.2545",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "food",
+      "name": "The Seafarer Restaurant",
+      "area": "Malacca",
+      "addr": "1516, Batang Tiga, Tanjung Kling",
+      "pos": "2.2194,102.1849",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "food",
+      "name": "Restaurant New Lagoon",
+      "area": "Malacca",
+      "addr": "2, Jalan KPKS 3, Kompleks Perniagaan Kota Syahbandar",
+      "pos": "2.1975,102.2305",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "food",
+      "name": "Tony Roma's",
+      "area": "Malacca",
+      "addr": "Mahkota Parade Lot G04, Ground Floor, Jln Merdeka",
+      "pos": "2.1890,102.2505",
+      "source": "https://en.wikivoyage.org/wiki/Malacca"
+    },
+    {
+      "kind": "places",
+      "name": "Ayer Keroh Square",
+      "area": "Ayer Keroh",
+      "addr": "Lebuh Ayer Keroh",
+      "pos": "2.2745,102.2985",
+      "source": "https://en.wikivoyage.org/wiki/Ayer_Keroh"
+    },
+    {
+      "kind": "places",
+      "name": "Garden of Thousand Flowers",
+      "area": "Ayer Keroh",
+      "addr": "Jalan Seri Negeri",
+      "pos": "2.2670,102.2961",
+      "source": "https://en.wikivoyage.org/wiki/Ayer_Keroh"
+    },
+    {
+      "kind": "places",
+      "name": "Melaka Bee Gallery",
+      "area": "Ayer Keroh",
+      "pos": "2.2795,102.2969",
+      "source": "https://en.wikivoyage.org/wiki/Ayer_Keroh"
+    },
+    {
+      "kind": "places",
+      "name": "Malacca Forestry Museum",
+      "area": "Ayer Keroh",
+      "pos": "2.2844,102.2982",
+      "source": "https://en.wikivoyage.org/wiki/Ayer_Keroh"
+    },
+    {
+      "kind": "places",
+      "name": "Malaysia Book Village",
+      "area": "Ayer Keroh",
+      "pos": "2.2849,102.2982",
+      "source": "https://en.wikivoyage.org/wiki/Ayer_Keroh"
+    },
+    {
+      "kind": "places",
+      "name": "Melaka Craft Center",
+      "area": "Ayer Keroh",
+      "addr": "Lebuh Ayer Keroh",
+      "pos": "2.2867,102.3046",
+      "source": "https://en.wikivoyage.org/wiki/Ayer_Keroh"
+    },
+    {
+      "kind": "activities",
+      "name": "Melaka International Bowling Center",
+      "area": "Ayer Keroh",
+      "addr": "Jalan Business City",
+      "pos": "2.2730,102.2872",
+      "source": "https://en.wikivoyage.org/wiki/Ayer_Keroh"
+    },
+    {
+      "kind": "shopping",
+      "name": "AEON Ayer Keroh",
+      "area": "Ayer Keroh",
+      "addr": "Jalan Graha Makmur, 75450",
+      "pos": "2.2342,102.2824",
+      "source": "https://en.wikivoyage.org/wiki/Ayer_Keroh"
+    },
+    {
+      "kind": "shopping",
+      "name": "Mydin Mall MITC Ayer Keroh",
+      "area": "Ayer Keroh",
+      "addr": "Lingkaran MITC, 75450",
+      "pos": "2.2708,102.2927",
+      "source": "https://en.wikivoyage.org/wiki/Ayer_Keroh"
+    },
+    {
+      "kind": "food",
+      "name": "Ayer Keroh Food Court",
+      "area": "Ayer Keroh",
+      "addr": "Lebuh Ayer Keroh",
+      "pos": "2.2500,102.2915",
+      "source": "https://en.wikivoyage.org/wiki/Ayer_Keroh"
+    },
+    {
+      "kind": "food",
+      "name": "KFC Ayer Keroh (Drive-Through)",
+      "area": "Ayer Keroh",
+      "addr": "Lebuh Ayer Keroh",
+      "pos": "2.2538,102.2909",
+      "source": "https://en.wikivoyage.org/wiki/Ayer_Keroh"
+    },
+    {
+      "kind": "food",
+      "name": "Pizza Hut Ayer Keroh",
+      "area": "Ayer Keroh",
+      "addr": "Lebuh Ayer Keroh",
+      "pos": "2.2536,102.2912",
+      "source": "https://en.wikivoyage.org/wiki/Ayer_Keroh"
+    },
+    {
+      "kind": "places",
+      "name": "A'Famosa Animal World Safari",
+      "area": "Alor Gajah",
+      "addr": "Jalan Kemus",
+      "pos": "2.4291,102.2136",
+      "source": "https://en.wikivoyage.org/wiki/Alor_Gajah"
+    }
+  ],
+  "tastes": [
+    "Chicken rice balls",
+    "Nyonya laksa"
+  ]
 }

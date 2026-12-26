@@ -616,5 +616,180 @@
         "affiliateUrl": ""
       }
     ]
-  }
+  },
+  "directory": [
+    {
+      "kind": "places",
+      "name": "Istana Jahar",
+      "image": "kotabharu3"
+    },
+    {
+      "kind": "places",
+      "name": "Pantai Cahaya Bulan"
+    },
+    {
+      "kind": "places",
+      "name": "Gunung Stong State Park"
+    },
+    {
+      "kind": "places",
+      "name": "Pantai Irama"
+    },
+    {
+      "kind": "places",
+      "name": "Gelanggang Seni"
+    },
+    {
+      "kind": "shopping",
+      "name": "Siti Khadijah Market"
+    },
+    {
+      "kind": "shopping",
+      "name": "Bazar Buluh Kubu"
+    },
+    {
+      "kind": "shopping",
+      "name": "Pasar Wakaf Che Yeh"
+    },
+    {
+      "kind": "shopping",
+      "name": "Pasar Terapung Pulau Suri"
+    },
+    {
+      "kind": "transport",
+      "name": "Sultan Ismail Petra Airport",
+      "area": "Tumpat",
+      "pos": "6.1667,102.2928",
+      "source": "https://en.wikivoyage.org/wiki/Tumpat"
+    },
+    {
+      "kind": "transport",
+      "name": "Wakaf Bharu Railway Station",
+      "area": "Tumpat",
+      "pos": "6.1184,102.2007",
+      "source": "https://en.wikivoyage.org/wiki/Tumpat"
+    },
+    {
+      "kind": "places",
+      "name": "Muzium Islam",
+      "area": "Tumpat",
+      "pos": "6.1316,102.2359",
+      "source": "https://en.wikivoyage.org/wiki/Tumpat",
+      "wiki": "https://en.wikipedia.org/wiki/Kelantan_Islamic_Museum"
+    },
+    {
+      "kind": "places",
+      "name": "Muzium Adat Istiadat Diraja Kelantan",
+      "area": "Tumpat",
+      "pos": "6.1316,102.2371",
+      "source": "https://en.wikivoyage.org/wiki/Tumpat",
+      "wiki": "https://en.wikipedia.org/wiki/Istana_Jahar"
+    },
+    {
+      "kind": "activities",
+      "name": "Sultan Muhammad IV Stadium",
+      "area": "Tumpat",
+      "pos": "6.1238,102.2436",
+      "source": "https://en.wikivoyage.org/wiki/Tumpat",
+      "wiki": "https://en.wikipedia.org/wiki/Sultan_Muhammad_IV_Stadium"
+    },
+    {
+      "kind": "transport",
+      "name": "Kota Bharu Bus Terminal",
+      "area": "Tumpat",
+      "pos": "6.1123,102.2291",
+      "source": "https://en.wikivoyage.org/wiki/Tumpat"
+    },
+    {
+      "kind": "places",
+      "name": "Muzium Kraftangan",
+      "area": "Tumpat",
+      "pos": "6.1320,102.2379",
+      "source": "https://en.wikivoyage.org/wiki/Tumpat"
+    },
+    {
+      "kind": "places",
+      "name": "Muzium Negeri",
+      "area": "Tumpat",
+      "pos": "6.1249,102.2382",
+      "source": "https://en.wikivoyage.org/wiki/Tumpat"
+    },
+    {
+      "kind": "places",
+      "name": "Memorial Peperangan Dunia Ke II",
+      "area": "Tumpat",
+      "addr": "Jalan Hospital",
+      "pos": "6.1319,102.2355",
+      "source": "https://en.wikivoyage.org/wiki/Tumpat"
+    },
+    {
+      "kind": "places",
+      "name": "Muzium Diraja",
+      "area": "Tumpat",
+      "pos": "6.1322,102.2373",
+      "source": "https://en.wikivoyage.org/wiki/Tumpat"
+    },
+    {
+      "kind": "places",
+      "name": "The Kampung Laut Mosque",
+      "area": "Tumpat",
+      "pos": "6.1544,102.2310",
+      "source": "https://en.wikivoyage.org/wiki/Tumpat"
+    },
+    {
+      "kind": "places",
+      "name": "Wat Pothivihan",
+      "area": "Tumpat",
+      "pos": "6.1303,102.1374",
+      "source": "https://en.wikivoyage.org/wiki/Tumpat"
+    },
+    {
+      "kind": "places",
+      "name": "Wat Mai Suwan Khiri",
+      "area": "Tumpat",
+      "pos": "6.1780,102.1884",
+      "source": "https://en.wikivoyage.org/wiki/Tumpat"
+    },
+    {
+      "kind": "places",
+      "name": "Wat Chonprachumthat",
+      "area": "Tumpat",
+      "pos": "6.1807,102.1997",
+      "source": "https://en.wikivoyage.org/wiki/Tumpat"
+    },
+    {
+      "kind": "places",
+      "name": "Wat Machimarran Varran",
+      "area": "Tumpat",
+      "pos": "6.1862,102.1087",
+      "source": "https://en.wikivoyage.org/wiki/Tumpat"
+    },
+    {
+      "kind": "places",
+      "name": "Wat Phothikyan Phutthaktham",
+      "area": "Tumpat",
+      "pos": "6.1091,102.3719",
+      "source": "https://en.wikivoyage.org/wiki/Tumpat"
+    },
+    {
+      "kind": "places",
+      "name": "Kuan Yin temple facing the South China Sea nearby.",
+      "area": "Tumpat",
+      "pos": "6.1121,102.3795",
+      "source": "https://en.wikivoyage.org/wiki/Tumpat"
+    },
+    {
+      "kind": "shopping",
+      "name": "Lotus’s",
+      "area": "Tumpat",
+      "addr": "Lot 1828, Seksyen 17",
+      "pos": "6.1144,102.2317",
+      "source": "https://en.wikivoyage.org/wiki/Tumpat"
+    }
+  ],
+  "tastes": [
+    "Nasi kerabu",
+    "Ayam percik",
+    "Akok"
+  ]
 }

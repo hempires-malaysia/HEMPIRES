@@ -588,6 +588,16 @@
       "url": "https://commons.wikimedia.org/wiki/File:Istana_Ulu_Kuala_Kangsar.jpg",
       "author": "Miss Prema Darshini",
       "license": "CC BY-SA 4.0"
+    },
+    "spot013b74eecb62": {
+      "url": "https://commons.wikimedia.org/wiki/File:Istana_Ulu_Kuala_Kangsar.jpg",
+      "author": "Miss Prema Darshini",
+      "license": "CC BY-SA 4.0"
+    },
+    "spot2bfcc132c9f2": {
+      "url": "https://commons.wikimedia.org/wiki/File:MCKK_Big_School.jpg",
+      "author": "The Malay College Cyber Brigade",
+      "license": "CC BY-SA 4.0"
     }
   },
   "visitor": {
@@ -608,5 +618,728 @@
         "affiliateUrl": ""
       }
     ]
-  }
+  },
+  "directory": [
+    {
+      "kind": "places",
+      "name": "Sultan Azlan Shah Gallery",
+      "area": "Kuala Kangsar",
+      "addr": "galeri Sultan Azlan Shah, Bukit Chandan",
+      "pos": "4.7663,100.9482",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar",
+      "wiki": "https://en.wikipedia.org/wiki/Sultan_Azlan_Shah_Gallery",
+      "image": "spot013b74eecb62"
+    },
+    {
+      "kind": "places",
+      "name": "Istana Kenangan",
+      "area": "Kuala Kangsar",
+      "addr": "Istana Lama Bukit Chandan",
+      "pos": "4.7603,100.9555",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar",
+      "wiki": "https://en.wikipedia.org/wiki/Perak_Royal_Museum",
+      "image": "perak30"
+    },
+    {
+      "kind": "places",
+      "name": "Malay College Kuala Kangsar",
+      "area": "Kuala Kangsar",
+      "pos": "4.7761,100.9382",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar",
+      "wiki": "https://en.wikipedia.org/wiki/Malay_College_Kuala_Kangsar",
+      "image": "spot2bfcc132c9f2"
+    },
+    {
+      "kind": "places",
+      "name": "Dutch Fort",
+      "area": "Pangkor",
+      "pos": "4.2005,100.5760",
+      "source": "https://en.wikivoyage.org/wiki/Pangkor",
+      "wiki": "https://en.wikipedia.org/wiki/Dutch_Fort",
+      "image": "perak2"
+    },
+    {
+      "kind": "places",
+      "name": "Birch Memorial Clock Tower",
+      "area": "Ipoh",
+      "addr": "Jalan Dato Segor",
+      "pos": "4.5969,101.0763",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "places",
+      "name": "Darul Ridzuan Museum"
+    },
+    {
+      "kind": "places",
+      "name": "Royal Belum State Park"
+    },
+    {
+      "kind": "shopping",
+      "name": "AEON Mall Kinta City"
+    },
+    {
+      "kind": "shopping",
+      "name": "Kong Heng Square"
+    },
+    {
+      "kind": "transport",
+      "name": "Ipoh Railway Station",
+      "area": "Ipoh",
+      "pos": "4.5982,101.0734",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "transport",
+      "name": "Terminal Amanjaya",
+      "area": "Ipoh",
+      "pos": "4.6701,101.0729",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "transport",
+      "name": "Sultan Azlan Shah Airport",
+      "area": "Ipoh",
+      "pos": "4.5704,101.0985",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "wiki": "https://en.wikipedia.org/wiki/Sultan_Azlan_Shah_Airport"
+    },
+    {
+      "kind": "transport",
+      "name": "Taiping Airport",
+      "area": "Taiping",
+      "pos": "4.8664,100.7153",
+      "source": "https://en.wikivoyage.org/wiki/Taiping",
+      "wiki": "https://en.wikipedia.org/wiki/Taiping_Airport"
+    },
+    {
+      "kind": "places",
+      "name": "Taiping Zoo",
+      "area": "Taiping",
+      "pos": "4.8539,100.7330",
+      "source": "https://en.wikivoyage.org/wiki/Taiping",
+      "wiki": "https://en.wikipedia.org/wiki/Zoo_Taiping"
+    },
+    {
+      "kind": "places",
+      "name": "Ubudiah Mosque",
+      "area": "Kuala Kangsar",
+      "pos": "4.7642,100.9509",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar",
+      "wiki": "https://en.wikipedia.org/wiki/Ubudiah_Mosque"
+    },
+    {
+      "kind": "places",
+      "name": "Istana Iskandariah",
+      "area": "Kuala Kangsar",
+      "pos": "4.7620,100.9548",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar",
+      "wiki": "https://en.wikipedia.org/wiki/Istana_Iskandariah"
+    },
+    {
+      "kind": "places",
+      "name": "Sultan Abdul Jalil Shah Bridge",
+      "area": "Kuala Kangsar",
+      "pos": "4.7786,100.9460",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar",
+      "wiki": "https://en.wikipedia.org/wiki/Sultan_Abdul_Jalil_Shah_Bridge"
+    },
+    {
+      "kind": "places",
+      "name": "Labu Sayong",
+      "area": "Kuala Kangsar",
+      "pos": "4.7730,100.9560",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar",
+      "wiki": "https://en.wikipedia.org/wiki/Sayong"
+    },
+    {
+      "kind": "places",
+      "name": "Kuala Kangsar Railway Station",
+      "area": "Kuala Kangsar",
+      "pos": "4.7764,100.9317",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar",
+      "wiki": "https://en.wikipedia.org/wiki/Kuala_Kangsar_railway_station"
+    },
+    {
+      "kind": "transport",
+      "name": "Jalan Bendahara",
+      "area": "Ipoh",
+      "pos": "4.5897,101.0824",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "transport",
+      "name": "Ipoh Bus Terminal, Medan Kidd",
+      "area": "Ipoh",
+      "pos": "4.5940,101.0729",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "places",
+      "name": "Ipoh Town Hall and Law Courts",
+      "area": "Ipoh",
+      "pos": "4.5979,101.0748",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "places",
+      "name": "Muzium Darul Ridzuan",
+      "area": "Ipoh",
+      "addr": "Jalan Panglima Bukit Gantang",
+      "pos": "4.6044,101.0780",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "places",
+      "name": "Padang Ipoh",
+      "area": "Ipoh",
+      "pos": "4.5991,101.0765",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "places",
+      "name": "Han Chin Pet Soo",
+      "area": "Ipoh",
+      "addr": "3 Jalan Bijih Timah",
+      "pos": "4.5963,101.0791",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "places",
+      "name": "Kinta Riverfront Walk",
+      "area": "Ipoh",
+      "pos": "4.6012,101.0793",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "places",
+      "name": "Little India",
+      "area": "Ipoh",
+      "pos": "4.3600,101.4000",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "places",
+      "name": "Uncle drinking coffee",
+      "area": "Ipoh",
+      "pos": "4.5979,101.0766",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "places",
+      "name": "Paper plane",
+      "area": "Ipoh",
+      "pos": "4.5979,101.0768",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "places",
+      "name": "Five packets of kopi-O",
+      "area": "Ipoh",
+      "pos": "4.5975,101.0786",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "places",
+      "name": "Hummingbird",
+      "area": "Ipoh",
+      "pos": "4.5966,101.0786",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "places",
+      "name": "Evolution",
+      "area": "Ipoh",
+      "pos": "4.5963,101.0793",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "places",
+      "name": "Trishaw garbage collector",
+      "area": "Ipoh",
+      "pos": "4.5953,101.0791",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "places",
+      "name": "Girl and sparrows (painted over, not existing anymore)",
+      "area": "Ipoh",
+      "pos": "4.5972,101.0783",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "places",
+      "name": "Original kopi-o",
+      "area": "Ipoh",
+      "pos": "4.5964,101.0772",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "places",
+      "name": "Mural Art’s Lane",
+      "area": "Ipoh",
+      "addr": "Jalan Masjid, Taman Jubilee",
+      "pos": "4.5938,101.0811",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "places",
+      "name": "Perak Tong",
+      "area": "Ipoh",
+      "addr": "Gunung Tasek",
+      "pos": "4.6444,101.0992",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "places",
+      "name": "Sam Poh Tong",
+      "area": "Ipoh",
+      "pos": "4.5641,101.1155",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "places",
+      "name": "Kek Lok Tong",
+      "area": "Ipoh",
+      "addr": "Pesiaran Sepakat 3, Tmn Endah Jaya",
+      "pos": "4.5592,101.1294",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "places",
+      "name": "Sri Maha Mariamman Temple",
+      "area": "Ipoh",
+      "addr": "Jalan Sungai Pari, Buntong",
+      "pos": "4.5914,101.0663",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "places",
+      "name": "Kellie's Castle",
+      "area": "Ipoh",
+      "pos": "4.4750,101.0877",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "places",
+      "name": "Tanjung Tualang Tin Dredge Ship",
+      "area": "Ipoh",
+      "addr": "9th Km, Jalan Tanjung Tualang, Batu Gajah",
+      "pos": "4.3965,101.0535",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "places",
+      "name": "Papan",
+      "area": "Ipoh",
+      "pos": "4.5167,101.0167",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "activities",
+      "name": "Caving at Gua Tempurung",
+      "area": "Ipoh",
+      "pos": "4.4160,101.1876",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "activities",
+      "name": "Bukit Kledang",
+      "area": "Ipoh",
+      "addr": "Menglembu",
+      "pos": "4.5763,101.0302",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "activities",
+      "name": "Ulu Geroh",
+      "area": "Ipoh",
+      "pos": "4.4403,101.2533",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "activities",
+      "name": "The Lost World of Tambun",
+      "area": "Ipoh",
+      "pos": "4.6256,101.1560",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "activities",
+      "name": "Gunung Lang",
+      "area": "Ipoh",
+      "pos": "4.6279,101.0908",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "shopping",
+      "name": "Seng Kee Food Trading",
+      "area": "Ipoh",
+      "addr": "177 Lorong Gunung Rapat 3",
+      "pos": "4.5758,101.1199",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "shopping",
+      "name": "Yee Hup",
+      "area": "Ipoh",
+      "addr": "151 Jln Sultan Iskandar",
+      "pos": "4.5935,101.0838",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "shopping",
+      "name": "Hong Kee Confectionery",
+      "area": "Ipoh",
+      "addr": "14, Jalan Dato Onn Jaafar",
+      "pos": "4.5945,101.0803",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "shopping",
+      "name": "Chin Pomelo Farm",
+      "area": "Ipoh",
+      "addr": "158258A Jln Ampang",
+      "pos": "4.5963,101.1444",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "shopping",
+      "name": "Memory Lane",
+      "area": "Ipoh",
+      "pos": "4.6006,101.0839",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "shopping",
+      "name": "Gerbang Malam",
+      "area": "Ipoh",
+      "addr": "21 7, Jalan Dato Tahwil Azhar",
+      "pos": "4.5944,101.0842",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "shopping",
+      "name": "Kinta City Shopping Centre (Jusco)",
+      "area": "Ipoh",
+      "pos": "4.6138,101.1188",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "shopping",
+      "name": "Ipoh Parade (Parkson Grand)",
+      "area": "Ipoh",
+      "pos": "4.5969,101.0897",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "shopping",
+      "name": "AEON Station 18",
+      "area": "Ipoh",
+      "pos": "4.5460,101.0708",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "shopping",
+      "name": "AEON Ipoh Klebang",
+      "area": "Ipoh",
+      "pos": "4.6779,101.1244",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "food",
+      "name": "Sin Meng Kee Products",
+      "area": "Ipoh",
+      "addr": "Jalan Datuk Onn Jafar 34 (corner with Jalan Foo Choo Choon)",
+      "pos": "4.5965,101.0830",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "food",
+      "name": "Choy Kee Bakery",
+      "area": "Ipoh",
+      "addr": "Kampung Simee & 218 Lebuh 3, Kampung Simee",
+      "pos": "4.6179,101.1075",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "food",
+      "name": "Dai Shu Geok",
+      "area": "Ipoh",
+      "addr": "652 Jln King, Pasir Pinji",
+      "pos": "4.5824,101.0857",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "food",
+      "name": "Restoran Li Heng Fatt",
+      "area": "Ipoh",
+      "addr": "14 Jln Panglima",
+      "pos": "4.5965,101.0785",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "food",
+      "name": "Restoran Nam Chau",
+      "area": "Ipoh",
+      "addr": "54 Jln Bandar Timah",
+      "pos": "4.5961,101.0778",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "food",
+      "name": "Restoran Kong Heng",
+      "area": "Ipoh",
+      "addr": "75 Jln Bandar Timah",
+      "pos": "4.5965,101.0779",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "food",
+      "name": "Restoran Thean Chun",
+      "area": "Ipoh",
+      "addr": "73 Jln Bandar Timah",
+      "pos": "4.5963,101.0778",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "food",
+      "name": "Tong Sui Kai",
+      "area": "Ipoh",
+      "addr": "Jalan Sultan Ekram",
+      "pos": "4.5956,101.0873",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "food",
+      "name": "Kafe Best Hillview",
+      "area": "Ipoh",
+      "pos": "4.5923,101.0857",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "food",
+      "name": "Medan Aneka Selera/Gourmet Square",
+      "area": "Ipoh",
+      "addr": "Lengkok Canning",
+      "pos": "4.6112,101.1100",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "food",
+      "name": "Family Food Court",
+      "area": "Ipoh",
+      "addr": "Lengkok Canning, Ipoh Garden",
+      "pos": "4.6107,101.1101",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "food",
+      "name": "Nasi Kandar Yong Suan",
+      "area": "Ipoh",
+      "addr": "2 Jln Yang Kalsom",
+      "pos": "4.5927,101.0847",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "food",
+      "name": "Restoran Samy",
+      "area": "Ipoh",
+      "addr": "70 Jln Besar, Chemor",
+      "pos": "4.7199,101.1214",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "food",
+      "name": "Aun Kheng Lim",
+      "area": "Ipoh",
+      "addr": "24 Jln Theatre",
+      "pos": "4.5946,101.0834",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "food",
+      "name": "Cowan Street Ayam Tauge & Koitiau",
+      "area": "Ipoh",
+      "addr": "44 Jln Raja Ekram",
+      "pos": "4.5976,101.0858",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "food",
+      "name": "Restoran Tauge Ayam Lou Wong",
+      "area": "Ipoh",
+      "addr": "49 Jln Yau Tet Shin",
+      "pos": "4.5939,101.0842",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "food",
+      "name": "Ong Kee Restaurant",
+      "area": "Ipoh",
+      "addr": "51 Jln Yau Tet Shin",
+      "pos": "4.5940,101.0843",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "food",
+      "name": "Michelangelo'S Pizzeria",
+      "area": "Ipoh",
+      "addr": "40 Jln Medan Ipoh 1B",
+      "pos": "4.6177,101.1173",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "food",
+      "name": "Foh San Restaurant",
+      "area": "Ipoh",
+      "addr": "51 Jln Leong Sin Nam",
+      "pos": "4.5968,101.0861",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "food",
+      "name": "Ming Court Hong Kong Dim Sum",
+      "area": "Ipoh",
+      "addr": "32 Jln Leong Sin Nam",
+      "pos": "4.5971,101.0862",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "food",
+      "name": "Restoran Yoke Fook Moon",
+      "area": "Ipoh",
+      "addr": "67-69 Jln Leong Sin Nam",
+      "pos": "4.5966,101.0868",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "food",
+      "name": "Mun Choong Restaurant",
+      "area": "Ipoh",
+      "addr": "511-517 Jln Pasir Puteh",
+      "pos": "4.5772,101.0808",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "food",
+      "name": "Sun Swee Kiong",
+      "area": "Ipoh",
+      "addr": "15-17 Jln Homan, Tanjung Tualang",
+      "pos": "4.3264,101.0554",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "food",
+      "name": "Citrus Wine & Dine",
+      "area": "Ipoh",
+      "addr": "38-46 Laluan Ipoh Perdana",
+      "pos": "4.6206,101.1351",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "food",
+      "name": "Indulgence Restaurant and Living",
+      "area": "Ipoh",
+      "addr": "14 Jln Raja Dihilir",
+      "pos": "4.5939,101.0938",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "food",
+      "name": "Funny Mountain Soybean and Traditional Tau Fu Fah",
+      "area": "Ipoh",
+      "addr": "49 Jln Theatre",
+      "pos": "4.5948,101.0844",
+      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+    },
+    {
+      "kind": "places",
+      "name": "Matang Mangrove Forest Reserve",
+      "area": "Taiping",
+      "pos": "4.7000,100.6333",
+      "source": "https://en.wikivoyage.org/wiki/Taiping"
+    },
+    {
+      "kind": "places",
+      "name": "Kuala Kangsar Clock Tower",
+      "area": "Kuala Kangsar",
+      "pos": "4.7721,100.9422",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar"
+    },
+    {
+      "kind": "places",
+      "name": "Oldest rubber tree in Malaysia",
+      "area": "Kuala Kangsar",
+      "pos": "4.7745,100.9411",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar"
+    },
+    {
+      "kind": "activities",
+      "name": "Ulu Kenas Waterfall",
+      "area": "Kuala Kangsar",
+      "pos": "4.6859,100.8805",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar"
+    },
+    {
+      "kind": "activities",
+      "name": "Try the local speciality: Laksa",
+      "area": "Kuala Kangsar",
+      "pos": "4.7733,100.9438",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar"
+    },
+    {
+      "kind": "activities",
+      "name": "Ferry ride",
+      "area": "Kuala Kangsar",
+      "pos": "4.7730,100.9446",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar"
+    },
+    {
+      "kind": "food",
+      "name": "Jannah",
+      "area": "Kuala Kangsar",
+      "pos": "4.7724,100.9422",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar"
+    },
+    {
+      "kind": "places",
+      "name": "Pangkor Fishing Villages",
+      "area": "Pangkor",
+      "pos": "4.2266,100.5749",
+      "source": "https://en.wikivoyage.org/wiki/Pangkor"
+    },
+    {
+      "kind": "places",
+      "name": "Pangkor Town",
+      "area": "Pangkor",
+      "pos": "4.2125,100.5751",
+      "source": "https://en.wikivoyage.org/wiki/Pangkor"
+    },
+    {
+      "kind": "places",
+      "name": "Sri Pathira Kaliamman Temple",
+      "area": "Pangkor",
+      "pos": "4.2105,100.5582",
+      "source": "https://en.wikivoyage.org/wiki/Pangkor"
+    },
+    {
+      "kind": "places",
+      "name": "Pulau Sembilan",
+      "area": "Pangkor",
+      "pos": "4.0287,100.5482",
+      "source": "https://en.wikivoyage.org/wiki/Pangkor"
+    },
+    {
+      "kind": "places",
+      "name": "Marina Island Pangkor",
+      "area": "Pangkor",
+      "pos": "4.2125,100.6023",
+      "source": "https://en.wikivoyage.org/wiki/Pangkor"
+    }
+  ],
+  "tastes": [
+    "Ipoh white coffee",
+    "Bean sprout chicken"
+  ]
 }

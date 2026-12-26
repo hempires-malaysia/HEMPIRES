@@ -612,5 +612,134 @@
         "affiliateUrl": ""
       }
     ]
-  }
+  },
+  "directory": [
+    {
+      "kind": "places",
+      "name": "Seri Menanti Royal Museum",
+      "image": "serimenanti0"
+    },
+    {
+      "kind": "places",
+      "name": "Lembaga Muzium Negeri Sembilan",
+      "area": "Seremban",
+      "addr": "Jalan Sungai Ujong, Bandar Seremban",
+      "pos": "2.7179,101.9205",
+      "source": "https://en.wikivoyage.org/wiki/Seremban",
+      "image": "negerisembilan18"
+    },
+    {
+      "kind": "places",
+      "name": "Ulu Bendul Recreational Forest"
+    },
+    {
+      "kind": "places",
+      "name": "Pantai Teluk Kemang"
+    },
+    {
+      "kind": "places",
+      "name": "Seremban Lake Garden"
+    },
+    {
+      "kind": "places",
+      "name": "Masjid Sri Sendayan"
+    },
+    {
+      "kind": "places",
+      "name": "Gunung Angsi"
+    },
+    {
+      "kind": "places",
+      "name": "Rembau Crystal"
+    },
+    {
+      "kind": "places",
+      "name": "Jelita Ostrich Farm"
+    },
+    {
+      "kind": "places",
+      "name": "Pusat Edu-Ecotourism Sungai Menyala"
+    },
+    {
+      "kind": "shopping",
+      "name": "Mydin Mall Seremban 2"
+    },
+    {
+      "kind": "shopping",
+      "name": "Pusat Kraftangan Negeri Sembilan, Seremban"
+    },
+    {
+      "kind": "shopping",
+      "name": "Nilai 3 Wholesale Centre"
+    },
+    {
+      "kind": "transport",
+      "name": "Seremban Railway Station",
+      "area": "Seremban",
+      "pos": "2.7188,101.9408",
+      "source": "https://en.wikivoyage.org/wiki/Seremban",
+      "wiki": "https://en.wikipedia.org/wiki/Seremban_railway_station"
+    },
+    {
+      "kind": "transport",
+      "name": "Terminal One Bus Station, Seremban"
+    },
+    {
+      "kind": "places",
+      "name": "Lukut Museum and Fort",
+      "area": "Port Dickson",
+      "pos": "2.5670,101.8220",
+      "source": "https://en.wikivoyage.org/wiki/Port_Dickson",
+      "wiki": "https://en.wikipedia.org/wiki/Lukut_Fort_and_Museum"
+    },
+    {
+      "kind": "shopping",
+      "name": "AEON MALL Seremban 2",
+      "area": "Seremban",
+      "addr": "112, Persiaran S2 B1, Seremban 2",
+      "pos": "2.7013,101.9120",
+      "source": "https://en.wikivoyage.org/wiki/Seremban"
+    },
+    {
+      "kind": "shopping",
+      "name": "Terminal One",
+      "area": "Seremban",
+      "addr": "No. 20B, Jalan Lintang, 70200",
+      "pos": "2.7221,101.9370",
+      "source": "https://en.wikivoyage.org/wiki/Seremban"
+    },
+    {
+      "kind": "places",
+      "name": "Army Museum Port Dickson",
+      "area": "Port Dickson",
+      "pos": "2.4965,101.8471",
+      "source": "https://en.wikivoyage.org/wiki/Port_Dickson"
+    },
+    {
+      "kind": "places",
+      "name": "Fort Kempas",
+      "area": "Port Dickson",
+      "pos": "2.4504,102.0149",
+      "source": "https://en.wikivoyage.org/wiki/Port_Dickson"
+    },
+    {
+      "kind": "activities",
+      "name": "Blue Lagoon",
+      "area": "Port Dickson",
+      "pos": "2.4150,101.8559",
+      "source": "https://en.wikivoyage.org/wiki/Port_Dickson"
+    },
+    {
+      "kind": "places",
+      "name": "Mount Tampin",
+      "area": "Tampin",
+      "pos": "2.5040,102.2147",
+      "source": "https://en.wikivoyage.org/wiki/Tampin"
+    }
+  ],
+  "tastes": [
+    "Apam Johol",
+    "Masak lemak cili api",
+    "Rendang maman"
+  ]
 }

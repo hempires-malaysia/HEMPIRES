@@ -620,5 +620,981 @@
         "affiliateUrl": ""
       }
     ]
-  }
+  },
+  "directory": [
+    {
+      "kind": "places",
+      "name": "Penang Hill",
+      "area": "George Town",
+      "addr": "Air Itam",
+      "pos": "5.4246,100.2690",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Kek Lok Si Temple"
+    },
+    {
+      "kind": "places",
+      "name": "Penang National Park",
+      "area": "George Town",
+      "addr": "Jalan Hassan Abbas, Teluk Bahang",
+      "pos": "5.4602,100.2059",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "shopping",
+      "name": "Sunway Carnival Mall"
+    },
+    {
+      "kind": "shopping",
+      "name": "Chowrasta Market",
+      "area": "George Town",
+      "addr": "Penang Road",
+      "pos": "5.4185,100.3316",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "transport",
+      "name": "Weld Quay Jetty"
+    },
+    {
+      "kind": "transport",
+      "name": "Penang International Airport",
+      "area": "George Town",
+      "pos": "5.2930,100.2654",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Armenian Street",
+      "area": "George Town",
+      "pos": "5.4154,100.3345",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
+      "wiki": "https://en.wikipedia.org/wiki/Armenian_Street,_George_Town"
+    },
+    {
+      "kind": "places",
+      "name": "Penang Sports Club",
+      "area": "George Town",
+      "addr": "The Esplanade",
+      "pos": "5.4206,100.3039",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
+      "wiki": "https://en.wikipedia.org/wiki/Penang_Sports_Club"
+    },
+    {
+      "kind": "places",
+      "name": "Fort Cornwallis",
+      "area": "George Town",
+      "addr": "Light Street",
+      "pos": "5.4206,100.3435",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
+      "wiki": "https://en.wikipedia.org/wiki/Fort_Cornwallis"
+    },
+    {
+      "kind": "places",
+      "name": "Church of the Assumption",
+      "area": "George Town",
+      "addr": "3 Farquhar Street",
+      "pos": "5.4207,100.3378",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
+      "wiki": "https://en.wikipedia.org/wiki/Church_of_the_Assumption_(Penang)"
+    },
+    {
+      "kind": "transport",
+      "name": "Raja Tun Uda Ferry Terminal",
+      "area": "George Town",
+      "pos": "5.4138,100.3431",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "transport",
+      "name": "Swettenham Pier",
+      "area": "George Town",
+      "pos": "5.4189,100.3458",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "transport",
+      "name": "Penang Bridge",
+      "area": "George Town",
+      "pos": "5.3541,100.3461",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "transport",
+      "name": "Second Penang Bridge",
+      "area": "George Town",
+      "pos": "5.2821,100.3115",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "transport",
+      "name": "Sungai Nibong Bus Terminal",
+      "area": "George Town",
+      "pos": "5.3433,100.3005",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Gurney Drive",
+      "area": "George Town",
+      "pos": "5.4392,100.3099",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Little India",
+      "area": "George Town",
+      "pos": "5.4172,100.3392",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Penang Botanic Gardens",
+      "area": "George Town",
+      "addr": "Jalan Kebun Bunga",
+      "pos": "5.4400,100.2872",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Entopia Butterfly Farm",
+      "area": "George Town",
+      "addr": "Teluk Bahang",
+      "pos": "5.4474,100.2152",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Tropical Spice Garden",
+      "area": "George Town",
+      "addr": "595, Jalan Teluk Bahang, Teluk Bahang",
+      "pos": "5.4636,100.2293",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Padang Kota Lama",
+      "area": "George Town",
+      "addr": "The Esplanade",
+      "pos": "5.4210,100.3422",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Protestant Cemetery",
+      "area": "George Town",
+      "addr": "Northam Road",
+      "pos": "5.4227,100.3334",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "City Hall",
+      "area": "George Town",
+      "addr": "The Esplanade",
+      "pos": "5.4221,100.3414",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Penang State Assembly Building",
+      "area": "George Town",
+      "addr": "Light Street",
+      "pos": "5.4194,100.3431",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "High Court of Penang",
+      "area": "George Town",
+      "addr": "Light Street",
+      "pos": "5.4209,100.3397",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Wisma Kastam",
+      "area": "George Town",
+      "addr": "China Street Ghaut",
+      "pos": "5.4155,100.3425",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Queen Victoria Memorial Clock Tower",
+      "area": "George Town",
+      "pos": "5.4194,100.3443",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Beach Street",
+      "area": "George Town",
+      "pos": "5.4183,100.3431",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Wisma Yeap Chor Ee",
+      "area": "George Town",
+      "addr": "China Street Ghaut",
+      "pos": "5.4153,100.3423",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Penang State Museum",
+      "area": "George Town",
+      "addr": "57, Jalan Macalister",
+      "pos": "5.4205,100.3386",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Sun Yat-sen Museum",
+      "area": "George Town",
+      "addr": "120 Armenian Street",
+      "pos": "5.4158,100.3361",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Made in Penang Interactive Museum",
+      "area": "George Town",
+      "addr": "3 Weld Quay",
+      "pos": "5.4164,100.3436",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Penang Time Tunnel Museum",
+      "area": "George Town",
+      "addr": "39 Green Hall",
+      "pos": "5.4222,100.3395",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "The Roman Catholic Museum Diocese of Penang",
+      "area": "George Town",
+      "addr": "3 Farquahar Street",
+      "pos": "5.4206,100.3381",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Asia Camera Museum",
+      "area": "George Town",
+      "addr": "71 Armenian Street",
+      "pos": "5.4154,100.3368",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Cheong Fatt Tze Mansion",
+      "area": "George Town",
+      "addr": "14 Leith Street",
+      "pos": "5.4215,100.3352",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Pinang Peranakan Mansion",
+      "area": "George Town",
+      "addr": "29, Church Street (Lebuh Gereja)",
+      "pos": "5.4180,100.3410",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Chinese Clan Jetties",
+      "area": "George Town",
+      "addr": "Weld Quay",
+      "pos": "5.4126,100.3401",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Leong San Tong Khoo Kongsi",
+      "area": "George Town",
+      "addr": "18 Cannon Street",
+      "pos": "5.4149,100.3369",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "St. George's Church",
+      "area": "George Town",
+      "addr": "1 Farquhar Street",
+      "pos": "5.4198,100.3392",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Goddess of Mercy Temple",
+      "area": "George Town",
+      "addr": "Pitt Street",
+      "pos": "5.4186,100.3387",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Sri Mariamman Temple",
+      "area": "George Town",
+      "addr": "Queen Street",
+      "pos": "5.4172,100.3383",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Kapitan Keling Mosque",
+      "area": "George Town",
+      "addr": "Pitt Street",
+      "pos": "5.4169,100.3371",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Wat Chayamangalaram",
+      "area": "George Town",
+      "addr": "17 Burmah Lane, Pulau Tikus",
+      "pos": "5.4316,100.3138",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Dhammikarama Burmese Temple",
+      "area": "George Town",
+      "addr": "24 Burmah Lane, Pulau Tikus",
+      "pos": "5.4313,100.3140",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Arulmigu Balathandayuthapani Temple",
+      "area": "George Town",
+      "addr": "Waterfall Road",
+      "pos": "5.4324,100.2939",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Floating Mosque",
+      "area": "George Town",
+      "addr": "Tanjung Bungah",
+      "pos": "5.4688,100.2781",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Jade Emperor's Pavillion",
+      "area": "George Town",
+      "addr": "Air Itam",
+      "pos": "5.4094,100.2777",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Kek Lok Si",
+      "area": "George Town",
+      "addr": "Air Itam",
+      "pos": "5.4000,100.2738",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Penang State Mosque",
+      "area": "George Town",
+      "addr": "Jalan Air Itam, Air Itam",
+      "pos": "5.4069,100.3015",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Snake Temple",
+      "area": "George Town",
+      "addr": "Jalan Sultan Azlan Shah, Bayan Lepas",
+      "pos": "5.3141,100.2854",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "activities",
+      "name": "Rainbow Skywalk",
+      "area": "George Town",
+      "addr": "68th floor, KOMTAR, 1 Penang Road",
+      "pos": "5.4147,100.3298",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "activities",
+      "name": "Occupy Beach Street",
+      "area": "George Town",
+      "addr": "Beach Street",
+      "pos": "5.4179,100.3428",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "activities",
+      "name": "Hin Bus Art Depot",
+      "area": "George Town",
+      "addr": "31A Brick Kiln Road",
+      "pos": "5.4122,100.3281",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "activities",
+      "name": "Penang Bowl",
+      "area": "George Town",
+      "addr": "38-B Farquhar Street",
+      "pos": "5.4238,100.3337",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "activities",
+      "name": "The Habitat",
+      "area": "George Town",
+      "addr": "Penang Hill",
+      "pos": "5.4228,100.2656",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "activities",
+      "name": "ESCAPE Theme Park",
+      "area": "George Town",
+      "addr": "828 Jalan Teluk Bahang, Teluk Bahang",
+      "pos": "5.4478,100.2141",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "activities",
+      "name": "Batu Ferringhi",
+      "area": "George Town",
+      "pos": "5.4758,100.2485",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "activities",
+      "name": "Paintball at Penang War Museum",
+      "area": "George Town",
+      "pos": "5.2813,100.2888",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "shopping",
+      "name": "Lorong Kulit Flea Market",
+      "area": "George Town",
+      "addr": "Lorong Kulit",
+      "pos": "5.4127,100.3133",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "shopping",
+      "name": "Batu Ferringhi Night Market",
+      "area": "George Town",
+      "addr": "Jalan Batu Ferringhi, Batu Ferringhi",
+      "pos": "5.4731,100.2475",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "shopping",
+      "name": "Macallum Street Ghaut Night Market",
+      "area": "George Town",
+      "addr": "Lintang Macallum 1",
+      "pos": "5.4059,100.3335",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "shopping",
+      "name": "Tanjung Bungah Night Market",
+      "area": "George Town",
+      "addr": "Jalan Sungai Kelian, Tanjung Bungah",
+      "pos": "5.4644,100.2846",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "shopping",
+      "name": "Farlim Night Market",
+      "area": "George Town",
+      "pos": "5.3901,100.2827",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "shopping",
+      "name": "Paya Terubong Night Market",
+      "area": "George Town",
+      "pos": "5.3939,100.2765",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "shopping",
+      "name": "Jelutong Night Market",
+      "area": "George Town",
+      "addr": "Van Praagh Road, Batu Lanchang",
+      "pos": "5.3966,100.3140",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "shopping",
+      "name": "Sungai Dua Night Market",
+      "area": "George Town",
+      "addr": "Jalan Sungai Dua, Gelugor",
+      "pos": "5.3507,100.2976",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "shopping",
+      "name": "Balik Pulau Night Market",
+      "area": "George Town",
+      "pos": "5.3520,100.2404",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "shopping",
+      "name": "1st Avenue",
+      "area": "George Town",
+      "addr": "182 Magazine Road",
+      "pos": "5.4133,100.3313",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "shopping",
+      "name": "All Seasons Place",
+      "area": "George Town",
+      "addr": "Lebuhraya Thean Teik, Air Itam",
+      "pos": "5.3961,100.2900",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "shopping",
+      "name": "Gurney Paragon",
+      "area": "George Town",
+      "addr": "163-D Gurney Drive",
+      "pos": "5.4355,100.3109",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "shopping",
+      "name": "Gurney Plaza",
+      "area": "George Town",
+      "addr": "Gurney Drive",
+      "pos": "5.4380,100.3099",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "shopping",
+      "name": "Penang Time Square",
+      "area": "George Town",
+      "addr": "Dato Keramat Road",
+      "pos": "5.4127,100.3256",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "shopping",
+      "name": "Prangin Mall",
+      "area": "George Town",
+      "addr": "Prangin Road",
+      "pos": "5.4142,100.3317",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "shopping",
+      "name": "Queensbay Mall",
+      "area": "George Town",
+      "addr": "100 Persiaran Bayan Indah, Bayan Lepas",
+      "pos": "5.3336,100.3067",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "shopping",
+      "name": "Straits Quay",
+      "area": "George Town",
+      "addr": "Jalan Seri Tanjung Pinang, Tanjung Tokong",
+      "pos": "5.4580,100.3126",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "shopping",
+      "name": "Udini Square",
+      "area": "George Town",
+      "addr": "Lebuh Tunku Kudin 3, Gelugor",
+      "pos": "5.3779,100.3141",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "shopping",
+      "name": "Ghee Hiang Bakery",
+      "area": "George Town",
+      "addr": "95 Beach St",
+      "pos": "5.4150,100.3391",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "shopping",
+      "name": "Him Heang Bakery",
+      "area": "George Town",
+      "addr": "162-A Burma Rd",
+      "pos": "5.4240,100.3213",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "shopping",
+      "name": "Ng Kee Cake Shop",
+      "area": "George Town",
+      "addr": "61 Cintra Street",
+      "pos": "5.4158,100.3330",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "shopping",
+      "name": "Sin Hock Seng Bakery",
+      "area": "George Town",
+      "addr": "316, Penang Rd.",
+      "pos": "5.4170,100.3304",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "food",
+      "name": "EE Beng Vegetarian Food",
+      "area": "George Town",
+      "addr": "On Lebuh Dickens. (Dickens Street)(Near the junction of Penang Road)",
+      "pos": "5.4190,100.3308",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "food",
+      "name": "Sri Wangi Selera Ibunda",
+      "area": "George Town",
+      "addr": "98 Jalan Mutri",
+      "pos": "5.4205,100.3342",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "food",
+      "name": "Red Garden Cafe",
+      "area": "George Town",
+      "addr": "20, Lebuh Leith",
+      "pos": "5.4210,100.3344",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "food",
+      "name": "New World Park Food City",
+      "area": "George Town",
+      "addr": "1, Jalan Burma",
+      "pos": "5.4203,100.3269",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "food",
+      "name": "Ban Heang",
+      "area": "George Town",
+      "addr": "245 & 247 Jalan Penang",
+      "pos": "5.4189,100.3319",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "food",
+      "name": "Chill night restaurant",
+      "area": "George Town",
+      "addr": "76-66, Lebuh Kimberley",
+      "pos": "5.4164,100.3329",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "food",
+      "name": "Krsna Restaurant",
+      "area": "George Town",
+      "pos": "5.4175,100.3390",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "food",
+      "name": "Kapitan's",
+      "area": "George Town",
+      "addr": "93 Lebuh Chulia",
+      "pos": "5.4162,100.3387",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "food",
+      "name": "Woodlands Vegetarian Restaurant",
+      "area": "George Town",
+      "addr": "60, Lebuh Penang",
+      "pos": "5.4180,100.3405",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "food",
+      "name": "Tai Tong",
+      "area": "George Town",
+      "addr": "45 Lebuh Cintra",
+      "pos": "5.4177,100.3335",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "food",
+      "name": "No Eyed Deer Restaurant",
+      "area": "George Town",
+      "addr": "98-1-26 Prima Tanjung, Jalan Fettes 11200 Tanjung Tokong",
+      "pos": "5.4510,100.3051",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "food",
+      "name": "Restoran Zim Sum",
+      "area": "George Town",
+      "addr": "62 Jalan Macalister",
+      "pos": "5.4150,100.3271",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "food",
+      "name": "Teksen Restaurant",
+      "area": "George Town",
+      "addr": "18, Lebuh Carnarvon",
+      "pos": "5.4174,100.3360",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "food",
+      "name": "Lagenda House & Cafe",
+      "area": "George Town",
+      "addr": "2, Lebuh Carnarvon",
+      "pos": "5.4179,100.3362",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "food",
+      "name": "Kesum Art Restaurant",
+      "area": "George Town",
+      "addr": "104, Jln Masjid Kapitan Keling",
+      "pos": "5.4162,100.3373",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "food",
+      "name": "Bibik's Kitchen Nyonya Cuisine",
+      "area": "George Town",
+      "addr": "73, Jalan Sri Bahari",
+      "pos": "5.4216,100.3316",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "food",
+      "name": "Junk Cafe",
+      "area": "George Town",
+      "addr": "1, Jalan Pintal Tali",
+      "pos": "5.4185,100.3353",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "food",
+      "name": "Zen Xin Vegetarian Restaurant",
+      "area": "George Town",
+      "addr": "42, Jalan Nagor",
+      "pos": "5.4210,100.3259",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "food",
+      "name": "Seoul Garden Korean Restaurant",
+      "area": "George Town",
+      "addr": "Sunrise Tower, 1st Floor, 190-192 Gurney Drive",
+      "pos": "5.4371,100.3092",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "food",
+      "name": "Putien @ Gurney Paragon",
+      "area": "George Town",
+      "addr": "Gurney Dr, MY Level 6, 16-18 Gurney Paragon Mall",
+      "pos": "5.4356,100.3113",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "food",
+      "name": "The Loft - Love Lane",
+      "area": "George Town",
+      "addr": "57, Love Ln",
+      "pos": "5.4189,100.3367",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "food",
+      "name": "Starview Restaurant",
+      "area": "George Town",
+      "addr": "341, Jalan Dato Keramat",
+      "pos": "5.4120,100.3199",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "food",
+      "name": "Elite House",
+      "area": "George Town",
+      "addr": "8, Jalan Perusahaan Jelutong 2, Fortune Park",
+      "pos": "5.3952,100.3237",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "food",
+      "name": "Restaurant Au Jardin",
+      "area": "George Town",
+      "addr": "The Warehouse @ Hin Bus Depot 125, Jalan Timah, 10150, Georgetown, Penang, Malaysia",
+      "pos": "5.4121,100.3275",
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Entopia",
+      "area": "Batu Ferringhi",
+      "addr": "830 Jalan Teluk Bahang",
+      "pos": "5.4478,100.2151",
+      "source": "https://en.wikivoyage.org/wiki/Batu_Ferringhi"
+    },
+    {
+      "kind": "places",
+      "name": "Escape Adventureplay",
+      "area": "Batu Ferringhi",
+      "addr": "828, Jalan Teluk Bahang, Teluk Bahang",
+      "pos": "5.4491,100.2155",
+      "source": "https://en.wikivoyage.org/wiki/Batu_Ferringhi"
+    },
+    {
+      "kind": "places",
+      "name": "Muka Head Lighthouse",
+      "area": "Batu Ferringhi",
+      "addr": "at the northwestern cape of the Penang island",
+      "pos": "5.4727,100.1807",
+      "source": "https://en.wikivoyage.org/wiki/Batu_Ferringhi"
+    },
+    {
+      "kind": "places",
+      "name": "Teluk Bahang Forest Eco Park",
+      "area": "Batu Ferringhi",
+      "addr": "next entrance after Entopia",
+      "pos": "5.4458,100.2243",
+      "source": "https://en.wikivoyage.org/wiki/Batu_Ferringhi"
+    },
+    {
+      "kind": "places",
+      "name": "Forestry Museum",
+      "area": "Batu Ferringhi",
+      "pos": "5.4465,100.2170",
+      "source": "https://en.wikivoyage.org/wiki/Batu_Ferringhi"
+    },
+    {
+      "kind": "places",
+      "name": "Mount Erskine Peak",
+      "area": "Batu Ferringhi",
+      "pos": "5.4608,100.2958",
+      "source": "https://en.wikivoyage.org/wiki/Batu_Ferringhi"
+    },
+    {
+      "kind": "shopping",
+      "name": "Tanjung Bungah Market",
+      "area": "Batu Ferringhi",
+      "addr": "Jl Sungai Kelian",
+      "pos": "5.4638,100.2848",
+      "source": "https://en.wikivoyage.org/wiki/Batu_Ferringhi"
+    },
+    {
+      "kind": "shopping",
+      "name": "Lotus Supermarket",
+      "area": "Batu Ferringhi",
+      "pos": "5.4590,100.3086",
+      "source": "https://en.wikivoyage.org/wiki/Batu_Ferringhi"
+    },
+    {
+      "kind": "food",
+      "name": "Marco Polo",
+      "area": "Batu Ferringhi",
+      "addr": "Jalan Batu Ferringhi",
+      "pos": "5.4659,100.2412",
+      "source": "https://en.wikivoyage.org/wiki/Batu_Ferringhi"
+    },
+    {
+      "kind": "transport",
+      "name": "Balik Pulau Bus Terminal",
+      "area": "Balik Pulau",
+      "pos": "5.3516,100.2398",
+      "source": "https://en.wikivoyage.org/wiki/Balik_Pulau"
+    },
+    {
+      "kind": "places",
+      "name": "Bao Sheng Durian Farm",
+      "area": "Balik Pulau",
+      "addr": "150 Mukim 2, Jl Teluk Bahang",
+      "pos": "5.4029,100.2196",
+      "source": "https://en.wikivoyage.org/wiki/Balik_Pulau"
+    },
+    {
+      "kind": "places",
+      "name": "Saanen Dairy Goat Farm",
+      "area": "Balik Pulau",
+      "addr": "298 Mukim 1, Sungai Pinang",
+      "pos": "5.4002,100.2112",
+      "source": "https://en.wikivoyage.org/wiki/Balik_Pulau"
+    },
+    {
+      "kind": "places",
+      "name": "Titi Kerawang Waterfalls",
+      "area": "Balik Pulau",
+      "addr": "Jl Teluk Bahang",
+      "pos": "5.4033,100.2226",
+      "source": "https://en.wikivoyage.org/wiki/Balik_Pulau"
+    },
+    {
+      "kind": "places",
+      "name": "Tropical Fruit Farm",
+      "area": "Balik Pulau",
+      "addr": "Jl Teluk Bahang",
+      "pos": "5.4152,100.2171",
+      "source": "https://en.wikivoyage.org/wiki/Balik_Pulau"
+    },
+    {
+      "kind": "places",
+      "name": "Xuan Wu Temple",
+      "area": "Balik Pulau",
+      "addr": "Jl Balik Pulau",
+      "pos": "5.3539,100.2360",
+      "source": "https://en.wikivoyage.org/wiki/Balik_Pulau"
+    },
+    {
+      "kind": "shopping",
+      "name": "Balik Pulau Market",
+      "area": "Balik Pulau",
+      "addr": "Jl Tun Sardon",
+      "pos": "5.3522,100.2410",
+      "source": "https://en.wikivoyage.org/wiki/Balik_Pulau"
+    },
+    {
+      "kind": "shopping",
+      "name": "Ghee Hup Nutmeg Factory",
+      "area": "Balik Pulau",
+      "addr": "202-A Jalan Teluk Bahang",
+      "pos": "5.3980,100.2140",
+      "source": "https://en.wikivoyage.org/wiki/Balik_Pulau"
+    },
+    {
+      "kind": "food",
+      "name": "Nan Guang Kopitiam",
+      "area": "Balik Pulau",
+      "addr": "67 Jl Balik Pulau",
+      "pos": "5.3520,100.2359",
+      "source": "https://en.wikivoyage.org/wiki/Balik_Pulau"
+    },
+    {
+      "kind": "transport",
+      "name": "Penang Sentral",
+      "area": "Penang",
+      "pos": "5.3945,100.3655",
+      "source": "https://en.wikivoyage.org/wiki/Penang"
+    }
+  ],
+  "tastes": [
+    "Char koay teow",
+    "Asam laksa"
+  ]
 }

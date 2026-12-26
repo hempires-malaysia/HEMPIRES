@@ -527,5 +527,158 @@
         "affiliateUrl": ""
       }
     ]
-  }
+  },
+  "directory": [
+    {
+      "kind": "places",
+      "name": "Gua Kelam",
+      "area": "Padang Besar",
+      "pos": "6.6441,100.2017",
+      "source": "https://en.wikivoyage.org/wiki/Padang_Besar_(Malaysia)",
+      "image": "perlis4"
+    },
+    {
+      "kind": "places",
+      "name": "Masjid Terapung Al-Hussain",
+      "area": "Kuala Perlis",
+      "pos": "6.3974,100.1270",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Perlis",
+      "image": "kualaperlis1"
+    },
+    {
+      "kind": "places",
+      "name": "Perlis State Park"
+    },
+    {
+      "kind": "places",
+      "name": "Timah Tasoh Lake"
+    },
+    {
+      "kind": "places",
+      "name": "Wang Kelian View Point"
+    },
+    {
+      "kind": "places",
+      "name": "Tasik Melati"
+    },
+    {
+      "kind": "shopping",
+      "name": "Padang Besar Arcade"
+    },
+    {
+      "kind": "shopping",
+      "name": "Wang Kelian"
+    },
+    {
+      "kind": "shopping",
+      "name": "The Zon Duty Free, Padang Besar"
+    },
+    {
+      "kind": "transport",
+      "name": "Kangar Bus Station"
+    },
+    {
+      "kind": "transport",
+      "name": "Arau Railway Station",
+      "area": "Arau",
+      "pos": "6.4319,100.2683",
+      "source": "https://en.wikivoyage.org/wiki/Arau",
+      "wiki": "https://en.wikipedia.org/wiki/Arau_railway_station"
+    },
+    {
+      "kind": "places",
+      "name": "Alwi Mosque",
+      "area": "Kangar",
+      "pos": "6.4409,100.1979",
+      "source": "https://en.wikivoyage.org/wiki/Kangar",
+      "wiki": "https://en.wikipedia.org/wiki/Alwi_Mosque"
+    },
+    {
+      "kind": "places",
+      "name": "Perlis State Mosque",
+      "area": "Arau",
+      "addr": "Jalan Besar Arau",
+      "pos": "6.4300,100.2700",
+      "source": "https://en.wikivoyage.org/wiki/Arau",
+      "wiki": "https://en.wikipedia.org/wiki/Perlis_State_Mosque"
+    },
+    {
+      "kind": "places",
+      "name": "Merdeka Park",
+      "area": "Kangar",
+      "addr": "Jalan Tun Abdul Razak",
+      "pos": "6.4391,100.1918",
+      "source": "https://en.wikivoyage.org/wiki/Kangar"
+    },
+    {
+      "kind": "places",
+      "name": "Perlis State Public Library",
+      "area": "Kangar",
+      "addr": "Jalan Penjara",
+      "pos": "6.4413,100.1949",
+      "source": "https://en.wikivoyage.org/wiki/Kangar"
+    },
+    {
+      "kind": "places",
+      "name": "Taman Anggur",
+      "area": "Kangar",
+      "pos": "6.5183,100.1723",
+      "source": "https://en.wikivoyage.org/wiki/Kangar"
+    },
+    {
+      "kind": "food",
+      "name": "Anjung Keli",
+      "area": "Kangar",
+      "pos": "6.4299,100.2169",
+      "source": "https://en.wikivoyage.org/wiki/Kangar"
+    },
+    {
+      "kind": "transport",
+      "name": "Arau Bus Hub",
+      "area": "Arau",
+      "addr": "No. 9, Jalan Arau Kodiang",
+      "pos": "6.4298,100.2694",
+      "source": "https://en.wikivoyage.org/wiki/Arau"
+    },
+    {
+      "kind": "places",
+      "name": "Royal Mausoleum",
+      "area": "Arau",
+      "pos": "6.4288,100.2718",
+      "source": "https://en.wikivoyage.org/wiki/Arau"
+    },
+    {
+      "kind": "places",
+      "name": "Bukit Keteri",
+      "area": "Arau",
+      "pos": "6.5186,100.2546",
+      "source": "https://en.wikivoyage.org/wiki/Arau"
+    },
+    {
+      "kind": "food",
+      "name": "Kangar Municipal Council Food Court",
+      "area": "Arau",
+      "addr": "Jalan KTM",
+      "pos": "6.4294,100.2703",
+      "source": "https://en.wikivoyage.org/wiki/Arau"
+    },
+    {
+      "kind": "places",
+      "name": "Kota Kayang Museum",
+      "area": "Kuala Perlis",
+      "pos": "6.4159,100.1488",
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Perlis"
+    },
+    {
+      "kind": "shopping",
+      "name": "Gapura Square",
+      "area": "Padang Besar",
+      "pos": "6.6618,100.3229",
+      "source": "https://en.wikivoyage.org/wiki/Padang_Besar_(Malaysia)"
+    }
+  ],
+  "tastes": [
+    "Laksa Perlis",
+    "Harumanis mango"
+  ]
 }

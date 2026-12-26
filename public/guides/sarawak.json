@@ -592,6 +592,11 @@
       "url": "https://commons.wikimedia.org/wiki/File:Hong_San_Si_Temple_03.jpg",
       "author": "Yeo Jiun Tzen",
       "license": "CC BY-SA 4.0"
+    },
+    "spot9c1243556c2b": {
+      "url": "https://commons.wikimedia.org/wiki/File:Upgraded_Sibu_Airport.jpg",
+      "author": "Cerevisae",
+      "license": "CC BY-SA 3.0"
     }
   },
   "visitor": {
@@ -612,5 +617,481 @@
         "affiliateUrl": ""
       }
     ]
-  }
+  },
+  "directory": [
+    {
+      "kind": "transport",
+      "name": "Sibu Airport",
+      "area": "Sibu",
+      "pos": "2.2614,111.9853",
+      "source": "https://en.wikivoyage.org/wiki/Sibu",
+      "wiki": "https://en.wikipedia.org/wiki/Sibu_Airport",
+      "image": "spot9c1243556c2b"
+    },
+    {
+      "kind": "places",
+      "name": "Fort Margherita",
+      "area": "Kuching",
+      "pos": "1.5606,110.3494",
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "wiki": "https://en.wikipedia.org/wiki/Fort_Margherita",
+      "image": "kuching2"
+    },
+    {
+      "kind": "places",
+      "name": "Bako National Park"
+    },
+    {
+      "kind": "places",
+      "name": "Sarawak Cultural Village"
+    },
+    {
+      "kind": "places",
+      "name": "Semenggoh Wildlife Centre"
+    },
+    {
+      "kind": "places",
+      "name": "Gunung Mulu National Park"
+    },
+    {
+      "kind": "places",
+      "name": "Niah National Park"
+    },
+    {
+      "kind": "places",
+      "name": "Kuching Waterfront"
+    },
+    {
+      "kind": "shopping",
+      "name": "Sibu Central Market"
+    },
+    {
+      "kind": "shopping",
+      "name": "Main Bazaar, Kuching"
+    },
+    {
+      "kind": "shopping",
+      "name": "India Street, Kuching"
+    },
+    {
+      "kind": "shopping",
+      "name": "Satok Weekend Market"
+    },
+    {
+      "kind": "shopping",
+      "name": "Carpenter Street, Kuching"
+    },
+    {
+      "kind": "shopping",
+      "name": "Miri Handicraft Centre"
+    },
+    {
+      "kind": "transport",
+      "name": "Kuching International Airport",
+      "area": "Kuching",
+      "pos": "1.4844,110.3467",
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "wiki": "https://en.wikipedia.org/wiki/Kuching_International_Airport"
+    },
+    {
+      "kind": "places",
+      "name": "Tua Pek Kong Temple",
+      "area": "Kuching",
+      "addr": "Jl. Padungan (East end of Main Bazaar)",
+      "pos": "1.5571,110.3490",
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "wiki": "https://en.wikipedia.org/wiki/Tua_Pek_Kong_Temple,_Kuching"
+    },
+    {
+      "kind": "places",
+      "name": "The Cat Museum",
+      "area": "Kuching",
+      "pos": "1.5866,110.3340",
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "wiki": "https://en.wikipedia.org/wiki/Kuching_Cat_Museum"
+    },
+    {
+      "kind": "places",
+      "name": "Gunung Gading National Park",
+      "area": "Kuching",
+      "pos": "1.6905,109.8458",
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "wiki": "https://en.wikipedia.org/wiki/Gunung_Gading_National_Park"
+    },
+    {
+      "kind": "activities",
+      "name": "Rainforest World Music Festival",
+      "area": "Kuching",
+      "pos": "1.7492,110.3161",
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "wiki": "https://en.wikipedia.org/wiki/Rainforest_World_Music_Festival"
+    },
+    {
+      "kind": "transport",
+      "name": "Miri International Airport",
+      "area": "Miri",
+      "pos": "4.3219,113.9867",
+      "source": "https://en.wikivoyage.org/wiki/Miri",
+      "wiki": "https://en.wikipedia.org/wiki/Miri_Airport"
+    },
+    {
+      "kind": "places",
+      "name": "Grand Old Lady and the Petroleum Museum",
+      "area": "Miri",
+      "pos": "4.3894,113.9949",
+      "source": "https://en.wikivoyage.org/wiki/Miri",
+      "wiki": "https://en.wikipedia.org/wiki/Petroleum_Museum_(Malaysia)"
+    },
+    {
+      "kind": "transport",
+      "name": "Bintulu Airport",
+      "area": "Bintulu",
+      "pos": "3.1236,113.0203",
+      "source": "https://en.wikivoyage.org/wiki/Bintulu",
+      "wiki": "https://en.wikipedia.org/wiki/Bintulu_Airport"
+    },
+    {
+      "kind": "activities",
+      "name": "Similajau National Park",
+      "area": "Bintulu",
+      "pos": "3.4240,113.2330",
+      "source": "https://en.wikivoyage.org/wiki/Bintulu",
+      "wiki": "https://en.wikipedia.org/wiki/Similajau_National_Park"
+    },
+    {
+      "kind": "transport",
+      "name": "Pending Express Boat Jetty",
+      "area": "Kuching",
+      "pos": "1.5547,110.3979",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "transport",
+      "name": "regional express bus terminal (or Kuching Sentral)",
+      "area": "Kuching",
+      "pos": "1.4817,110.3324",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "places",
+      "name": "Kuching City Mosque",
+      "area": "Kuching",
+      "pos": "1.5587,110.3407",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "places",
+      "name": "Orchid Garden",
+      "area": "Kuching",
+      "pos": "1.5660,110.3479",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "places",
+      "name": "Sarawak Museum",
+      "area": "Kuching",
+      "pos": "1.5549,110.3435",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "places",
+      "name": "Kampung Budaya Sarawak",
+      "area": "Kuching",
+      "addr": "Pantai Damai Santubong",
+      "pos": "1.7501,110.3159",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "activities",
+      "name": "Santubong rainforest",
+      "area": "Kuching",
+      "pos": "1.7434,110.3177",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "food",
+      "name": "Madam Tang's A Taste Of Sarawak",
+      "area": "Kuching",
+      "addr": "Lot 16, Wisma Nation Horizon, Jalan Petanak",
+      "pos": "1.5552,110.3628",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "food",
+      "name": "Pure Fish Ball Cafe",
+      "area": "Kuching",
+      "addr": "214, Jl. Padungan",
+      "pos": "1.5540,110.3576",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "food",
+      "name": "Chong Choon Cafe",
+      "area": "Kuching",
+      "addr": "275, Jalan Chan Chin Ann",
+      "pos": "1.5572,110.3555",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "food",
+      "name": "Choon Hui Cafe",
+      "area": "Kuching",
+      "addr": "34, Jalan Ban Hock",
+      "pos": "1.5528,110.3543",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "food",
+      "name": "Open Air Market",
+      "area": "Kuching",
+      "addr": "Jl. Market",
+      "pos": "1.5591,110.3425",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "food",
+      "name": "Lau Ya Keng Food Court",
+      "area": "Kuching",
+      "addr": "Carpenter St",
+      "pos": "1.5585,110.3457",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "food",
+      "name": "Authentic Hock King Chicken Rice",
+      "area": "Kuching",
+      "addr": "Lot 163, Hock King Cafetaria, 103, Lorong 7 & Jalan Ban Hock",
+      "pos": "1.5532,110.3544",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "food",
+      "name": "KY Cafe",
+      "area": "Kuching",
+      "addr": "Ground Floor, No 105, Jalan Sekama, Sekama",
+      "pos": "1.5468,110.3647",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "food",
+      "name": "Bismillah Cafe",
+      "area": "Kuching",
+      "addr": "Ground Floor, 19, Jalan Khoo Hun Yeang",
+      "pos": "1.5585,110.3427",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "food",
+      "name": "Sepinang Sari Cafe & Restaurant",
+      "area": "Kuching",
+      "addr": "Lot 206, Section II, Jalan Satok",
+      "pos": "1.5535,110.3366",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "food",
+      "name": "Rojak Kuchei Batu Lintang",
+      "area": "Kuching",
+      "addr": "Jalan Batu Lintang",
+      "pos": "1.5352,110.3417",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "food",
+      "name": "Ho Joo Coffee Shop",
+      "area": "Kuching",
+      "addr": "1, Jalan Batu Kawa, Bazaar Maong, Batu 3, 3rd Mile",
+      "pos": "1.5208,110.3351",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "food",
+      "name": "Tracy's Kitchen",
+      "area": "Kuching",
+      "addr": "Lot. 251, Abell Road KTLD",
+      "pos": "1.5545,110.3582",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "food",
+      "name": "Kubah Ria Complex",
+      "area": "Kuching",
+      "addr": "No 1 Jalan Matang",
+      "pos": "1.5550,110.3229",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "food",
+      "name": "Hong Kong Noodle House",
+      "area": "Kuching",
+      "addr": "Jln Pandungan",
+      "pos": "1.5562,110.3552",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "food",
+      "name": "SideWalk Cafe",
+      "area": "Kuching",
+      "addr": "Lot 8729, No. 127, Jalan Lapangan Terbang, Green Height",
+      "pos": "1.5025,110.3472",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "food",
+      "name": "Mango Tree",
+      "area": "Kuching",
+      "addr": "Ground Floor, Lot 362-363, Section 47, KTLD Bukit Mata Kuching, Jalan Padungan",
+      "pos": "1.5559,110.3517",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "food",
+      "name": "Serapi Corner",
+      "area": "Kuching",
+      "addr": "Lot 2051,No 231,Blok 283, Rich Commercial Centre, KNLD, Lorong Liu Shan Bang, &, Pekan Batu 7, Kota Sentosa, 7th Mile",
+      "pos": "1.4746,110.3298",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "food",
+      "name": "Lepau",
+      "area": "Kuching",
+      "addr": "Jalan Ban Hock Road 99",
+      "pos": "1.5536,110.3519",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "food",
+      "name": "The Junk",
+      "area": "Kuching",
+      "addr": "80, Wayang St",
+      "pos": "1.5559,110.3479",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "food",
+      "name": "Bla Bla Bla",
+      "area": "Kuching",
+      "addr": "27, Jalan Tabuan",
+      "pos": "1.5554,110.3480",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "food",
+      "name": "See Good Food Centre",
+      "area": "Kuching",
+      "addr": "Lot 228-229, No, 53, Jalan Ban Hock",
+      "pos": "1.5532,110.3513",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "food",
+      "name": "Top Spot Food Court",
+      "area": "Kuching",
+      "addr": "Jl. Bukit Mata, Jln Padungan",
+      "pos": "1.5561,110.3525",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "food",
+      "name": "Alfresco",
+      "area": "Kuching",
+      "addr": "2, Jalan Datuk Abang Abdul Rahim",
+      "pos": "1.5529,110.3675",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "food",
+      "name": "Magenta",
+      "area": "Kuching",
+      "addr": "The Square Tower Waterfront, Jalan Barrack",
+      "pos": "1.5602,110.3456",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "food",
+      "name": "Popular Vegetarian Restaurant",
+      "area": "Kuching",
+      "addr": "106, Lorong Abang Abdul Rahim 5a",
+      "pos": "1.5536,110.3684",
+      "source": "https://en.wikivoyage.org/wiki/Kuching"
+    },
+    {
+      "kind": "transport",
+      "name": "Sibu Bus Terminal",
+      "area": "Sibu",
+      "pos": "2.3045,111.8498",
+      "source": "https://en.wikivoyage.org/wiki/Sibu"
+    },
+    {
+      "kind": "places",
+      "name": "Tan Hua Hu Temple",
+      "area": "Sibu",
+      "addr": "Jalan Bukit Assek",
+      "pos": "2.2877,111.8343",
+      "source": "https://en.wikivoyage.org/wiki/Sibu"
+    },
+    {
+      "kind": "places",
+      "name": "Bukit Lima Nature Reserve",
+      "area": "Sibu",
+      "pos": "2.2794,111.8640",
+      "source": "https://en.wikivoyage.org/wiki/Sibu"
+    },
+    {
+      "kind": "transport",
+      "name": "Express Bus Terminal",
+      "area": "Miri",
+      "pos": "4.3665,114.0072",
+      "source": "https://en.wikivoyage.org/wiki/Miri"
+    },
+    {
+      "kind": "activities",
+      "name": "Lambir Hills National Park",
+      "area": "Miri",
+      "pos": "4.1983,114.0429",
+      "source": "https://en.wikivoyage.org/wiki/Miri"
+    },
+    {
+      "kind": "places",
+      "name": "Kampung Jepak",
+      "area": "Bintulu",
+      "pos": "3.1586,113.0425",
+      "source": "https://en.wikivoyage.org/wiki/Bintulu"
+    },
+    {
+      "kind": "places",
+      "name": "Council Negri Monument",
+      "area": "Bintulu",
+      "pos": "3.1730,113.0390",
+      "source": "https://en.wikivoyage.org/wiki/Bintulu"
+    },
+    {
+      "kind": "places",
+      "name": "Pasar Utama & Pasar Tamu Bintulu",
+      "area": "Bintulu",
+      "addr": "Jalan Main Bazaar",
+      "pos": "3.1706,113.0404",
+      "source": "https://en.wikivoyage.org/wiki/Bintulu"
+    },
+    {
+      "kind": "places",
+      "name": "Pantai Tanjung Batu Bintulu",
+      "area": "Bintulu",
+      "pos": "3.2099,113.0452",
+      "source": "https://en.wikivoyage.org/wiki/Bintulu"
+    },
+    {
+      "kind": "places",
+      "name": "Bintulu Promenade",
+      "area": "Bintulu",
+      "pos": "3.1803,113.0338",
+      "source": "https://en.wikivoyage.org/wiki/Bintulu"
+    }
+  ],
+  "tastes": [
+    "Kolo mee",
+    "Sarawak laksa",
+    "Kek lapis"
+  ]
 }

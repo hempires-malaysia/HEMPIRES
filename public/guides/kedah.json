@@ -592,6 +592,11 @@
       "url": "https://commons.wikimedia.org/wiki/File:Zahir_Masjid.jpg",
       "author": "Choomengfoo",
       "license": "CC BY-SA 4.0"
+    },
+    "spotee36b8d84be8": {
+      "url": "https://commons.wikimedia.org/wiki/File:Langkawi_sky_bridge.jpg",
+      "author": "Flickr user \"The Dilly Lama\"",
+      "license": "CC BY 2.0"
     }
   },
   "visitor": {
@@ -612,5 +617,343 @@
         "affiliateUrl": ""
       }
     ]
-  }
+  },
+  "directory": [
+    {
+      "kind": "places",
+      "name": "Zahir Mosque",
+      "image": "kedah5"
+    },
+    {
+      "kind": "activities",
+      "name": "Panorama Langkawi: SkyCab Cable Car Ride & Sky Bridge",
+      "area": "Langkawi",
+      "pos": "6.3864,99.6624",
+      "source": "https://en.wikivoyage.org/wiki/Langkawi",
+      "wiki": "https://en.wikipedia.org/wiki/Langkawi_Sky_Bridge",
+      "image": "spotee36b8d84be8"
+    },
+    {
+      "kind": "places",
+      "name": "Langkawi Sky Bridge"
+    },
+    {
+      "kind": "places",
+      "name": "Bujang Valley Archaeological Museum"
+    },
+    {
+      "kind": "places",
+      "name": "Gunung Jerai"
+    },
+    {
+      "kind": "places",
+      "name": "Kilim Karst Geoforest Park"
+    },
+    {
+      "kind": "shopping",
+      "name": "Aman Central"
+    },
+    {
+      "kind": "shopping",
+      "name": "Pekan Rabu"
+    },
+    {
+      "kind": "shopping",
+      "name": "Kuah duty free shops"
+    },
+    {
+      "kind": "transport",
+      "name": "Sultan Abdul Halim Airport",
+      "area": "Alor Setar",
+      "pos": "6.1894,100.3981",
+      "source": "https://en.wikivoyage.org/wiki/Alor_Setar",
+      "wiki": "https://en.wikipedia.org/wiki/Sultan_Abdul_Halim_Airport"
+    },
+    {
+      "kind": "transport",
+      "name": "Kuala Kedah Jetty"
+    },
+    {
+      "kind": "places",
+      "name": "Balai Seni Negeri (State Art Gallery)",
+      "area": "Alor Setar",
+      "pos": "6.1188,100.3656",
+      "source": "https://en.wikivoyage.org/wiki/Alor_Setar",
+      "wiki": "https://en.wikipedia.org/wiki/Kedah_State_Art_Gallery"
+    },
+    {
+      "kind": "places",
+      "name": "Menara Alor Setar (Alor Setar Tower)",
+      "area": "Alor Setar",
+      "pos": "6.1245,100.3673",
+      "source": "https://en.wikivoyage.org/wiki/Alor_Setar",
+      "wiki": "https://en.wikipedia.org/wiki/Alor_Setar_Tower"
+    },
+    {
+      "kind": "transport",
+      "name": "Langkawi International Airport",
+      "area": "Langkawi",
+      "pos": "6.3297,99.7286",
+      "source": "https://en.wikivoyage.org/wiki/Langkawi",
+      "wiki": "https://en.wikipedia.org/wiki/Langkawi_International_Airport"
+    },
+    {
+      "kind": "places",
+      "name": "Wat Nikrodharam",
+      "area": "Alor Setar",
+      "pos": "6.1255,100.3717",
+      "source": "https://en.wikivoyage.org/wiki/Alor_Setar"
+    },
+    {
+      "kind": "places",
+      "name": "Balai Nobat (Nobat Gallery)",
+      "area": "Alor Setar",
+      "pos": "6.1210,100.3666",
+      "source": "https://en.wikivoyage.org/wiki/Alor_Setar"
+    },
+    {
+      "kind": "places",
+      "name": "Balai Besar (Royal Hall)",
+      "area": "Alor Setar",
+      "pos": "6.1198,100.3665",
+      "source": "https://en.wikivoyage.org/wiki/Alor_Setar"
+    },
+    {
+      "kind": "places",
+      "name": "Kota Kuala Kedah (Kuala Kedah Fort)",
+      "area": "Alor Setar",
+      "pos": "6.1089,100.2873",
+      "source": "https://en.wikivoyage.org/wiki/Alor_Setar"
+    },
+    {
+      "kind": "places",
+      "name": "Muzium Padi",
+      "area": "Alor Setar",
+      "pos": "6.1914,100.3260",
+      "source": "https://en.wikivoyage.org/wiki/Alor_Setar"
+    },
+    {
+      "kind": "shopping",
+      "name": "City Plaza",
+      "area": "Alor Setar",
+      "addr": "Jalan Tunku Ibrahim, Bandar",
+      "pos": "6.1179,100.3700",
+      "source": "https://en.wikivoyage.org/wiki/Alor_Setar"
+    },
+    {
+      "kind": "shopping",
+      "name": "Star Parade",
+      "area": "Alor Setar",
+      "addr": "Jalan Teluk Wanjah",
+      "pos": "6.1228,100.3732",
+      "source": "https://en.wikivoyage.org/wiki/Alor_Setar"
+    },
+    {
+      "kind": "places",
+      "name": "Telaga Tujuh Waterfalls aka Seven Wells",
+      "area": "Langkawi",
+      "pos": "6.3818,99.6729",
+      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+    },
+    {
+      "kind": "places",
+      "name": "Gunung Raya",
+      "area": "Langkawi",
+      "pos": "6.3689,99.8185",
+      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+    },
+    {
+      "kind": "places",
+      "name": "Crocodile Adventureland",
+      "area": "Langkawi",
+      "addr": "Jalan Datai, Mk. Ayer Hangat",
+      "pos": "6.4023,99.7123",
+      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+    },
+    {
+      "kind": "places",
+      "name": "Laman Padi Rice Garden",
+      "area": "Langkawi",
+      "pos": "6.2986,99.7225",
+      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+    },
+    {
+      "kind": "places",
+      "name": "Taman Lagenda",
+      "area": "Langkawi",
+      "pos": "6.3111,99.8545",
+      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+    },
+    {
+      "kind": "places",
+      "name": "Underwater World",
+      "area": "Langkawi",
+      "pos": "6.2880,99.7289",
+      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+    },
+    {
+      "kind": "places",
+      "name": "Eagle Square",
+      "area": "Langkawi",
+      "pos": "6.3088,99.8514",
+      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+    },
+    {
+      "kind": "places",
+      "name": "Oriental Village",
+      "area": "Langkawi",
+      "pos": "6.3710,99.6721",
+      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+    },
+    {
+      "kind": "places",
+      "name": "Langkawi Wildlife Park",
+      "area": "Langkawi",
+      "addr": "Jalan Ayer Hangat",
+      "pos": "6.3873,99.8619",
+      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+    },
+    {
+      "kind": "activities",
+      "name": "Morac Adventure Park - Go-Karting",
+      "area": "Langkawi",
+      "addr": "Lot67, Jl Pantai Cenang",
+      "pos": "6.3164,99.7245",
+      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+    },
+    {
+      "kind": "activities",
+      "name": "Golf at The Els Club Teluk Datai",
+      "area": "Langkawi",
+      "pos": "6.4263,99.6859",
+      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+    },
+    {
+      "kind": "activities",
+      "name": "Pantai Cenang",
+      "area": "Langkawi",
+      "pos": "6.2958,99.7224",
+      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+    },
+    {
+      "kind": "activities",
+      "name": "Pantai Tengah",
+      "area": "Langkawi",
+      "pos": "6.2817,99.7294",
+      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+    },
+    {
+      "kind": "activities",
+      "name": "Pantai Kok",
+      "area": "Langkawi",
+      "pos": "6.3665,99.6796",
+      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+    },
+    {
+      "kind": "activities",
+      "name": "Tanjung Rhu",
+      "area": "Langkawi",
+      "pos": "6.4575,99.8244",
+      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+    },
+    {
+      "kind": "activities",
+      "name": "Datai Bay Beach",
+      "area": "Langkawi",
+      "pos": "6.4280,99.6737",
+      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+    },
+    {
+      "kind": "activities",
+      "name": "Burau Bay",
+      "area": "Langkawi",
+      "pos": "6.3648,99.6693",
+      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+    },
+    {
+      "kind": "activities",
+      "name": "Pantai Pasir Hitam",
+      "area": "Langkawi",
+      "pos": "6.4277,99.7949",
+      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+    },
+    {
+      "kind": "activities",
+      "name": "Pantai Pasir Tengkorak",
+      "area": "Langkawi",
+      "pos": "6.4306,99.7265",
+      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+    },
+    {
+      "kind": "shopping",
+      "name": "Langkawi Parade Megamall",
+      "area": "Langkawi",
+      "addr": "A-14-15 Pokok Asam, Kuah",
+      "pos": "6.3272,99.8384",
+      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+    },
+    {
+      "kind": "shopping",
+      "name": "The Zon Duty-Free Shopping Complex",
+      "area": "Langkawi",
+      "pos": "6.2871,99.7294",
+      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+    },
+    {
+      "kind": "shopping",
+      "name": "Kompleks Budaya Kraf",
+      "area": "Langkawi",
+      "pos": "6.4204,99.7804",
+      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+    },
+    {
+      "kind": "food",
+      "name": "Restoran Fatimah",
+      "area": "Langkawi",
+      "pos": "6.3272,99.7827",
+      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+    },
+    {
+      "kind": "food",
+      "name": "Artisans Pizza Cafe",
+      "area": "Langkawi",
+      "pos": "6.2954,99.7238",
+      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+    },
+    {
+      "kind": "food",
+      "name": "Red Tomato Restaurant and Lounge",
+      "area": "Langkawi",
+      "addr": "5 Casa Fina Ave",
+      "pos": "6.2866,99.7301",
+      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+    },
+    {
+      "kind": "food",
+      "name": "Wonderland Food Store",
+      "area": "Langkawi",
+      "addr": "Lot 179, 180, 181 Pusat Perniagaan Kelana Mas",
+      "pos": "6.3247,99.8439",
+      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+    },
+    {
+      "kind": "food",
+      "name": "La Sal at Casa del Mar",
+      "area": "Langkawi",
+      "pos": "6.2965,99.7226",
+      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+    },
+    {
+      "kind": "food",
+      "name": "Unkaizan Japanese Restaurant",
+      "area": "Langkawi",
+      "addr": "Lot395 Jl Telok Baru Pantai",
+      "pos": "6.2705,99.7340",
+      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+    }
+  ],
+  "tastes": [
+    "Laksa Kedah",
+    "Pek nga"
+  ]
 }

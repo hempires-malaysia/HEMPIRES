@@ -255,5 +255,183 @@
         "affiliateUrl": ""
       }
     ]
-  }
+  },
+  "directory": [
+    {
+      "kind": "places",
+      "name": "Putra Mosque",
+      "area": "Putrajaya",
+      "addr": "Presint 1",
+      "pos": "2.9361,101.6890",
+      "source": "https://en.wikivoyage.org/wiki/Putrajaya",
+      "wiki": "https://en.wikipedia.org/wiki/Putra_Mosque",
+      "image": "putrajaya1"
+    },
+    {
+      "kind": "places",
+      "name": "Putrajaya Lake",
+      "image": "putrajaya15"
+    },
+    {
+      "kind": "places",
+      "name": "Perdana Putra",
+      "area": "Putrajaya",
+      "pos": "2.9383,101.6922",
+      "source": "https://en.wikivoyage.org/wiki/Putrajaya",
+      "wiki": "https://en.wikipedia.org/wiki/Perdana_Putra",
+      "image": "putrajaya0"
+    },
+    {
+      "kind": "places",
+      "name": "Putrajaya Botanical Garden"
+    },
+    {
+      "kind": "places",
+      "name": "Putrajaya Wetlands Park"
+    },
+    {
+      "kind": "places",
+      "name": "Seri Wawasan Bridge"
+    },
+    {
+      "kind": "places",
+      "name": "Moroccan Pavilion"
+    },
+    {
+      "kind": "places",
+      "name": "Tuanku Mizan Zainal Abidin Mosque"
+    },
+    {
+      "kind": "shopping",
+      "name": "Alamanda Putrajaya"
+    },
+    {
+      "kind": "shopping",
+      "name": "Souq Putrajaya"
+    },
+    {
+      "kind": "shopping",
+      "name": "Ayer@8"
+    },
+    {
+      "kind": "transport",
+      "name": "Putrajaya Sentral",
+      "area": "Putrajaya",
+      "pos": "2.9315,101.6709",
+      "source": "https://en.wikivoyage.org/wiki/Putrajaya",
+      "wiki": "https://en.wikipedia.org/wiki/Putrajaya_Sentral"
+    },
+    {
+      "kind": "transport",
+      "name": "Cruise Tasik Putrajaya Jetty"
+    },
+    {
+      "kind": "places",
+      "name": "Putrajaya International Convention Centre",
+      "area": "Putrajaya",
+      "pos": "2.8950,101.6767",
+      "source": "https://en.wikivoyage.org/wiki/Putrajaya",
+      "wiki": "https://en.wikipedia.org/wiki/Putrajaya_International_Convention_Centre"
+    },
+    {
+      "kind": "places",
+      "name": "Seri Perdana",
+      "area": "Putrajaya",
+      "pos": "2.9516,101.6896",
+      "source": "https://en.wikivoyage.org/wiki/Putrajaya",
+      "wiki": "https://en.wikipedia.org/wiki/Seri_Perdana"
+    },
+    {
+      "kind": "places",
+      "name": "Wisma Putra",
+      "area": "Putrajaya",
+      "pos": "2.9257,101.6922",
+      "source": "https://en.wikivoyage.org/wiki/Putrajaya",
+      "wiki": "https://en.wikipedia.org/wiki/Wisma_Putra"
+    },
+    {
+      "kind": "places",
+      "name": "Millennium Monument",
+      "area": "Putrajaya",
+      "addr": "Presint 2",
+      "pos": "2.9234,101.6826",
+      "source": "https://en.wikivoyage.org/wiki/Putrajaya",
+      "wiki": "https://en.wikipedia.org/wiki/Millennium_Monument_(Malaysia)"
+    },
+    {
+      "kind": "places",
+      "name": "Taman Putra Perdana",
+      "area": "Putrajaya",
+      "addr": "Presint 1",
+      "pos": "2.9408,101.6976",
+      "source": "https://en.wikivoyage.org/wiki/Putrajaya"
+    },
+    {
+      "kind": "activities",
+      "name": "Taman Ekuestrian Putrajaya",
+      "area": "Putrajaya",
+      "addr": "Precinct 5",
+      "pos": "2.8975,101.6866",
+      "source": "https://en.wikivoyage.org/wiki/Putrajaya"
+    },
+    {
+      "kind": "food",
+      "name": "Medan Selera P8",
+      "area": "Putrajaya",
+      "addr": "Jalan P8, Presint 8",
+      "pos": "2.9390,101.6834",
+      "source": "https://en.wikivoyage.org/wiki/Putrajaya"
+    },
+    {
+      "kind": "food",
+      "name": "Taman Warisan",
+      "area": "Putrajaya",
+      "pos": "2.9280,101.7004",
+      "source": "https://en.wikivoyage.org/wiki/Putrajaya"
+    },
+    {
+      "kind": "food",
+      "name": "Night Market",
+      "area": "Putrajaya",
+      "addr": "Persiaran Perdana, Presint 2",
+      "pos": "2.9263,101.6871",
+      "source": "https://en.wikivoyage.org/wiki/Putrajaya"
+    },
+    {
+      "kind": "food",
+      "name": "Kedai Ayamas Presint 2",
+      "area": "Putrajaya",
+      "addr": "A-G-R14, Tower A Bangunan Suasana PjH, Jalan Tun Abdul Razak, Presint 2",
+      "pos": "2.9263,101.6865",
+      "source": "https://en.wikivoyage.org/wiki/Putrajaya"
+    },
+    {
+      "kind": "food",
+      "name": "Seoul Garden",
+      "area": "Putrajaya",
+      "addr": "Lot P03A,Alamanda Shopping Centre, Presint 1",
+      "pos": "2.9390,101.7099",
+      "source": "https://en.wikivoyage.org/wiki/Putrajaya"
+    },
+    {
+      "kind": "food",
+      "name": "Balqis Restaurant - Shaftsbury",
+      "area": "Putrajaya",
+      "addr": "Lot G-08, Shaftsbury Avenue, Precinct 1",
+      "pos": "2.9382,101.7129",
+      "source": "https://en.wikivoyage.org/wiki/Putrajaya"
+    },
+    {
+      "kind": "food",
+      "name": "Mohd Chan Restaurant",
+      "area": "Putrajaya",
+      "addr": "58 & 60, Tingkat Bawah, Lot Komersil Nadi @ 15, Jalan Perak P15, Presint 15",
+      "pos": "2.9461,101.7221",
+      "source": "https://en.wikivoyage.org/wiki/Putrajaya"
+    }
+  ],
+  "tastes": [
+    "Satay",
+    "Nasi lemak"
+  ]
 }

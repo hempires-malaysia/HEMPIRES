@@ -616,5 +616,642 @@
         "affiliateUrl": ""
       }
     ]
-  }
+  },
+  "directory": [
+    {
+      "kind": "places",
+      "name": "Kinabalu Park",
+      "image": "sabah8"
+    },
+    {
+      "kind": "places",
+      "name": "Tunku Abdul Rahman Park"
+    },
+    {
+      "kind": "places",
+      "name": "Sepilok Orangutan Rehabilitation Centre"
+    },
+    {
+      "kind": "places",
+      "name": "Poring Hot Spring"
+    },
+    {
+      "kind": "places",
+      "name": "Sipadan Island"
+    },
+    {
+      "kind": "shopping",
+      "name": "Gaya Street Sunday Market"
+    },
+    {
+      "kind": "shopping",
+      "name": "Handicraft Market, Kota Kinabalu"
+    },
+    {
+      "kind": "transport",
+      "name": "Kota Kinabalu International Airport",
+      "area": "Kota Kinabalu",
+      "pos": "5.9447,116.0531",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu",
+      "wiki": "https://en.wikipedia.org/wiki/Kota_Kinabalu_International_Airport"
+    },
+    {
+      "kind": "transport",
+      "name": "Tawau Airport",
+      "area": "Tawau",
+      "pos": "4.3133,118.1219",
+      "source": "https://en.wikivoyage.org/wiki/Tawau",
+      "wiki": "https://en.wikipedia.org/wiki/Tawau_Airport"
+    },
+    {
+      "kind": "places",
+      "name": "Atkinson Tower",
+      "area": "Kota Kinabalu",
+      "pos": "5.9822,116.0773",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu",
+      "wiki": "https://en.wikipedia.org/wiki/Atkinson_Clock_Tower"
+    },
+    {
+      "kind": "places",
+      "name": "Chinatown",
+      "area": "Kota Kinabalu",
+      "pos": "5.9843,116.0774",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu",
+      "wiki": "https://en.wikipedia.org/wiki/Gaya_Street,_Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "Sabah State Museum",
+      "area": "Kota Kinabalu",
+      "addr": "Jalan Kebajikan",
+      "pos": "5.9604,116.0715",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu",
+      "wiki": "https://en.wikipedia.org/wiki/Sabah_Museum"
+    },
+    {
+      "kind": "shopping",
+      "name": "1Borneo Hypermall",
+      "area": "Kota Kinabalu",
+      "addr": "Jalan Sulaman",
+      "pos": "6.0352,116.1270",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu",
+      "wiki": "https://en.wikipedia.org/wiki/1Borneo_Hypermall"
+    },
+    {
+      "kind": "transport",
+      "name": "Sandakan Airport",
+      "area": "Sandakan",
+      "addr": "Balai Bomba Lapangan Terbang",
+      "pos": "5.8970,118.0617",
+      "source": "https://en.wikivoyage.org/wiki/Sandakan",
+      "wiki": "https://en.wikipedia.org/wiki/Sandakan_Airport"
+    },
+    {
+      "kind": "places",
+      "name": "Gomantong Caves",
+      "area": "Sandakan",
+      "pos": "5.5167,118.0670",
+      "source": "https://en.wikivoyage.org/wiki/Sandakan",
+      "wiki": "https://en.wikipedia.org/wiki/Gomantong_Caves"
+    },
+    {
+      "kind": "transport",
+      "name": "Lahad Datu Airport",
+      "area": "Lahad Datu",
+      "pos": "5.0322,118.3239",
+      "source": "https://en.wikivoyage.org/wiki/Lahad_Datu",
+      "wiki": "https://en.wikipedia.org/wiki/Lahad_Datu_Airport"
+    },
+    {
+      "kind": "transport",
+      "name": "South Bus Terminal",
+      "area": "Kota Kinabalu",
+      "addr": "Jalan K.K. Bypass",
+      "pos": "5.9724,116.0675",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "transport",
+      "name": "North Bus Terminal",
+      "area": "Kota Kinabalu",
+      "addr": "Inanam town",
+      "pos": "5.9942,116.1288",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "transport",
+      "name": "Tanjung Aru station",
+      "area": "Kota Kinabalu",
+      "pos": "5.9467,116.0591",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "City Park",
+      "area": "Kota Kinabalu",
+      "pos": "5.9815,116.0746",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "Sembulan Riverfront",
+      "area": "Kota Kinabalu",
+      "pos": "5.9687,116.0709",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "Double Six Monument",
+      "area": "Kota Kinabalu",
+      "addr": "Grace Point, Sembulan",
+      "pos": "5.9622,116.0618",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "Islamic Civilization Museum",
+      "area": "Kota Kinabalu",
+      "addr": "Jalan Menteri",
+      "pos": "5.9632,116.0740",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "Sacred Heart Cathedral",
+      "area": "Kota Kinabalu",
+      "addr": "Jalan Tunku Abdul Rahman",
+      "pos": "5.9647,116.0723",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "Sabah State Mosque",
+      "area": "Kota Kinabalu",
+      "addr": "Jalan Tunku Abdul Rahman, Sembulan",
+      "pos": "5.9599,116.0672",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "Gurdwara Sahib Sikh Temple",
+      "area": "Kota Kinabalu",
+      "addr": "Jalan Mat Salleh near Sembulan",
+      "pos": "5.9566,116.0654",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "Perdana Park",
+      "area": "Kota Kinabalu",
+      "addr": "Jalan Mat Salleh",
+      "pos": "5.9495,116.0485",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "Tanjung Aru Beach",
+      "area": "Kota Kinabalu",
+      "pos": "5.9473,116.0459",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "Petagas War Memorial",
+      "area": "Kota Kinabalu",
+      "addr": "No.1, Jalan Bandaran",
+      "pos": "5.9212,116.0546",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "Likas Bay promenade",
+      "area": "Kota Kinabalu",
+      "pos": "5.9930,116.1010",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "Kota Kinabalu Wetland Centre",
+      "area": "Kota Kinabalu",
+      "pos": "5.9873,116.0891",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "Kota Kinabalu City Mosque",
+      "area": "Kota Kinabalu",
+      "addr": "Jalan Tun Fuad Stephens",
+      "pos": "5.9955,116.1076",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "Che Sui Khor Chinese Temple",
+      "area": "Kota Kinabalu",
+      "addr": "Jalan Tuaran at Mile 2",
+      "pos": "5.9717,116.0829",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "Puh Toh Tze Chinese Temple",
+      "area": "Kota Kinabalu",
+      "addr": "Jalan Tuaran near Kolombong",
+      "pos": "5.9920,116.1165",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "Sri Pasupathinath Alayam Hindu Temple",
+      "area": "Kota Kinabalu",
+      "addr": "No. 4, Jalan Khidmat, Off Jalan Kolam, Bukit Padang",
+      "pos": "5.9761,116.1157",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "Tun Fuad Park",
+      "area": "Kota Kinabalu",
+      "pos": "5.9494,116.1076",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "Tzer Ying Buddhist Temple",
+      "area": "Kota Kinabalu",
+      "addr": "Kampung Minintod Off Jalan Kolam-Minintod, 88200, Penampang,",
+      "pos": "5.9419,116.1172",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "Tunku Abdul Rahman Marine Park",
+      "area": "Kota Kinabalu",
+      "pos": "6.0054,116.0493",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "Mari Mari Cultural Village",
+      "area": "Kota Kinabalu",
+      "addr": "near the jungles in Kianson, Inanam about 25 minutes northwest of the city center",
+      "pos": "5.9734,116.2005",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "Kokol Hills",
+      "area": "Kota Kinabalu",
+      "addr": "Menggatal",
+      "pos": "5.9883,116.2129",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "St. Michael's Church",
+      "area": "Kota Kinabalu",
+      "addr": "Donggongon, Penampang",
+      "pos": "5.9074,116.1097",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "Monsopiad Cultural Village",
+      "area": "Kota Kinabalu",
+      "addr": "Kampung Kuai Kandazon, Peti Surat 740 Malaysia, Penampang",
+      "pos": "5.8888,116.0796",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "Lok Kawi Wildlife Park",
+      "area": "Kota Kinabalu",
+      "addr": "near the small town of Lok Kawi",
+      "pos": "5.8512,116.0702",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "Crocker Range National Park",
+      "area": "Kota Kinabalu",
+      "pos": "5.3984,116.1004",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "Karambunai and Dalit Beach",
+      "area": "Kota Kinabalu",
+      "pos": "6.1226,116.1162",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "The Lagoon Park",
+      "area": "Kota Kinabalu",
+      "pos": "6.1338,116.1365",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "The Mengkabong water village",
+      "area": "Kota Kinabalu",
+      "pos": "6.1363,116.2122",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "Tamparuli Suspension Bridge",
+      "area": "Kota Kinabalu",
+      "pos": "6.1344,116.2671",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "Borneo Kellybays",
+      "area": "Kota Kinabalu",
+      "pos": "6.1665,116.1592",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "places",
+      "name": "Tambalang Racecourse",
+      "area": "Kota Kinabalu",
+      "pos": "6.1915,116.1911",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "activities",
+      "name": "Ultimate",
+      "area": "Kota Kinabalu",
+      "addr": "Tu & Th: Pertama Pantai (1st Beach) Tanjung Aru district. Tanjung Aru Rugby Field",
+      "pos": "5.9481,116.0494",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "shopping",
+      "name": "Sunday market",
+      "area": "Kota Kinabalu",
+      "addr": "Jalan Gaya from Jalan Tun Fuad Stephen to Jalan Bandaran",
+      "pos": "5.9848,116.0776",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "shopping",
+      "name": "Borneo Art Gallery",
+      "area": "Kota Kinabalu",
+      "pos": "5.9785,116.0721",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "shopping",
+      "name": "Night Food Market",
+      "area": "Kota Kinabalu",
+      "pos": "5.9805,116.0712",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "shopping",
+      "name": "Suria Sabah",
+      "area": "Kota Kinabalu",
+      "addr": "1, Jalan Tun Fuad Stephens",
+      "pos": "5.9868,116.0751",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "shopping",
+      "name": "IMAGO Shopping Mall",
+      "area": "Kota Kinabalu",
+      "addr": "Off Coastal Highway",
+      "pos": "5.9707,116.0659",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "shopping",
+      "name": "Wisma Merdeka",
+      "area": "Kota Kinabalu",
+      "addr": "Jalan Tun Razak",
+      "pos": "5.9856,116.0758",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "shopping",
+      "name": "Kompleks Karamunsing",
+      "area": "Kota Kinabalu",
+      "addr": "Jalan Karamunsing",
+      "pos": "5.9706,116.0753",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "shopping",
+      "name": "Centre Point Sabah",
+      "area": "Kota Kinabalu",
+      "addr": "1, Jalan Centre Point",
+      "pos": "5.9782,116.0718",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "food",
+      "name": "Night Market",
+      "area": "Kota Kinabalu",
+      "addr": "Jalan Gaya",
+      "pos": "5.9820,116.0762",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "food",
+      "name": "El Centro",
+      "area": "Kota Kinabalu",
+      "addr": "32 Jalan Haji Saman",
+      "pos": "5.9846,116.0764",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "food",
+      "name": "Tavern Kitchen & Bar",
+      "area": "Kota Kinabalu",
+      "addr": "Lot G-93, Imago Shopping Mall, KK Times Square Phase 2, Jalan Coastal",
+      "pos": "5.9708,116.0666",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "food",
+      "name": "Gaya Vegetarian",
+      "area": "Kota Kinabalu",
+      "addr": "Lot 53, Ground Floor, Jalan Gaya",
+      "pos": "5.9871,116.0788",
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+    },
+    {
+      "kind": "transport",
+      "name": "Stesen Bas Ekspres",
+      "area": "Sandakan",
+      "addr": "Jalan Utara",
+      "pos": "5.8630,118.0915",
+      "source": "https://en.wikivoyage.org/wiki/Sandakan"
+    },
+    {
+      "kind": "transport",
+      "name": "Terminal Bas Ekspres Sandakan",
+      "area": "Sandakan",
+      "addr": "Bandar Letat Jaya, Jalan Lintas Utara",
+      "pos": "5.8606,118.0964",
+      "source": "https://en.wikivoyage.org/wiki/Sandakan"
+    },
+    {
+      "kind": "places",
+      "name": "Sandakan Memorial Park",
+      "area": "Sandakan",
+      "pos": "5.8883,118.0453",
+      "source": "https://en.wikivoyage.org/wiki/Sandakan"
+    },
+    {
+      "kind": "places",
+      "name": "Puu Jih Syh",
+      "area": "Sandakan",
+      "pos": "5.8338,118.0852",
+      "source": "https://en.wikivoyage.org/wiki/Sandakan"
+    },
+    {
+      "kind": "places",
+      "name": "St Michael and All Angels Cathedral",
+      "area": "Sandakan",
+      "pos": "5.8405,118.1125",
+      "source": "https://en.wikivoyage.org/wiki/Sandakan"
+    },
+    {
+      "kind": "places",
+      "name": "Agnes Keith House and Museum",
+      "area": "Sandakan",
+      "pos": "5.8428,118.1161",
+      "source": "https://en.wikivoyage.org/wiki/Sandakan"
+    },
+    {
+      "kind": "places",
+      "name": "Labuk Bay Proboscis Monkey Sanctuary",
+      "area": "Sandakan",
+      "addr": "Off Jalan Labuk",
+      "pos": "5.9248,117.8150",
+      "source": "https://en.wikivoyage.org/wiki/Sandakan"
+    },
+    {
+      "kind": "places",
+      "name": "Bornean Sun Bear Conservation Centre",
+      "area": "Sandakan",
+      "pos": "5.5149,117.5700",
+      "source": "https://en.wikivoyage.org/wiki/Sandakan"
+    },
+    {
+      "kind": "food",
+      "name": "English Tea House",
+      "area": "Sandakan",
+      "addr": "Mile 1 of Jalan Utara",
+      "pos": "5.8422,118.1167",
+      "source": "https://en.wikivoyage.org/wiki/Sandakan"
+    },
+    {
+      "kind": "food",
+      "name": "Hainan Village Signature - Sandakan",
+      "area": "Sandakan",
+      "addr": "Jaya Phase 7 Jalan Utara, Lot 11 & 12, Sandakan, Malaysia, 90000",
+      "pos": "5.8547,118.0711",
+      "source": "https://en.wikivoyage.org/wiki/Sandakan"
+    },
+    {
+      "kind": "food",
+      "name": "Nature Vegetarian",
+      "area": "Sandakan",
+      "pos": "5.8403,118.1203",
+      "source": "https://en.wikivoyage.org/wiki/Sandakan"
+    },
+    {
+      "kind": "activities",
+      "name": "Skull Hill",
+      "area": "Semporna",
+      "pos": "4.4399,118.6221",
+      "source": "https://en.wikivoyage.org/wiki/Semporna"
+    },
+    {
+      "kind": "activities",
+      "name": "Parapat Hill",
+      "area": "Semporna",
+      "pos": "4.3871,118.5779",
+      "source": "https://en.wikivoyage.org/wiki/Semporna"
+    },
+    {
+      "kind": "activities",
+      "name": "B.S.D.S Billabong Scuba",
+      "area": "Semporna",
+      "pos": "4.4791,118.6138",
+      "source": "https://en.wikivoyage.org/wiki/Semporna"
+    },
+    {
+      "kind": "activities",
+      "name": "Scuba Junkie",
+      "area": "Semporna",
+      "pos": "4.4790,118.6135",
+      "source": "https://en.wikivoyage.org/wiki/Semporna"
+    },
+    {
+      "kind": "activities",
+      "name": "Singamata Reef Resort",
+      "area": "Semporna",
+      "pos": "4.5051,118.6227",
+      "source": "https://en.wikivoyage.org/wiki/Semporna"
+    },
+    {
+      "kind": "activities",
+      "name": "Uncle Chang's Resort",
+      "area": "Semporna",
+      "pos": "4.4796,118.6154",
+      "source": "https://en.wikivoyage.org/wiki/Semporna"
+    },
+    {
+      "kind": "activities",
+      "name": "Sipadan Scuba",
+      "area": "Semporna",
+      "pos": "4.4799,118.6133",
+      "source": "https://en.wikivoyage.org/wiki/Semporna"
+    },
+    {
+      "kind": "activities",
+      "name": "Seaventures",
+      "area": "Semporna",
+      "pos": "4.2537,118.6332",
+      "source": "https://en.wikivoyage.org/wiki/Semporna"
+    },
+    {
+      "kind": "activities",
+      "name": "Big John Scuba",
+      "area": "Semporna",
+      "pos": "4.4798,118.6157",
+      "source": "https://en.wikivoyage.org/wiki/Semporna"
+    },
+    {
+      "kind": "places",
+      "name": "Mesilau Park",
+      "area": "Kundasang",
+      "pos": "6.0444,116.5941",
+      "source": "https://en.wikivoyage.org/wiki/Kundasang"
+    },
+    {
+      "kind": "food",
+      "name": "Unicorn Vegetarian Restaurant",
+      "area": "Lahad Datu",
+      "addr": "MDLD 3328, Fajar Center, Lorong Fajar 4",
+      "pos": "5.0300,118.3255",
+      "source": "https://en.wikivoyage.org/wiki/Lahad_Datu"
+    },
+    {
+      "kind": "food",
+      "name": "HAKs Farm to Table",
+      "area": "Lahad Datu",
+      "addr": "Lot 62, Taman Happ Heng",
+      "pos": "5.0321,118.3191",
+      "source": "https://en.wikivoyage.org/wiki/Lahad_Datu"
+    }
+  ],
+  "tastes": [
+    "Hinava",
+    "Tuaran mee"
+  ]
 }
