@@ -4,7 +4,7 @@ if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded'
 if(document.body)new MutationObserver(removeLanguageSwitch).observe(document.body,{childList:true,subtree:true});
 
 const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-fetch("/api/features").then(r=>r.json()).then(d=>{const n=$("#seasonalNav");if(n){n.hidden=!d.features?.seasonalEnabled;if(d.features?.seasonalTitle)n.textContent=d.features.seasonalTitle;}});
+fetch("/api/features").then(r=>r.json()).then(d=>{const n=$("#seasonalNav");if(n){n.hidden=!d.features?.seasonalEnabled;if(d.features?.seasonalTitle)(n.querySelector("span")||n).textContent=d.features.seasonalTitle;}});
 let lang=("en");
 const input=$("#searchInput"),out=$("#globalSearchResults");
 const searchPanel=$("#searchPanel");
@@ -217,7 +217,7 @@ input.addEventListener('input',()=>{
   const other=[]
   for(const k of ['destinations','articles'])for(const x of d?.[k]||[])other.push([k==='articles'?'Articles':'Destinations',x.title_en,x.state,'/explore?'+(k==='articles'?'article':'destination')+'='+encodeURIComponent(x.slug),x.summary_en,x.image_url])
   for(const x of d?.travelLinks||[])other.push(['Travel booking',x.label_en,x.partner,'/go/travel/'+encodeURIComponent(x.id),x.link_type])
-  for(const x of d?.seasonalItems||[])other.push(['Seasonal',x.title,x.category,'/seasonal',x.description,x.image_url])
+  for(const x of d?.seasonalItems||[])other.push(['Raya 2027',x.title,x.category,'/seasonal',x.description,x.image_url])
   if(other.length||!d)render([...local.rows,...other],q,local.partial||!d)
  },150)
 })

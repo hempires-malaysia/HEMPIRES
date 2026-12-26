@@ -4,11 +4,11 @@
   const guide = location.pathname.match(/^\/explore\/([a-z]+)\/?$/i)
   const key = guide ? guide[1] : location.pathname.split('/')[1].replace('.html','') || 'index'
   const specs = {
-    index: ['#hero', '.hero-copy|Headline', '.doors|Shop & Explore'],
+    index: ['#hero', '.hero-copy|Headline', '.doors|Shop & Explore','#seasonalNav|Raya 2027'],
     explore: ['#exploreRoot', '#exploreHero|Cover', '#stateSection|States', '#storySection|Travel Stories'],
     shop: ['main.store','.crumb|Breadcrumb','.sectionline|Title & category','p:not(.price-check)|Introduction','.price-check|Price notice','.priceTabs|Budget filters','.shopping|Product catalogue'],
     privacy: ['main.seo-copy','h2|Title','p:nth-of-type(1)|Introduction','p:nth-of-type(2)|Policy','p:nth-of-type(3)|Contact','a.btn|Return link'],
-    seasonal: ['body','.season-hero|Campaign cover','#seasonGrid|Seasonal collection'],
+    seasonal: ['body','.season-hero|Campaign cover','#filters|Raya categories','#toolbar|Destination filter','#seasonGrid|Seasonal collection','#more|More stays'],
     state: ['.guide-main','.guide-overview|Overview','.map-panel|Map','.guide-detail|Topic details','.directory:not(.map-panel)|Directory','#guide-hotels|Hotels','#guide-stories|Travel Stories']
   }
   const spec = specs[guide?'state':key]
@@ -70,7 +70,7 @@
       Cover:'h1,p,button', States:'h2', 'Travel Stories':'h2,.sectionline a,:scope > p',
       Overview:'h2,p,.all-stops', Hotels:'h2', 'State cover':':scope > img,h1,p', Footer:'nav button,p,p strong',
       'Title & category':'h1,em', 'Campaign cover':'h1,p', Breadcrumb:'a',
-      Header:'.brand,.brand span,.brand small,nav a', 'Budget filters':'b,button'
+      'Raya 2027':'img,span', Header:'.brand,.brand span,.brand small,nav a', 'Budget filters':'b,button'
     }
     const list=selectors[id]?Array.from(node.querySelectorAll(selectors[id])):[node]
     for(const [i,n] of list.entries()){
@@ -176,6 +176,7 @@
     }
     render()
   }
+  window.hmAllDesign=()=>visual
   window.hmPageDesign=()=>visual[key]||{}
   if(parent!==window && new URLSearchParams(location.search).has('studioPreview') && document.referrer.startsWith(location.origin+'/') && (()=>{try{return parent.hmStudio}catch{return false}})()){
     window.hmCanvas={key,get rows(){return data||[]},apply(v,on,id){preview=true;visual=v||{};editing=on;selected=id;start()}}
@@ -188,6 +189,6 @@
     parent.hmStudio?.sync()
   }
   window.hmDesignReady=preview?Promise.resolve():fetch('/api/theme').then(r=>r.json()).then(d=>{
-    if(!preview && d.theme?.visual?.[key]){visual=d.theme.visual;start()}
+    if(!preview && d.theme?.visual){visual=d.theme.visual;if(visual[key])start()}
   }).catch(()=>{})
 })()

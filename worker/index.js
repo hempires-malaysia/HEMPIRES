@@ -1,3 +1,4 @@
+import {launch} from './raya.js';
 import {community} from './community.js';
 
 const exploreStates = new Set(["kualalumpur","melaka","penang","kedah","sabah","johor","kelantan","negerisembilan","pahang","perak","perlis","sarawak","selangor","terengganu","putrajaya","labuan"]);
@@ -469,6 +470,7 @@ export default {
 
 
     // Platform feature settings (public read, owner write)
+    if (env.DB && request.method === "GET" && ["/api/features","/api/seasonal","/seasonal","/api/admin/features"].includes(path)) await launch(env.DB);
     if (path === "/api/features" && request.method === "GET") {
       const row = env.DB ? await env.DB.prepare(
         "SELECT setting_value FROM site_settings WHERE setting_key='features'"
@@ -753,7 +755,7 @@ export default {
       const f=safeJson(row?.setting_value,{seasonalEnabled:false});
       const preview=url.searchParams.get("studioPreview")==="1" && await verifySession(request,env);
       if(!seasonalIsActive(f) && !preview) return new Response("Seasonal campaign is currently unavailable.",{status:404,headers:{"content-type":"text/plain; charset=utf-8"}});
-      const target=new URL(request.url);target.pathname="/seasonal.html";
+      const target=new URL(request.url);target.pathname="/seasonal";
       return env.ASSETS.fetch(new Request(target,request));
     }
 
@@ -1039,4 +1041,3 @@ export default {
     }
   }
 };
-

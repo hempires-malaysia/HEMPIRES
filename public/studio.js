@@ -203,7 +203,7 @@ window.initStudio = (read,write) => {
   }
   document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{last='';sync()}))
   target.replaceChildren()
-  for(const [name,path] of Object.entries({'Home':'/','Shop':'/shop','Explore':'/explore','Seasonal':'/seasonal','Privacy':'/privacy'}))target.add(new Option(name,path+'?studioPreview=1'))
+  for(const [name,path] of Object.entries({'Home':'/','Shop':'/shop','Explore':'/explore','Raya 2027':'/seasonal','Privacy':'/privacy'}))target.add(new Option(name,path+'?studioPreview=1'))
   const states=node('optgroup')
   states.label='Explore · State pages'
   for(const name of 'Johor,Kedah,Kelantan,Kuala Lumpur,Labuan,Melaka,Negeri Sembilan,Pahang,Penang,Perak,Perlis,Putrajaya,Sabah,Sarawak,Selangor,Terengganu'.split(','))states.append(new Option(name,'/explore/'+name.toLowerCase().replaceAll(' ','')+'?studioPreview=1'))
