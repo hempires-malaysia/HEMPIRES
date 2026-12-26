@@ -569,7 +569,7 @@
     "guide": "https://en.wikipedia.org/wiki/Kelantan",
     "readMore": "https://en.wikipedia.org/wiki/Mak_Yong",
     "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Kelantan.svg",
-    "tourism": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/kelantan/"
+    "tourism": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_Kelantan%20M%26G%202026.pdf#page=2"
   },
   "credits": {
     "kelantan1": {
@@ -668,7 +668,6 @@
       "kind": "transport",
       "name": "Sultan Ismail Petra Airport",
       "area": "Tumpat",
-      "pos": "6.1667,102.2928",
       "source": "https://en.wikivoyage.org/wiki/Tumpat"
     },
     {
@@ -716,7 +715,6 @@
       "kind": "places",
       "name": "Muzium Kraftangan",
       "area": "Tumpat",
-      "pos": "6.1320,102.2379",
       "source": "https://en.wikivoyage.org/wiki/Tumpat",
       "summary": "Browse local crafts and textiles and look for patterns associated with the region."
     },
@@ -724,7 +722,6 @@
       "kind": "places",
       "name": "Muzium Negeri",
       "area": "Tumpat",
-      "pos": "6.1249,102.2382",
       "source": "https://en.wikivoyage.org/wiki/Tumpat",
       "summary": "Exhibits bring together objects and stories connected to the area’s heritage."
     },
@@ -733,7 +730,6 @@
       "name": "Memorial Peperangan Dunia Ke II",
       "area": "Tumpat",
       "addr": "Jalan Hospital",
-      "pos": "6.1319,102.2355",
       "source": "https://en.wikivoyage.org/wiki/Tumpat",
       "summary": "This is not just a memorial but a small museum, housed in a former bank building that was used by the Japanese as a secret police station when they occupied Malaya."
     },
@@ -757,7 +753,6 @@
       "kind": "places",
       "name": "Wat Pothivihan",
       "area": "Tumpat",
-      "pos": "6.1303,102.1374",
       "source": "https://en.wikivoyage.org/wiki/Tumpat",
       "summary": "A place of worship where the entrance and decorative details reflect local religious traditions."
     },
@@ -773,7 +768,6 @@
       "kind": "places",
       "name": "Wat Chonprachumthat",
       "area": "Tumpat",
-      "pos": "6.1807,102.1997",
       "source": "https://en.wikivoyage.org/wiki/Tumpat",
       "summary": "A place of worship where the entrance and decorative details reflect local religious traditions."
     },
@@ -781,7 +775,6 @@
       "kind": "places",
       "name": "Wat Machimarran Varran",
       "area": "Tumpat",
-      "pos": "6.1862,102.1087",
       "source": "https://en.wikivoyage.org/wiki/Tumpat",
       "summary": "A place of worship where the entrance and decorative details reflect local religious traditions."
     },
@@ -797,7 +790,6 @@
       "kind": "places",
       "name": "Kuan Yin temple facing the South China Sea nearby.",
       "area": "Tumpat",
-      "pos": "6.1121,102.3795",
       "source": "https://en.wikivoyage.org/wiki/Tumpat",
       "summary": "Kuan Yin temple facing the South China Sea nearby."
     },

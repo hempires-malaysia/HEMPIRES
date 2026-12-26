@@ -573,7 +573,7 @@
     "guide": "https://en.wikipedia.org/wiki/Penang",
     "readMore": "https://en.wikipedia.org/wiki/George_Town,_Penang",
     "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Penang_%28Malaysia%29.svg",
-    "tourism": "https://storage.ebrochures.malaysia.travel/storage/Map_Guide_PENANG_Eng.pdf#page=1"
+    "tourism": "https://storage.ebrochures.malaysia.travel/storage/Map_Guide_PENANG_Eng.pdf#page=2"
   },
   "credits": {
     "penang2": {
@@ -641,7 +641,6 @@
       "name": "Penang National Park",
       "area": "George Town",
       "addr": "Jalan Hassan Abbas, Teluk Bahang",
-      "pos": "5.4602,100.2059",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "This small national park contains easy walking trails in the jungle."
     },
@@ -674,7 +673,7 @@
       "kind": "places",
       "name": "Armenian Street",
       "area": "George Town",
-      "pos": "5.4154,100.3345",
+      "pos": "5.414744,100.338111",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "wiki": "https://en.wikipedia.org/wiki/Armenian_Street,_George_Town",
       "summary": "A George Town street known for murals and traditional shophouses."
@@ -720,21 +719,18 @@
       "kind": "transport",
       "name": "Swettenham Pier",
       "area": "George Town",
-      "pos": "5.4189,100.3458",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
     },
     {
       "kind": "transport",
       "name": "Penang Bridge",
       "area": "George Town",
-      "pos": "5.3541,100.3461",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
     },
     {
       "kind": "transport",
       "name": "Second Penang Bridge",
       "area": "George Town",
-      "pos": "5.2821,100.3115",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
     },
     {
@@ -748,7 +744,6 @@
       "kind": "places",
       "name": "Gurney Drive",
       "area": "George Town",
-      "pos": "5.4392,100.3099",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "This seafront street and promenade now forms part of George Town's Central Business District (CBD)."
     },
@@ -765,7 +760,6 @@
       "name": "Penang Botanic Gardens",
       "area": "George Town",
       "addr": "Jalan Kebun Bunga",
-      "pos": "5.4400,100.2872",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "The botanical gardens hosts a wide variety of flora and fauna, including orchids, cannonball trees and monkeys."
     },
@@ -774,7 +768,6 @@
       "name": "Entopia Butterfly Farm",
       "area": "George Town",
       "addr": "Teluk Bahang",
-      "pos": "5.4474,100.2152",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "Home to some 13,000 species of butterflies, the Entopia Butterfly Farm also contains numerous other invertebrates and insects."
     },
@@ -828,7 +821,6 @@
       "name": "High Court of Penang",
       "area": "George Town",
       "addr": "Light Street",
-      "pos": "5.4209,100.3397",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "Inaugurated in 1903, this Palladian-style building now houses the High Court of Penang, which had been established in 1809 as the first judiciary in modern Malaysia."
     },
@@ -837,7 +829,6 @@
       "name": "Wisma Kastam",
       "area": "George Town",
       "addr": "China Street Ghaut",
-      "pos": "5.4155,100.3425",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "This colonial building houses the Penang branch of the Royal Malaysian Customs."
     },
@@ -853,7 +844,6 @@
       "kind": "places",
       "name": "Beach Street",
       "area": "George Town",
-      "pos": "5.4183,100.3431",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "A coastal stop for a shoreline walk and views across the water."
     },
@@ -871,7 +861,6 @@
       "name": "Penang State Museum",
       "area": "George Town",
       "addr": "57, Jalan Macalister",
-      "pos": "5.4205,100.3386",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "Formerly the Penang Free School which was built in two separate stages in 1896 and 1906."
     },
@@ -880,7 +869,6 @@
       "name": "Sun Yat-sen Museum",
       "area": "George Town",
       "addr": "120 Armenian Street",
-      "pos": "5.4158,100.3361",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "The Sun Yat Sen Museum is a beautifully preserved house museum and one of the smallest museums in Asia."
     },
@@ -889,7 +877,6 @@
       "name": "Made in Penang Interactive Museum",
       "area": "George Town",
       "addr": "3 Weld Quay",
-      "pos": "5.4164,100.3436",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "Exhibits bring together objects and stories connected to the area’s heritage."
     },
@@ -898,7 +885,6 @@
       "name": "Penang Time Tunnel Museum",
       "area": "George Town",
       "addr": "39 Green Hall",
-      "pos": "5.4222,100.3395",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "An interactive museum that features three-dimensional artwork about Penang's history."
     },
@@ -907,7 +893,6 @@
       "name": "The Roman Catholic Museum Diocese of Penang",
       "area": "George Town",
       "addr": "3 Farquahar Street",
-      "pos": "5.4206,100.3381",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "The ground floor presents the origin of Catholicism in the Far East in general and in Penang in particular."
     },
@@ -934,7 +919,6 @@
       "name": "Pinang Peranakan Mansion",
       "area": "George Town",
       "addr": "29, Church Street (Lebuh Gereja)",
-      "pos": "5.4180,100.3410",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "Built as the home of Kapitan Chung Keng Kwee, a prominent Chinese tycoon, this green-coloured Straits Eclectic house is now home to thousands of Peranakan antiques once used by the Peranakans."
     },
@@ -943,7 +927,6 @@
       "name": "Chinese Clan Jetties",
       "area": "George Town",
       "addr": "Weld Quay",
-      "pos": "5.4126,100.3401",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "There are six clan jetties along the eastern coastline of George Town."
     },
@@ -979,7 +962,6 @@
       "name": "Sri Mariamman Temple",
       "area": "George Town",
       "addr": "Queen Street",
-      "pos": "5.4172,100.3383",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "Built in 1833 and expanded in 1933, the Sri Mariamman Temple is the oldest Hindu temple in Penang."
     },
@@ -997,7 +979,6 @@
       "name": "Wat Chayamangalaram",
       "area": "George Town",
       "addr": "17 Burmah Lane, Pulau Tikus",
-      "pos": "5.4316,100.3138",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "Founded in 1845, this Thai-style Buddhist temple is famous for its 33 m (108 ft) reclining Buddha, one of the world's longest."
     },
@@ -1015,7 +996,6 @@
       "name": "Arulmigu Balathandayuthapani Temple",
       "area": "George Town",
       "addr": "Waterfall Road",
-      "pos": "5.4324,100.2939",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "Located at a hilltop next to the Penang Botanic Gardens, the Arulmigu Balathandayuthapani Temple was built in the mid-19th century, making it one of the oldest Hindu temples in George Town."
     },
@@ -1024,7 +1004,6 @@
       "name": "Floating Mosque",
       "area": "George Town",
       "addr": "Tanjung Bungah",
-      "pos": "5.4688,100.2781",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "An active place of worship. Look for the prayer hall and its distinctive roofline from the public approach."
     },
@@ -1033,7 +1012,6 @@
       "name": "Jade Emperor's Pavillion",
       "area": "George Town",
       "addr": "Air Itam",
-      "pos": "5.4094,100.2777",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "A religious landmark with decorative details associated with local worship."
     },
@@ -1069,7 +1047,6 @@
       "name": "Rainbow Skywalk",
       "area": "George Town",
       "addr": "68th floor, KOMTAR, 1 Penang Road",
-      "pos": "5.4147,100.3298",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "This glass walkway 250 m (820 ft) above sea level is not for the acrophobic."
     },
@@ -1078,7 +1055,6 @@
       "name": "Occupy Beach Street",
       "area": "George Town",
       "addr": "Beach Street",
-      "pos": "5.4179,100.3428",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "A coastal stop for a shoreline walk and views across the water."
     },
@@ -1087,7 +1063,6 @@
       "name": "Hin Bus Art Depot",
       "area": "George Town",
       "addr": "31A Brick Kiln Road",
-      "pos": "5.4122,100.3281",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "Art aficionadi can head to this art gallery, which periodically curates art exhibitions."
     },
@@ -1105,7 +1080,6 @@
       "name": "The Habitat",
       "area": "George Town",
       "addr": "Penang Hill",
-      "pos": "5.4228,100.2656",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "The Habitat offers well-constructed jungle trails."
     },
@@ -1114,7 +1088,6 @@
       "name": "ESCAPE Theme Park",
       "area": "George Town",
       "addr": "828 Jalan Teluk Bahang, Teluk Bahang",
-      "pos": "5.4478,100.2141",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "The ESCAPE Theme Park consists of two parts - one for jungle-themed activities and another for aquatic games."
     },
@@ -1122,7 +1095,6 @@
       "kind": "activities",
       "name": "Batu Ferringhi",
       "area": "George Town",
-      "pos": "5.4758,100.2485",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "The sandy beaches of Batu Ferringhi also offer various activities, ranging from parasailing to riding a beach buggy."
     },
@@ -1130,7 +1102,6 @@
       "kind": "activities",
       "name": "Paintball at Penang War Museum",
       "area": "George Town",
-      "pos": "5.2813,100.2888",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "What better way to enjoy a paintball match than a historical setting at a former British fortress?"
     },
@@ -1139,7 +1110,6 @@
       "name": "Lorong Kulit Flea Market",
       "area": "George Town",
       "addr": "Lorong Kulit",
-      "pos": "5.4127,100.3133",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "Said to be the biggest flea market in Penang, the open-air Lorong Kulit Flea Market is sited right outside the City Stadium."
     },
@@ -1148,7 +1118,6 @@
       "name": "Batu Ferringhi Night Market",
       "area": "George Town",
       "addr": "Jalan Batu Ferringhi, Batu Ferringhi",
-      "pos": "5.4731,100.2475",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "One of the most well-known night markets in Penang."
     },
@@ -1174,7 +1143,6 @@
       "kind": "shopping",
       "name": "Farlim Night Market",
       "area": "George Town",
-      "pos": "5.3901,100.2827",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "For more details, refer to Air Itam#Buy."
     },
@@ -1182,7 +1150,6 @@
       "kind": "shopping",
       "name": "Paya Terubong Night Market",
       "area": "George Town",
-      "pos": "5.3939,100.2765",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "For more details, refer to Air Itam#Buy."
     },
@@ -1191,7 +1158,6 @@
       "name": "Jelutong Night Market",
       "area": "George Town",
       "addr": "Van Praagh Road, Batu Lanchang",
-      "pos": "5.3966,100.3140",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "A local trading spot with stalls selling a changing selection of goods."
     },
@@ -1200,7 +1166,6 @@
       "name": "Sungai Dua Night Market",
       "area": "George Town",
       "addr": "Jalan Sungai Dua, Gelugor",
-      "pos": "5.3507,100.2976",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "A local trading spot with stalls selling a changing selection of goods."
     },
@@ -1208,7 +1173,6 @@
       "kind": "shopping",
       "name": "Balik Pulau Night Market",
       "area": "George Town",
-      "pos": "5.3520,100.2404",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "For more details, refer to Balik Pulau#Buy."
     },
@@ -1226,7 +1190,6 @@
       "name": "All Seasons Place",
       "area": "George Town",
       "addr": "Lebuhraya Thean Teik, Air Itam",
-      "pos": "5.3961,100.2900",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "Anchored by Giant hypermarket, the first strip mall in Penang houses several dining outlets, as well as localised stores selling knock-off goods."
     },
@@ -1253,7 +1216,6 @@
       "name": "Penang Time Square",
       "area": "George Town",
       "addr": "Dato Keramat Road",
-      "pos": "5.4127,100.3256",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "This shopping mall contains more localised retail stores offering anything from apparel to pedicure."
     },
@@ -1298,7 +1260,6 @@
       "name": "Ghee Hiang Bakery",
       "area": "George Town",
       "addr": "95 Beach St",
-      "pos": "5.4150,100.3391",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "A heritage bakery known for traditional Penang biscuits."
     },
@@ -1307,7 +1268,6 @@
       "name": "Him Heang Bakery",
       "area": "George Town",
       "addr": "162-A Burma Rd",
-      "pos": "5.4240,100.3213",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "This may be the most famous Chinese bakery in Penang, popular among locals and Singaporean tourists."
     },
@@ -1325,7 +1285,6 @@
       "name": "Sin Hock Seng Bakery",
       "area": "George Town",
       "addr": "316, Penang Rd.",
-      "pos": "5.4170,100.3304",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
       "summary": "(新福成) The shop sells more than one hundred different types of biscuit."
     },
@@ -1342,7 +1301,6 @@
       "name": "Sri Wangi Selera Ibunda",
       "area": "George Town",
       "addr": "98 Jalan Mutri",
-      "pos": "5.4205,100.3342",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
     },
     {
@@ -1350,7 +1308,6 @@
       "name": "Red Garden Cafe",
       "area": "George Town",
       "addr": "20, Lebuh Leith",
-      "pos": "5.4210,100.3344",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
     },
     {
@@ -1358,7 +1315,6 @@
       "name": "New World Park Food City",
       "area": "George Town",
       "addr": "1, Jalan Burma",
-      "pos": "5.4203,100.3269",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
     },
     {
@@ -1374,7 +1330,6 @@
       "name": "Chill night restaurant",
       "area": "George Town",
       "addr": "76-66, Lebuh Kimberley",
-      "pos": "5.4164,100.3329",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
     },
     {
@@ -1389,7 +1344,6 @@
       "name": "Kapitan's",
       "area": "George Town",
       "addr": "93 Lebuh Chulia",
-      "pos": "5.4162,100.3387",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
     },
     {
@@ -1397,7 +1351,6 @@
       "name": "Woodlands Vegetarian Restaurant",
       "area": "George Town",
       "addr": "60, Lebuh Penang",
-      "pos": "5.4180,100.3405",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
     },
     {
@@ -1413,7 +1366,6 @@
       "name": "No Eyed Deer Restaurant",
       "area": "George Town",
       "addr": "98-1-26 Prima Tanjung, Jalan Fettes 11200 Tanjung Tokong",
-      "pos": "5.4510,100.3051",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
     },
     {
@@ -1437,7 +1389,6 @@
       "name": "Lagenda House & Cafe",
       "area": "George Town",
       "addr": "2, Lebuh Carnarvon",
-      "pos": "5.4179,100.3362",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
     },
     {
@@ -1453,7 +1404,6 @@
       "name": "Bibik's Kitchen Nyonya Cuisine",
       "area": "George Town",
       "addr": "73, Jalan Sri Bahari",
-      "pos": "5.4216,100.3316",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
     },
     {
@@ -1461,7 +1411,6 @@
       "name": "Junk Cafe",
       "area": "George Town",
       "addr": "1, Jalan Pintal Tali",
-      "pos": "5.4185,100.3353",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
     },
     {
@@ -1477,7 +1426,6 @@
       "name": "Seoul Garden Korean Restaurant",
       "area": "George Town",
       "addr": "Sunrise Tower, 1st Floor, 190-192 Gurney Drive",
-      "pos": "5.4371,100.3092",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
     },
     {
@@ -1485,7 +1433,6 @@
       "name": "Putien @ Gurney Paragon",
       "area": "George Town",
       "addr": "Gurney Dr, MY Level 6, 16-18 Gurney Paragon Mall",
-      "pos": "5.4356,100.3113",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
     },
     {
@@ -1493,7 +1440,6 @@
       "name": "The Loft - Love Lane",
       "area": "George Town",
       "addr": "57, Love Ln",
-      "pos": "5.4189,100.3367",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
     },
     {
@@ -1501,7 +1447,6 @@
       "name": "Starview Restaurant",
       "area": "George Town",
       "addr": "341, Jalan Dato Keramat",
-      "pos": "5.4120,100.3199",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
     },
     {
@@ -1534,7 +1479,6 @@
       "name": "Escape Adventureplay",
       "area": "Batu Ferringhi",
       "addr": "828, Jalan Teluk Bahang, Teluk Bahang",
-      "pos": "5.4491,100.2155",
       "source": "https://en.wikivoyage.org/wiki/Batu_Ferringhi",
       "summary": "An outdoor adventure attraction with climbing and obstacle courses."
     },
@@ -1552,7 +1496,6 @@
       "name": "Teluk Bahang Forest Eco Park",
       "area": "Batu Ferringhi",
       "addr": "next entrance after Entopia",
-      "pos": "5.4458,100.2243",
       "source": "https://en.wikivoyage.org/wiki/Batu_Ferringhi",
       "summary": "A huge recreational forest with about a dozen of marked trails leading to other parts of the island, including Batu Ferringhi proper and Penang Hill, as well as nearby hills and small waterfalls."
     },
@@ -1568,7 +1511,6 @@
       "kind": "places",
       "name": "Mount Erskine Peak",
       "area": "Batu Ferringhi",
-      "pos": "5.4608,100.2958",
       "source": "https://en.wikivoyage.org/wiki/Batu_Ferringhi",
       "summary": "An upland destination for hillside scenery and views of the surrounding landscape."
     },
@@ -1585,7 +1527,6 @@
       "kind": "shopping",
       "name": "Lotus Supermarket",
       "area": "Batu Ferringhi",
-      "pos": "5.4590,100.3086",
       "source": "https://en.wikivoyage.org/wiki/Batu_Ferringhi",
       "summary": "Big supermarket with a few other shops and small food court."
     },
@@ -1594,7 +1535,6 @@
       "name": "Marco Polo",
       "area": "Batu Ferringhi",
       "addr": "Jalan Batu Ferringhi",
-      "pos": "5.4659,100.2412",
       "source": "https://en.wikivoyage.org/wiki/Batu_Ferringhi"
     },
     {
@@ -1618,7 +1558,6 @@
       "name": "Saanen Dairy Goat Farm",
       "area": "Balik Pulau",
       "addr": "298 Mukim 1, Sungai Pinang",
-      "pos": "5.4002,100.2112",
       "source": "https://en.wikivoyage.org/wiki/Balik_Pulau",
       "summary": "Billy goats, nanny goats and kids in a raised and shaded enclosure."
     },
@@ -1627,7 +1566,6 @@
       "name": "Titi Kerawang Waterfalls",
       "area": "Balik Pulau",
       "addr": "Jl Teluk Bahang",
-      "pos": "5.4033,100.2226",
       "source": "https://en.wikivoyage.org/wiki/Balik_Pulau",
       "summary": "Situated off the side of the road, near a collection of roadside stalls."
     },
@@ -1636,7 +1574,6 @@
       "name": "Tropical Fruit Farm",
       "area": "Balik Pulau",
       "addr": "Jl Teluk Bahang",
-      "pos": "5.4152,100.2171",
       "source": "https://en.wikivoyage.org/wiki/Balik_Pulau",
       "summary": "25-acre farm lies in the scenic hills near Balik Pulau."
     },
@@ -1645,7 +1582,6 @@
       "name": "Xuan Wu Temple",
       "area": "Balik Pulau",
       "addr": "Jl Balik Pulau",
-      "pos": "5.3539,100.2360",
       "source": "https://en.wikivoyage.org/wiki/Balik_Pulau",
       "summary": "A small Chinese temple in Balik Pulau town centre, dedicated to the Taoist deity of the same name."
     },
@@ -1654,7 +1590,6 @@
       "name": "Balik Pulau Market",
       "area": "Balik Pulau",
       "addr": "Jl Tun Sardon",
-      "pos": "5.3522,100.2410",
       "source": "https://en.wikivoyage.org/wiki/Balik_Pulau",
       "summary": "A market area to replace the old market of Balik Pulau."
     },
@@ -1663,7 +1598,6 @@
       "name": "Ghee Hup Nutmeg Factory",
       "area": "Balik Pulau",
       "addr": "202-A Jalan Teluk Bahang",
-      "pos": "5.3980,100.2140",
       "source": "https://en.wikivoyage.org/wiki/Balik_Pulau",
       "summary": "Small shop/stall selling nutmeg products."
     },
@@ -1672,7 +1606,6 @@
       "name": "Nan Guang Kopitiam",
       "area": "Balik Pulau",
       "addr": "67 Jl Balik Pulau",
-      "pos": "5.3520,100.2359",
       "source": "https://en.wikivoyage.org/wiki/Balik_Pulau"
     },
     {

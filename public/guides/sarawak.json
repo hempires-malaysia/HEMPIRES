@@ -565,7 +565,7 @@
     "guide": "https://en.wikipedia.org/wiki/Sarawak",
     "readMore": "https://en.wikipedia.org/wiki/Ngajat",
     "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Sarawak.svg",
-    "tourism": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/sarawak/"
+    "tourism": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_SARAWAK%20Map%20%26%20Guide%202026.pdf#page=2"
   },
   "credits": {
     "sarawak5": {
@@ -623,7 +623,7 @@
       "kind": "transport",
       "name": "Sibu Airport",
       "area": "Sibu",
-      "pos": "2.2614,111.9853",
+      "pos": "2.26417,111.9825",
       "source": "https://en.wikivoyage.org/wiki/Sibu",
       "wiki": "https://en.wikipedia.org/wiki/Sibu_Airport",
       "image": "spot9c1243556c2b"
@@ -651,7 +651,8 @@
     {
       "kind": "places",
       "name": "Semenggoh Wildlife Centre",
-      "summary": "A centre for orangutan rehabilitation where sightings depend on the animals’ movements."
+      "summary": "A centre for orangutan rehabilitation where sightings depend on the animals’ movements.",
+      "pos": "1.3998,110.324428"
     },
     {
       "kind": "places",
@@ -691,7 +692,8 @@
     {
       "kind": "shopping",
       "name": "Carpenter Street, Kuching",
-      "summary": "A historic commercial street with rows of shophouses and small independent businesses."
+      "summary": "A historic commercial street with rows of shophouses and small independent businesses.",
+      "pos": "1.55828,110.345896"
     },
     {
       "kind": "shopping",
@@ -702,7 +704,7 @@
       "kind": "transport",
       "name": "Kuching International Airport",
       "area": "Kuching",
-      "pos": "1.4844,110.3467",
+      "pos": "1.487083,110.341917",
       "source": "https://en.wikivoyage.org/wiki/Kuching",
       "wiki": "https://en.wikipedia.org/wiki/Kuching_International_Airport"
     },
@@ -747,7 +749,6 @@
       "kind": "transport",
       "name": "Miri International Airport",
       "area": "Miri",
-      "pos": "4.3219,113.9867",
       "source": "https://en.wikivoyage.org/wiki/Miri",
       "wiki": "https://en.wikipedia.org/wiki/Miri_Airport"
     },
@@ -755,7 +756,6 @@
       "kind": "places",
       "name": "Grand Old Lady and the Petroleum Museum",
       "area": "Miri",
-      "pos": "4.3894,113.9949",
       "source": "https://en.wikivoyage.org/wiki/Miri",
       "wiki": "https://en.wikipedia.org/wiki/Petroleum_Museum_(Malaysia)",
       "summary": "More prosaically Miri's No. 1 Oil Well , this was Shell's first oil well (the company's, that is, not just in Malaysia) and has now been declared a national monument."
@@ -781,14 +781,12 @@
       "kind": "transport",
       "name": "Pending Express Boat Jetty",
       "area": "Kuching",
-      "pos": "1.5547,110.3979",
       "source": "https://en.wikivoyage.org/wiki/Kuching"
     },
     {
       "kind": "transport",
       "name": "regional express bus terminal (or Kuching Sentral)",
       "area": "Kuching",
-      "pos": "1.4817,110.3324",
       "source": "https://en.wikivoyage.org/wiki/Kuching"
     },
     {
@@ -803,7 +801,6 @@
       "kind": "places",
       "name": "Orchid Garden",
       "area": "Kuching",
-      "pos": "1.5660,110.3479",
       "source": "https://en.wikivoyage.org/wiki/Kuching",
       "summary": "A chance to see local plant life and explore the surrounding countryside."
     },
@@ -828,7 +825,6 @@
       "kind": "activities",
       "name": "Santubong rainforest",
       "area": "Kuching",
-      "pos": "1.7434,110.3177",
       "source": "https://en.wikivoyage.org/wiki/Kuching",
       "summary": "Animals such as frogs, lizards and snakes are included."
     },
@@ -837,7 +833,6 @@
       "name": "Madam Tang's A Taste Of Sarawak",
       "area": "Kuching",
       "addr": "Lot 16, Wisma Nation Horizon, Jalan Petanak",
-      "pos": "1.5552,110.3628",
       "source": "https://en.wikivoyage.org/wiki/Kuching"
     },
     {
@@ -845,7 +840,6 @@
       "name": "Pure Fish Ball Cafe",
       "area": "Kuching",
       "addr": "214, Jl. Padungan",
-      "pos": "1.5540,110.3576",
       "source": "https://en.wikivoyage.org/wiki/Kuching"
     },
     {
@@ -885,7 +879,6 @@
       "name": "Authentic Hock King Chicken Rice",
       "area": "Kuching",
       "addr": "Lot 163, Hock King Cafetaria, 103, Lorong 7 & Jalan Ban Hock",
-      "pos": "1.5532,110.3544",
       "source": "https://en.wikivoyage.org/wiki/Kuching"
     },
     {
@@ -901,7 +894,6 @@
       "name": "Bismillah Cafe",
       "area": "Kuching",
       "addr": "Ground Floor, 19, Jalan Khoo Hun Yeang",
-      "pos": "1.5585,110.3427",
       "source": "https://en.wikivoyage.org/wiki/Kuching"
     },
     {
@@ -917,7 +909,6 @@
       "name": "Rojak Kuchei Batu Lintang",
       "area": "Kuching",
       "addr": "Jalan Batu Lintang",
-      "pos": "1.5352,110.3417",
       "source": "https://en.wikivoyage.org/wiki/Kuching"
     },
     {
@@ -925,7 +916,6 @@
       "name": "Ho Joo Coffee Shop",
       "area": "Kuching",
       "addr": "1, Jalan Batu Kawa, Bazaar Maong, Batu 3, 3rd Mile",
-      "pos": "1.5208,110.3351",
       "source": "https://en.wikivoyage.org/wiki/Kuching"
     },
     {
@@ -933,7 +923,6 @@
       "name": "Tracy's Kitchen",
       "area": "Kuching",
       "addr": "Lot. 251, Abell Road KTLD",
-      "pos": "1.5545,110.3582",
       "source": "https://en.wikivoyage.org/wiki/Kuching"
     },
     {
@@ -949,7 +938,6 @@
       "name": "Hong Kong Noodle House",
       "area": "Kuching",
       "addr": "Jln Pandungan",
-      "pos": "1.5562,110.3552",
       "source": "https://en.wikivoyage.org/wiki/Kuching"
     },
     {
@@ -965,7 +953,6 @@
       "name": "Mango Tree",
       "area": "Kuching",
       "addr": "Ground Floor, Lot 362-363, Section 47, KTLD Bukit Mata Kuching, Jalan Padungan",
-      "pos": "1.5559,110.3517",
       "source": "https://en.wikivoyage.org/wiki/Kuching"
     },
     {
@@ -1021,7 +1008,6 @@
       "name": "Alfresco",
       "area": "Kuching",
       "addr": "2, Jalan Datuk Abang Abdul Rahim",
-      "pos": "1.5529,110.3675",
       "source": "https://en.wikivoyage.org/wiki/Kuching"
     },
     {
@@ -1029,7 +1015,6 @@
       "name": "Magenta",
       "area": "Kuching",
       "addr": "The Square Tower Waterfront, Jalan Barrack",
-      "pos": "1.5602,110.3456",
       "source": "https://en.wikivoyage.org/wiki/Kuching"
     },
     {
@@ -1044,7 +1029,6 @@
       "kind": "transport",
       "name": "Sibu Bus Terminal",
       "area": "Sibu",
-      "pos": "2.3045,111.8498",
       "source": "https://en.wikivoyage.org/wiki/Sibu"
     },
     {
@@ -1052,7 +1036,6 @@
       "name": "Tan Hua Hu Temple",
       "area": "Sibu",
       "addr": "Jalan Bukit Assek",
-      "pos": "2.2877,111.8343",
       "source": "https://en.wikivoyage.org/wiki/Sibu",
       "summary": "A beautiful Chinese temple with intricate designs."
     },
@@ -1060,7 +1043,6 @@
       "kind": "places",
       "name": "Bukit Lima Nature Reserve",
       "area": "Sibu",
-      "pos": "2.2794,111.8640",
       "source": "https://en.wikivoyage.org/wiki/Sibu",
       "summary": "A chunk of swampy jungle conserved within the city limits."
     },
@@ -1068,7 +1050,6 @@
       "kind": "transport",
       "name": "Express Bus Terminal",
       "area": "Miri",
-      "pos": "4.3665,114.0072",
       "source": "https://en.wikivoyage.org/wiki/Miri"
     },
     {
@@ -1083,7 +1064,6 @@
       "kind": "places",
       "name": "Kampung Jepak",
       "area": "Bintulu",
-      "pos": "3.1586,113.0425",
       "source": "https://en.wikivoyage.org/wiki/Bintulu",
       "summary": "A traditional fishing village where majority of the inhabitants are Melanaus (Bintulu Melanaus) and Malays."
     },
@@ -1091,7 +1071,6 @@
       "kind": "places",
       "name": "Council Negri Monument",
       "area": "Bintulu",
-      "pos": "3.1730,113.0390",
       "source": "https://en.wikivoyage.org/wiki/Bintulu",
       "summary": "Bintulu is home to the first legislative assembly meeting of Sarawak."
     },
@@ -1100,7 +1079,6 @@
       "name": "Pasar Utama & Pasar Tamu Bintulu",
       "area": "Bintulu",
       "addr": "Jalan Main Bazaar",
-      "pos": "3.1706,113.0404",
       "source": "https://en.wikivoyage.org/wiki/Bintulu",
       "summary": "These markets, side by side, are the most frequently visited location in Bintulu, by rural folks and tourists."
     },
@@ -1108,7 +1086,6 @@
       "kind": "places",
       "name": "Pantai Tanjung Batu Bintulu",
       "area": "Bintulu",
-      "pos": "3.2099,113.0452",
       "source": "https://en.wikivoyage.org/wiki/Bintulu",
       "summary": "A coastal stop for a shoreline walk and views across the water."
     },
@@ -1116,7 +1093,6 @@
       "kind": "places",
       "name": "Bintulu Promenade",
       "area": "Bintulu",
-      "pos": "3.1803,113.0338",
       "source": "https://en.wikivoyage.org/wiki/Bintulu",
       "summary": "The 120-acre Bintulu Promenade is the state's longest waterfront attraction similar to the one in Kuching."
     }

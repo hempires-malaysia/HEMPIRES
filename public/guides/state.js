@@ -117,7 +117,7 @@ const toggle=nav.querySelector('button'),more=nav.querySelector('#guide-more')
       explorer.hidden=false
       explorer.innerHTML=`<div class="guide-row"><h2>Map of ${name}</h2>${source(d.mapUrl,'Open full PDF ↗')}</div>
         <a class="map-sheet" target="_blank" rel="noopener noreferrer" href="${esc(d.mapUrl)}"><img src="/guides/map-${slug}.webp" alt="Tourism Malaysia map of ${name}"></a>
-        <div class="guide-refs">Map © Tourism Malaysia · ${source(d.mapUrl,'Map & Guide'+(slug==='labuan'?' (Mandarin)':''))} · Open the PDF to zoom in.</div>`
+        <div class="guide-refs">Map © Tourism Malaysia · ${source(d.mapUrl,'Map & Guide')} · Open the PDF to zoom in.</div>`
       return
     }
     const filter=Object.hasOwn(sectionFor,key)?sectionFor[key]:null
@@ -135,12 +135,12 @@ const toggle=nav.querySelector('button'),more=nav.querySelector('#guide-more')
       <div class="by-kind">${select('All categories',Object.entries(kinds).filter(([k])=>items.some(x=>x.kind===k)))}</div>
       <div class="by-area">${select('All areas',areas.map(x=>[x,x]))}</div><output></output></div>
       <div class="stops"></div><button type="button">Show more stops</button>
-      <div class="guide-refs">Regional guide · ${source(d.sources.tourism,'Tourism Malaysia')} · Directory adapted from linked Wikivoyage contributors (${source('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA 4.0')}). ${[...new Set(items.map(x=>x.source).filter(Boolean))].map(url=>source(url,decodeURIComponent(url.split("/").pop()).replaceAll("_"," "))).join(" · ")}. Check opening hours and exact locations before visiting. ${key==='transport'?'Regional images illustrate the area.':''}</div>`
+      <div class="guide-refs">Regional guide · ${source(d.sources.tourism,'Tourism Malaysia')} · Directory adapted from linked Wikivoyage contributors (${source('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA 4.0')}). ${[...new Set(items.map(x=>x.source).filter(Boolean))].map(url=>source(url,decodeURIComponent(url.split("/").pop()).replaceAll("_"," "))).join(" · ")}. Map links without confirmed coordinates search by name and area. Check the result before travelling. Location checks © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> and Wikipedia. ${key==='transport'?'Regional images illustrate the area.':''}</div>`
     const find=q=>explorer.querySelector(q),grid=find('.stops'),next=find('button')
     function tile(x,i){
       const transit=x.kind==='transport'
       const affiliate=transit&&d.visitor.transport.find(a=>a.name===x.name)?.affiliateUrl
-      const query=encodeURIComponent(x.pos||[x.name,x.area,d.name,'Malaysia'].filter(Boolean).join(', '))
+      const query=encodeURIComponent(x.pos||[x.name,x.addr?.length<=80?x.addr:null,x.area,d.name,'Malaysia'].filter(Boolean).join(', '))
       const maps='https://www.google.com/maps/'+(transit?'dir/?api=1&destination=':'search/?api=1&query=')+query
       if(!transit){
         const read=x.wiki||x.source||d.sources.tourism

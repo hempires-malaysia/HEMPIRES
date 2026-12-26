@@ -208,7 +208,7 @@
     "guide": "https://en.wikipedia.org/wiki/Putrajaya",
     "readMore": "https://en.wikipedia.org/wiki/Putra_Mosque",
     "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Putrajaya.svg",
-    "tourism": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/putrajaya/"
+    "tourism": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MAPPUTRA_EN.pdf#page=2"
   },
   "credits": {
     "putrajaya1": {
@@ -378,7 +378,6 @@
       "name": "Taman Putra Perdana",
       "area": "Putrajaya",
       "addr": "Presint 1",
-      "pos": "2.9408,101.6976",
       "source": "https://en.wikivoyage.org/wiki/Putrajaya",
       "summary": "Pleasantly landscaped (and usually very quiet) hilltop park connecting the Shangri-La towards the Putra Perdana building, with some of the best views in town."
     },
@@ -387,7 +386,6 @@
       "name": "Taman Ekuestrian Putrajaya",
       "area": "Putrajaya",
       "addr": "Precinct 5",
-      "pos": "2.8975,101.6866",
       "source": "https://en.wikivoyage.org/wiki/Putrajaya",
       "summary": "An equestrian venue for horse riding and related activities."
     },
@@ -396,14 +394,12 @@
       "name": "Medan Selera P8",
       "area": "Putrajaya",
       "addr": "Jalan P8, Presint 8",
-      "pos": "2.9390,101.6834",
       "source": "https://en.wikivoyage.org/wiki/Putrajaya"
     },
     {
       "kind": "food",
       "name": "Taman Warisan",
       "area": "Putrajaya",
-      "pos": "2.9280,101.7004",
       "source": "https://en.wikivoyage.org/wiki/Putrajaya"
     },
     {
@@ -411,7 +407,6 @@
       "name": "Night Market",
       "area": "Putrajaya",
       "addr": "Persiaran Perdana, Presint 2",
-      "pos": "2.9263,101.6871",
       "source": "https://en.wikivoyage.org/wiki/Putrajaya"
     },
     {
@@ -419,7 +414,6 @@
       "name": "Kedai Ayamas Presint 2",
       "area": "Putrajaya",
       "addr": "A-G-R14, Tower A Bangunan Suasana PjH, Jalan Tun Abdul Razak, Presint 2",
-      "pos": "2.9263,101.6865",
       "source": "https://en.wikivoyage.org/wiki/Putrajaya"
     },
     {
@@ -427,7 +421,6 @@
       "name": "Seoul Garden",
       "area": "Putrajaya",
       "addr": "Lot P03A,Alamanda Shopping Centre, Presint 1",
-      "pos": "2.9390,101.7099",
       "source": "https://en.wikivoyage.org/wiki/Putrajaya"
     },
     {
@@ -435,7 +428,6 @@
       "name": "Balqis Restaurant - Shaftsbury",
       "area": "Putrajaya",
       "addr": "Lot G-08, Shaftsbury Avenue, Precinct 1",
-      "pos": "2.9382,101.7129",
       "source": "https://en.wikivoyage.org/wiki/Putrajaya"
     },
     {

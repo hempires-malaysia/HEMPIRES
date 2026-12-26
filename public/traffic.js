@@ -4,6 +4,7 @@
   let choice
   try{choice=localStorage.getItem(key)}catch{}
   function start(){
+    window['ga-disable-'+id]=false
     if(window.hempiresTracking)return
     window.hempiresTracking=true
     window.dataLayer=window.dataLayer||[]
@@ -35,11 +36,18 @@
       }
     }
   }
-  const open=()=>document.body.append(box)
+  const open=()=>{
+    if(location.pathname.startsWith('/explore/')){
+      box.style.cssText+=';position:static;transform:none;margin:12px auto;box-shadow:none'
+      const header=document.querySelector('.topline')
+      if(header)header.after(box)
+      else document.body.prepend(box)
+    }else document.body.append(box)
+  }
   const settings=document.createElement('button')
   settings.textContent='Analytics preferences'
   settings.style.cssText='display:block;margin:8px auto 16px;font:12px Arial,sans-serif;background:none;border:0;color:#664f43;text-decoration:underline;cursor:pointer'
-  settings.onclick=open
+  settings.onclick=()=>{open();box.scrollIntoView({block:'center'});box.querySelector('button').focus()}
   document.body.append(settings)
   if(choice==='yes')start()
   else if(choice!=='no')open()

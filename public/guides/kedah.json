@@ -565,7 +565,7 @@
     "guide": "https://en.wikipedia.org/wiki/Kedah",
     "readMore": "https://en.wikipedia.org/wiki/Bujang_Valley",
     "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Kedah.svg",
-    "tourism": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/kedah/"
+    "tourism": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_KEDAH%20M%26G%202026.pdf#page=2"
   },
   "credits": {
     "kedah5": {
@@ -623,7 +623,8 @@
       "kind": "places",
       "name": "Zahir Mosque",
       "image": "kedah5",
-      "summary": "An active place of worship. Look for the prayer hall and its distinctive roofline from the public approach."
+      "summary": "An active place of worship. Look for the prayer hall and its distinctive roofline from the public approach.",
+      "pos": "6.120083,100.365603"
     },
     {
       "kind": "activities",
@@ -643,7 +644,8 @@
     {
       "kind": "places",
       "name": "Bujang Valley Archaeological Museum",
-      "summary": "Archaeological displays and temple remains trace early trading communities in the valley."
+      "summary": "Archaeological displays and temple remains trace early trading communities in the valley.",
+      "wiki": "https://en.wikipedia.org/wiki/Bujang_Valley"
     },
     {
       "kind": "places",
@@ -674,13 +676,14 @@
       "kind": "transport",
       "name": "Sultan Abdul Halim Airport",
       "area": "Alor Setar",
-      "pos": "6.1894,100.3981",
+      "pos": "6.19444,100.40083",
       "source": "https://en.wikivoyage.org/wiki/Alor_Setar",
       "wiki": "https://en.wikipedia.org/wiki/Sultan_Abdul_Halim_Airport"
     },
     {
       "kind": "transport",
-      "name": "Kuala Kedah Jetty"
+      "name": "Kuala Kedah Jetty",
+      "pos": "6.107375,100.289922"
     },
     {
       "kind": "places",
@@ -704,7 +707,7 @@
       "kind": "transport",
       "name": "Langkawi International Airport",
       "area": "Langkawi",
-      "pos": "6.3297,99.7286",
+      "pos": "6.33333,99.73333",
       "source": "https://en.wikivoyage.org/wiki/Langkawi",
       "wiki": "https://en.wikipedia.org/wiki/Langkawi_International_Airport"
     },
@@ -744,7 +747,6 @@
       "kind": "places",
       "name": "Muzium Padi",
       "area": "Alor Setar",
-      "pos": "6.1914,100.3260",
       "source": "https://en.wikivoyage.org/wiki/Alor_Setar",
       "summary": "The main attraction within the museum is the rotating deck, showcasing a large 360-degree mural depicting the four phases from planting to harvesting."
     },
@@ -770,7 +772,6 @@
       "kind": "places",
       "name": "Telaga Tujuh Waterfalls aka Seven Wells",
       "area": "Langkawi",
-      "pos": "6.3818,99.6729",
       "source": "https://en.wikivoyage.org/wiki/Langkawi",
       "summary": "This waterfall is named after the seven natural pools along its path."
     },
@@ -787,7 +788,6 @@
       "name": "Crocodile Adventureland",
       "area": "Langkawi",
       "addr": "Jalan Datai, Mk. Ayer Hangat",
-      "pos": "6.4023,99.7123",
       "source": "https://en.wikivoyage.org/wiki/Langkawi",
       "summary": "Over 1,000 crocodiles and alligators."
     },
@@ -795,7 +795,6 @@
       "kind": "places",
       "name": "Laman Padi Rice Garden",
       "area": "Langkawi",
-      "pos": "6.2986,99.7225",
       "source": "https://en.wikivoyage.org/wiki/Langkawi",
       "summary": "Rice fields and nice landscaping."
     },
@@ -803,7 +802,6 @@
       "kind": "places",
       "name": "Taman Lagenda",
       "area": "Langkawi",
-      "pos": "6.3111,99.8545",
       "source": "https://en.wikivoyage.org/wiki/Langkawi",
       "summary": "Beautiful garden on 50 acres (20 hectares), designed based on Langkawi heritage."
     },
@@ -845,7 +843,6 @@
       "name": "Morac Adventure Park - Go-Karting",
       "area": "Langkawi",
       "addr": "Lot67, Jl Pantai Cenang",
-      "pos": "6.3164,99.7245",
       "source": "https://en.wikivoyage.org/wiki/Langkawi",
       "summary": "Morac International Karting features a 1,000-m track."
     },
@@ -853,7 +850,6 @@
       "kind": "activities",
       "name": "Golf at The Els Club Teluk Datai",
       "area": "Langkawi",
-      "pos": "6.4263,99.6859",
       "source": "https://en.wikivoyage.org/wiki/Langkawi",
       "summary": "There is a world-class, 18-hole golf course designed by Ernie Els near the Datai resort."
     },
@@ -861,7 +857,6 @@
       "kind": "activities",
       "name": "Pantai Cenang",
       "area": "Langkawi",
-      "pos": "6.2958,99.7224",
       "source": "https://en.wikivoyage.org/wiki/Langkawi",
       "summary": "A coastal stop for a shoreline walk and views across the water."
     },
@@ -885,7 +880,6 @@
       "kind": "activities",
       "name": "Tanjung Rhu",
       "area": "Langkawi",
-      "pos": "6.4575,99.8244",
       "source": "https://en.wikivoyage.org/wiki/Langkawi",
       "summary": "Northernmost tip of the island."
     },
@@ -893,7 +887,6 @@
       "kind": "activities",
       "name": "Datai Bay Beach",
       "area": "Langkawi",
-      "pos": "6.4280,99.6737",
       "source": "https://en.wikivoyage.org/wiki/Langkawi",
       "summary": "A coastal stop for a shoreline walk and views across the water."
     },
@@ -901,7 +894,6 @@
       "kind": "activities",
       "name": "Burau Bay",
       "area": "Langkawi",
-      "pos": "6.3648,99.6693",
       "source": "https://en.wikivoyage.org/wiki/Langkawi",
       "summary": "Beach lined with rocky outcrops located on the West Coast of Langkawi."
     },
@@ -917,7 +909,6 @@
       "kind": "activities",
       "name": "Pantai Pasir Tengkorak",
       "area": "Langkawi",
-      "pos": "6.4306,99.7265",
       "source": "https://en.wikivoyage.org/wiki/Langkawi",
       "summary": "A coastal stop for a shoreline walk and views across the water."
     },
@@ -926,7 +917,6 @@
       "name": "Langkawi Parade Megamall",
       "area": "Langkawi",
       "addr": "A-14-15 Pokok Asam, Kuah",
-      "pos": "6.3272,99.8384",
       "source": "https://en.wikivoyage.org/wiki/Langkawi",
       "summary": "One of the largest duty-free shopping complexes in Langkawi."
     },
@@ -942,7 +932,6 @@
       "kind": "shopping",
       "name": "Kompleks Budaya Kraf",
       "area": "Langkawi",
-      "pos": "6.4204,99.7804",
       "source": "https://en.wikivoyage.org/wiki/Langkawi",
       "summary": "Enormous handicrafts centre built in neo-Islamic style."
     },
@@ -950,7 +939,6 @@
       "kind": "food",
       "name": "Restoran Fatimah",
       "area": "Langkawi",
-      "pos": "6.3272,99.7827",
       "source": "https://en.wikivoyage.org/wiki/Langkawi"
     },
     {
@@ -965,7 +953,6 @@
       "name": "Red Tomato Restaurant and Lounge",
       "area": "Langkawi",
       "addr": "5 Casa Fina Ave",
-      "pos": "6.2866,99.7301",
       "source": "https://en.wikivoyage.org/wiki/Langkawi"
     },
     {
@@ -980,7 +967,6 @@
       "kind": "food",
       "name": "La Sal at Casa del Mar",
       "area": "Langkawi",
-      "pos": "6.2965,99.7226",
       "source": "https://en.wikivoyage.org/wiki/Langkawi"
     },
     {
@@ -988,7 +974,6 @@
       "name": "Unkaizan Japanese Restaurant",
       "area": "Langkawi",
       "addr": "Lot395 Jl Telok Baru Pantai",
-      "pos": "6.2705,99.7340",
       "source": "https://en.wikivoyage.org/wiki/Langkawi"
     }
   ],

@@ -565,7 +565,7 @@
     "guide": "https://en.wikipedia.org/wiki/Negeri_Sembilan",
     "readMore": "https://en.wikipedia.org/wiki/Seri_Menanti",
     "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Negeri_Sembilan.svg",
-    "tourism": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/negeri-sembilan/"
+    "tourism": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MAPN9_EN.pdf#page=2"
   },
   "credits": {
     "serimenanti0": {
@@ -618,7 +618,8 @@
       "kind": "places",
       "name": "Seri Menanti Royal Museum",
       "image": "serimenanti0",
-      "summary": "A former royal residence built in timber, with sweeping rooflines and raised living quarters."
+      "summary": "A former royal residence built in timber, with sweeping rooflines and raised living quarters.",
+      "wiki": "https://en.wikipedia.org/wiki/Seri_Menanti"
     },
     {
       "kind": "places",
@@ -653,7 +654,8 @@
     {
       "kind": "places",
       "name": "Gunung Angsi",
-      "summary": "An upland destination for hillside scenery and views of the surrounding landscape."
+      "summary": "An upland destination for hillside scenery and views of the surrounding landscape.",
+      "pos": "2.698589,102.048045"
     },
     {
       "kind": "places",
@@ -668,7 +670,8 @@
     {
       "kind": "places",
       "name": "Pusat Edu-Ecotourism Sungai Menyala",
-      "summary": "A green space for exploring the local landscape and observing plants and wildlife."
+      "summary": "A green space for exploring the local landscape and observing plants and wildlife.",
+      "pos": "2.494497,101.889327"
     },
     {
       "kind": "shopping",
@@ -728,7 +731,6 @@
       "kind": "places",
       "name": "Army Museum Port Dickson",
       "area": "Port Dickson",
-      "pos": "2.4965,101.8471",
       "source": "https://en.wikivoyage.org/wiki/Port_Dickson",
       "summary": "This museum is the latest attraction in Port Dickson."
     },
@@ -736,7 +738,6 @@
       "kind": "places",
       "name": "Fort Kempas",
       "area": "Port Dickson",
-      "pos": "2.4504,102.0149",
       "source": "https://en.wikivoyage.org/wiki/Port_Dickson",
       "summary": "Next his grave are the famous stone inscriptions or \"Batu Bersurat\" which depict his struggle and victory."
     },
@@ -752,7 +753,6 @@
       "kind": "places",
       "name": "Mount Tampin",
       "area": "Tampin",
-      "pos": "2.5040,102.2147",
       "source": "https://en.wikivoyage.org/wiki/Tampin",
       "summary": "An upland destination for hillside scenery and views of the surrounding landscape."
     },

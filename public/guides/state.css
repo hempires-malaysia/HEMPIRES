@@ -177,3 +177,14 @@ body.refresh.state-view{--paper:#fffaf6;--accent:#f54a05;--gutter:clamp(16px,3.6
 .compact-stops .stop .stop-actions a{padding:10px 14px}
 .directory .guide-row{flex-wrap:wrap;gap:12px}
 }
+
+@media(max-width:760px){
+ #guide-more>div{grid-template-columns:repeat(6,minmax(0,1fr))}
+ #guide-more a{grid-column:span 2}
+ #guide-more a:nth-child(4){grid-column:2/span 2}
+}
+@media(max-width:359px){
+ #guide-more>div{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #guide-more a,#guide-more a:nth-child(4){grid-column:auto}
+ #guide-more a:last-child{grid-column:1/-1}
+}

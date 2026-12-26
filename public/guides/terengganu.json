@@ -569,7 +569,7 @@
     "guide": "https://en.wikipedia.org/wiki/Terengganu",
     "readMore": "https://en.wikipedia.org/wiki/Terengganu_Inscription_Stone",
     "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Terengganu.svg",
-    "tourism": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/terengganu/"
+    "tourism": "https://storage.ebrochures.malaysia.travel/storage/idb/IDB_TERENGGANU%20M%26G%202026.pdf#page=2"
   },
   "credits": {
     "terengganu3": {
@@ -664,7 +664,8 @@
     {
       "kind": "places",
       "name": "Rantau Abang",
-      "summary": "A coastal stop for a shoreline walk and views across the water."
+      "summary": "A coastal stop for a shoreline walk and views across the water.",
+      "pos": "4.870347,103.390458"
     },
     {
       "kind": "places",
@@ -690,7 +691,7 @@
       "kind": "transport",
       "name": "Sultan Mahmud Airport",
       "area": "Kuala Terengganu",
-      "pos": "5.3825,103.1033",
+      "pos": "5.38139,103.10472",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Terengganu",
       "wiki": "https://en.wikipedia.org/wiki/Sultan_Mahmud_Airport"
     },
@@ -770,7 +771,6 @@
       "kind": "places",
       "name": "Seberang Takir",
       "area": "Kuala Terengganu",
-      "pos": "5.3462,103.1357",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Terengganu",
       "summary": "Across from the market jetty, has some interesting cottage industries ranging from keropok lekor to batik."
     },
@@ -778,7 +778,6 @@
       "kind": "places",
       "name": "Chinatown",
       "area": "Kuala Terengganu",
-      "pos": "5.3330,103.1327",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Terengganu",
       "summary": "A historic commercial street with rows of shophouses and small independent businesses."
     },
@@ -786,7 +785,6 @@
       "kind": "activities",
       "name": "Panorama Divers",
       "area": "Perhentian Islands",
-      "pos": "5.9197,102.7220",
       "source": "https://en.wikivoyage.org/wiki/Perhentian_Islands",
       "summary": "French, English, German, Spanish, Malay spoken."
     },
@@ -819,7 +817,6 @@
       "kind": "food",
       "name": "Medan Selera Food Court",
       "area": "Perhentian Islands",
-      "pos": "5.8959,102.7294",
       "source": "https://en.wikivoyage.org/wiki/Perhentian_Islands"
     },
     {

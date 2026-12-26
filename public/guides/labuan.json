@@ -476,7 +476,7 @@
     "guide": "https://en.wikipedia.org/wiki/Labuan",
     "readMore": "https://en.wikipedia.org/wiki/Labuan_War_Cemetery",
     "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Labuan.svg",
-    "tourism": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/labuan/"
+    "tourism": "https://www.jwp.gov.my/storage/article/Labuan-Map-%26-Guide.pdf#page=1"
   },
   "credits": {
     "labuan0": {
@@ -529,7 +529,9 @@
       "kind": "places",
       "name": "Labuan War Cemetery",
       "image": "labuan19",
-      "summary": "A place of remembrance where inscriptions record individual lives and dates."
+      "summary": "A place of remembrance where inscriptions record individual lives and dates.",
+      "wiki": "https://en.wikipedia.org/wiki/Labuan_War_Cemetery",
+      "pos": "5.287,115.2619"
     },
     {
       "kind": "shopping",
@@ -559,19 +561,20 @@
       "kind": "places",
       "name": "Labuan Marine Museum",
       "area": "Labuan",
-      "pos": "5.2741,115.2550",
       "source": "https://en.wikivoyage.org/wiki/Labuan",
       "summary": "Exhibits bring together objects and stories connected to the area’s heritage."
     },
     {
       "kind": "places",
       "name": "Layang-Layangan Beach",
-      "summary": "A coastal stop for a shoreline walk and views across the water."
+      "summary": "A coastal stop for a shoreline walk and views across the water.",
+      "pos": "5.334765,115.194984"
     },
     {
       "kind": "places",
       "name": "Surrender Point",
-      "summary": "A memorial marking the surrender of Japanese forces in North Borneo in 1945."
+      "summary": "A memorial marking the surrender of Japanese forces in North Borneo in 1945.",
+      "pos": "5.332418,115.192842"
     },
     {
       "kind": "places",
@@ -597,7 +600,7 @@
       "kind": "transport",
       "name": "Labuan Airport",
       "area": "Labuan",
-      "pos": "5.2980,115.2520",
+      "pos": "5.30167,115.24833",
       "source": "https://en.wikivoyage.org/wiki/Labuan",
       "wiki": "https://en.wikipedia.org/wiki/Labuan_Airport"
     },
@@ -606,14 +609,12 @@
       "name": "Labuan International Ferry Terminal",
       "area": "Labuan",
       "addr": "Bandar Labuan",
-      "pos": "5.2760,115.2421",
       "source": "https://en.wikivoyage.org/wiki/Labuan"
     },
     {
       "kind": "places",
       "name": "Bird Park",
       "area": "Labuan",
-      "pos": "5.3807,115.2474",
       "source": "https://en.wikivoyage.org/wiki/Labuan",
       "summary": "The bird park is opposite the Chimney."
     },
@@ -621,7 +622,6 @@
       "kind": "places",
       "name": "Water Village",
       "area": "Labuan",
-      "pos": "5.2829,115.2338",
       "source": "https://en.wikivoyage.org/wiki/Labuan",
       "summary": "Interesting settlement where houses, shops, and mosques are built on wooden houses on the water shore."
     },
@@ -629,7 +629,6 @@
       "kind": "places",
       "name": "Jamek An-Nur Mosque",
       "area": "Labuan",
-      "pos": "5.2835,115.2478",
       "source": "https://en.wikivoyage.org/wiki/Labuan",
       "summary": "Features grey futuristic architecture."
     },
@@ -645,7 +644,6 @@
       "kind": "places",
       "name": "Botanical Garden",
       "area": "Labuan",
-      "pos": "5.2897,115.2533",
       "source": "https://en.wikivoyage.org/wiki/Labuan",
       "summary": "Paths through landscaped planting offer a quieter stop for a walk and photographs."
     },
@@ -653,7 +651,6 @@
       "kind": "activities",
       "name": "Labuan International Golf Club",
       "area": "Labuan",
-      "pos": "5.2758,115.1696",
       "source": "https://en.wikivoyage.org/wiki/Labuan",
       "summary": "The only 18-hole golf course in Labuan that boasts a championship course designed by Ted Parslow."
     },
@@ -661,7 +658,6 @@
       "kind": "food",
       "name": "Medan Selera",
       "area": "Labuan",
-      "pos": "5.2751,115.2482",
       "source": "https://en.wikivoyage.org/wiki/Labuan"
     }
   ],
@@ -669,5 +665,5 @@
     "Ambuyat",
     "Soto Labuan"
   ],
-  "mapUrl": "https://storage.ebrochures.malaysia.travel/storage/Map_Guide_LABUAN_Mandarin.pdf#page=1"
+  "mapUrl": "https://www.jwp.gov.my/storage/article/Labuan-Map-%26-Guide.pdf#page=1"
 }

@@ -569,7 +569,7 @@
     "guide": "https://en.wikipedia.org/wiki/Selangor",
     "readMore": "https://en.wikipedia.org/wiki/Batu_Caves",
     "flag": "https://commons.wikimedia.org/wiki/File:Flag_of_Selangor.svg",
-    "tourism": "https://ebrochures.malaysia.travel/en/malaysia-travel-guide/selangor/"
+    "tourism": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MAPSELANGOR_EN.pdf#page=2"
   },
   "credits": {
     "selangor6": {
@@ -624,7 +624,6 @@
       "name": "Sultan Salahuddin Abdul Aziz Shah Mosque",
       "area": "Shah Alam",
       "addr": "Persiaran Masjid St",
-      "pos": "3.0787,101.5206",
       "source": "https://en.wikivoyage.org/wiki/Shah_Alam",
       "image": "selangor6",
       "summary": "The state mosque of Selangor and possibly the most significant tourist attraction of Shah Alam."
@@ -748,7 +747,6 @@
       "area": "Klang",
       "pos": "3.0482,101.4482",
       "source": "https://en.wikivoyage.org/wiki/Klang",
-      "wiki": "https://en.wikipedia.org/wiki/Shaw_Centrepoint",
       "summary": "Jalan Raja Hassan, in the centre of the city, Shaw Centrepoint is 10 minutes away from the main bus station."
     },
     {
@@ -825,7 +823,6 @@
       "kind": "activities",
       "name": "Firefly Park",
       "area": "Kuala Selangor",
-      "pos": "3.3626,101.3016",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Selangor",
       "summary": "Go and see the Fireflies Kelip-Kelip in Malaysian at the Firefly Park in Kampung Kuantan and Kampung Bukit Belimbing in the evening."
     },
@@ -834,7 +831,6 @@
       "name": "Subang Ria Recreational Park",
       "area": "Subang Jaya",
       "addr": "SS12",
-      "pos": "3.0820,101.5950",
       "source": "https://en.wikivoyage.org/wiki/Subang_Jaya",
       "summary": "A beautiful 30 acres (12 hectares) lake in the city."
     },
@@ -843,7 +839,6 @@
       "name": "Meena Curry House 2",
       "area": "Subang Jaya",
       "addr": "17, Jalan USJ9/3F",
-      "pos": "3.0434,101.5831",
       "source": "https://en.wikivoyage.org/wiki/Subang_Jaya"
     },
     {
@@ -866,7 +861,6 @@
       "kind": "activities",
       "name": "Lotus Five Star Kajang Complex",
       "area": "Kajang",
-      "pos": "2.9912,101.7890",
       "source": "https://en.wikivoyage.org/wiki/Kajang",
       "summary": "A cinema complex for catching local and international films."
     },
@@ -875,7 +869,6 @@
       "name": "Haji Samuri",
       "area": "Kajang",
       "addr": "Bangunan Dato' Nazir",
-      "pos": "2.9933,101.7863",
       "source": "https://en.wikivoyage.org/wiki/Kajang"
     },
     {
