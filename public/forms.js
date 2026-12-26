@@ -12,7 +12,7 @@ document.body.append(sheet)
 const close='<button type="button" class="dismiss" aria-label="Close">×</button>'
 const paths=['M3 4h18v14H9l-5 4V4M8 10h1m3 0h1m3 0h1','M2 6h6l1-3h6l1 3h6v15H2zM12 9a4 4 0 1 0 .01 0','M3 9h5l13-6v17L8 14H3zM6 14l2 7h4l-2-6']
 function select(){
- sheet.innerHTML=close+'<h2 id="formTitle">Share with HEMPIRES</h2><p>Send feedback or share a journey through Malaysia.</p>'+['Feedback','Travel Story','Advertise'].map((t,i)=>`<button class="choice" ${i===2?'disabled':`data-kind="${i?'story':'feedback'}"`}><svg width="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="${paths[i]}"/></svg><span><b>${t}</b>${['Tell us what we can improve.','Share a place, a memory and your photos.','Opening Soon'][i]}</span><strong>${i===2?'':'❯'}</strong></button>`).join('')
+ sheet.innerHTML=close+'<h2 id="formTitle">Share with HEMPIRES</h2><p>Send feedback or share a journey through Malaysia.</p>'+['Feedback','Travel Story','Advertise'].map((t,i)=>`<button class="choice" ${i===2?'disabled':`data-kind="${i?'story':'feedback'}"`}><svg width="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="${paths[i]}"/></svg><span><b>${t}</b>${['Tell us what we can improve.','Share a place, a memory and your photos.','Coming Soon'][i]}</span><strong>${i===2?'':'❯'}</strong></button>`).join('')
 }
 const privacy=document.createElement('dialog')
 privacy.className='sheet'
@@ -88,7 +88,7 @@ function form(kind){
    }
    const res=await fetch('/api/community',{method:'POST',body:data}),d=await res.json()
    if(!res.ok||!d.received)throw Error(d.error||'Please try again.')
-   discard();sheet.innerHTML=close+'<h2 id="formTitle">Thank you</h2><p>Your submission has been received for review.</p>'
+   discard();sheet.innerHTML=close+'<h2 id="formTitle">Thank you</h2><p>Your submission has been received for review.</p>'+(d.mailSent?'':'<p>Your submission is saved in HEMPIRES. Email notification is unavailable. For urgent follow-up, contact <a href="mailto:hempires.support@gmail.com">hempires.support@gmail.com</a>.</p>')
   }catch(err){status.textContent=err.message;busy=false;refresh()}
  }
  sheet.scrollTop=0

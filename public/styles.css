@@ -815,3 +815,12 @@ body.home-page .site-header > .home-visit-stats > small {
     border-top: 0;
   }
 }
+
+#searchPanel{z-index:10010;overflow-y:auto;overscroll-behavior:contain}
+#globalSearchResults .search-group h3{font-size:14px;font-weight:800;color:#ffac70;margin:18px 0 6px}
+#globalSearchResults .search-group a{display:flex;align-items:center;gap:12px;color:#fff;padding:12px 4px;border-bottom:1px solid #ffffff33;word-break:break-word}
+#globalSearchResults .search-group img{width:50px;height:50px;object-fit:contain;background:#fff;border-radius:8px}
+#globalSearchResults .search-group small{display:block;color:#ddd;margin-top:4px}
+#globalSearchResults .search-group button,.find-stops button{cursor:pointer;background:transparent;border:1px solid currentColor;border-radius:22px;padding:10px 14px;font:inherit;font-size:13px;color:#ffb37c;margin:10px 0}
+.find-stops button{color:#a83700;margin:0}
+#globalSearchResults a:hover,#globalSearchResults a:focus{background:#ffffff16}

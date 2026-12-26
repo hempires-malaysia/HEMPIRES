@@ -130,14 +130,106 @@ if(document.body&&!document.body.classList.contains("refresh"))languageRepairObs
 
 
 if(!input||!out)return;
-let timer=0,last="";
-function group(title,items,kind){if(!items?.length)return "";const translated=lang==="ms"?({Products:"Produk",Destinations:"Destinasi",Articles:"Artikel"}[kind]||title):({Products:"Products",Destinations:"Destinations",Articles:"Articles"}[kind]||title);return `<section class="search-group"><h3>${translated}</h3>${items.map(x=>{const name=kind==="Products"?(lang==="ms"?(x.title_ms||x.title):(x.title||x.title_ms)):(lang==="ms"?(x.title_ms||x.title_en):(x.title_en||x.title_ms));const href=kind==="Products"?`/shop?focusProduct=${encodeURIComponent(x.id)}`:kind==="Destinations"?`/explore?focus=destination&slug=${encodeURIComponent(x.slug)}`:`/explore?focus=article&slug=${encodeURIComponent(x.slug)}`;return `<a href="${href}"><img src="${esc(x.image_url||"")}" alt=""><span><b>${esc(name)}</b><small>${esc(x.state||(x.category==="TRAVEL"?"TRAVEL GEAR":x.category)||kind)}</small></span></a>`}).join("")}</section>`}
-input.addEventListener("input",()=>{
- clearTimeout(timer);const q=input.value.trim();if(q.length<2){out.innerHTML="";return;}
- timer=setTimeout(async()=>{if(q===last)return;last=q;out.innerHTML="<p>Searching HEMPIRES…</p>";try{const r=await fetch("/api/search?q="+encodeURIComponent(q)),d=await r.json();out.innerHTML=group("PRODUCTS",d.products,"Products")+group("DESTINATIONS",d.destinations,"Destinations")+group("TRAVEL GUIDES",d.articles,"Articles")+
-(d.travelLinks?.length?`<section class="search-group"><h3>TRAVEL BOOKING</h3>${d.travelLinks.map(x=>`<a href="/go/travel/${encodeURIComponent(x.id)}" target="_blank" rel="sponsored nofollow"><span><b>${esc(lang==="ms"?(x.label_ms||x.label_en):x.label_en)}</b><small>${esc(x.partner||x.link_type)}</small></span></a>`).join("")}</section>`:"")+
-(d.seasonalItems?.length?`<section class="search-group"><h3>SEASONAL</h3>${d.seasonalItems.map(x=>`<a href="/seasonal"><img src="${esc(x.image_url||"")}" alt=""><span><b>${esc(x.title)}</b><small>${esc(x.category)}</small></span></a>`).join("")}</section>`:"")||"<p>No results found.</p>";}catch{out.innerHTML="<p>Search is temporarily unavailable.</p>";}},220);
-});
+let timer,version=0,catalogue,controller
+const fold=t=>String(t||'').normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f]/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim()
+async function get(url,signal){
+ const r=await fetch(url,{signal})
+ if(!r.ok)throw Error('Cannot load '+url)
+ return r.json()
+}
+async function stories(){
+ const rows=[]
+ for(let offset=0;;){
+  const page=await get('/api/community?limit=20&offset='+offset)
+  for(const x of page.stories)rows.push(['Travel stories',x.title,x.place,'/explore?story='+encodeURIComponent(x.id),x.body])
+  if(!page.more||!page.stories.length)return rows
+  offset+=page.stories.length
+ }
+}
+async function loadCatalogue(){
+ const data=await Promise.allSettled([
+  get('/guide-search.json'),
+  get('/api/products').then(d=>d.products.filter(x=>x.is_active!==0).map(x=>['Products',x.title,x.subcategory||x.category,'/shop?focusProduct='+encodeURIComponent(x.id),[x.category,x.description,x.title_ms].join(' '),x.image_url])),
+  stories()
+ ])
+ return {rows:data.flatMap(x=>x.value||[]),partial:data.some(x=>x.status==='rejected')}
+}
+function render(rows,q,partial){
+ const terms=fold(q).split(' ').filter(Boolean),groups=new Map(),seen=new Set()
+ if(!terms.length){out.replaceChildren();return}
+ for(const [type,name,area,href,keywords,img] of rows){
+  if(!name||seen.has(href+'|'+name))continue
+  const label=fold(name),text=fold([type,name,area,keywords].join(' '))
+  if(!terms.every(t=>text.includes(t)))continue
+  seen.add(href+'|'+name)
+  const score=label===fold(q)?0:label.startsWith(fold(q))?1:terms.every(t=>label.includes(t))?2:3
+  if(!groups.has(type))groups.set(type,[])
+  groups.get(type).push({name,area,href,img,score})
+ }
+ const sorted=[...groups].map(([type,items])=>[type,items.sort((a,b)=>a.score-b.score)]).sort((a,b)=>a[1][0].score-b[1][0].score)
+ out.replaceChildren()
+ for(const [type,items] of sorted){
+  const section=document.createElement('section')
+  section.className='search-group'
+  section.innerHTML='<h3>'+esc(type)+' · '+items.length+'</h3>'
+  const more=document.createElement('button')
+  more.type='button'
+  let shown=0
+  function append(){
+   more.remove()
+   for(const {name,area,href,img} of items.slice(shown,shown+5)){
+    const a=document.createElement('a')
+    a.href=href
+    a.innerHTML=(img?'<img src="'+esc(img)+'" loading="lazy" alt="">':'')+'<span><b>'+esc(name)+'</b><small>'+esc(area||type)+'</small></span>'
+    section.append(a)
+   }
+   shown+=5
+   if(shown<items.length){more.textContent='Show more '+type.toLowerCase()+' ('+(items.length-shown)+')';section.append(more)}
+  }
+  more.onclick=append
+  append()
+  out.append(section)
+ }
+ if(!groups.size||partial){
+  const note=document.createElement('p')
+  note.textContent=partial?'Some results are temporarily unavailable.':'No results found.'
+  out.append(note)
+ }
+}
+input.addEventListener('input',()=>{
+ clearTimeout(timer)
+ controller?.abort()
+ const ticket=++version,q=input.value.trim()
+ if(!q){out.replaceChildren();return}
+ out.innerHTML='<p>Searching HEMPIRES…</p>'
+ timer=setTimeout(async()=>{
+  controller=new AbortController()
+  const remote=q.length<2?Promise.resolve({}):get('/api/search?q='+encodeURIComponent(q),controller.signal).catch(()=>null)
+  catalogue??=loadCatalogue()
+  const local=await catalogue
+  if(ticket!==version)return
+  if(local.partial)catalogue=null
+  render(local.rows,q,local.partial)
+  const d=await remote
+  if(ticket!==version)return
+  const other=[]
+  for(const k of ['destinations','articles'])for(const x of d?.[k]||[])other.push([k==='articles'?'Articles':'Destinations',x.title_en,x.state,'/explore?'+(k==='articles'?'article':'destination')+'='+encodeURIComponent(x.slug),x.summary_en,x.image_url])
+  for(const x of d?.travelLinks||[])other.push(['Travel booking',x.label_en,x.partner,'/go/travel/'+encodeURIComponent(x.id),x.link_type])
+  for(const x of d?.seasonalItems||[])other.push(['Seasonal',x.title,x.category,'/seasonal',x.description,x.image_url])
+  if(other.length||!d)render([...local.rows,...other],q,local.partial||!d)
+ },150)
+})
+input.addEventListener('keydown',e=>{
+ if(e.key==='Enter'&&!e.isComposing){e.preventDefault();out.querySelector('a')?.click()}
+})
+out.addEventListener('click',e=>{
+ if(e.target.closest('a'))closeSearch?.click()
+})
+document.addEventListener('hempires:search',e=>{
+ document.querySelector('.search-toggle')?.click()
+ input.value=e.detail
+ input.dispatchEvent(new Event('input'))
+})
 const searchParams=new URLSearchParams(location.search),query=searchParams.get("q"),hasTarget=searchParams.has("focusProduct")||(searchParams.has("focus")&&searchParams.has("slug"));if(query&&input&&!hasTarget){$("#searchPanel")?.classList.add("open");input.value=query;input.dispatchEvent(new Event("input"));}
 })();(()=>{
   const year=document.getElementById("year");

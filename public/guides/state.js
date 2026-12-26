@@ -34,6 +34,8 @@ export async function renderState({slug,root,request,esc,photo}){
     css.onerror=reject
     document.head.append(css)
   })
+  const brochurePages={"kualalumpur":6,"selangor":22,"putrajaya":32,"negerisembilan":42,"melaka":52,"johor":64,"perak":78,"penang":88,"kedah":100,"perlis":112,"pahang":120,"terengganu":132,"kelantan":146,"sabah":160,"sarawak":180,"labuan":196}
+  const brochure='https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page='+brochurePages[slug]
   const name=esc(d.name)
   const labels={'guide-hotels':'Accommodation',map:'Place of Interest',places:'Places of Interest'}
   const link=k=>`<a href="#${k}">${icon(k==='guide-hotels'?'accommodation':k==='places'?'pin':k)}${labels[k]||title(k)}</a>`
@@ -68,6 +70,9 @@ export async function renderState({slug,root,request,esc,photo}){
   const nav=root.querySelector('.guide-tabs')
   const detail=root.querySelector('.guide-detail')
   const kinds={architecture:'Architecture',culture:'Culture',places:'Sights',activities:'Activities',shopping:'Shopping',transport:'Transport',food:'Food'}
+  const params=new URLSearchParams(location.search)
+  let requested=params.get('stop')
+  const hotelTarget=params.get('stay')
   const directory=d.directory||[]
   const sectionFor={
     history:/museum|fort\b|memorial|heritage|historic|muzium|mausoleum|cemetery|war |perdana putra|millennium monument|kota /i,
@@ -87,7 +92,7 @@ export async function renderState({slug,root,request,esc,photo}){
     if(!mapPanel.firstElementChild){
       mapPanel.innerHTML=`<div class="guide-row"><h2>Place of Interest · ${name}</h2>${source(d.mapUrl,'Open full map ↗')}</div>
         <a class="map-sheet" target="_blank" rel="noopener noreferrer" href="${esc(d.mapUrl)}"><img src="/guides/map-${slug}.webp" alt="Tourism Malaysia map of ${name}"></a>
-        <a class="guide-infopack" href="${esc(d.mapUrl.split('#')[0])}" target="_blank" rel="noopener noreferrer" aria-label="Infopack for ${name} (PDF, opens in a new tab)">${icon('history')} Infopack <small>PDF</small><span aria-hidden="true">↗</span></a>
+        <a class="guide-infopack" href="${esc(brochure)}" target="_blank" rel="noopener noreferrer" aria-label="Tourism Malaysia Infopack for ${name} (PDF, opens in a new tab)">${icon('history')} Infopack <small>PDF</small><span aria-hidden="true">↗</span></a>
 
         <div class="map-choices" role="group" aria-label="Browse the map guide">${Object.entries(mapLabels).map(([k,v])=>`<button type="button" data-guide="${k}">${icon(k==='places'?'pin':k)}${v}</button>`).join('')}</div>
         `
@@ -167,8 +172,14 @@ export async function renderState({slug,root,request,esc,photo}){
       next.hidden=shown===hits.length
       find('output').textContent=hits.length?shown+' of '+hits.length:'No matches'
     }
+    const searchAll=document.createElement('button')
+    searchAll.type='button'
+    searchAll.textContent='Search all HEMPIRES'
+    searchAll.onclick=()=>document.dispatchEvent(new CustomEvent('hempires:search',{detail:find('input').value}))
+    find('.find-stops').append(searchAll)
     function apply(){
       const q=find('input').value.trim().toLowerCase(),area=find('.by-area select')?.value,kind=find('.by-kind select')?.value
+      searchAll.hidden=!q
       hits=items.filter(x=>(!area||x.area===area)&&(!kind||x.kind===kind)&&field(x).includes(q))
       shown=0
       grid.replaceChildren()
@@ -185,6 +196,12 @@ export async function renderState({slug,root,request,esc,photo}){
     find('input').oninput=apply
     explorer.querySelectorAll('select').forEach(el=>el.onchange=apply)
     next.onclick=append
+    if(requested&&items.some(x=>x.name===requested)){
+      find('input').value=requested
+      items.sort((a,b)=>Number(b.name===requested)-Number(a.name===requested))
+      requested=null
+      requestAnimationFrame(()=>explorer.scrollIntoView({block:'start'}))
+    }
     apply()
   }
 
@@ -253,6 +270,7 @@ export async function renderState({slug,root,request,esc,photo}){
   if(stays.length)root.querySelector('#guide-hotels .guide-list').before(bar)
   function filterHotels(){
     const filtered=stays.filter(h=>Array.from(bar.querySelectorAll('select')).every(el=>!el.value||h[el.name]===el.value))
+    if(hotelTarget)filtered.sort((a,b)=>Number(String(b.id)===hotelTarget)-Number(String(a.id)===hotelTarget))
     const times=stays.map(h=>Date.parse(h.checked))
     const date=times.length&&times.every(Number.isFinite)?Math.min(...times):null
     note.textContent=filtered.length+' of '+stays.length+' hotels'+(date?' · Rate reviews planned twice a week. Last checked on '+new Date(date).toLocaleDateString('en-GB',{timeZone:'Asia/Kuala_Lumpur',day:'numeric',month:'short',year:'numeric'})+'.':'')

@@ -6,6 +6,18 @@
     <button data-panel="credits" aria-haspopup="dialog">Image and data</button>
     <button data-panel="price" aria-haspopup="dialog">Hotel Price</button>
   </nav><p><strong>Affiliate Disclosure:</strong> We may earn a commission on qualifying purchases and bookings at no extra cost to you.</p>`
+  const social=document.createElement('div')
+  social.className='hm-social'
+  social.innerHTML='<span>Connect with us</span>'
+  for(const [name,path] of [['Instagram','M8 2h8q6 0 6 6v8q0 6-6 6H8q-6 0-6-6V8q0-6 6-6ZM12 7.6a4.4 4.4 0 1 0 .01 0M18 6h.01'],['Threads','M21 9C20 0 5-1 4 10S11 24 17 21c6-4 2-11-5-9-5 1-3 6 1 5 4-1 4-13-4-9']]){
+    const icon=document.createElement('span')
+    icon.setAttribute('role','img')
+    icon.setAttribute('aria-label',name+' · Coming soon')
+    icon.title=name+' · Coming soon'
+    icon.innerHTML='<svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="'+path+'"/></svg>'
+    social.append(icon)
+  }
+  footer.prepend(social)
   document.body.append(footer)
   const dialog=document.createElement('dialog')
   dialog.id='hm-info'

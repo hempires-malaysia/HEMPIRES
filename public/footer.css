@@ -22,3 +22,9 @@
 #hm-info select{display:block;width:100%;margin:6px 0;padding:11px;background:white;color:#211f1b;border:1px solid #ccc2b9;border-radius:10px;font-size:16px}
 #hm-info aside{display:block;position:static;transform:none;background:none;padding:0;margin:0;box-shadow:none}
 @media(max-width:400px){#hm-footer p{font-size:11px}#hm-footer button{padding-inline:6px}}
+
+.hm-social{display:flex;align-items:center;justify-content:center;gap:14px;font-weight:700;font-size:13px;padding-top:10px}
+.hm-social svg{display:block}
+.price-check{font-size:13px;color:#67554b;line-height:1.5;margin:8px 0}
+
+.price-footnote{display:block;color:#67554b;font-size:12px;line-height:1.4;margin:8px 0}
