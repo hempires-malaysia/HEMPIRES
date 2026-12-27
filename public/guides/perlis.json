@@ -717,6 +717,56 @@
       "source": "https://my.trip.com/hotels/homestays/city/my/padang-besar.html",
       "checked": "2026-12-27T01:18:47.880Z",
       "propertyType": "Homestay"
+    },
+    {
+      "id": "112369605",
+      "name": "Garden Inns Motel",
+      "location": "Seriab",
+      "address": "14 Jalan Kangar Jaya 7, 01000, Seriab, Perlis",
+      "stars": 0,
+      "rating": 8.3,
+      "reviews": null,
+      "priceMYR": 122,
+      "tier": "Unrated",
+      "segment": "RM100–199",
+      "image": "https://ak-d.tripcdn.com/images/0220i12000c1bduncAC0A_R_960_660_R5_D.jpg",
+      "url": "https://my.trip.com/hotels/seriab-hotel-detail-112369605/garden-inns-motel/",
+      "affiliateUrl": "https://my.trip.com/hotels/seriab-hotel-detail-112369605/garden-inns-motel/?Allianceid=11811934&SID=338953007&trip_sub1=explore&trip_sub3=D22734826",
+      "source": "https://my.trip.com/hotels/list?cityId=66&provinceId=11119&countryId=2&cityName=Perlis&optionId=66&checkin=2027-02-20&checkout=2027-02-21&crn=1&adult=2&curr=MYR",
+      "checked": "2026-12-27T05:04:23.755Z",
+      "propertyType": "Motel",
+      "rateSample": {
+        "checkIn": "2027-02-20",
+        "checkOut": "2027-02-21",
+        "adults": 2,
+        "rooms": 1,
+        "totalMYR": 132
+      }
+    },
+    {
+      "id": "136455883",
+      "name": "Gua Kelam Chalet",
+      "location": "Kaki Bukit",
+      "address": "368, Belakang Sekolah Cina, Kaki Bukit, 02200 Kaki Bukit, Perlis",
+      "stars": 0,
+      "rating": null,
+      "reviews": null,
+      "priceMYR": 133,
+      "tier": "Unrated",
+      "segment": "RM100–199",
+      "image": "https://ak-d.tripcdn.com/images/1mc1o12000ut6o7dg5AEF_R_960_660_R5_D.jpg",
+      "url": "https://my.trip.com/hotels/kaki-bukit-hotel-detail-136455883//",
+      "affiliateUrl": "https://my.trip.com/hotels/kaki-bukit-hotel-detail-136455883//?Allianceid=11811934&SID=338953007&trip_sub1=explore&trip_sub3=D22734826",
+      "source": "https://my.trip.com/hotels/list?cityId=66&provinceId=11119&countryId=2&cityName=Perlis&optionId=66&checkin=2027-02-20&checkout=2027-02-21&crn=1&adult=2&curr=MYR",
+      "checked": "2026-12-27T05:04:24.321Z",
+      "propertyType": "Chalet",
+      "rateSample": {
+        "checkIn": "2027-02-20",
+        "checkOut": "2027-02-21",
+        "adults": 2,
+        "rooms": 1,
+        "totalMYR": 144
+      }
     }
   ],
   "stories": [],
