@@ -1522,7 +1522,7 @@
       "addr": "182 Magazine Road",
       "pos": "5.4133,100.3313",
       "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
-      "summary": "Next to Komtar and Prangin Mall."
+      "summary": "A shopping mall near Komtar and Prangin Mall in George Town."
     },
     {
       "kind": "shopping",
@@ -1634,63 +1634,72 @@
       "area": "George Town",
       "addr": "On Lebuh Dickens. (Dickens Street)(Near the junction of Penang Road)",
       "pos": "5.4190,100.3308",
-      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
+      "summary": "A vegetarian dining spot in George Town at On Lebuh Dickens. (Dickens Street)(Near the junction of Penang Road)."
     },
     {
       "kind": "food",
       "name": "Sri Wangi Selera Ibunda",
       "area": "George Town",
       "addr": "98 Jalan Mutri",
-      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
+      "summary": "A local food stop in George Town at 98 Jalan Mutri."
     },
     {
       "kind": "food",
       "name": "Red Garden Cafe",
       "area": "George Town",
       "addr": "20, Lebuh Leith",
-      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
+      "summary": "A café for a break between stops in George Town at 20, Lebuh Leith."
     },
     {
       "kind": "food",
       "name": "New World Park Food City",
       "area": "George Town",
       "addr": "1, Jalan Burma",
-      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
+      "summary": "A selection of food stalls in George Town at 1, Jalan Burma."
     },
     {
       "kind": "food",
       "name": "Ban Heang",
       "area": "George Town",
       "addr": "245 & 247 Jalan Penang",
-      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
+      "summary": "A shop for Penang pastries in George Town at 245 & 247 Jalan Penang."
     },
     {
       "kind": "food",
       "name": "Chill night restaurant",
       "area": "George Town",
       "addr": "76-66, Lebuh Kimberley",
-      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
+      "summary": "A restaurant in George Town at 76-66, Lebuh Kimberley."
     },
     {
       "kind": "food",
       "name": "Krsna Restaurant",
       "area": "George Town",
       "pos": "5.4175,100.3390",
-      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
+      "summary": "A restaurant in George Town."
     },
     {
       "kind": "food",
       "name": "Kapitan's",
       "area": "George Town",
       "addr": "93 Lebuh Chulia",
-      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
+      "summary": "A local food stop in George Town at 93 Lebuh Chulia."
     },
     {
       "kind": "food",
       "name": "Woodlands Vegetarian Restaurant",
       "area": "George Town",
       "addr": "60, Lebuh Penang",
-      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
+      "summary": "A vegetarian dining spot in George Town at 60, Lebuh Penang."
     },
     {
       "kind": "food",
@@ -1698,14 +1707,16 @@
       "area": "George Town",
       "addr": "45 Lebuh Cintra",
       "pos": "5.4177,100.3335",
-      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
+      "summary": "A local food stop in George Town at 45 Lebuh Cintra."
     },
     {
       "kind": "food",
       "name": "No Eyed Deer Restaurant",
       "area": "George Town",
       "addr": "98-1-26 Prima Tanjung, Jalan Fettes 11200 Tanjung Tokong",
-      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
+      "summary": "A restaurant in George Town at 98-1-26 Prima Tanjung, Jalan Fettes 11200 Tanjung Tokong."
     },
     {
       "kind": "food",
@@ -1713,7 +1724,8 @@
       "area": "George Town",
       "addr": "62 Jalan Macalister",
       "pos": "5.4150,100.3271",
-      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
+      "summary": "A restaurant in George Town at 62 Jalan Macalister."
     },
     {
       "kind": "food",
@@ -1721,14 +1733,16 @@
       "area": "George Town",
       "addr": "18, Lebuh Carnarvon",
       "pos": "5.4174,100.3360",
-      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
+      "summary": "A restaurant in George Town at 18, Lebuh Carnarvon."
     },
     {
       "kind": "food",
       "name": "Lagenda House & Cafe",
       "area": "George Town",
       "addr": "2, Lebuh Carnarvon",
-      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
+      "summary": "A café for a break between stops in George Town at 2, Lebuh Carnarvon."
     },
     {
       "kind": "food",
@@ -1736,21 +1750,24 @@
       "area": "George Town",
       "addr": "104, Jln Masjid Kapitan Keling",
       "pos": "5.4162,100.3373",
-      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
+      "summary": "A restaurant in George Town at 104, Jln Masjid Kapitan Keling."
     },
     {
       "kind": "food",
       "name": "Bibik's Kitchen Nyonya Cuisine",
       "area": "George Town",
       "addr": "73, Jalan Sri Bahari",
-      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
+      "summary": "A Peranakan restaurant in George Town at 73, Jalan Sri Bahari."
     },
     {
       "kind": "food",
       "name": "Junk Cafe",
       "area": "George Town",
       "addr": "1, Jalan Pintal Tali",
-      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
+      "summary": "A café for a break between stops in George Town at 1, Jalan Pintal Tali."
     },
     {
       "kind": "food",
@@ -1758,35 +1775,40 @@
       "area": "George Town",
       "addr": "42, Jalan Nagor",
       "pos": "5.4210,100.3259",
-      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
+      "summary": "A vegetarian dining spot in George Town at 42, Jalan Nagor."
     },
     {
       "kind": "food",
       "name": "Seoul Garden Korean Restaurant",
       "area": "George Town",
       "addr": "Sunrise Tower, 1st Floor, 190-192 Gurney Drive",
-      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
+      "summary": "A restaurant in George Town at Sunrise Tower, 1st Floor, 190-192 Gurney Drive."
     },
     {
       "kind": "food",
       "name": "Putien @ Gurney Paragon",
       "area": "George Town",
       "addr": "Gurney Dr, MY Level 6, 16-18 Gurney Paragon Mall",
-      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
+      "summary": "A local food stop in George Town at Gurney Dr, MY Level 6, 16-18 Gurney Paragon Mall."
     },
     {
       "kind": "food",
       "name": "The Loft - Love Lane",
       "area": "George Town",
       "addr": "57, Love Ln",
-      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
+      "summary": "A local food stop in George Town at 57, Love Ln."
     },
     {
       "kind": "food",
       "name": "Starview Restaurant",
       "area": "George Town",
       "addr": "341, Jalan Dato Keramat",
-      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
+      "summary": "A restaurant in George Town at 341, Jalan Dato Keramat."
     },
     {
       "kind": "food",
@@ -1794,7 +1816,8 @@
       "area": "George Town",
       "addr": "8, Jalan Perusahaan Jelutong 2, Fortune Park",
       "pos": "5.3952,100.3237",
-      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
+      "summary": "A local food stop in George Town at 8, Jalan Perusahaan Jelutong 2, Fortune Park."
     },
     {
       "kind": "food",
@@ -1802,7 +1825,8 @@
       "area": "George Town",
       "addr": "The Warehouse @ Hin Bus Depot 125, Jalan Timah, 10150, Georgetown, Penang, Malaysia",
       "pos": "5.4121,100.3275",
-      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)"
+      "source": "https://en.wikivoyage.org/wiki/George_Town_(Malaysia)",
+      "summary": "A restaurant in George Town."
     },
     {
       "kind": "places",
@@ -1874,7 +1898,8 @@
       "name": "Marco Polo",
       "area": "Batu Ferringhi",
       "addr": "Jalan Batu Ferringhi",
-      "source": "https://en.wikivoyage.org/wiki/Batu_Ferringhi"
+      "source": "https://en.wikivoyage.org/wiki/Batu_Ferringhi",
+      "summary": "A local food stop in Batu Ferringhi at Jalan Batu Ferringhi."
     },
     {
       "kind": "transport",
@@ -1945,7 +1970,8 @@
       "name": "Nan Guang Kopitiam",
       "area": "Balik Pulau",
       "addr": "67 Jl Balik Pulau",
-      "source": "https://en.wikivoyage.org/wiki/Balik_Pulau"
+      "source": "https://en.wikivoyage.org/wiki/Balik_Pulau",
+      "summary": "A café for a break between stops in Balik Pulau at 67 Jl Balik Pulau."
     },
     {
       "kind": "transport",
@@ -2142,23 +2168,38 @@
     "food": [
       {
         "name": "Char Kuay Teow",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=98"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=98",
+        "summary": "Flat rice noodles stir-fried over high heat.",
+        "detail": "Look for lightly charred edges and crisp bean sprouts.",
+        "dish": true
       },
       {
         "name": "Assam Laksa",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=98"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=98",
+        "summary": "A sour fish broth served with thick rice noodles.",
+        "detail": "Tamarind gives the broth its sharp flavour, balanced by fresh herbs.",
+        "dish": true
       },
       {
         "name": "Nasi Kandar",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=98"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=98",
+        "summary": "Rice served with a choice of curries and side dishes.",
+        "detail": "Ask for kuah campur to try a mixture of curry gravies.",
+        "dish": true
       },
       {
         "name": "Hokkien Mee",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=98"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=98",
+        "summary": "Penang’s version features noodles in a prawn broth.",
+        "detail": "It differs from the dark fried noodles sold under the same name in Kuala Lumpur.",
+        "dish": true
       },
       {
         "name": "Pasembor",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=98"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=98",
+        "summary": "A mixed salad of fritters and vegetables with a sweet, spicy sauce.",
+        "detail": "Choose the fritters before they are cut up and dressed.",
+        "dish": true
       }
     ]
   }

@@ -972,7 +972,8 @@
       "source": "https://en.wikivoyage.org/wiki/Malacca",
       "wiki": "https://en.wikipedia.org/wiki/A_Famosa",
       "image": "spot2f23f7626f42",
-      "summary": "The surviving gateway of the Portuguese A Famosa fortress at the foot of St Paul’s Hill."
+      "summary": "The surviving gateway of the Portuguese A Famosa fortress at the foot of St Paul’s Hill.",
+      "detail": "The Portuguese built the fort after taking Melaka in 1511. From the gate, the climb up St Paul’s Hill leads to the ruins of the church."
     },
     {
       "kind": "places",
@@ -982,7 +983,7 @@
       "source": "https://en.wikivoyage.org/wiki/Malacca",
       "wiki": "https://en.wikipedia.org/wiki/Poh_San_Teng_Temple",
       "image": "spot9fb60b4b4ed6",
-      "summary": "This temple is at the foot of Bukit China and next to the King's Well, was founded in 1795 by Kapitan China Chua Su Cheong as a graveyard temple."
+      "summary": "A temple at the foot of Bukit China beside the historic King’s Well."
     },
     {
       "kind": "places",
@@ -1001,12 +1002,14 @@
       "addr": "Jalan Gereja",
       "pos": "2.1941,102.2493",
       "source": "https://en.wikivoyage.org/wiki/Malacca",
-      "summary": "It is a reproduction of the former Stadhuis (town hall) of the Frisian town of Hoorn in the Netherlands which existed from 1420 until 1796."
+      "summary": "The red Dutch town hall on Melaka’s Dutch Square, now part of a museum complex.",
+      "detail": "The Dutch built the Stadthuys as a residence for their governors. Its red façade faces the square, with Christ Church beside it."
     },
     {
       "kind": "shopping",
       "name": "Jonker Street",
-      "summary": "Historic shophouses, antiques and food stalls line this street in Melaka’s old town."
+      "summary": "Historic shophouses, antiques and food stalls line this street in Melaka’s old town.",
+      "detail": "The street is also called Jalan Hang Jebat. Cross the river from Dutch Square to reach the old shophouse district."
     },
     {
       "kind": "shopping",
@@ -1038,7 +1041,8 @@
       "pos": "2.1975,102.2470",
       "source": "https://en.wikivoyage.org/wiki/Malacca",
       "wiki": "https://en.wikipedia.org/wiki/Cheng_Hoon_Teng",
-      "summary": "Oldest Chinese temple in Malaysia and has an inscription dating 1685 commemorating the deeds of by Kapitan China Li Wei King."
+      "summary": "A historic Chinese temple known for its carved woodwork and ornate roof decorations.",
+      "detail": "Look up at the ridge of the roof for colourful figures. The temple is on Jalan Tokong, near other places of worship in the historic centre."
     },
     {
       "kind": "places",
@@ -1047,7 +1051,8 @@
       "pos": "2.1943,102.2493",
       "source": "https://en.wikivoyage.org/wiki/Malacca",
       "wiki": "https://en.wikipedia.org/wiki/Christ_Church_(Melaka)",
-      "summary": "his church was built between 1741 and 1753."
+      "summary": "A red brick church built between 1741 and 1753 on Dutch Square.",
+      "detail": "The church stands next to the Stadthuys. Look for the large white cross and lettering on the red façade facing the square."
     },
     {
       "kind": "places",
@@ -1066,7 +1071,8 @@
       "pos": "2.1926,102.2504",
       "source": "https://en.wikivoyage.org/wiki/Malacca",
       "wiki": "https://en.wikipedia.org/wiki/Church_of_Saint_Paul,_Malacca",
-      "summary": "It was built in 1521, by the Portuguese."
+      "summary": "The ruins of a Portuguese church built in 1521 stand on St Paul’s Hill.",
+      "detail": "The hilltop site overlooks the historic centre. Look for the inscribed stone slabs along the walls of the roofless church."
     },
     {
       "kind": "places",
@@ -1076,7 +1082,8 @@
       "pos": "2.1960,102.2457",
       "source": "https://en.wikivoyage.org/wiki/Malacca",
       "wiki": "https://en.wikipedia.org/wiki/Baba_Nyonya_Heritage_Museum",
-      "summary": "Exhibits bring together objects and stories connected to the area’s heritage."
+      "summary": "A Peranakan family home where furnished rooms offer a glimpse of domestic life in historic Melaka.",
+      "detail": "On Jalan Tun Tan Cheng Lock, the house offers a chance to compare formal reception rooms with spaces used by the family."
     },
     {
       "kind": "places",
@@ -1086,7 +1093,7 @@
       "pos": "2.1917,102.2499",
       "source": "https://en.wikivoyage.org/wiki/Malacca",
       "wiki": "https://en.wikipedia.org/wiki/Malay_and_Islamic_World_Museum",
-      "summary": "Only a few panels are translated in English."
+      "summary": "A museum exploring Malay traditions and the influence of Islam across the region."
     },
     {
       "kind": "places",
@@ -1096,7 +1103,8 @@
       "pos": "2.1919,102.2466",
       "source": "https://en.wikivoyage.org/wiki/Malacca",
       "wiki": "https://en.wikipedia.org/wiki/Maritime_Museum_(Malaysia)",
-      "summary": "The main historical exhibits are hosted inside a replica of the Flor de la Mar, a 16th-century Portuguese ship."
+      "summary": "The main historical exhibits are hosted inside a replica of the Flor de la Mar, a 16th-century Portuguese ship.",
+      "detail": "The ship-shaped gallery recalls the Portuguese vessel that sank on its return journey from Melaka. Look for displays on trade through the Straits of Malacca."
     },
     {
       "kind": "places",
@@ -1154,7 +1162,8 @@
       "addr": "8 Jalan Pulau Melaka",
       "source": "https://en.wikivoyage.org/wiki/Malacca",
       "wiki": "https://en.wikipedia.org/wiki/Melaka_Straits_Mosque",
-      "summary": "A mosque built on the man-made island, Pulau Melaka, just off the coast the city."
+      "summary": "A waterfront mosque on Pulau Melaka that appears to float at high tide.",
+      "detail": "When the tide rises, water covers the base of the structure. The shoreline gives a better view of this effect than the entrance."
     },
     {
       "kind": "places",
@@ -1182,7 +1191,7 @@
       "pos": "2.1886,102.2500",
       "source": "https://en.wikivoyage.org/wiki/Malacca",
       "wiki": "https://en.wikipedia.org/wiki/Mahkota_Parade",
-      "summary": "Anchor tenants are Parkson Grand Departmental Store and Giant Supermarket."
+      "summary": "A shopping mall in Bandar Hilir with shops, dining and entertainment."
     },
     {
       "kind": "food",
@@ -1190,7 +1199,9 @@
       "area": "Malacca",
       "pos": "2.1834,102.2664",
       "source": "https://en.wikivoyage.org/wiki/Malacca",
-      "wiki": "https://en.wikipedia.org/wiki/Portuguese_Settlement,_Malacca"
+      "wiki": "https://en.wikipedia.org/wiki/Portuguese_Settlement,_Malacca",
+      "summary": "A waterfront neighbourhood in Ujong Pasir known for Portuguese Eurasian cooking.",
+      "detail": "Look for Eurasian dishes such as curry debal. Ask how spicy the dish is before ordering a portion to share."
     },
     {
       "kind": "places",
@@ -1255,7 +1266,7 @@
       "pos": "2.2807,102.3010",
       "source": "https://en.wikivoyage.org/wiki/Ayer_Keroh",
       "wiki": "https://en.wikipedia.org/wiki/Mini_Malaysia_and_ASEAN_Cultural_Park",
-      "summary": "It is along the main road from the Ayer Keroh toll plaza to Melaka town, about 1 km from Melaka Zoo between the Zoo and toll plaza."
+      "summary": "A collection of traditional houses showcasing regional building styles in Ayer Keroh."
     },
     {
       "kind": "activities",
@@ -1468,35 +1479,40 @@
       "kind": "food",
       "name": "Jalan Kee Ann",
       "area": "Malacca",
-      "source": "https://en.wikivoyage.org/wiki/Malacca"
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "summary": "A street in Melaka’s old town where visitors can explore local food shops."
     },
     {
       "kind": "food",
       "name": "Ee Ji Ban Chicken Rice Ball",
       "area": "Malacca",
       "addr": "275, Jalan Melaka Raya 3",
-      "source": "https://en.wikivoyage.org/wiki/Malacca"
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "summary": "A restaurant specialising in chicken rice in Malacca at 275, Jalan Melaka Raya 3."
     },
     {
       "kind": "food",
       "name": "My Chicken Rice",
       "area": "Malacca",
       "addr": "47A Jalan Hang Jebat",
-      "source": "https://en.wikivoyage.org/wiki/Malacca"
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "summary": "A restaurant specialising in chicken rice in Malacca at 47A Jalan Hang Jebat."
     },
     {
       "kind": "food",
       "name": "Hing Loong Taiwanese Noodle",
       "area": "Malacca",
       "addr": "11-J, Jalan Bachang",
-      "source": "https://en.wikivoyage.org/wiki/Malacca"
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "summary": "A noodle spot in Malacca at 11-J, Jalan Bachang."
     },
     {
       "kind": "food",
       "name": "Tengkera Mee Soup",
       "area": "Malacca",
       "addr": "Jl Tengkera",
-      "source": "https://en.wikivoyage.org/wiki/Malacca"
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "summary": "A noodle spot in Malacca at Jl Tengkera."
     },
     {
       "kind": "food",
@@ -1504,7 +1520,8 @@
       "area": "Malacca",
       "addr": "56 & 58, Jalan Laksmana 4",
       "pos": "2.1952,102.2436",
-      "source": "https://en.wikivoyage.org/wiki/Malacca"
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "summary": "A Melaka restaurant known for tandoori chicken and freshly baked naan."
     },
     {
       "kind": "food",
@@ -1512,7 +1529,8 @@
       "area": "Malacca",
       "addr": "No 2 Jalan Temenggong",
       "source": "https://en.wikivoyage.org/wiki/Malacca",
-      "pos": "2.1959,102.2514"
+      "pos": "2.1959,102.2514",
+      "summary": "An Indian restaurant on Jalan Temenggong in Melaka."
     },
     {
       "kind": "food",
@@ -1520,7 +1538,8 @@
       "area": "Malacca",
       "addr": "No. 89, Jalan Tun Tan Cheng Lock, Taman Kota Laksamana",
       "pos": "2.1958,102.2459",
-      "source": "https://en.wikivoyage.org/wiki/Malacca"
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "summary": "A café in a heritage shophouse in Melaka’s old town."
     },
     {
       "kind": "food",
@@ -1528,14 +1547,16 @@
       "area": "Malacca",
       "addr": "310, Jln Parameswara, Kampung Bandar Hilir",
       "pos": "2.1887,102.2618",
-      "source": "https://en.wikivoyage.org/wiki/Malacca"
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "summary": "A Peranakan dining stop in Bandar Hilir, Melaka."
     },
     {
       "kind": "food",
       "name": "LVC Vege Restaurant",
       "area": "Malacca",
       "addr": "79, 81, 83, 85, 87, Jalan KSB 14, Taman Kota Syahbandar",
-      "source": "https://en.wikivoyage.org/wiki/Malacca"
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "summary": "A vegetarian dining spot in Malacca at 79, 81, 83, 85, 87, Jalan KSB 14, Taman Kota Syahbandar."
     },
     {
       "kind": "food",
@@ -1543,7 +1564,8 @@
       "area": "Malacca",
       "addr": "123, Jalan Melaka Raya",
       "pos": "2.1888,102.2545",
-      "source": "https://en.wikivoyage.org/wiki/Malacca"
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "summary": "A Peranakan restaurant in Malacca at 123, Jalan Melaka Raya."
     },
     {
       "kind": "food",
@@ -1551,14 +1573,16 @@
       "area": "Malacca",
       "addr": "1516, Batang Tiga, Tanjung Kling",
       "pos": "2.2194,102.1849",
-      "source": "https://en.wikivoyage.org/wiki/Malacca"
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "summary": "A seaside dining stop in Tanjung Kling, Melaka."
     },
     {
       "kind": "food",
       "name": "Restaurant New Lagoon",
       "area": "Malacca",
       "addr": "2, Jalan KPKS 3, Kompleks Perniagaan Kota Syahbandar",
-      "source": "https://en.wikivoyage.org/wiki/Malacca"
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "summary": "A restaurant in Malacca at 2, Jalan KPKS 3, Kompleks Perniagaan Kota Syahbandar."
     },
     {
       "kind": "food",
@@ -1566,7 +1590,8 @@
       "area": "Malacca",
       "addr": "Mahkota Parade Lot G04, Ground Floor, Jln Merdeka",
       "pos": "2.1890,102.2505",
-      "source": "https://en.wikivoyage.org/wiki/Malacca"
+      "source": "https://en.wikivoyage.org/wiki/Malacca",
+      "summary": "A grill restaurant in Malacca at Mahkota Parade Lot G04, Ground Floor, Jln Merdeka."
     },
     {
       "kind": "places",
@@ -1644,21 +1669,24 @@
       "name": "Ayer Keroh Food Court",
       "area": "Ayer Keroh",
       "addr": "Lebuh Ayer Keroh",
-      "source": "https://en.wikivoyage.org/wiki/Ayer_Keroh"
+      "source": "https://en.wikivoyage.org/wiki/Ayer_Keroh",
+      "summary": "A selection of food stalls in Ayer Keroh at Lebuh Ayer Keroh."
     },
     {
       "kind": "food",
       "name": "KFC Ayer Keroh (Drive-Through)",
       "area": "Ayer Keroh",
       "addr": "Lebuh Ayer Keroh",
-      "source": "https://en.wikivoyage.org/wiki/Ayer_Keroh"
+      "source": "https://en.wikivoyage.org/wiki/Ayer_Keroh",
+      "summary": "A quick stop for fried chicken in Ayer Keroh at Lebuh Ayer Keroh."
     },
     {
       "kind": "food",
       "name": "Pizza Hut Ayer Keroh",
       "area": "Ayer Keroh",
       "addr": "Lebuh Ayer Keroh",
-      "source": "https://en.wikivoyage.org/wiki/Ayer_Keroh"
+      "source": "https://en.wikivoyage.org/wiki/Ayer_Keroh",
+      "summary": "A pizza restaurant in Ayer Keroh at Lebuh Ayer Keroh."
     },
     {
       "kind": "places",
@@ -1792,23 +1820,38 @@
     "food": [
       {
         "name": "Satay Celup",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=62"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=62",
+        "summary": "Skewers dipped into a bubbling pot of spiced peanut sauce.",
+        "detail": "Choose skewers from the counter and check how each one is priced.",
+        "dish": true
       },
       {
         "name": "Chicken Rice Balls",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=62"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=62",
+        "summary": "Melaka’s version of chicken rice, shaped into small balls.",
+        "detail": "The compact rice portions are often paired with poached chicken and chilli sauce.",
+        "dish": true
       },
       {
         "name": "Nyonya food",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=62"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=62",
+        "summary": "Peranakan cooking that brings together Chinese techniques and Malay ingredients.",
+        "detail": "Look for ayam pongteh, tangy fish dishes and colourful kuih.",
+        "dish": true
       },
       {
         "name": "Portuguese food",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=62"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=62",
+        "summary": "Melaka’s Portuguese Eurasian cooking includes spicy curries and seafood.",
+        "detail": "The Portuguese Settlement in Ujong Pasir is a useful starting point.",
+        "dish": true
       },
       {
         "name": "Seafood",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=62"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=62",
+        "summary": "Local restaurants serving fish, shellfish and other seafood.",
+        "detail": "Ask which dishes are priced by weight and confirm the total before ordering.",
+        "dish": true
       }
     ]
   }

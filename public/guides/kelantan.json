@@ -1110,7 +1110,7 @@
       "area": "Tumpat",
       "pos": "6.1780,102.1884",
       "source": "https://en.wikivoyage.org/wiki/Tumpat",
-      "summary": "Dragon boat & Standing Buddha),"
+      "summary": "A Buddhist temple known for its dragon boat structure and standing Buddha."
     },
     {
       "kind": "places",
@@ -1153,7 +1153,8 @@
     {
       "kind": "food",
       "name": "Pasar Siti Khadijah Food Court",
-      "area": "Kota Bharu"
+      "area": "Kota Bharu",
+      "summary": "A selection of food stalls in Kota Bharu."
     }
   ],
   "tastes": [
@@ -1202,37 +1203,58 @@
       },
       {
         "name": "Tok Guru Bazaar",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=157"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=157",
+        "summary": "A Kota Bharu bazaar for browsing clothing and textiles.",
+        "detail": "Compare fabric lengths and prices across stalls before choosing a piece."
       },
       {
         "name": "Tengku Anis Bazaar",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=157"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=157",
+        "summary": "A shopping stop for textiles and local goods in Kota Bharu.",
+        "detail": "Look for differences in fabric, weave and print across the stalls."
       },
       {
         "name": "Wakaf Che Yeh Night Market",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=157"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=157",
+        "summary": "An evening market in Kelantan selling clothing, accessories and snacks.",
+        "detail": "Check which stalls are trading on the night of your visit."
       }
     ],
     "food": [
       {
         "name": "Ayam Percik",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=157"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=157",
+        "summary": "Grilled chicken basted with a spiced coconut sauce.",
+        "detail": "Look for the caramelised edges where the sauce meets the grill.",
+        "dish": true
       },
       {
         "name": "Nasi Kerabu",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=157"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=157",
+        "summary": "Herb rice served with fresh vegetables and savoury accompaniments.",
+        "detail": "Some versions use butterfly pea flowers to colour the rice blue.",
+        "dish": true
       },
       {
         "name": "Nasi Dagang",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=157"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=157",
+        "summary": "Rice steamed with coconut milk and often served with fish curry.",
+        "detail": "Try it with pickled vegetables for a contrast to the creamy rice.",
+        "dish": true
       },
       {
         "name": "Budu",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=157"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=157",
+        "summary": "A fermented fish condiment from the east coast.",
+        "detail": "A little goes a long way with lime, chillies and raw vegetables.",
+        "dish": true
       },
       {
         "name": "Serunding",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=157"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=157",
+        "summary": "Finely shredded meat or fish cooked with spices until dry.",
+        "detail": "Try it alongside rice cakes or as a filling in savoury snacks.",
+        "dish": true
       }
     ]
   }

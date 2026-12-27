@@ -1098,7 +1098,8 @@
     {
       "kind": "food",
       "name": "Pasar Besar Seremban Food Court",
-      "area": "Seremban"
+      "area": "Seremban",
+      "summary": "A selection of food stalls in Seremban."
     }
   ],
   "tastes": [
@@ -1177,23 +1178,38 @@
     "food": [
       {
         "name": "Masak Lemak Cili Api",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=50"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=50",
+        "summary": "A coconut milk dish with turmeric and fiery bird’s eye chillies.",
+        "detail": "Look for versions made with smoked meat, fish or vegetables.",
+        "dish": true
       },
       {
         "name": "Apam Johol",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=50"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=50",
+        "summary": "A steamed cake from Johol wrapped in leaves.",
+        "detail": "The wrapper gives the soft brown cake a distinctive aroma.",
+        "dish": true
       },
       {
         "name": "Lemang",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=50"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=50",
+        "summary": "Glutinous rice cooked with coconut milk in bamboo.",
+        "detail": "Slices of lemang are often paired with rendang or serunding.",
+        "dish": true
       },
       {
         "name": "Satay Tulang Jelebu",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=50"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=50",
+        "summary": "A Jelebu speciality of grilled chicken pieces on the bone.",
+        "detail": "Unlike boneless satay, the small pieces are eaten around the bone.",
+        "dish": true
       },
       {
         "name": "Nasi Ulam",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=50"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=50",
+        "summary": "Rice tossed with finely sliced fresh herbs.",
+        "detail": "The mix of aromatic leaves varies from kitchen to kitchen.",
+        "dish": true
       }
     ]
   }

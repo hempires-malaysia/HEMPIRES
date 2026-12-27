@@ -791,7 +791,8 @@
       "kind": "food",
       "name": "Medan Selera",
       "area": "Labuan",
-      "source": "https://en.wikivoyage.org/wiki/Labuan"
+      "source": "https://en.wikivoyage.org/wiki/Labuan",
+      "summary": "A selection of food stalls in Labuan."
     }
   ],
   "tastes": [
@@ -859,37 +860,58 @@
       },
       {
         "name": "Financial Park Complex",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=205"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=205",
+        "summary": "A shopping and dining complex in Bandar Victoria.",
+        "detail": "The indoor shops offer a stop between waterfront visits."
       },
       {
         "name": "Labuan Weekend Tamu",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=205"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=205",
+        "summary": "A weekend market for produce and local goods.",
+        "detail": "Ask vendors about seasonal fruit and locally made snacks."
       },
       {
         "name": "Jalan OKK Awang Besar",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=205"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=205",
+        "summary": "A commercial street in the centre of Bandar Victoria.",
+        "detail": "Compare duty-free prices and check allowances before buying."
       }
     ],
     "food": [
       {
         "name": "Coconut Pudding",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=205"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=205",
+        "summary": "A chilled dessert with a soft coconut jelly texture.",
+        "detail": "Some stalls serve it inside a young coconut.",
+        "dish": true
       },
       {
         "name": "Lamban",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=205"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=205",
+        "summary": "A leaf-wrapped snack made with glutinous rice.",
+        "detail": "Unwrap it just before eating to enjoy the aroma of the leaves.",
+        "dish": true
       },
       {
         "name": "Punjung",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=205"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=205",
+        "summary": "A small traditional sweet packaged in a leaf cone.",
+        "detail": "Look for its distinctive pointed wrapper at local kuih stalls.",
+        "dish": true
       },
       {
         "name": "Jelurut",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=205"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=205",
+        "summary": "A soft local kuih served in a rolled leaf wrapper.",
+        "detail": "Uncoil the leaf gradually as you eat the sweet filling.",
+        "dish": true
       },
       {
         "name": "Seafood",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=205"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=205",
+        "summary": "Local restaurants serving fish, shellfish and other seafood.",
+        "detail": "Ask which dishes are priced by weight and confirm the total before ordering.",
+        "dish": true
       }
     ]
   }

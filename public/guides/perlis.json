@@ -939,7 +939,8 @@
       "kind": "food",
       "name": "Anjung Keli",
       "area": "Kangar",
-      "source": "https://en.wikivoyage.org/wiki/Kangar"
+      "source": "https://en.wikivoyage.org/wiki/Kangar",
+      "summary": "A local food stop in Kangar."
     },
     {
       "kind": "transport",
@@ -967,7 +968,8 @@
       "name": "Kangar Municipal Council Food Court",
       "area": "Arau",
       "addr": "Jalan KTM",
-      "source": "https://en.wikivoyage.org/wiki/Arau"
+      "source": "https://en.wikivoyage.org/wiki/Arau",
+      "summary": "A selection of food stalls in Arau at Jalan KTM."
     },
     {
       "kind": "places",
@@ -1044,15 +1046,24 @@
     "food": [
       {
         "name": "Laksa Perlis",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=118"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=118",
+        "summary": "A northern rice noodle dish served in fish gravy.",
+        "detail": "Try the fresh garnishes separately before mixing them into the broth.",
+        "dish": true
       },
       {
         "name": "Grilled Catfish",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=118"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=118",
+        "summary": "Freshwater catfish cooked over a grill.",
+        "detail": "Look for ikan keli bakar on menus and ask about the accompanying sambal.",
+        "dish": true
       },
       {
         "name": "Seafood",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=118"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=118",
+        "summary": "Local restaurants serving fish, shellfish and other seafood.",
+        "detail": "Ask which dishes are priced by weight and confirm the total before ordering.",
+        "dish": true
       }
     ]
   }

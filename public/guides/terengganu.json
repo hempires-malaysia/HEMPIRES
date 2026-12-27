@@ -1156,13 +1156,15 @@
       "kind": "food",
       "name": "Medan Selera Food Court",
       "area": "Perhentian Islands",
-      "source": "https://en.wikivoyage.org/wiki/Perhentian_Islands"
+      "source": "https://en.wikivoyage.org/wiki/Perhentian_Islands",
+      "summary": "A selection of food stalls in Perhentian Islands."
     },
     {
       "kind": "food",
       "name": "Rosemary Cafe",
       "area": "Perhentian Islands",
-      "source": "https://en.wikivoyage.org/wiki/Perhentian_Islands"
+      "source": "https://en.wikivoyage.org/wiki/Perhentian_Islands",
+      "summary": "A café for a break between stops in Perhentian Islands."
     },
     {
       "kind": "shopping",
@@ -1260,35 +1262,59 @@
     "food": [
       {
         "name": "Laksam",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=144"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=144",
+        "summary": "Rolled rice noodles served with a creamy fish gravy.",
+        "detail": "The rolls are cut into bite-sized pieces and topped with fresh herbs.",
+        "dish": true
       },
       {
         "name": "Nasi Dagang",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=144"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=144",
+        "summary": "Rice steamed with coconut milk and often served with fish curry.",
+        "detail": "Try it with pickled vegetables for a contrast to the creamy rice.",
+        "dish": true
       },
       {
         "name": "Satar",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=144"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=144",
+        "summary": "Spiced fish and coconut wrapped in banana leaves and grilled.",
+        "detail": "Look for the small triangular parcels sold on skewers.",
+        "dish": true
       },
       {
         "name": "Keropok Lekor",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=144"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=144",
+        "summary": "A Terengganu snack made from fish and starch.",
+        "detail": "Compare the chewy boiled version with crisp fried pieces.",
+        "dish": true
       },
       {
         "name": "Otak-Otak",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=144"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=144",
+        "summary": "Spiced fish paste wrapped in leaves.",
+        "detail": "Grilled versions pick up a smoky aroma from the wrapper.",
+        "dish": true
       },
       {
         "name": "Nekbat",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=144"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=144",
+        "summary": "A light traditional cake soaked in sweet syrup.",
+        "detail": "Some versions scent the syrup with cloves or pandan.",
+        "dish": true
       },
       {
         "name": "Laksa Terengganu",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=144"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=144",
+        "summary": "A local noodle speciality with fish-based gravy.",
+        "detail": "Ask about the white and red gravy varieties.",
+        "dish": true
       },
       {
         "name": "Ketupat Sotong",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=144"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=144",
+        "summary": "Squid filled with glutinous rice and cooked in coconut milk.",
+        "detail": "The filling takes on the flavour of the squid and coconut sauce.",
+        "dish": true
       }
     ]
   }

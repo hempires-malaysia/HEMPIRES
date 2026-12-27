@@ -1150,7 +1150,7 @@
       "area": "Langkawi",
       "pos": "6.2880,99.7289",
       "source": "https://en.wikivoyage.org/wiki/Langkawi",
-      "summary": "Try to attend the feeding times."
+      "summary": "An aquarium where visitors can explore marine habitats and watch fish up close."
     },
     {
       "kind": "places",
@@ -1220,7 +1220,7 @@
       "name": "Tanjung Rhu",
       "area": "Langkawi",
       "source": "https://en.wikivoyage.org/wiki/Langkawi",
-      "summary": "Northernmost tip of the island."
+      "summary": "A beach on the northern coast of Langkawi with views towards limestone islands."
     },
     {
       "kind": "activities",
@@ -1278,21 +1278,24 @@
       "kind": "food",
       "name": "Restoran Fatimah",
       "area": "Langkawi",
-      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+      "source": "https://en.wikivoyage.org/wiki/Langkawi",
+      "summary": "A restaurant in Langkawi."
     },
     {
       "kind": "food",
       "name": "Artisans Pizza Cafe",
       "area": "Langkawi",
       "pos": "6.2954,99.7238",
-      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+      "source": "https://en.wikivoyage.org/wiki/Langkawi",
+      "summary": "A pizza restaurant in Langkawi."
     },
     {
       "kind": "food",
       "name": "Red Tomato Restaurant and Lounge",
       "area": "Langkawi",
       "addr": "5 Casa Fina Ave",
-      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+      "source": "https://en.wikivoyage.org/wiki/Langkawi",
+      "summary": "A restaurant in Langkawi at 5 Casa Fina Ave."
     },
     {
       "kind": "food",
@@ -1300,20 +1303,23 @@
       "area": "Langkawi",
       "addr": "Lot 179, 180, 181 Pusat Perniagaan Kelana Mas",
       "pos": "6.3247,99.8439",
-      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+      "source": "https://en.wikivoyage.org/wiki/Langkawi",
+      "summary": "A local food stop in Langkawi at Lot 179, 180, 181 Pusat Perniagaan Kelana Mas."
     },
     {
       "kind": "food",
       "name": "La Sal at Casa del Mar",
       "area": "Langkawi",
-      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+      "source": "https://en.wikivoyage.org/wiki/Langkawi",
+      "summary": "A local food stop in Langkawi."
     },
     {
       "kind": "food",
       "name": "Unkaizan Japanese Restaurant",
       "area": "Langkawi",
       "addr": "Lot395 Jl Telok Baru Pantai",
-      "source": "https://en.wikivoyage.org/wiki/Langkawi"
+      "source": "https://en.wikivoyage.org/wiki/Langkawi",
+      "summary": "A restaurant in Langkawi at Lot395 Jl Telok Baru Pantai."
     }
   ],
   "tastes": [
@@ -1403,19 +1409,31 @@
     "food": [
       {
         "name": "Laksa Kuala Kedah",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=110"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=110",
+        "summary": "Rice noodles in a tangy fish broth from coastal Kedah.",
+        "detail": "Compare the fresh herbs and garnishes at different stalls.",
+        "dish": true
       },
       {
         "name": "Pekasam",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=110"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=110",
+        "summary": "A traditional preparation of fermented fish.",
+        "detail": "It is often fried and eaten with rice, sliced onion and chilli.",
+        "dish": true
       },
       {
         "name": "Nasi Ulam",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=110"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=110",
+        "summary": "Rice tossed with finely sliced fresh herbs.",
+        "detail": "The mix of aromatic leaves varies from kitchen to kitchen.",
+        "dish": true
       },
       {
         "name": "Seafood",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=110"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=110",
+        "summary": "Local restaurants serving fish, shellfish and other seafood.",
+        "detail": "Ask which dishes are priced by weight and confirm the total before ordering.",
+        "dish": true
       }
     ]
   }

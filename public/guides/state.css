@@ -213,3 +213,10 @@ body.refresh.state-view{--paper:#fffaf6;--accent:#f54a05;--gutter:clamp(16px,3.6
  .map-choices{gap:4px 0}
  .guide-first a:nth-child(4)::before{display:none}
 }
+.guide .stop-intro{margin:16px 0 22px;max-width:80ch}
+.guide .stop-intro h3,.guide .stop-intro p{margin:6px 0;line-height:1.5}
+.guide .stop-info{margin-top:14px;border-top:1px solid #eaded6;padding-top:4px}
+.guide .stop .stop-actions button{font:inherit;font-weight:750;font-size:14px;border:1px solid #d95519;border-radius:24px;color:#963000;background:white;min-height:44px;padding:9px 14px;cursor:pointer}
+.guide .stop .stop-actions button:is(:hover,:focus-visible,[aria-expanded=true]){background:#fff1e9}
+.guide .stop-copy{overflow-wrap:anywhere}
+@media(max-width:360px){.guide .stop .stop-actions :is(button,a){font-size:13px;padding:9px 11px}}

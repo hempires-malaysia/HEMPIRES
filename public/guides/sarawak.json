@@ -1074,7 +1074,7 @@
       "pos": "1.6905,109.8458",
       "source": "https://en.wikivoyage.org/wiki/Kuching",
       "wiki": "https://en.wikipedia.org/wiki/Gunung_Gading_National_Park",
-      "summary": "home to the world’s largest flower, the parasitic Rafflesia, which can grow up to 1 m in diameter."
+      "summary": "Home to the world’s largest flower, the parasitic Rafflesia, which can grow up to 1 m in diameter."
     },
     {
       "kind": "activities",
@@ -1173,14 +1173,16 @@
       "name": "Madam Tang's A Taste Of Sarawak",
       "area": "Kuching",
       "addr": "Lot 16, Wisma Nation Horizon, Jalan Petanak",
-      "source": "https://en.wikivoyage.org/wiki/Kuching"
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "summary": "A local food stop in Kuching at Lot 16, Wisma Nation Horizon, Jalan Petanak."
     },
     {
       "kind": "food",
       "name": "Pure Fish Ball Cafe",
       "area": "Kuching",
       "addr": "214, Jl. Padungan",
-      "source": "https://en.wikivoyage.org/wiki/Kuching"
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "summary": "A café for a break between stops in Kuching at 214, Jl. Padungan."
     },
     {
       "kind": "food",
@@ -1188,7 +1190,8 @@
       "area": "Kuching",
       "addr": "275, Jalan Chan Chin Ann",
       "pos": "1.5572,110.3555",
-      "source": "https://en.wikivoyage.org/wiki/Kuching"
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "summary": "A café for a break between stops in Kuching at 275, Jalan Chan Chin Ann."
     },
     {
       "kind": "food",
@@ -1196,7 +1199,8 @@
       "area": "Kuching",
       "addr": "34, Jalan Ban Hock",
       "pos": "1.5528,110.3543",
-      "source": "https://en.wikivoyage.org/wiki/Kuching"
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "summary": "A café for a break between stops in Kuching at 34, Jalan Ban Hock."
     },
     {
       "kind": "food",
@@ -1204,7 +1208,8 @@
       "area": "Kuching",
       "addr": "Jl. Market",
       "pos": "1.5591,110.3425",
-      "source": "https://en.wikivoyage.org/wiki/Kuching"
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "summary": "A collection of food stalls in Kuching at Jl. Market."
     },
     {
       "kind": "food",
@@ -1212,14 +1217,16 @@
       "area": "Kuching",
       "addr": "Carpenter St",
       "pos": "1.5585,110.3457",
-      "source": "https://en.wikivoyage.org/wiki/Kuching"
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "summary": "A selection of food stalls in Kuching at Carpenter St."
     },
     {
       "kind": "food",
       "name": "Authentic Hock King Chicken Rice",
       "area": "Kuching",
       "addr": "Lot 163, Hock King Cafetaria, 103, Lorong 7 & Jalan Ban Hock",
-      "source": "https://en.wikivoyage.org/wiki/Kuching"
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "summary": "A restaurant specialising in chicken rice in Kuching at Lot 163, Hock King Cafetaria, 103, Lorong 7 & Jalan Ban Hock."
     },
     {
       "kind": "food",
@@ -1227,14 +1234,16 @@
       "area": "Kuching",
       "addr": "Ground Floor, No 105, Jalan Sekama, Sekama",
       "pos": "1.5468,110.3647",
-      "source": "https://en.wikivoyage.org/wiki/Kuching"
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "summary": "A café for a break between stops in Kuching at Ground Floor, No 105, Jalan Sekama, Sekama."
     },
     {
       "kind": "food",
       "name": "Bismillah Cafe",
       "area": "Kuching",
       "addr": "Ground Floor, 19, Jalan Khoo Hun Yeang",
-      "source": "https://en.wikivoyage.org/wiki/Kuching"
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "summary": "A café for a break between stops in Kuching at Ground Floor, 19, Jalan Khoo Hun Yeang."
     },
     {
       "kind": "food",
@@ -1242,28 +1251,32 @@
       "area": "Kuching",
       "addr": "Lot 206, Section II, Jalan Satok",
       "pos": "1.5535,110.3366",
-      "source": "https://en.wikivoyage.org/wiki/Kuching"
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "summary": "A café for a break between stops in Kuching at Lot 206, Section II, Jalan Satok."
     },
     {
       "kind": "food",
       "name": "Rojak Kuchei Batu Lintang",
       "area": "Kuching",
       "addr": "Jalan Batu Lintang",
-      "source": "https://en.wikivoyage.org/wiki/Kuching"
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "summary": "A stop for rojak in Kuching at Jalan Batu Lintang."
     },
     {
       "kind": "food",
       "name": "Ho Joo Coffee Shop",
       "area": "Kuching",
       "addr": "1, Jalan Batu Kawa, Bazaar Maong, Batu 3, 3rd Mile",
-      "source": "https://en.wikivoyage.org/wiki/Kuching"
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "summary": "A café for a break between stops in Kuching at 1, Jalan Batu Kawa, Bazaar Maong, Batu 3, 3rd Mile."
     },
     {
       "kind": "food",
       "name": "Tracy's Kitchen",
       "area": "Kuching",
       "addr": "Lot. 251, Abell Road KTLD",
-      "source": "https://en.wikivoyage.org/wiki/Kuching"
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "summary": "A local food stop in Kuching at Lot. 251, Abell Road KTLD."
     },
     {
       "kind": "food",
@@ -1271,14 +1284,16 @@
       "area": "Kuching",
       "addr": "No 1 Jalan Matang",
       "pos": "1.5550,110.3229",
-      "source": "https://en.wikivoyage.org/wiki/Kuching"
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "summary": "A local food stop in Kuching at No 1 Jalan Matang."
     },
     {
       "kind": "food",
       "name": "Hong Kong Noodle House",
       "area": "Kuching",
       "addr": "Jln Pandungan",
-      "source": "https://en.wikivoyage.org/wiki/Kuching"
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "summary": "A noodle spot in Kuching at Jln Pandungan."
     },
     {
       "kind": "food",
@@ -1286,14 +1301,16 @@
       "area": "Kuching",
       "addr": "Lot 8729, No. 127, Jalan Lapangan Terbang, Green Height",
       "pos": "1.5025,110.3472",
-      "source": "https://en.wikivoyage.org/wiki/Kuching"
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "summary": "A café for a break between stops in Kuching at Lot 8729, No. 127, Jalan Lapangan Terbang, Green Height."
     },
     {
       "kind": "food",
       "name": "Mango Tree",
       "area": "Kuching",
       "addr": "Ground Floor, Lot 362-363, Section 47, KTLD Bukit Mata Kuching, Jalan Padungan",
-      "source": "https://en.wikivoyage.org/wiki/Kuching"
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "summary": "A local food stop in Kuching."
     },
     {
       "kind": "food",
@@ -1301,7 +1318,8 @@
       "area": "Kuching",
       "addr": "Lot 2051,No 231,Blok 283, Rich Commercial Centre, KNLD, Lorong Liu Shan Bang, &, Pekan Batu 7, Kota Sentosa, 7th Mile",
       "pos": "1.4746,110.3298",
-      "source": "https://en.wikivoyage.org/wiki/Kuching"
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "summary": "A local food stop in Kuching."
     },
     {
       "kind": "food",
@@ -1309,7 +1327,8 @@
       "area": "Kuching",
       "addr": "Jalan Ban Hock Road 99",
       "pos": "1.5536,110.3519",
-      "source": "https://en.wikivoyage.org/wiki/Kuching"
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "summary": "A local food stop in Kuching at Jalan Ban Hock Road 99."
     },
     {
       "kind": "food",
@@ -1317,7 +1336,8 @@
       "area": "Kuching",
       "addr": "80, Wayang St",
       "pos": "1.5559,110.3479",
-      "source": "https://en.wikivoyage.org/wiki/Kuching"
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "summary": "A local food stop in Kuching at 80, Wayang St."
     },
     {
       "kind": "food",
@@ -1325,7 +1345,8 @@
       "area": "Kuching",
       "addr": "27, Jalan Tabuan",
       "pos": "1.5554,110.3480",
-      "source": "https://en.wikivoyage.org/wiki/Kuching"
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "summary": "A local food stop in Kuching at 27, Jalan Tabuan."
     },
     {
       "kind": "food",
@@ -1333,7 +1354,8 @@
       "area": "Kuching",
       "addr": "Lot 228-229, No, 53, Jalan Ban Hock",
       "pos": "1.5532,110.3513",
-      "source": "https://en.wikivoyage.org/wiki/Kuching"
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "summary": "A selection of food stalls in Kuching at Lot 228-229, No, 53, Jalan Ban Hock."
     },
     {
       "kind": "food",
@@ -1341,21 +1363,24 @@
       "area": "Kuching",
       "addr": "Jl. Bukit Mata, Jln Padungan",
       "pos": "1.5561,110.3525",
-      "source": "https://en.wikivoyage.org/wiki/Kuching"
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "summary": "A selection of food stalls in Kuching at Jl. Bukit Mata, Jln Padungan."
     },
     {
       "kind": "food",
       "name": "Alfresco",
       "area": "Kuching",
       "addr": "2, Jalan Datuk Abang Abdul Rahim",
-      "source": "https://en.wikivoyage.org/wiki/Kuching"
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "summary": "A local food stop in Kuching at 2, Jalan Datuk Abang Abdul Rahim."
     },
     {
       "kind": "food",
       "name": "Magenta",
       "area": "Kuching",
       "addr": "The Square Tower Waterfront, Jalan Barrack",
-      "source": "https://en.wikivoyage.org/wiki/Kuching"
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "summary": "A local food stop in Kuching at The Square Tower Waterfront, Jalan Barrack."
     },
     {
       "kind": "food",
@@ -1363,7 +1388,8 @@
       "area": "Kuching",
       "addr": "106, Lorong Abang Abdul Rahim 5a",
       "pos": "1.5536,110.3684",
-      "source": "https://en.wikivoyage.org/wiki/Kuching"
+      "source": "https://en.wikivoyage.org/wiki/Kuching",
+      "summary": "A vegetarian dining spot in Kuching at 106, Lorong Abang Abdul Rahim 5a."
     },
     {
       "kind": "transport",
@@ -1525,27 +1551,45 @@
     "food": [
       {
         "name": "Sarawak Laksa",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=194"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=194",
+        "summary": "Rice vermicelli served in an aromatic, spiced coconut broth.",
+        "detail": "Look for shredded chicken, prawns and strips of omelette.",
+        "dish": true
       },
       {
         "name": "Mee Kolok",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=194"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=194",
+        "summary": "Springy noodles tossed with seasoned oil and savoury toppings.",
+        "detail": "Ask for a dry bowl and taste the accompanying soup separately.",
+        "dish": true
       },
       {
         "name": "Bubur Pedas",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=194"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=194",
+        "summary": "A savoury porridge made with spices, herbs and vegetables.",
+        "detail": "The combination of greens and spices varies by household.",
+        "dish": true
       },
       {
         "name": "Manok Pansoh",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=194"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=194",
+        "summary": "An Iban chicken dish traditionally cooked in bamboo.",
+        "detail": "The bamboo traps steam and the fragrance of herbs as the chicken cooks.",
+        "dish": true
       },
       {
         "name": "Ikan Terubok Masin",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=194"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=194",
+        "summary": "Salted terubok fish sold in Sarawak markets.",
+        "detail": "Ask sellers about packing and storage if taking it home.",
+        "dish": true
       },
       {
         "name": "Sarawak Layer Cake",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=194"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=194",
+        "summary": "A colourful cake built from many thin layers.",
+        "detail": "A cut slice reveals the geometric patterns inside.",
+        "dish": true
       }
     ]
   }

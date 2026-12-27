@@ -1294,7 +1294,7 @@
       "pos": "3.1477,101.7130",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
       "wiki": "https://en.wikipedia.org/wiki/Starhill_Gallery",
-      "summary": "Adjoining the JW Marriott Hotel."
+      "summary": "A shopping and dining centre beside the JW Marriott in Bukit Bintang."
     },
     {
       "kind": "shopping",
@@ -1322,7 +1322,8 @@
       "area": "Golden Triangle",
       "addr": "149 Jl Ampang",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
-      "wiki": "https://en.wikipedia.org/wiki/Pelita_Nasi_Kandar"
+      "wiki": "https://en.wikipedia.org/wiki/Pelita_Nasi_Kandar",
+      "summary": "A restaurant serving rice with a selection of curries in Golden Triangle at 149 Jl Ampang."
     },
     {
       "kind": "places",
@@ -1408,7 +1409,7 @@
       "pos": "3.1492,101.6928",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
       "wiki": "https://en.wikipedia.org/wiki/Royal_Selangor_Club",
-      "summary": "Founded by the British in 1884."
+      "summary": "A historic clubhouse facing Merdeka Square, founded in 1884."
     },
     {
       "kind": "transport",
@@ -1436,7 +1437,7 @@
       "pos": "3.1735,101.7050",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre",
       "wiki": "https://en.wikipedia.org/wiki/National_Visual_Arts_Gallery_(Malaysia)",
-      "summary": "Exhibition of all kinds of art."
+      "summary": "A national gallery showcasing Malaysian visual arts through changing exhibitions."
     },
     {
       "kind": "places",
@@ -1579,7 +1580,8 @@
       "name": "Jaya Restoran",
       "area": "Brickfields",
       "addr": "Jalan Thambipillay 47",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Brickfields"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Brickfields",
+      "summary": "A restaurant in Brickfields at Jalan Thambipillay 47."
     },
     {
       "kind": "food",
@@ -1587,7 +1589,8 @@
       "area": "Brickfields",
       "addr": "7, Jalan Tun Sambanthan 4",
       "pos": "3.1312,101.6866",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Brickfields"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Brickfields",
+      "summary": "A noodle spot in Brickfields at 7, Jalan Tun Sambanthan 4."
     },
     {
       "kind": "food",
@@ -1595,7 +1598,8 @@
       "area": "Brickfields",
       "addr": "9 Jalan Telawi 2",
       "pos": "3.1322,101.6716",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Brickfields"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Brickfields",
+      "summary": "A local food stop in Brickfields at 9 Jalan Telawi 2."
     },
     {
       "kind": "places",
@@ -1637,14 +1641,16 @@
       "area": "Golden Triangle",
       "addr": "Cnr Jl Bukit Bintang & Jl Sultan Ismail",
       "pos": "3.1467,101.7117",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
+      "summary": "A selection of food stalls in Golden Triangle at Cnr Jl Bukit Bintang & Jl Sultan Ismail."
     },
     {
       "kind": "food",
       "name": "Jalan Alor Food Stalls",
       "area": "Golden Triangle",
       "addr": "Jalan Alor",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
+      "summary": "A collection of food stalls in Golden Triangle at Jalan Alor."
     },
     {
       "kind": "food",
@@ -1652,20 +1658,23 @@
       "area": "Golden Triangle",
       "addr": "Jalan Sayur",
       "pos": "3.1352,101.7131",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
+      "summary": "A collection of food stalls in Golden Triangle at Jalan Sayur."
     },
     {
       "kind": "food",
       "name": "Dharma Realm Monastery Canteen",
       "area": "Golden Triangle",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
+      "summary": "A monastery canteen in Golden Triangle."
     },
     {
       "kind": "food",
       "name": "Super Noodle House",
       "area": "Golden Triangle",
       "addr": "LG-001, Lower Ground, Sungai Wang Shopping Centre, Jalan Sultan Ismail",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
+      "summary": "A noodle spot in Golden Triangle."
     },
     {
       "kind": "food",
@@ -1673,7 +1682,8 @@
       "area": "Golden Triangle",
       "addr": "4 Jl Delima (several other locations through Malaysia)",
       "pos": "3.1468,101.7211",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
+      "summary": "An Indian dining spot in Golden Triangle at 4 Jl Delima (several other locations through Malaysia)."
     },
     {
       "kind": "food",
@@ -1681,7 +1691,8 @@
       "area": "Golden Triangle",
       "addr": "2, Jalan Conlay",
       "pos": "3.1505,101.7139",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle",
+      "summary": "A grill restaurant in Golden Triangle at 2, Jalan Conlay."
     },
     {
       "kind": "places",
@@ -1763,7 +1774,7 @@
       "area": "Old City Centre",
       "addr": "34 G Jalan Hang Kasturi City Center",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
-      "summary": "There are many 99 Speed Marts around KL."
+      "summary": "A convenience store for drinks, snacks and everyday supplies in Old City Centre."
     },
     {
       "kind": "shopping",
@@ -1772,7 +1783,7 @@
       "addr": "4, Jalan Hang Lekir",
       "pos": "3.1443,101.6960",
       "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
-      "summary": "There is another store at Jalan Sultan."
+      "summary": "A convenience store for drinks, snacks and everyday supplies in Old City Centre."
     },
     {
       "kind": "shopping",
@@ -1788,14 +1799,16 @@
       "area": "Old City Centre",
       "addr": "No. 8, Lorong Panggung",
       "pos": "3.1416,101.6976",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
+      "summary": "A restaurant in Old City Centre at No. 8, Lorong Panggung."
     },
     {
       "kind": "food",
       "name": "Kim Lian Kee",
       "area": "Old City Centre",
       "pos": "3.1443,101.6974",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
+      "summary": "A local food stop in Old City Centre."
     },
     {
       "kind": "food",
@@ -1803,27 +1816,31 @@
       "area": "Old City Centre",
       "addr": "86, Jalan Tun H S Lee",
       "pos": "3.1473,101.6968",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
+      "summary": "A noodle spot in Old City Centre at 86, Jalan Tun H S Lee."
     },
     {
       "kind": "food",
       "name": "Sin Kiew Yee Shin Kee Beef Noodles",
       "area": "Old City Centre",
       "pos": "3.1451,101.6970",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
+      "summary": "A noodle spot in Old City Centre."
     },
     {
       "kind": "food",
       "name": "Lebuh Ampang banana leaf restaurants",
       "area": "Old City Centre",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
+      "summary": "A restaurant in Old City Centre."
     },
     {
       "kind": "food",
       "name": "Central Market Food Court",
       "area": "Old City Centre",
       "pos": "3.1455,101.6955",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
+      "summary": "A selection of food stalls in Old City Centre."
     },
     {
       "kind": "food",
@@ -1831,21 +1848,24 @@
       "area": "Old City Centre",
       "addr": "21-27, Jalan Hang Lekir",
       "pos": "3.1444,101.6980",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
+      "summary": "A selection of food stalls in Old City Centre at 21-27, Jalan Hang Lekir."
     },
     {
       "kind": "food",
       "name": "Kedai Makanan Daun Pisang Vinny Jeyaa",
       "area": "Old City Centre",
       "addr": "Jalan Hang Kasturi",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
+      "summary": "A banana leaf rice restaurant in Old City Centre at Jalan Hang Kasturi."
     },
     {
       "kind": "food",
       "name": "Zhing Kong Restaurant",
       "area": "Old City Centre",
       "addr": "90-92, Jalan Hang Kasturi",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
+      "summary": "A restaurant in Old City Centre at 90-92, Jalan Hang Kasturi."
     },
     {
       "kind": "food",
@@ -1853,7 +1873,8 @@
       "area": "Old City Centre",
       "addr": "Jalan Balai Polis",
       "pos": "3.1413,101.6977",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
+      "summary": "A café for a break between stops in Old City Centre at Jalan Balai Polis."
     },
     {
       "kind": "food",
@@ -1861,14 +1882,16 @@
       "area": "Old City Centre",
       "addr": "Lot G.02, Ground Floor, Wisma Fui Chiu, No. 32, Jalan Tun Tan Cheng Lock",
       "pos": "3.1455,101.6974",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
+      "summary": "A chicken restaurant in Old City Centre."
     },
     {
       "kind": "food",
       "name": "Wan Fo Yuan",
       "area": "Old City Centre",
       "addr": "8, Jalan Panggong",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/Old_City_Centre",
+      "summary": "A local food stop in Old City Centre at 8, Jalan Panggong."
     },
     {
       "kind": "places",
@@ -1988,42 +2011,48 @@
       "name": "Capital Cafe",
       "area": "North of City Centre",
       "addr": "213, Jalan Tuanku Abdul Rahman, City Centre",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre",
+      "summary": "A café for a break between stops in North of City Centre at 213, Jalan Tuanku Abdul Rahman, City Centre."
     },
     {
       "kind": "food",
       "name": "RA Nasi Lemak",
       "area": "North of City Centre",
       "addr": "15, Jalan Raja Abdullah, Kampung Baru",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre",
+      "summary": "A stop for coconut rice and sambal in North of City Centre at 15, Jalan Raja Abdullah, Kampung Baru."
     },
     {
       "kind": "food",
       "name": "Yut Kee Restaurant",
       "area": "North of City Centre",
       "addr": "1, Jalan Kamunting, Medan Tuanku",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre",
+      "summary": "A restaurant in North of City Centre at 1, Jalan Kamunting, Medan Tuanku."
     },
     {
       "kind": "food",
       "name": "Plaza City One Food Court",
       "area": "North of City Centre",
       "addr": "Level 2, Jalan Bunus 6, City Centre",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre",
+      "summary": "A selection of food stalls in North of City Centre at Level 2, Jalan Bunus 6, City Centre."
     },
     {
       "kind": "food",
       "name": "Kudu bin Abdul Nasi Kandar",
       "area": "North of City Centre",
       "addr": "335, Jalan Tuanku Abdul Rahman, Medan Tuanku",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre",
+      "summary": "A restaurant serving rice with a selection of curries in North of City Centre at 335, Jalan Tuanku Abdul Rahman, Medan Tuanku."
     },
     {
       "kind": "food",
       "name": "Coliseum Cafe and Bar",
       "area": "North of City Centre",
       "addr": "98 Jln. Tuanku Abdul Rahman",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Lumpur/North_of_City_Centre",
+      "summary": "A café for a break between stops in North of City Centre at 98 Jln. Tuanku Abdul Rahman."
     },
     {
       "kind": "transport",
@@ -2249,11 +2278,15 @@
     "food": [
       {
         "name": "Kampung Baru",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=19"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=19",
+        "summary": "A neighbourhood known for Malay cooking in central Kuala Lumpur.",
+        "detail": "Explore the food stalls around Jalan Raja Muda Musa."
       },
       {
         "name": "Jalan Alor",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=19"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=19",
+        "summary": "A Bukit Bintang street lined with restaurants and food stalls.",
+        "detail": "Evenings are a popular time to compare street food along the strip."
       },
       {
         "name": "Petaling Street",
@@ -2261,7 +2294,9 @@
       },
       {
         "name": "Little India Brickfields",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=19"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=19",
+        "summary": "A Kuala Lumpur neighbourhood with Indian restaurants and sweet shops.",
+        "detail": "Explore the shops along Jalan Tun Sambanthan near KL Sentral."
       },
       {
         "name": "Bukit Bintang",

@@ -108,7 +108,7 @@ export async function renderState({slug,root,request,esc,photo}){
   const explorer=document.createElement('section')
   explorer.className='guide-block directory'
   detail.after(explorer)
-  const field=(item)=>[item.name,item.addr,item.area,d.name,item.story?.text,kinds[item.kind]].join(' ').toLowerCase()
+  const field=(item)=>[item.name,item.addr,item.area,d.name,item.summary,kinds[item.kind]].join(' ').toLowerCase()
   const mapPanel=document.createElement('section')
   mapPanel.className='guide-block directory map-panel'
   detail.before(mapPanel)
@@ -140,6 +140,43 @@ export async function renderState({slug,root,request,esc,photo}){
       '<a href="'+esc(window.hmTripLink('https://my.trip.com/'+path,'explore'))+'" target="_blank" rel="noopener noreferrer sponsored">'+label+'</a>'
     ).join('')+'</nav>'
   }
+  function relatedStop(x){
+    const nearby=directory.filter(y=>y.kind!=='transport'&&y.name!==x.name)
+    if(x.pos){
+      const [lat,lon]=x.pos.split(',').map(Number)
+      const distance=y=>{
+        const [a,b]=y.pos.split(',').map(Number)
+        return 111.2*Math.hypot(lat-a,(lon-b)*Math.cos(lat*Math.PI/180))
+      }
+      const nearest=nearby.filter(y=>y.pos&&distance(y)>0.05&&distance(y)<5).sort((a,b)=>distance(a)-distance(b))[0]
+      if(nearest)return nearest.name+' is about '+distance(nearest).toFixed(1)+' km away in a straight line.'
+    }
+    if(x.area){
+      const other=nearby.find(y=>y.area===x.area&&y.kind==='places')
+      if(other)return 'Also in '+x.area+' · '+other.name
+    }
+    return ''
+  }
+  function visitNote(x){
+  const topic=x.name+' '+x.summary
+  if(x.kind==='food'){
+    if(/market|stall|food court|hawker|medan selera/i.test(topic))return 'Individual stalls set their own hours. Walk through the stalls before ordering and check whether drinks are sold separately.'
+    if(/seafood|fish|grill/i.test(topic))return 'Ask whether the price is per portion or by weight, especially for seafood and shared dishes.'
+    if(/café|coffee|kopi|bakery/i.test(topic))return 'For a shorter stop, ask which drinks and baked goods are available to take away.'
+    if(/vegetarian|vege/i.test(topic))return 'If you follow a plant-based diet, ask about eggs, dairy and the stock used in soups.'
+    return 'Check the current menu and kitchen hours before visiting. Ask which portions are meant for sharing if you are ordering for a group.'
+  }
+  if(/temple|mosque|masjid|church|cathedral|kuil|gurdwara|worship/i.test(topic))return 'Look for the entrance details and roofline from the public approach. Visitor access may change during services, so check signs before entering.'
+  if(/museum|muzium|gallery|galeri|exhibit/i.test(topic))return 'Check the permanent collection and temporary exhibitions separately when planning your visit. Some galleries may have different opening hours.'
+  if(/beach|pantai|island|pulau|shoreline/i.test(topic))return 'Check the tide and local access conditions for your visit. The shoreline can look very different at high and low tide.'
+  if(/market|pasar|bazaar|tamu/i.test(topic))return 'Check the trading day before setting out. Individual stalls may close earlier than the market itself.'
+  if(x.kind==='shopping')return 'Check the floor directory for the shops you want to visit. Individual outlets may keep different hours from the main complex.'
+  if(/garden|park|forest|taman|trail|hiking|waterfall/i.test(topic))return 'Check the entrance and marked paths before setting off. Allow time for the return walk and look for temporary closures at the entrance.'
+  if(/palace|fortress|fort |historic|heritage|istana|memorial/i.test(topic))return 'Look for site markers that explain which parts of the structure are original and which were added or restored later.'
+  if(/dive|diving|snorkel/i.test(topic))return 'Ask the operator which sites are available for your experience level and whether equipment and boat transfers are included.'
+  if(/sports|golf|stadium/i.test(topic))return 'Check whether visitors can book a session or need an event ticket. Public access may differ on match days.'
+  return 'Use the map to compare the approach from your previous stop. For large sites, check the visitor entrance before choosing your drop-off point.'
+}
   function browse(key){
     explorer.classList.add('compact-stops')
     const filter=Object.hasOwn(sectionFor,key)?sectionFor[key]:null
@@ -152,34 +189,52 @@ export async function renderState({slug,root,request,esc,photo}){
       const identity=x=>x.name.toLowerCase().trim()
       for(const pick of picks){
         const local=directory.find(x=>x.name===pick.name)
-        entries.set(identity(pick),{kind:key,...local,name:pick.name,guide:pick.url})
+        entries.set(identity(pick),{kind:key,...pick,...local})
       }
       for(const x of items)if(!entries.has(identity(x)))entries.set(identity(x),x)
       items=[...entries.values()]
-      const story=d.topics.find(t=>t.id===key)
-      if(story)items.splice(key==='history'?0:1,0,{kind:key,name:story.heading,story})
+
     }
-    explorer.hidden=!items.length
+    const topic=d.topics.find(t=>t.id===key)
+    explorer.hidden=!items.length&&!topic
     explorer.replaceChildren()
     if(explorer.hidden)return
     const areas=[...new Set(items.map(x=>x.area).filter(Boolean))].sort()
     const select=(label,values)=>values.length>1?`<select aria-label="${label}"><option value="">${label}</option>${values.map(([v,t])=>`<option value="${esc(v)}">${esc(t)}</option>`).join('')}</select>`:''
     explorer.innerHTML=`
+      ${topic?'<aside class="stop-intro"><h3>'+esc(topic.heading)+'</h3><p>'+esc(topic.text)+'</p><p>'+esc(topic.tip)+'</p></aside>':''}
       <div class="find-stops"><input type="search" aria-label="Find a stop" placeholder="Search names, towns or streets">
       <div class="by-kind">${select('All categories',Object.entries(kinds).filter(([k])=>items.some(x=>x.kind===k)))}</div>
       <div class="by-area">${select('All areas',areas.map(x=>[x,x]))}</div><output></output></div>
       <div class="stops"></div><button type="button">Show more stops</button>
 `
-    const find=q=>explorer.querySelector(q),grid=find('.stops'),next=find('button')
-    function tile(x){
-      if(x.story)return `<article class="stop"><div class="stop-copy"><h3>${esc(x.name)}</h3><details><summary>Read More</summary><p>${esc(x.story.text)}</p><p>${esc(x.story.tip)}</p></details></div></article>`
-      const query=encodeURIComponent(x.pos||[x.name,x.addr?.length<=80?x.addr:null,x.area,d.name,'Malaysia'].filter(Boolean).join(', '))
-      const maps='https://www.google.com/maps/search/?api=1&query='+query
-        const read=x.wiki||x.source||d.sources.tourism
-        return `<article class="stop"><div class="stop-copy"><h3>${esc(x.name)}</h3>
-          ${key==='food'||!x.summary?'':'<p>'+esc(x.summary)+'</p>'}</div>
-          <div class="stop-actions">${key==='history'?source(read,'Read More'):''}${source(maps,'View Map')}</div></article>`
+    const find=q=>explorer.querySelector(q),grid=find('.stops'),next=find(':scope > button')
+    function tile(x,index){
+      const locationText=[...new Set([x.addr,x.area,d.name].filter(Boolean))].join(', ')
+      const query=x.pos||[x.name,x.addr?.length<=80?x.addr:null,x.area,d.name,'Malaysia'].filter(Boolean).join(', ')
+      const maps='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(query)
+      const id='stop-info-'+key+'-'+index
+      const summary=x.summary?.trim()||((kinds[x.kind]||'Visitor attraction')+' in '+locationText+'.')
+      const note=x.detail||visitNote(x)
+      const nearby=relatedStop(x)
+      return `<article class="stop"><div class="stop-copy"><h3>${esc(x.name)}</h3>
+        <p>${esc(summary)}</p>
+        <div class="stop-info" id="${id}" hidden>
+          <p>${esc(note)}</p>
+          ${nearby?'<p>'+esc(nearby)+'</p>':''}
+          ${x.dish?'<p>View Map searches for this dish in '+name+'. Results may include several vendors.</p>':'<p><strong>Location</strong> · '+esc(locationText)+'</p>'}
+        </div></div>
+        <div class="stop-actions"><button type="button" aria-expanded="false" aria-controls="${id}">Read More</button>${source(maps,'View Map')}</div></article>`
     }
+    grid.onclick=e=>{
+      const button=e.target.closest('button[aria-controls]')
+      if(!button)return
+      const panel=document.getElementById(button.getAttribute('aria-controls'))
+      panel.hidden=!panel.hidden
+      button.setAttribute('aria-expanded',String(!panel.hidden))
+      button.textContent=panel.hidden?'Read More':'Read Less'
+    }
+
     let hits,shown
     function append(){
       grid.insertAdjacentHTML('beforeend',hits.slice(shown,shown+12).map((x,i)=>tile(x,i+shown)).join(''))

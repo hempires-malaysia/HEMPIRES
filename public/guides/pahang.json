@@ -975,7 +975,7 @@
       "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
       "wiki": "https://en.wikipedia.org/wiki/Genting_SkyWorlds",
       "image": "spot4e3633338e2b",
-      "summary": "features various themed rides, suitable for adults and children."
+      "summary": "Features various themed rides, suitable for adults and children."
     },
     {
       "kind": "activities",
@@ -1093,7 +1093,8 @@
       "area": "Genting Highlands",
       "addr": "T2C-B19, Level 4, SkyAvenue",
       "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
-      "wiki": "https://en.wikipedia.org/wiki/Marrybrown"
+      "wiki": "https://en.wikipedia.org/wiki/Marrybrown",
+      "summary": "A quick stop for fried chicken in Genting Highlands at T2C-B19, Level 4, SkyAvenue."
     },
     {
       "kind": "transport",
@@ -1198,7 +1199,7 @@
       "name": "Malaysian Agriculture Research and Development Institute (MARDI)",
       "area": "Cameron Highlands",
       "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
-      "summary": "Research and educational center."
+      "summary": "An agricultural research centre where visitors can learn about local crops."
     },
     {
       "kind": "activities",
@@ -1345,7 +1346,8 @@
       "name": "Gerai Opah",
       "area": "Cameron Highlands",
       "addr": "No.9, Gerai Makan Laluan Besar, Tanah Rata",
-      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Cameron_Highlands",
+      "summary": "A local food stop in Cameron Highlands at No.9, Gerai Makan Laluan Besar, Tanah Rata."
     },
     {
       "kind": "places",
@@ -1470,7 +1472,7 @@
       "area": "Genting Highlands",
       "addr": "Level 4, SkyAvenue",
       "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
-      "summary": "Mini Formula ride for children."
+      "summary": "A miniature racing attraction designed for children."
     },
     {
       "kind": "activities",
@@ -1543,21 +1545,24 @@
       "name": "1 Meter Teh",
       "area": "Genting Highlands",
       "addr": "Level T1, First World Plaza",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "A local food stop in Genting Highlands at Level T1, First World Plaza."
     },
     {
       "kind": "food",
       "name": "Chicken Rice Shop",
       "area": "Genting Highlands",
       "addr": "Suite 1510, Genting Highlands Premium Outlets",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "A restaurant specialising in chicken rice in Genting Highlands at Suite 1510, Genting Highlands Premium Outlets."
     },
     {
       "kind": "food",
       "name": "Food Court",
       "area": "Genting Highlands",
       "addr": "High Street, Genting Highlands Premium Outlets",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "A selection of food stalls in Genting Highlands at High Street, Genting Highlands Premium Outlets."
     },
     {
       "kind": "food",
@@ -1565,7 +1570,8 @@
       "area": "Genting Highlands",
       "addr": "Level 4, SkyAvenue",
       "pos": "3.4239,101.7935",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "A collection of food stalls in Genting Highlands at Level 4, SkyAvenue."
     },
     {
       "kind": "food",
@@ -1573,49 +1579,56 @@
       "area": "Genting Highlands",
       "addr": "Level 4, SkyAvenue",
       "pos": "3.4236,101.7934",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "A collection of food stalls in Genting Highlands at Level 4, SkyAvenue."
     },
     {
       "kind": "food",
       "name": "Only Mee",
       "area": "Genting Highlands",
       "addr": "Level 4, SkyAvenue",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "A noodle stop in Genting Highlands at Level 4, SkyAvenue."
     },
     {
       "kind": "food",
       "name": "Awana Garden Hot Pot",
       "area": "Genting Highlands",
       "addr": "Lobby Floor, Resorts World Awana",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "A hot pot restaurant in Genting Highlands at Lobby Floor, Resorts World Awana."
     },
     {
       "kind": "food",
       "name": "AYU Awana",
       "area": "Genting Highlands",
       "addr": "Resorts World Awana",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "A local food stop in Genting Highlands at Resorts World Awana."
     },
     {
       "kind": "food",
       "name": "The Bakery",
       "area": "Genting Highlands",
       "addr": "Lobby Level, Genting Grand Hotel",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "A bakery for breads and pastries in Genting Highlands at Lobby Level, Genting Grand Hotel."
     },
     {
       "kind": "food",
       "name": "Chin Swee Vegetarian Cuisine",
       "area": "Genting Highlands",
       "addr": "Chin Swee Caves Temple",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "A vegetarian dining spot in Genting Highlands at Chin Swee Caves Temple."
     },
     {
       "kind": "food",
       "name": "Din Tai Fung",
       "area": "Genting Highlands",
       "addr": "Lot T2-15, Level 1, SkyAvenue",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "A dumpling restaurant in Genting Highlands at Lot T2-15, Level 1, SkyAvenue."
     },
     {
       "kind": "food",
@@ -1623,56 +1636,64 @@
       "area": "Genting Highlands",
       "addr": "LG floor, Genting Grand Hotel",
       "pos": "3.4234,101.7928",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "A noodle spot in Genting Highlands at LG floor, Genting Grand Hotel."
     },
     {
       "kind": "food",
       "name": "Palsaik Korean BBQ",
       "area": "Genting Highlands",
       "addr": "T2C-08, Level 4, SkyAvenue",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "A Korean-style barbecue spot in Genting Highlands at T2C-08, Level 4, SkyAvenue."
     },
     {
       "kind": "food",
       "name": "Paradise Dynasty",
       "area": "Genting Highlands",
       "addr": "Level 1, SkyAvenue",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "A local food stop in Genting Highlands at Level 1, SkyAvenue."
     },
     {
       "kind": "food",
       "name": "Richdad",
       "area": "Genting Highlands",
       "addr": "Level 1, Sky Avenue",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "A local food stop in Genting Highlands at Level 1, Sky Avenue."
     },
     {
       "kind": "food",
       "name": "Taiko Ramen",
       "area": "Genting Highlands",
       "addr": "Level 1, First World Plaza",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "A noodle spot in Genting Highlands at Level 1, First World Plaza."
     },
     {
       "kind": "food",
       "name": "Wantau Sik 126",
       "area": "Genting Highlands",
       "addr": "No. 40, Jalan Jati Satu, Gohtong Jaya",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "A local food stop in Genting Highlands at No. 40, Jalan Jati Satu, Gohtong Jaya."
     },
     {
       "kind": "food",
       "name": "Burger & Lobster",
       "area": "Genting Highlands",
       "addr": "Level 1, SkyAvenue",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "A burger stop in Genting Highlands at Level 1, SkyAvenue."
     },
     {
       "kind": "food",
       "name": "Genting Palace",
       "area": "Genting Highlands",
       "addr": "Level 2, Highlands Hotel",
-      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands"
+      "source": "https://en.wikivoyage.org/wiki/Genting_Highlands",
+      "summary": "A local food stop in Genting Highlands at Level 2, Highlands Hotel."
     },
     {
       "kind": "activities",
@@ -1712,7 +1733,7 @@
       "area": "Tioman",
       "addr": "Lot 423A",
       "source": "https://en.wikivoyage.org/wiki/Tioman",
-      "summary": "provides scuba diving courses including Open Water, Advanced Open Water, Nitrox, Rescue, Divemaster and Instructor."
+      "summary": "Provides scuba diving courses including Open Water, Advanced Open Water, Nitrox, Rescue, Divemaster and Instructor."
     },
     {
       "kind": "activities",
@@ -1755,111 +1776,127 @@
       "kind": "food",
       "name": "Aqiss Bistro",
       "area": "Tioman",
-      "source": "https://en.wikivoyage.org/wiki/Tioman"
+      "source": "https://en.wikivoyage.org/wiki/Tioman",
+      "summary": "A bistro in Tioman."
     },
     {
       "kind": "food",
       "name": "Arini's Family Restaurant",
       "area": "Tioman",
       "addr": "ABC Beach (Ayer Batang)",
-      "source": "https://en.wikivoyage.org/wiki/Tioman"
+      "source": "https://en.wikivoyage.org/wiki/Tioman",
+      "summary": "A restaurant in Tioman at ABC Beach (Ayer Batang)."
     },
     {
       "kind": "food",
       "name": "Ketapang Roof",
       "area": "Tioman",
       "addr": "Air Batang",
-      "source": "https://en.wikivoyage.org/wiki/Tioman"
+      "source": "https://en.wikivoyage.org/wiki/Tioman",
+      "summary": "A local food stop in Tioman at Air Batang."
     },
     {
       "kind": "food",
       "name": "Roti Canai",
       "area": "Tioman",
       "addr": "Air Batang",
-      "source": "https://en.wikivoyage.org/wiki/Tioman"
+      "source": "https://en.wikivoyage.org/wiki/Tioman",
+      "summary": "A stop for flaky pan-fried flatbread in Tioman at Air Batang."
     },
     {
       "kind": "food",
       "name": "Hijau",
       "area": "Tioman",
       "addr": "Air Batang",
-      "source": "https://en.wikivoyage.org/wiki/Tioman"
+      "source": "https://en.wikivoyage.org/wiki/Tioman",
+      "summary": "A local food stop in Tioman at Air Batang."
     },
     {
       "kind": "food",
       "name": "ABC Restaurant",
       "area": "Tioman",
       "addr": "Air Batang",
-      "source": "https://en.wikivoyage.org/wiki/Tioman"
+      "source": "https://en.wikivoyage.org/wiki/Tioman",
+      "summary": "A restaurant in Tioman at Air Batang."
     },
     {
       "kind": "food",
       "name": "Fiqthya Café",
       "area": "Tioman",
       "addr": "Air Batang",
-      "source": "https://en.wikivoyage.org/wiki/Tioman"
+      "source": "https://en.wikivoyage.org/wiki/Tioman",
+      "summary": "A café for a break between stops in Tioman at Air Batang."
     },
     {
       "kind": "food",
       "name": "Johan's restaurant",
       "area": "Tioman",
       "addr": "Air Batang",
-      "source": "https://en.wikivoyage.org/wiki/Tioman"
+      "source": "https://en.wikivoyage.org/wiki/Tioman",
+      "summary": "A restaurant in Tioman at Air Batang."
     },
     {
       "kind": "food",
       "name": "South Pacific Restaurant",
       "area": "Tioman",
       "addr": "Air Batang",
-      "source": "https://en.wikivoyage.org/wiki/Tioman"
+      "source": "https://en.wikivoyage.org/wiki/Tioman",
+      "summary": "A restaurant in Tioman at Air Batang."
     },
     {
       "kind": "food",
       "name": "Zinza Café",
       "area": "Tioman",
       "addr": "Air Batang",
-      "source": "https://en.wikivoyage.org/wiki/Tioman"
+      "source": "https://en.wikivoyage.org/wiki/Tioman",
+      "summary": "A café for a break between stops in Tioman at Air Batang."
     },
     {
       "kind": "food",
       "name": "Nordin's Café",
       "area": "Tioman",
       "addr": "Air Batang",
-      "source": "https://en.wikivoyage.org/wiki/Tioman"
+      "source": "https://en.wikivoyage.org/wiki/Tioman",
+      "summary": "A café for a break between stops in Tioman at Air Batang."
     },
     {
       "kind": "food",
       "name": "Mawar Restaurant",
       "area": "Tioman",
       "addr": "Air Batang",
-      "source": "https://en.wikivoyage.org/wiki/Tioman"
+      "source": "https://en.wikivoyage.org/wiki/Tioman",
+      "summary": "A restaurant in Tioman at Air Batang."
     },
     {
       "kind": "food",
       "name": "Tioman House Café",
       "area": "Tioman",
       "addr": "Air Batang",
-      "source": "https://en.wikivoyage.org/wiki/Tioman"
+      "source": "https://en.wikivoyage.org/wiki/Tioman",
+      "summary": "A café for a break between stops in Tioman at Air Batang."
     },
     {
       "kind": "food",
       "name": "Bushman’s",
       "area": "Tioman",
-      "source": "https://en.wikivoyage.org/wiki/Tioman"
+      "source": "https://en.wikivoyage.org/wiki/Tioman",
+      "summary": "A local food stop in Tioman."
     },
     {
       "kind": "food",
       "name": "Santai Bistrot",
       "area": "Tioman",
       "addr": "Juara",
-      "source": "https://en.wikivoyage.org/wiki/Tioman"
+      "source": "https://en.wikivoyage.org/wiki/Tioman",
+      "summary": "A bistro in Tioman at Juara."
     },
     {
       "kind": "food",
       "name": "Juara Beach resort",
       "area": "Tioman",
       "addr": "Juara",
-      "source": "https://en.wikivoyage.org/wiki/Tioman"
+      "source": "https://en.wikivoyage.org/wiki/Tioman",
+      "summary": "A local food stop in Tioman at Juara."
     },
     {
       "kind": "places",
@@ -1873,21 +1910,24 @@
       "name": "Arzed Cafe",
       "area": "Fraser's Hill",
       "addr": "2, Jalan High Pines",
-      "source": "https://en.wikivoyage.org/wiki/Fraser%27s_Hill"
+      "source": "https://en.wikivoyage.org/wiki/Fraser%27s_Hill",
+      "summary": "A café for a break between stops in Fraser's Hill at 2, Jalan High Pines."
     },
     {
       "kind": "food",
       "name": "Food Garden",
       "area": "Fraser's Hill",
       "addr": "Jalan Genting",
-      "source": "https://en.wikivoyage.org/wiki/Fraser%27s_Hill"
+      "source": "https://en.wikivoyage.org/wiki/Fraser%27s_Hill",
+      "summary": "A selection of food stalls in Fraser's Hill at Jalan Genting."
     },
     {
       "kind": "food",
       "name": "Hillview Restaurant",
       "area": "Fraser's Hill",
       "addr": "Puncak Inn 1, Jalan Genting",
-      "source": "https://en.wikivoyage.org/wiki/Fraser%27s_Hill"
+      "source": "https://en.wikivoyage.org/wiki/Fraser%27s_Hill",
+      "summary": "A restaurant in Fraser's Hill at Puncak Inn 1, Jalan Genting."
     }
   ],
   "tastes": [
@@ -1917,15 +1957,21 @@
     "culture": [
       {
         "name": "Sungai Lembing Museum",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=126"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=126",
+        "summary": "A museum about Sungai Lembing’s tin mining past.",
+        "detail": "Look for mining tools and photographs of the people who worked underground."
       },
       {
         "name": "Sultan Abu Bakar Museum",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=127"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=127",
+        "summary": "A museum in Pekan tracing Pahang’s royal and cultural history.",
+        "detail": "The building itself is part of Pekan’s royal heritage."
       },
       {
         "name": "Sultan Abdullah Mosque Museum",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=129"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=129",
+        "summary": "A former mosque in Pekan that now houses a museum.",
+        "detail": "Notice how the original prayer hall is used as exhibition space."
       }
     ],
     "shopping": [
@@ -1943,25 +1989,38 @@
       },
       {
         "name": "Natural Batik Village",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=130"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=130",
+        "summary": "A batik centre in Balok showcasing patterned textiles.",
+        "detail": "Look for the wax outlines that separate colours on the fabric."
       },
       {
         "name": "Serambi Teruntum",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=130"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=130",
+        "summary": "A Kuantan shopping stop for local products and gifts.",
+        "detail": "Compare locally produced foods and handmade items in one visit."
       }
     ],
     "food": [
       {
         "name": "Lemang Periuk Kera",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=130"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=130",
+        "summary": "Glutinous rice steamed in pitcher plants instead of bamboo.",
+        "detail": "Ask about the source of the wrappers and avoid collecting wild plants.",
+        "dish": true
       },
       {
         "name": "Laksa Pahang",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=130"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=130",
+        "summary": "A regional noodle dish served with a seasoned fish gravy.",
+        "detail": "Fresh herbs add a contrasting texture to the soft noodles.",
+        "dish": true
       },
       {
         "name": "Ikan Patin, Temerloh",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=130"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=130",
+        "summary": "Freshwater catfish is a signature dish of Temerloh.",
+        "detail": "Look for patin masak tempoyak, cooked with fermented durian.",
+        "dish": true
       }
     ]
   }

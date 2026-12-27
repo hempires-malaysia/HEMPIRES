@@ -1177,7 +1177,8 @@
       "name": "Meena Curry House 2",
       "area": "Subang Jaya",
       "addr": "17, Jalan USJ9/3F",
-      "source": "https://en.wikivoyage.org/wiki/Subang_Jaya"
+      "source": "https://en.wikivoyage.org/wiki/Subang_Jaya",
+      "summary": "An Indian dining spot in Subang Jaya at 17, Jalan USJ9/3F."
     },
     {
       "kind": "places",
@@ -1207,7 +1208,8 @@
       "name": "Haji Samuri",
       "area": "Kajang",
       "addr": "Bangunan Dato' Nazir",
-      "source": "https://en.wikivoyage.org/wiki/Kajang"
+      "source": "https://en.wikivoyage.org/wiki/Kajang",
+      "summary": "A satay restaurant in Kajang at Bangunan Dato' Nazir."
     },
     {
       "kind": "food",
@@ -1215,7 +1217,8 @@
       "area": "Kajang",
       "addr": "26 & 27, Jalan Mendaling",
       "pos": "2.9926,101.7857",
-      "source": "https://en.wikivoyage.org/wiki/Kajang"
+      "source": "https://en.wikivoyage.org/wiki/Kajang",
+      "summary": "A stop for grilled satay in Kajang at 26 & 27, Jalan Mendaling."
     }
   ],
   "tastes": [
@@ -1285,23 +1288,38 @@
     "food": [
       {
         "name": "Satay Kajang",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=30"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=30",
+        "summary": "Charcoal-grilled skewers associated with the town of Kajang.",
+        "detail": "Try them with peanut sauce, cucumber and compressed rice.",
+        "dish": true
       },
       {
         "name": "Tapioca chips",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=30"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=30",
+        "summary": "Thin slices of cassava fried until crisp.",
+        "detail": "Look for plain and chilli-coated versions at local snack shops.",
+        "dish": true
       },
       {
         "name": "Banana chips",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=30"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=30",
+        "summary": "Thin, crunchy slices of fried banana.",
+        "detail": "Compare salted and sweet varieties at snack stalls.",
+        "dish": true
       },
       {
         "name": "Seafood",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=30"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=30",
+        "summary": "Local restaurants serving fish, shellfish and other seafood.",
+        "detail": "Ask which dishes are priced by weight and confirm the total before ordering.",
+        "dish": true
       },
       {
         "name": "Indian food",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=30"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=30",
+        "summary": "Local Indian restaurants offer rice dishes, breads and curries.",
+        "detail": "Look for banana leaf rice at lunch or freshly cooked flatbreads.",
+        "dish": true
       }
     ]
   }

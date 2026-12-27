@@ -716,41 +716,47 @@
       "name": "Medan Selera P8",
       "area": "Putrajaya",
       "addr": "Jalan P8, Presint 8",
-      "source": "https://en.wikivoyage.org/wiki/Putrajaya"
+      "source": "https://en.wikivoyage.org/wiki/Putrajaya",
+      "summary": "A selection of food stalls in Putrajaya at Jalan P8, Presint 8."
     },
     {
       "kind": "food",
       "name": "Taman Warisan",
       "area": "Putrajaya",
-      "source": "https://en.wikivoyage.org/wiki/Putrajaya"
+      "source": "https://en.wikivoyage.org/wiki/Putrajaya",
+      "summary": "A local food stop in Putrajaya."
     },
     {
       "kind": "food",
       "name": "Night Market",
       "area": "Putrajaya",
       "addr": "Persiaran Perdana, Presint 2",
-      "source": "https://en.wikivoyage.org/wiki/Putrajaya"
+      "source": "https://en.wikivoyage.org/wiki/Putrajaya",
+      "summary": "An evening market with food stalls in Putrajaya at Persiaran Perdana, Presint 2."
     },
     {
       "kind": "food",
       "name": "Kedai Ayamas Presint 2",
       "area": "Putrajaya",
       "addr": "A-G-R14, Tower A Bangunan Suasana PjH, Jalan Tun Abdul Razak, Presint 2",
-      "source": "https://en.wikivoyage.org/wiki/Putrajaya"
+      "source": "https://en.wikivoyage.org/wiki/Putrajaya",
+      "summary": "A chicken restaurant in Putrajaya."
     },
     {
       "kind": "food",
       "name": "Seoul Garden",
       "area": "Putrajaya",
       "addr": "Lot P03A,Alamanda Shopping Centre, Presint 1",
-      "source": "https://en.wikivoyage.org/wiki/Putrajaya"
+      "source": "https://en.wikivoyage.org/wiki/Putrajaya",
+      "summary": "A Korean-style barbecue spot in Putrajaya at Lot P03A,Alamanda Shopping Centre, Presint 1."
     },
     {
       "kind": "food",
       "name": "Balqis Restaurant - Shaftsbury",
       "area": "Putrajaya",
       "addr": "Lot G-08, Shaftsbury Avenue, Precinct 1",
-      "source": "https://en.wikivoyage.org/wiki/Putrajaya"
+      "source": "https://en.wikivoyage.org/wiki/Putrajaya",
+      "summary": "A restaurant in Putrajaya at Lot G-08, Shaftsbury Avenue, Precinct 1."
     },
     {
       "kind": "food",
@@ -758,7 +764,8 @@
       "area": "Putrajaya",
       "addr": "58 & 60, Tingkat Bawah, Lot Komersil Nadi @ 15, Jalan Perak P15, Presint 15",
       "pos": "2.9461,101.7221",
-      "source": "https://en.wikivoyage.org/wiki/Putrajaya"
+      "source": "https://en.wikivoyage.org/wiki/Putrajaya",
+      "summary": "A restaurant in Putrajaya."
     }
   ],
   "tastes": [
@@ -814,29 +821,41 @@
       },
       {
         "name": "Ayer8",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=39"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=39",
+        "summary": "A lakeside complex with shops and restaurants in Precinct 8.",
+        "detail": "Combine a meal with a walk along the waterfront."
       }
     ],
     "food": [
       {
         "name": "Selera Putra",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=39"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=39",
+        "summary": "A food court near Putra Mosque and Putra Square.",
+        "detail": "Use the lakeside entrance to find the dining area below the square."
       },
       {
         "name": "Seri Empangan",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=39"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=39",
+        "summary": "A lakeside area in Putrajaya with dining nearby.",
+        "detail": "Combine a meal with a visit to Taman Seri Empangan."
       },
       {
         "name": "Marina Putrajaya",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=39"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=39",
+        "summary": "A waterfront leisure and dining stop in Precinct 5.",
+        "detail": "Check the hours of individual restaurants before making the trip."
       },
       {
         "name": "Ayer8",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=39"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=39",
+        "summary": "A lakeside complex with shops and restaurants in Precinct 8.",
+        "detail": "Combine a meal with a walk along the waterfront."
       },
       {
         "name": "Pasar Malam",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=39"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=39",
+        "summary": "Evening market stalls selling snacks and prepared meals.",
+        "detail": "Check the market day and precinct before setting out."
       }
     ]
   }

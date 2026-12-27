@@ -980,7 +980,7 @@
       "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar",
       "wiki": "https://en.wikipedia.org/wiki/Perak_Royal_Museum",
       "image": "perak30",
-      "summary": "This used to be a royal palace."
+      "summary": "A former royal palace known for its intricate timber and woven wall panels."
     },
     {
       "kind": "places",
@@ -1413,21 +1413,24 @@
       "name": "Sin Meng Kee Products",
       "area": "Ipoh",
       "addr": "Jalan Datuk Onn Jafar 34 (corner with Jalan Foo Choo Choon)",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A local food stop in Ipoh at Jalan Datuk Onn Jafar 34 (corner with Jalan Foo Choo Choon)."
     },
     {
       "kind": "food",
       "name": "Choy Kee Bakery",
       "area": "Ipoh",
       "addr": "Kampung Simee & 218 Lebuh 3, Kampung Simee",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A bakery for breads and pastries in Ipoh at Kampung Simee & 218 Lebuh 3, Kampung Simee."
     },
     {
       "kind": "food",
       "name": "Dai Shu Geok",
       "area": "Ipoh",
       "addr": "652 Jln King, Pasir Pinji",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A local food stop in Ipoh at 652 Jln King, Pasir Pinji."
     },
     {
       "kind": "food",
@@ -1435,21 +1438,24 @@
       "area": "Ipoh",
       "addr": "14 Jln Panglima",
       "pos": "4.5965,101.0785",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A restaurant in Ipoh at 14 Jln Panglima."
     },
     {
       "kind": "food",
       "name": "Restoran Nam Chau",
       "area": "Ipoh",
       "addr": "54 Jln Bandar Timah",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A restaurant in Ipoh at 54 Jln Bandar Timah."
     },
     {
       "kind": "food",
       "name": "Restoran Kong Heng",
       "area": "Ipoh",
       "addr": "75 Jln Bandar Timah",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A restaurant in Ipoh at 75 Jln Bandar Timah."
     },
     {
       "kind": "food",
@@ -1457,7 +1463,8 @@
       "area": "Ipoh",
       "addr": "73 Jln Bandar Timah",
       "pos": "4.5963,101.0778",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A restaurant in Ipoh at 73 Jln Bandar Timah."
     },
     {
       "kind": "food",
@@ -1465,21 +1472,24 @@
       "area": "Ipoh",
       "addr": "Jalan Sultan Ekram",
       "pos": "4.5956,101.0873",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A street known for sweet soups and hawker food in Ipoh at Jalan Sultan Ekram."
     },
     {
       "kind": "food",
       "name": "Kafe Best Hillview",
       "area": "Ipoh",
       "pos": "4.5923,101.0857",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A café for a break between stops in Ipoh."
     },
     {
       "kind": "food",
       "name": "Medan Aneka Selera/Gourmet Square",
       "area": "Ipoh",
       "addr": "Lengkok Canning",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A collection of food stalls in Ipoh at Lengkok Canning."
     },
     {
       "kind": "food",
@@ -1487,35 +1497,40 @@
       "area": "Ipoh",
       "addr": "Lengkok Canning, Ipoh Garden",
       "pos": "4.6107,101.1101",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A selection of food stalls in Ipoh at Lengkok Canning, Ipoh Garden."
     },
     {
       "kind": "food",
       "name": "Nasi Kandar Yong Suan",
       "area": "Ipoh",
       "addr": "2 Jln Yang Kalsom",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A restaurant serving rice with a selection of curries in Ipoh at 2 Jln Yang Kalsom."
     },
     {
       "kind": "food",
       "name": "Restoran Samy",
       "area": "Ipoh",
       "addr": "70 Jln Besar, Chemor",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A restaurant in Ipoh at 70 Jln Besar, Chemor."
     },
     {
       "kind": "food",
       "name": "Aun Kheng Lim",
       "area": "Ipoh",
       "addr": "24 Jln Theatre",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A takeaway stop for salt-baked chicken in Ipoh at 24 Jln Theatre."
     },
     {
       "kind": "food",
       "name": "Cowan Street Ayam Tauge & Koitiau",
       "area": "Ipoh",
       "addr": "44 Jln Raja Ekram",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A stop for chicken and bean sprouts in Ipoh at 44 Jln Raja Ekram."
     },
     {
       "kind": "food",
@@ -1523,21 +1538,24 @@
       "area": "Ipoh",
       "addr": "49 Jln Yau Tet Shin",
       "pos": "4.5939,101.0842",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A restaurant in Ipoh at 49 Jln Yau Tet Shin."
     },
     {
       "kind": "food",
       "name": "Ong Kee Restaurant",
       "area": "Ipoh",
       "addr": "51 Jln Yau Tet Shin",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A restaurant in Ipoh at 51 Jln Yau Tet Shin."
     },
     {
       "kind": "food",
       "name": "Michelangelo'S Pizzeria",
       "area": "Ipoh",
       "addr": "40 Jln Medan Ipoh 1B",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "An Italian dining spot in Ipoh at 40 Jln Medan Ipoh 1B."
     },
     {
       "kind": "food",
@@ -1545,7 +1563,8 @@
       "area": "Ipoh",
       "addr": "51 Jln Leong Sin Nam",
       "pos": "4.5968,101.0861",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A restaurant in Ipoh at 51 Jln Leong Sin Nam."
     },
     {
       "kind": "food",
@@ -1553,7 +1572,8 @@
       "area": "Ipoh",
       "addr": "32 Jln Leong Sin Nam",
       "pos": "4.5971,101.0862",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A stop for dim sum in Ipoh at 32 Jln Leong Sin Nam."
     },
     {
       "kind": "food",
@@ -1561,21 +1581,24 @@
       "area": "Ipoh",
       "addr": "67-69 Jln Leong Sin Nam",
       "pos": "4.5966,101.0868",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A restaurant in Ipoh at 67-69 Jln Leong Sin Nam."
     },
     {
       "kind": "food",
       "name": "Mun Choong Restaurant",
       "area": "Ipoh",
       "addr": "511-517 Jln Pasir Puteh",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A restaurant in Ipoh at 511-517 Jln Pasir Puteh."
     },
     {
       "kind": "food",
       "name": "Sun Swee Kiong",
       "area": "Ipoh",
       "addr": "15-17 Jln Homan, Tanjung Tualang",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A local food stop in Ipoh at 15-17 Jln Homan, Tanjung Tualang."
     },
     {
       "kind": "food",
@@ -1583,7 +1606,8 @@
       "area": "Ipoh",
       "addr": "38-46 Laluan Ipoh Perdana",
       "pos": "4.6206,101.1351",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A dining and wine spot in Ipoh at 38-46 Laluan Ipoh Perdana."
     },
     {
       "kind": "food",
@@ -1591,14 +1615,16 @@
       "area": "Ipoh",
       "addr": "14 Jln Raja Dihilir",
       "pos": "4.5939,101.0938",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A restaurant in Ipoh at 14 Jln Raja Dihilir."
     },
     {
       "kind": "food",
       "name": "Funny Mountain Soybean and Traditional Tau Fu Fah",
       "area": "Ipoh",
       "addr": "49 Jln Theatre",
-      "source": "https://en.wikivoyage.org/wiki/Ipoh"
+      "source": "https://en.wikivoyage.org/wiki/Ipoh",
+      "summary": "A stop for soy milk and silky tofu pudding in Ipoh at 49 Jln Theatre."
     },
     {
       "kind": "places",
@@ -1648,7 +1674,8 @@
       "name": "Jannah",
       "area": "Kuala Kangsar",
       "pos": "4.7724,100.9422",
-      "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar"
+      "source": "https://en.wikivoyage.org/wiki/Kuala_Kangsar",
+      "summary": "A local food stop in Kuala Kangsar."
     },
     {
       "kind": "places",
@@ -1790,27 +1817,45 @@
     "food": [
       {
         "name": "Ipoh White Coffee",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=86"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=86",
+        "summary": "A smooth local coffee associated with Ipoh’s old town.",
+        "detail": "Try it with kaya toast at a traditional coffee shop.",
+        "dish": true
       },
       {
         "name": "Ikan Pekasam",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=86"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=86",
+        "summary": "Fish preserved by fermentation with salt and rice.",
+        "detail": "It is often served fried with onions and chillies.",
+        "dish": true
       },
       {
         "name": "Sar Hor Fun",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=86"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=86",
+        "summary": "Silky flat rice noodles associated with Ipoh.",
+        "detail": "Look for kai si hor fun with shredded chicken and a light broth.",
+        "dish": true
       },
       {
         "name": "Hor Hee",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=86"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=86",
+        "summary": "A noodle soup with fish balls and other fish-based toppings.",
+        "detail": "Ask which noodles are available and look for fish dumplings.",
+        "dish": true
       },
       {
         "name": "Dim Sum",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=86"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=86",
+        "summary": "Small plates of dumplings, buns and other bite-sized dishes.",
+        "detail": "Try a mix of steamed and fried dishes to share over tea.",
+        "dish": true
       },
       {
         "name": "Chicken Rice with Bean Sprouts",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=86"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=86",
+        "summary": "Chicken paired with the plump bean sprouts Ipoh is known for.",
+        "detail": "Look for signs reading nga choy kai at local restaurants.",
+        "dish": true
       }
     ]
   }

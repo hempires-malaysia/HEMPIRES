@@ -1583,7 +1583,7 @@
       "addr": "Jalan Harmoni Utama, Taman Desa Harmoni, 81100",
       "pos": "1.5132,103.7934",
       "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
-      "summary": "A park with lake in its centre."
+      "summary": "A neighbourhood park with a lake at its centre."
     },
     {
       "kind": "places",
@@ -2204,7 +2204,8 @@
       "name": "Food Generation JB (FGJB)",
       "area": "Johor Bahru",
       "addr": "8-8B, Jalan Bukit Meldrum",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A selection of food stalls in Johor Bahru at 8-8B, Jalan Bukit Meldrum."
     },
     {
       "kind": "food",
@@ -2212,7 +2213,8 @@
       "area": "Johor Bahru",
       "addr": "No. 10, Jalan Musang Bulan, Taman Abad, 80250",
       "pos": "1.4812,103.7628",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A selection of food stalls in Johor Bahru at No. 10, Jalan Musang Bulan, Taman Abad, 80250."
     },
     {
       "kind": "food",
@@ -2220,14 +2222,16 @@
       "area": "Johor Bahru",
       "addr": "Jalan Dato Jaafar, Larkin Jaya, 80350 Larkin",
       "pos": "1.4976,103.7491",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A local food stop in Johor Bahru at Jalan Dato Jaafar, Larkin Jaya, 80350 Larkin."
     },
     {
       "kind": "food",
       "name": "Selera Johor",
       "area": "Johor Bahru",
       "addr": "Plaza Larkin, Jalan Geruda, Larkin",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A selection of food stalls in Johor Bahru at Plaza Larkin, Jalan Geruda, Larkin."
     },
     {
       "kind": "food",
@@ -2235,42 +2239,48 @@
       "area": "Johor Bahru",
       "addr": "Jalan Mohammad Amin",
       "pos": "1.4611,103.7379",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A selection of food stalls in Johor Bahru at Jalan Mohammad Amin."
     },
     {
       "kind": "food",
       "name": "Restoran Shang Ji",
       "area": "Johor Bahru",
       "addr": "No. 141-142, Jalan Lumba Kuda, Bukit Chagar, 80300",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A restaurant in Johor Bahru at No. 141-142, Jalan Lumba Kuda, Bukit Chagar, 80300."
     },
     {
       "kind": "food",
       "name": "Restoran Nilla",
       "area": "Johor Bahru",
       "addr": "No. 3, Jalan Ungku Puan",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A restaurant in Johor Bahru at No. 3, Jalan Ungku Puan."
     },
     {
       "kind": "food",
       "name": "Salahuddin Bakery",
       "area": "Johor Bahru",
       "addr": "15, Jalan Jagong 1, Bandar Baru Uda",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A bakery for breads and pastries in Johor Bahru at 15, Jalan Jagong 1, Bandar Baru Uda."
     },
     {
       "kind": "food",
       "name": "Restoran E&Y Sahul",
       "area": "Johor Bahru",
       "addr": "1 Jalan Maju, Taman Pelangi",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A restaurant in Johor Bahru at 1 Jalan Maju, Taman Pelangi."
     },
     {
       "kind": "food",
       "name": "Restoran Yi Bao",
       "area": "Johor Bahru",
       "addr": "No. 5, Jalan Maju, Taman Maju Jaya, 80400",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A restaurant in Johor Bahru at No. 5, Jalan Maju, Taman Maju Jaya, 80400."
     },
     {
       "kind": "food",
@@ -2278,7 +2288,8 @@
       "area": "Johor Bahru",
       "addr": "101, Jalan Mahmoodiah, Kampung Bahru",
       "pos": "1.4613,103.7448",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A restaurant in Johor Bahru at 101, Jalan Mahmoodiah, Kampung Bahru."
     },
     {
       "kind": "food",
@@ -2286,21 +2297,24 @@
       "area": "Johor Bahru",
       "addr": "No. 36A1, Jalan Kolam Ayer, Taman Kolam Air, 80100",
       "pos": "1.4714,103.7365",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A spot for a bowl of laksa in Johor Bahru at No. 36A1, Jalan Kolam Ayer, Taman Kolam Air, 80100."
     },
     {
       "kind": "food",
       "name": "Restoran Mustika Zam Zam (Setia Tropika)",
       "area": "Johor Bahru",
       "addr": "Jalan Setia Tropika 1/25, Taman Setia Tropika, 81200",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A restaurant in Johor Bahru at Jalan Setia Tropika 1/25, Taman Setia Tropika, 81200."
     },
     {
       "kind": "food",
       "name": "Dann's Cafe",
       "area": "Johor Bahru",
       "addr": "42 Jalan Sagu 15, Taman Daya",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A café for a break between stops in Johor Bahru at 42 Jalan Sagu 15, Taman Daya."
     },
     {
       "kind": "food",
@@ -2308,21 +2322,24 @@
       "area": "Johor Bahru",
       "addr": "TD Point Retail Mall, Taman Daya, 81100",
       "pos": "1.5662,103.7589",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A local food stop in Johor Bahru at TD Point Retail Mall, Taman Daya, 81100."
     },
     {
       "kind": "food",
       "name": "Chakra Restaurant",
       "area": "Johor Bahru",
       "addr": "No. 1, Jalan Yusof Taha, Kampung Bahru",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A restaurant in Johor Bahru at No. 1, Jalan Yusof Taha, Kampung Bahru."
     },
     {
       "kind": "food",
       "name": "Restoran Pekin",
       "area": "Johor Bahru",
       "addr": "No. 38, Jalan Baldu 5, Taman Sentosa, 80150",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A restaurant in Johor Bahru at No. 38, Jalan Baldu 5, Taman Sentosa, 80150."
     },
     {
       "kind": "food",
@@ -2330,21 +2347,24 @@
       "area": "Johor Bahru",
       "addr": "7 Jalan Harmonium 35/1, Taman Desa Tebrau, 81100",
       "pos": "1.5548,103.7895",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A café for a break between stops in Johor Bahru at 7 Jalan Harmonium 35/1, Taman Desa Tebrau, 81100."
     },
     {
       "kind": "food",
       "name": "The Cave Restaurant",
       "area": "Johor Bahru",
       "addr": "No 9, Jalan Kolam Ayer, 80100",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A restaurant in Johor Bahru at No 9, Jalan Kolam Ayer, 80100."
     },
     {
       "kind": "food",
       "name": "Platform 9 Fine Dining",
       "area": "Johor Bahru",
       "addr": "01-39, Blok A, Pusat Perdagangan Ekoflora, Jalan Ekoflora 7/3, Taman Ekoflora, 81100",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A fine dining restaurant in Johor Bahru."
     },
     {
       "kind": "food",
@@ -2352,35 +2372,40 @@
       "area": "Johor Bahru",
       "addr": "Persiaran Senibong, Teluk Senibong, 81750 Masai",
       "pos": "1.4853,103.8318",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A local food stop in Johor Bahru at Persiaran Senibong, Teluk Senibong, 81750 Masai."
     },
     {
       "kind": "food",
       "name": "Chez Papa French Bistro And Wine Bar",
       "area": "Johor Bahru",
       "addr": "38 & 40, Jalan Jaya, Taman Maju Jaya",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A bistro in Johor Bahru at 38 & 40, Jalan Jaya, Taman Maju Jaya."
     },
     {
       "kind": "food",
       "name": "Gianni's Trattoria",
       "area": "Johor Bahru",
       "addr": "No. 110, Jalan Serampang, Taman Pelangi, 80400",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "An Italian dining spot in Johor Bahru at No. 110, Jalan Serampang, Taman Pelangi, 80400."
     },
     {
       "kind": "food",
       "name": "Grand Straits Garden Seafood Restaurant",
       "area": "Johor Bahru",
       "addr": "City Plaza, No. 21, Jalan Tebrau, 80300",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A seafood restaurant in Johor Bahru at City Plaza, No. 21, Jalan Tebrau, 80300."
     },
     {
       "kind": "food",
       "name": "Rosmarino Italian Restaurant",
       "area": "Johor Bahru",
       "addr": "No. 65, Jalan Kuning 2, Taman Pelangi, 80400",
-      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru"
+      "source": "https://en.wikivoyage.org/wiki/Johor_Bahru",
+      "summary": "A restaurant in Johor Bahru at No. 65, Jalan Kuning 2, Taman Pelangi, 80400."
     },
     {
       "kind": "places",
@@ -2427,7 +2452,8 @@
       "area": "Muar",
       "addr": "TS 26, Jalan Junid",
       "pos": "2.0306,102.5559",
-      "source": "https://en.wikivoyage.org/wiki/Muar"
+      "source": "https://en.wikivoyage.org/wiki/Muar",
+      "summary": "A seafood restaurant in Muar at TS 26, Jalan Junid."
     },
     {
       "kind": "transport",
@@ -2629,35 +2655,40 @@
       "area": "Batu Pahat",
       "addr": "2, Jalan Jenang Dalam",
       "pos": "1.8504,102.9273",
-      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat"
+      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat",
+      "summary": "A noodle stop in Batu Pahat at 2, Jalan Jenang Dalam."
     },
     {
       "kind": "food",
       "name": "Hai Kee Hawker Centre",
       "area": "Batu Pahat",
       "addr": "Jln Rahmat",
-      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat"
+      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat",
+      "summary": "A selection of food stalls in Batu Pahat at Jln Rahmat."
     },
     {
       "kind": "food",
       "name": "Traditional Mee Rebus",
       "area": "Batu Pahat",
       "addr": "1794, Jalan Abu Bakar",
-      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat"
+      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat",
+      "summary": "A noodle spot in Batu Pahat at 1794, Jalan Abu Bakar."
     },
     {
       "kind": "food",
       "name": "Asam Pedas 2000 Batu Pahat",
       "area": "Batu Pahat",
       "addr": "5, Jalan Hamidon",
-      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat"
+      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat",
+      "summary": "A stop for sour and spicy asam pedas in Batu Pahat at 5, Jalan Hamidon."
     },
     {
       "kind": "food",
       "name": "Penggaram Fishball Noodles",
       "area": "Batu Pahat",
       "addr": "84, Jalan Soga",
-      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat"
+      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat",
+      "summary": "A noodle spot in Batu Pahat at 84, Jalan Soga."
     },
     {
       "kind": "food",
@@ -2665,21 +2696,24 @@
       "area": "Batu Pahat",
       "addr": "Taman Bukit Pasir",
       "pos": "1.8652,102.9406",
-      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat"
+      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat",
+      "summary": "A café for a break between stops in Batu Pahat at Taman Bukit Pasir."
     },
     {
       "kind": "food",
       "name": "Restoran K-10",
       "area": "Batu Pahat",
       "addr": "73, Jalan Setia Jaya Utama",
-      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat"
+      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat",
+      "summary": "A restaurant in Batu Pahat at 73, Jalan Setia Jaya Utama."
     },
     {
       "kind": "food",
       "name": "Old Street Commercial Centre",
       "area": "Batu Pahat",
       "pos": "1.8637,102.9544",
-      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat"
+      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat",
+      "summary": "A local food stop in Batu Pahat."
     },
     {
       "kind": "food",
@@ -2687,14 +2721,16 @@
       "area": "Batu Pahat",
       "addr": "No. 73, Jalan Jelawat, Taman Banang",
       "pos": "1.8680,102.9395",
-      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat"
+      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat",
+      "summary": "A café for a break between stops in Batu Pahat at No. 73, Jalan Jelawat, Taman Banang."
     },
     {
       "kind": "food",
       "name": "Niqiu Space",
       "area": "Batu Pahat",
       "addr": "No. 5, Jalan Jenang, Kampung Pegawai",
-      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat"
+      "source": "https://en.wikivoyage.org/wiki/Batu_Pahat",
+      "summary": "A local food stop in Batu Pahat at No. 5, Jalan Jenang, Kampung Pegawai."
     },
     {
       "kind": "places",
@@ -2836,28 +2872,32 @@
       "name": "Penawar Food Court",
       "area": "Desaru",
       "addr": "Jalan Dato Haji Hassan Yunus, Bandar Penawar, 81930",
-      "source": "https://en.wikivoyage.org/wiki/Desaru"
+      "source": "https://en.wikivoyage.org/wiki/Desaru",
+      "summary": "A selection of food stalls in Desaru at Jalan Dato Haji Hassan Yunus, Bandar Penawar, 81930."
     },
     {
       "kind": "food",
       "name": "Tanjung Balau Food Court",
       "area": "Desaru",
       "addr": "Kampung Nelayan Tanjung Balau, Benut 81930",
-      "source": "https://en.wikivoyage.org/wiki/Desaru"
+      "source": "https://en.wikivoyage.org/wiki/Desaru",
+      "summary": "A selection of food stalls in Desaru at Kampung Nelayan Tanjung Balau, Benut 81930."
     },
     {
       "kind": "food",
       "name": "Lotus Seafood Restaurant",
       "area": "Desaru",
       "addr": "Lotus Desaru Beach Resort and Spa",
-      "source": "https://en.wikivoyage.org/wiki/Desaru"
+      "source": "https://en.wikivoyage.org/wiki/Desaru",
+      "summary": "A seafood restaurant in Desaru at Lotus Desaru Beach Resort and Spa."
     },
     {
       "kind": "food",
       "name": "Nakon Thai Boat Noodle Hot Pot BBQ",
       "area": "Desaru",
       "addr": "Tunamaya Beach and Spa Resort - Desaru Coast",
-      "source": "https://en.wikivoyage.org/wiki/Desaru"
+      "source": "https://en.wikivoyage.org/wiki/Desaru",
+      "summary": "A noodle spot in Desaru at Tunamaya Beach and Spa Resort - Desaru Coast."
     },
     {
       "kind": "food",
@@ -2865,21 +2905,24 @@
       "area": "Desaru",
       "addr": "Tunamaya Beach and Spa Resort - Desaru Coast",
       "pos": "1.5590,104.2550",
-      "source": "https://en.wikivoyage.org/wiki/Desaru"
+      "source": "https://en.wikivoyage.org/wiki/Desaru",
+      "summary": "A seafood restaurant in Desaru at Tunamaya Beach and Spa Resort - Desaru Coast."
     },
     {
       "kind": "food",
       "name": "Prego",
       "area": "Desaru",
       "addr": "The Westin Desaru Coast Resort",
-      "source": "https://en.wikivoyage.org/wiki/Desaru"
+      "source": "https://en.wikivoyage.org/wiki/Desaru",
+      "summary": "An Italian dining spot in Desaru at The Westin Desaru Coast Resort."
     },
     {
       "kind": "food",
       "name": "Shiokaze Teppan",
       "area": "Desaru",
       "addr": "Sand and Sandals Desaru Resort and Spa",
-      "source": "https://en.wikivoyage.org/wiki/Desaru"
+      "source": "https://en.wikivoyage.org/wiki/Desaru",
+      "summary": "A Japanese teppan grill in Desaru at Sand and Sandals Desaru Resort and Spa."
     },
     {
       "kind": "transport",
@@ -3154,31 +3197,52 @@
     "food": [
       {
         "name": "Laksa Johor",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75",
+        "summary": "Spaghetti served with a thick, spiced fish gravy.",
+        "detail": "Look for the finishing touches of sliced herbs, cucumber and sambal.",
+        "dish": true
       },
       {
         "name": "Nasi Briyani Gam",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75",
+        "summary": "A fragrant rice dish cooked together with seasoned meat.",
+        "detail": "The sealed cooking pot lets the rice absorb the juices from the meat.",
+        "dish": true
       },
       {
         "name": "Lontong",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75",
+        "summary": "Rice cakes served with vegetables in a coconut gravy.",
+        "detail": "Ask for sambal on the side to adjust the heat.",
+        "dish": true
       },
       {
         "name": "Mee Bandung",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75",
+        "summary": "Yellow noodles in a rich, savoury gravy associated with Muar.",
+        "detail": "Look for versions topped with egg and prawns.",
+        "dish": true
       },
       {
         "name": "Mee Rebus",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75",
+        "summary": "Yellow noodles coated in a thick, lightly sweet gravy.",
+        "detail": "A squeeze of lime cuts through the richness.",
+        "dish": true
       },
       {
         "name": "Kacang Pool",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75",
+        "summary": "A spiced bean stew usually served with bread.",
+        "detail": "Try dipping toasted bread into the beans and soft egg yolk.",
+        "dish": true
       },
       {
         "name": "Otak-Otak",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=75",
+        "summary": "Spiced fish paste wrapped in leaves.",
+        "detail": "Grilled versions pick up a smoky aroma from the wrapper.",
+        "dish": true
       }
     ]
   }

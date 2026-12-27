@@ -1417,7 +1417,8 @@
       "name": "Night Market",
       "area": "Kota Kinabalu",
       "addr": "Jalan Gaya",
-      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu",
+      "summary": "An evening market with food stalls in Kota Kinabalu at Jalan Gaya."
     },
     {
       "kind": "food",
@@ -1425,21 +1426,24 @@
       "area": "Kota Kinabalu",
       "addr": "32 Jalan Haji Saman",
       "pos": "5.9846,116.0764",
-      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu",
+      "summary": "A local food stop in Kota Kinabalu at 32 Jalan Haji Saman."
     },
     {
       "kind": "food",
       "name": "Tavern Kitchen & Bar",
       "area": "Kota Kinabalu",
       "addr": "Lot G-93, Imago Shopping Mall, KK Times Square Phase 2, Jalan Coastal",
-      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu",
+      "summary": "A spot for drinks and dining in Kota Kinabalu at Lot G-93, Imago Shopping Mall, KK Times Square Phase 2, Jalan Coastal."
     },
     {
       "kind": "food",
       "name": "Gaya Vegetarian",
       "area": "Kota Kinabalu",
       "addr": "Lot 53, Ground Floor, Jalan Gaya",
-      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu"
+      "source": "https://en.wikivoyage.org/wiki/Kota_Kinabalu",
+      "summary": "A vegetarian dining spot in Kota Kinabalu at Lot 53, Ground Floor, Jalan Gaya."
     },
     {
       "kind": "transport",
@@ -1505,20 +1509,23 @@
       "area": "Sandakan",
       "addr": "Mile 1 of Jalan Utara",
       "pos": "5.8422,118.1167",
-      "source": "https://en.wikivoyage.org/wiki/Sandakan"
+      "source": "https://en.wikivoyage.org/wiki/Sandakan",
+      "summary": "A café for a break between stops in Sandakan at Mile 1 of Jalan Utara."
     },
     {
       "kind": "food",
       "name": "Hainan Village Signature - Sandakan",
       "area": "Sandakan",
       "addr": "Jaya Phase 7 Jalan Utara, Lot 11 & 12, Sandakan, Malaysia, 90000",
-      "source": "https://en.wikivoyage.org/wiki/Sandakan"
+      "source": "https://en.wikivoyage.org/wiki/Sandakan",
+      "summary": "A local food stop in Sandakan at Jaya Phase 7 Jalan Utara, Lot 11 & 12, Sandakan, Malaysia, 90000."
     },
     {
       "kind": "food",
       "name": "Nature Vegetarian",
       "area": "Sandakan",
-      "source": "https://en.wikivoyage.org/wiki/Sandakan"
+      "source": "https://en.wikivoyage.org/wiki/Sandakan",
+      "summary": "A vegetarian dining spot in Sandakan."
     },
     {
       "kind": "activities",
@@ -1568,7 +1575,7 @@
       "name": "Sipadan Scuba",
       "area": "Semporna",
       "source": "https://en.wikivoyage.org/wiki/Semporna",
-      "summary": "Only operator with fully functional online booking system to secure a diving permit for Sipadan."
+      "summary": "A dive operator in Semporna for exploring the waters off eastern Sabah."
     },
     {
       "kind": "activities",
@@ -1596,14 +1603,16 @@
       "name": "Unicorn Vegetarian Restaurant",
       "area": "Lahad Datu",
       "addr": "MDLD 3328, Fajar Center, Lorong Fajar 4",
-      "source": "https://en.wikivoyage.org/wiki/Lahad_Datu"
+      "source": "https://en.wikivoyage.org/wiki/Lahad_Datu",
+      "summary": "A vegetarian dining spot in Lahad Datu at MDLD 3328, Fajar Center, Lorong Fajar 4."
     },
     {
       "kind": "food",
       "name": "HAKs Farm to Table",
       "area": "Lahad Datu",
       "addr": "Lot 62, Taman Happ Heng",
-      "source": "https://en.wikivoyage.org/wiki/Lahad_Datu"
+      "source": "https://en.wikivoyage.org/wiki/Lahad_Datu",
+      "summary": "A farm-to-table dining spot in Lahad Datu at Lot 62, Taman Happ Heng."
     }
   ],
   "tastes": [
@@ -1725,23 +1734,38 @@
     "food": [
       {
         "name": "Tuaran Mee",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=178"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=178",
+        "summary": "Sabah egg noodles named after the town of Tuaran.",
+        "detail": "Look for lightly crisp fried noodles with a soft centre.",
+        "dish": true
       },
       {
         "name": "Ambuyat",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=178"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=178",
+        "summary": "A sticky sago starch dish eaten with dipping sauces.",
+        "detail": "Twirl a small portion around the paired sticks before dipping.",
+        "dish": true
       },
       {
         "name": "Hinava",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=178"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=178",
+        "summary": "A Kadazan-Dusun dish of fish dressed with citrus and aromatics.",
+        "detail": "Ask about the preparation if you prefer cooked seafood.",
+        "dish": true
       },
       {
         "name": "Tuhau",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=178"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=178",
+        "summary": "An aromatic wild ginger used in Sabah cooking.",
+        "detail": "Try a small serving as a relish alongside rice.",
+        "dish": true
       },
       {
         "name": "Kelupis",
-        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=178"
+        "url": "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=178",
+        "summary": "Glutinous rice wrapped in leaves and steamed.",
+        "detail": "The parcels are often served alongside savoury dishes.",
+        "dish": true
       }
     ]
   }
