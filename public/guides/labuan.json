@@ -572,6 +572,31 @@
       "source": "https://my.trip.com/hotels/breakfast/city/my/labuan.html",
       "checked": "2026-12-27T00:51:54.177Z",
       "propertyType": "Lodging"
+    },
+    {
+      "id": "22200835",
+      "name": "C Residence Labuan",
+      "location": "Bandar Victoria",
+      "address": "Jalan Tun Mustapha, 87000, Bandar Victoria",
+      "stars": 0,
+      "rating": 9.6,
+      "reviews": 33,
+      "priceMYR": 333,
+      "tier": "Unrated",
+      "segment": "RM200–349",
+      "image": "https://ak-d.tripcdn.com/images/0220912000ubh7kmoE31C_R_960_660_R5_D.jpg",
+      "url": "https://my.trip.com/hotels/victoria-2-hotel-detail-22200835/c-residence-labuan/",
+      "affiliateUrl": "https://my.trip.com/hotels/victoria-2-hotel-detail-22200835/c-residence-labuan/?Allianceid=11811934&SID=338953007&trip_sub1=explore&trip_sub3=D22734826",
+      "source": "https://my.trip.com/hotels/list?cityId=1385&provinceId=0&countryId=2&cityName=Labuan&optionId=1385&checkin=2027-03-15&checkout=2027-03-16&crn=1&adult=2&curr=MYR",
+      "checked": "2026-12-27T05:06:30.008Z",
+      "propertyType": "Apartment",
+      "rateSample": {
+        "checkIn": "2027-03-15",
+        "checkOut": "2027-03-16",
+        "adults": 2,
+        "rooms": 1,
+        "totalMYR": 395
+      }
     }
   ],
   "stories": [],
