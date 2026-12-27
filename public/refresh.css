@@ -48,3 +48,9 @@ body.refresh.shop-page #featured{padding:0;min-width:0;margin:0;width:auto}.refr
 #seasonalNav span{text-transform:uppercase;padding:5% 3.5% 1.75%}
 #seasonalNav span::after{content:""}
 @media(max-width:700px){#hero #seasonalNav:not([hidden]){aspect-ratio:2}#seasonalNav img{object-position:75% center}#seasonalNav span{padding:10% 7% 3.5%}}
+
+#stateGrid.featured-states{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:760px){
+ #stateGrid.featured-states{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ #stateGrid.featured-states b{display:grid;place-items:center;min-height:3em;line-height:1.2;padding:4px 2px;font-size:clamp(11px,3vw,15px)}
+}

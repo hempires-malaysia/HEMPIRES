@@ -200,10 +200,16 @@ body.refresh.state-view{--paper:#fffaf6;--accent:#f54a05;--gutter:clamp(16px,3.6
 .guide .transport-options a:is(:hover,:focus-visible){background:#a93400;color:white}
 .guide .transport-options a:is(:hover,:focus-visible)::after{color:white}
 @media(max-width:760px){
- .guide-first,.map-choices{display:flex;flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin}
- .guide-first a,.map-choices button{flex:1 0 auto;white-space:nowrap;padding:8px;font-size:12px;min-height:44px}
+ .guide-first,.map-choices{display:flex;justify-content:center;flex-wrap:wrap}
+ .guide-first a,.map-choices button{flex:1 0 auto;white-space:nowrap;padding:6px 3px;font-size:12px;min-height:44px}
  .map-choices button{flex-direction:column}
  .guide .transport-options{grid-template-columns:1fr 1.5fr 1fr 1fr;gap:4px;font-size:clamp(11px,3vw,14px)}
  .guide .transport-options a{white-space:nowrap;gap:3px;min-height:44px}
 }
 @media(max-width:480px){.guide .transport-options a::after{display:none}}
+
+@media(max-width:600px){
+ .guide-first a,.map-choices button{flex:0 0 33.333%;font-size:clamp(10px,2.85vw,13px);padding:6px 0;white-space:normal}
+ .map-choices{gap:4px 0}
+ .guide-first a:nth-child(4)::before{display:none}
+}

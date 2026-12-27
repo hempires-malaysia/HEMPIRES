@@ -99,8 +99,11 @@ async function init(){
   return renderState({slug:stateSlug(selected),root:$('exploreRoot'),request,esc,photo})
  }
  if(key){$('exploreRoot').hidden=false;document.querySelector('.endline').hidden=false}
+ const featured=['Sarawak','Johor','Negeri Sembilan','Penang','Kedah','Kuala Lumpur']
  function paint(){
-  $('stateGrid').innerHTML=Object.entries(catalogue).slice(0,expanded?16:5).map(([s,x])=>`<a href="${statePath(s)}" data-state="${esc(s)}" aria-current="${selected===s?"page":"false"}"><img src="${esc(x.photo)}" alt="" loading="lazy"><b>${esc(s)}</b></a>`).join('')
+  const names=expanded?[...featured,...Object.keys(catalogue).filter(s=>!featured.includes(s))]:featured
+  $('stateGrid').classList.toggle('featured-states',!expanded)
+  $('stateGrid').innerHTML=names.map(s=>[s,catalogue[s]]).map(([s,x])=>`<a href="${statePath(s)}" data-state="${esc(s)}" aria-current="${selected===s?"page":"false"}"><img src="${esc(x.photo)}" alt="" loading="lazy"><b>${esc(s)}</b></a>`).join('')
   $('allStates').textContent=expanded?'Show Fewer ↑':'View All States →'
  }
 
