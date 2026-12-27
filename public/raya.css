@@ -8,10 +8,12 @@ a{color:inherit;text-decoration:none;font-weight:700}
 .brand-tag{display:block;font-size:10px;color:#ed630c;letter-spacing:.35em}
 header nav{font-size:clamp(11px,1.35vw,15px)}
 #rayaNav{color:#b74800}
-.season-hero{border-radius:24px;background:#123628 url('/raya.webp') 50% 35%/cover;color:#fff7dc;aspect-ratio:3;display:flex;flex-direction:column;justify-content:center;padding:5%}
+.season-hero{border-radius:24px;background:#123628 url('/raya.webp') 50% 35%/cover;color:#131315;aspect-ratio:3;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
 .eyebrow,article small{font-size:12px;font-weight:700;color:#486852}
 .eyebrow{text-transform:uppercase;letter-spacing:.22em;color:#fee2a0}
-h1{font:normal clamp(45px,7vw,94px)/1 Georgia,serif;margin:14px 0}
+#campaignTitle{font:900 clamp(22px,3vw,46px)/1.1 Manrope,sans-serif;letter-spacing:-.28px;text-transform:uppercase;margin:0;padding:5% 3.5% 1.75%;background:linear-gradient(transparent,#fffffff5 70%)}
+@media(max-width:780px){#campaignTitle{font-size:clamp(20px,5vw,29px)}}
+@media(max-width:700px){#campaignTitle{padding:10% 7% 3.5%}}
 .season-hero p{width:36%;margin:0;max-width:310px}
 #filters{gap:7px;padding:20px 0;border-bottom:1px solid #deded2}
 button,select,.action{background:white;color:#154533;border:1px solid #c7d4c8;padding:11px 17px;border-radius:24px;font-size:14px;font-family:inherit;font-weight:700;cursor:pointer}
@@ -28,4 +30,4 @@ article strong{font-size:19px}
 .action{text-align:center}
 #more{display:block;margin:0 auto 25px}
 [hidden]{display:none!important}
-@media(max-width:740px){main{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.season-hero{aspect-ratio:1.65;background-position:67% center;justify-content:flex-end;background-image:linear-gradient(transparent 40%,#092d21f5),url('/raya.webp')}.season-hero p{width:100%;font-size:12px}h1{margin:4px 0;font-size:36px}.eyebrow{font-size:9px}#filters{display:grid;grid-template-columns:repeat(4,1fr)}#filters button:nth-last-child(-n+2){grid-column:span 2}button,.action{padding:10px 4px;font-size:12px}article{padding:10px}article img{width:calc(100% + 20px);margin:-10px -10px 4px}article h3,article strong{font-size:15px}article p{font-size:12px}h2{font-size:20px}}
+@media(max-width:740px){main{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.season-hero{aspect-ratio:1.65;background-position:67% center}.season-hero p{width:100%;font-size:12px}.eyebrow{font-size:9px}#filters{display:grid;grid-template-columns:repeat(4,1fr)}#filters button:nth-last-child(-n+2){grid-column:span 2}button,.action{padding:10px 4px;font-size:12px}article{padding:10px}article img{width:calc(100% + 20px);margin:-10px -10px 4px}article h3,article strong{font-size:15px}article p{font-size:12px}h2{font-size:20px}}
