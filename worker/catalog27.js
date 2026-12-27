@@ -202,9 +202,9 @@ const rows=[
  [
   "1937262416.55119208318",
   "TRAVEL",
-  "M02 20L TPU Travel Bag",
+  "M02 TPU Travel Bag",
   "Luggage & Organisers",
-  "A 20-litre TPU bag for separating travel essentials in your luggage.",
+  "A TPU bag for separating travel essentials in your luggage.",
   155,
   "cn-11134207-820l4-mvyb8ihh1tdv64",
   "https://s.shopee.com.my/1BP08AnZK5"
@@ -412,7 +412,7 @@ const rows=[
  [
   "1479373081.44721149022",
   "GADGETS",
-  "Anker Zolo 35W / 45W Power Bank",
+  "Anker Zolo Power Bank",
   "Mobile Accessories",
   "Carry a spare charge for days away from a socket. Choose the capacity and ports that suit your devices.",
   169,
@@ -542,7 +542,7 @@ const rows=[
  [
   "285713283.16621842395",
   "GADGETS",
-  "Vention 22.5W Two-Way Power Bank",
+  "Vention Two-Way Power Bank",
   "Mobile Accessories",
   "Carry a spare charge for days away from a socket. Choose the capacity and ports that suit your devices.",
   45.99,
@@ -1209,6 +1209,7 @@ export async function installCatalog(db){
     db.prepare("UPDATE products SET is_active=0 WHERE id LIKE 'my27-%' AND image_url LIKE 'https://down-my.img.susercontent.com/file/%' AND NOT EXISTS ("+marker+")"),
     db.prepare("INSERT OR IGNORE INTO site_settings(setting_key,setting_value) VALUES('shop27_staged','true')")
    ])
+   await finishShop(db)
    return
  }
  const batch=rows.map(([id,cat,title,sub,description,price,image,link])=>({
@@ -1220,5 +1221,85 @@ export async function installCatalog(db){
    db.prepare("INSERT INTO products(id,title,category,description,image_url,price,affiliate_url,is_active,updated_at,subcategory,currency,marketplace,is_demo,gallery_json) "+select.replace(",1,CURRENT_TIMESTAMP",",0,CURRENT_TIMESTAMP")+",value->>'$.sub','MYR','Shopee Malaysia',0,'[]'"+from).bind(JSON.stringify(batch.slice(0,60))),
    db.prepare("INSERT INTO seasonal_items(id,title,category,description,image_url,price,affiliate_url,is_active,updated_at) "+select+from).bind(JSON.stringify(batch.slice(60))),
    db.prepare("INSERT OR IGNORE INTO site_settings(setting_key,setting_value) VALUES('catalog27_installed','true')")
+ ])
+ await finishShop(db)
+}
+
+// Catalog GIFs
+const shopMedia=[
+  "https://ik.imagekit.io/hempires/Sport/hem-27-1.gif",
+  "https://ik.imagekit.io/hempires/Sport/hem-27-2.gif",
+  "https://ik.imagekit.io/hempires/Sport/hem-27-3.gif",
+  "https://ik.imagekit.io/hempires/Sport/hem-27-4.gif",
+  "https://ik.imagekit.io/hempires/Sport/hem-27-5.gif",
+  "https://ik.imagekit.io/hempires/Sport/hem-27-6.gif",
+  "https://ik.imagekit.io/hempires/Sport/hem-27-7.gif",
+  "https://ik.imagekit.io/hempires/Sport/hem-27-8.gif",
+  "https://ik.imagekit.io/hempires/Sport/hem-27-9.gif",
+  "https://ik.imagekit.io/hempires/Sport/hem-27-10.gif",
+  "https://ik.imagekit.io/hempires/Sport/hem-27-11.gif",
+  "https://ik.imagekit.io/hempires/Sport/hem-27-12.gif",
+  "https://ik.imagekit.io/hempires/Sport/hem-27-13.gif",
+  "https://ik.imagekit.io/hempires/Sport/hem-27-14.gif",
+  "https://ik.imagekit.io/hempires/Sport/hem-27-15.gif",
+  "https://ik.imagekit.io/hempires/Sport/hem-27-16.gif",
+  "https://ik.imagekit.io/hempires/Sport/hem-27-17.gif",
+  "https://ik.imagekit.io/hempires/Sport/hem-27-18.gif",
+  "https://ik.imagekit.io/hempires/Sport/hem-27-19.gif",
+  "https://ik.imagekit.io/hempires/Sport/hem-27-20.gif",
+  "https://ik.imagekit.io/hempires/Travel/hem-27-21.gif",
+  "https://ik.imagekit.io/hempires/Travel/hem-27-22.gif",
+  "https://ik.imagekit.io/hempires/Travel/hem-27-23.gif",
+  "https://ik.imagekit.io/hempires/Travel/hem-27-24.gif",
+  "https://ik.imagekit.io/hempires/Travel/hem-27-25.gif",
+  "https://ik.imagekit.io/hempires/Travel/hem-27-26.gif",
+  "https://ik.imagekit.io/hempires/Travel/hem-27-27.gif",
+  "https://ik.imagekit.io/hempires/Travel/hem-27-28.gif",
+  "https://ik.imagekit.io/hempires/Travel/hem-27-29.gif",
+  "https://ik.imagekit.io/hempires/Travel/hem-27-30.gif",
+  "https://ik.imagekit.io/hempires/Travel/hem-27-31.gif",
+  "https://ik.imagekit.io/hempires/Travel/hem-27-32.gif",
+  "https://ik.imagekit.io/hempires/Travel/hem-27-33.gif",
+  "https://ik.imagekit.io/hempires/Travel/hem-27-34.gif",
+  "https://ik.imagekit.io/hempires/Travel/hem-27-35.gif",
+  "https://ik.imagekit.io/hempires/Travel/hem-27-36.gif",
+  "https://ik.imagekit.io/hempires/Travel/hem-27-37.gif",
+  "https://ik.imagekit.io/hempires/Travel/hem-27-38.gif",
+  "https://ik.imagekit.io/hempires/Travel/hem-27-39.gif",
+  "https://ik.imagekit.io/hempires/Travel/hem-27-40.gif",
+  "https://ik.imagekit.io/hempires/Gadget/hem-27-41.gif",
+  "https://ik.imagekit.io/hempires/Gadget/hem-27-42.gif",
+  "https://ik.imagekit.io/hempires/Gadget/hem-27-43.gif",
+  "https://ik.imagekit.io/hempires/Gadget/hem-27-44.gif",
+  "https://ik.imagekit.io/hempires/Gadget/hem-27-45.gif",
+  "https://ik.imagekit.io/hempires/Gadget/hem-27-46.gif",
+  "https://ik.imagekit.io/hempires/Gadget/hem-27-47.gif",
+  "https://ik.imagekit.io/hempires/Gadget/hem-27-48.gif",
+  "https://ik.imagekit.io/hempires/Gadget/hem-27-49.gif",
+  "https://ik.imagekit.io/hempires/Gadget/hem-27-50.gif",
+  "https://ik.imagekit.io/hempires/Gadget/hem-27-51.gif",
+  "https://ik.imagekit.io/hempires/Gadget/hem-27-52.gif",
+  "https://ik.imagekit.io/hempires/Gadget/hem-27-53.gif",
+  "https://ik.imagekit.io/hempires/Gadget/hem-27-54.gif",
+  "https://ik.imagekit.io/hempires/Gadget/hem-27-55.gif",
+  "https://ik.imagekit.io/hempires/Gadget/hem-27-56.gif",
+  "https://ik.imagekit.io/hempires/Gadget/hem-27-57.gif",
+  "https://ik.imagekit.io/hempires/Gadget/hem-27-58.gif",
+  "https://ik.imagekit.io/hempires/Gadget/hem-27-59.gif",
+  "https://ik.imagekit.io/hempires/Gadget/hem-27-60.gif"
+]
+async function finishShop(db){
+ const marker="SELECT 1 FROM site_settings WHERE setting_key='shop27_media'"
+ if(await db.prepare(marker).first())return
+ const items=shopMedia.map((gif,k)=>{
+   const [id,,title,,description,,img]=rows[k]
+   return {id:'my27-'+id.replace('.','-'),title,description,gif,seller:'https://down-my.img.susercontent.com/file/'+img}
+ })
+ await db.batch([
+   db.prepare(`WITH media AS (SELECT value->>'$.id' id,value->>'$.gif' gif,value->>'$.seller' seller,value->>'$.title' title,value->>'$.description' description FROM json_each(?))
+    UPDATE products AS p SET image_url=m.gif, gallery_json=CASE WHEN coalesce(p.gallery_json,'[]')='[]' THEN json_array(m.seller) ELSE p.gallery_json END,
+    is_active=1,title=m.title,description=m.description,updated_at=CURRENT_TIMESTAMP
+    FROM media AS m WHERE p.id=m.id AND p.image_url=m.seller AND NOT EXISTS (${marker})`).bind(JSON.stringify(items)),
+   db.prepare("INSERT OR IGNORE INTO site_settings(setting_key,setting_value) VALUES('shop27_media','true')")
  ])
 }
