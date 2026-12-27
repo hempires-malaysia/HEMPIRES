@@ -194,7 +194,7 @@ body.refresh.state-view{--paper:#fffaf6;--accent:#f54a05;--gutter:clamp(16px,3.6
 .guide-infopack small{font-size:11px;letter-spacing:.06em}
 .guide .guide-infopack:hover,.guide .guide-infopack:focus-visible{background:#a43300;color:white}
 
-.guide .transport-options{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:24px auto;max-width:960px}
+.guide .transport-options{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px auto;max-width:960px}
 .guide .transport-options a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;background:white;color:#191919;border:1px solid #f36b22;border-radius:28px;font-weight:800}
 .guide .transport-options a::after{content:"↗";color:#be3900}
 .guide .transport-options a:is(:hover,:focus-visible){background:#a93400;color:white}
@@ -203,7 +203,7 @@ body.refresh.state-view{--paper:#fffaf6;--accent:#f54a05;--gutter:clamp(16px,3.6
  .guide-first,.map-choices{display:flex;justify-content:center;flex-wrap:wrap}
  .guide-first a,.map-choices button{flex:1 0 auto;white-space:nowrap;padding:6px 3px;font-size:12px;min-height:44px}
  .map-choices button{flex-direction:column}
- .guide .transport-options{grid-template-columns:1fr 1.5fr 1fr 1fr;gap:4px;font-size:clamp(11px,3vw,14px)}
+ .guide .transport-options{grid-template-columns:1fr 1.3fr 1.2fr;gap:4px;font-size:clamp(11px,3vw,14px)}
  .guide .transport-options a{white-space:nowrap;gap:3px;min-height:44px}
 }
 @media(max-width:480px){.guide .transport-options a::after{display:none}}

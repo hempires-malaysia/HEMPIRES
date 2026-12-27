@@ -135,7 +135,7 @@ export async function renderState({slug,root,request,esc,photo}){
   function transport(){
     explorer.classList.remove('compact-stops')
     explorer.hidden=false
-    const links=[['Flight','flights/'],['Rent a Car','carhire'],['Train','trains/'],['Bus','guide/transport/book-bus-tickets-online.html']]
+    const links=[['Flight','flights/'],['Rent a Car','carhire'],['Train/Bus','trains/']]
     explorer.innerHTML='<nav class="transport-options" aria-label="Transport on Trip.com">'+links.map(([label,path])=>
       '<a href="'+esc(window.hmTripLink('https://my.trip.com/'+path,'explore'))+'" target="_blank" rel="noopener noreferrer sponsored">'+label+'</a>'
     ).join('')+'</nav>'

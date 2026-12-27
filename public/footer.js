@@ -153,14 +153,14 @@ window.hmTransport = (() => {
  const choices={
    car:['Rent a car','carhire'],
    flights:['Search flights','flights/'],
-   bus:['Bus routes & fares','guide/transport/book-bus-tickets-online.html'],
-   rail:['Search trains','trains/'],
+   bus:['Train/Bus','trains/'],
+   rail:['Train/Bus','trains/'],
    transfer:['Airport transfers','airport-transfers/'],
    tours:['Explore activities','things-to-do/']
  }
  return (name='',override='')=>{
    const kind=/airport/i.test(name)?'flights':/bus|bas |hentian|Pudu Sentral|Melaka Sentral|terminal (one|sentral|kuantan|amanjaya|bersepadu)|larkin|taman johor|ulu tiram|causeway|jalan bendahara/i.test(name)?'bus':/rail|station|sentral|monorail|kempas baru|muzium negara/i.test(name)?'rail':/jetty|pier|boat|ferry|skyway/i.test(name)?'tours':'car'
-   return (name?[kind,...(kind==='flights'?['transfer']:[])]:['car','flights','bus','rail','transfer']).map((k,i)=>{
+   return (name?[kind,...(kind==='flights'?['transfer']:[])]:['car','flights','rail','transfer']).map((k,i)=>{
      const [label,path]=choices[k]
      return i===0&&override?['Book transport',override]:[label,'https://my.trip.com/'+path]
    })

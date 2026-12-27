@@ -50,7 +50,7 @@
      grid.replaceChildren()
      if(current==='Transport'){
        $('note').textContent='Check schedules and fares with the operator before travelling.'
-       for(const [label,url] of window.hmTransport())card(label,['Compare pick-up locations, rental dates and vehicle types.','Choose your departure and arrival airports.','Read the Malaysia bus guide and check routes with your operator.','Check supported routes and travel dates.','Plan a ride between your airport and accommodation.'][grid.children.length],null,'Trip.com · Malaysia','',link(label,url))
+       for(const [label,url] of window.hmTransport())card(label,['Compare pick-up locations, rental dates and vehicle types.','Choose your departure and arrival airports.','Check supported routes and travel dates.','Plan a ride between your airport and accommodation.'][grid.children.length],null,'Trip.com · Malaysia','',link(label,url))
        for(const t of d.visitor.transport){
          const url=records['transport::'+t.name]?.affiliateUrl??t.affiliateUrl
          const [label,target]=window.hmTransport(t.name,valid(url)?url:'')[0]
