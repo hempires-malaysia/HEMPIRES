@@ -62,7 +62,7 @@ export async function renderState({slug,root,request,esc,photo}){
         <aside>${stat('pin',d.territory?'Main city':'Capital',esc(d.capital))}${stat('culture','Population',d.population.toLocaleString('en-GB'),'As at '+d.year)}${stat('area','Area','≈ '+Math.round(d.area).toLocaleString('en-GB')+' km²')}</aside>
       </section>
       <section class="guide-detail" aria-live="polite" hidden></section>
-      ${section('guide-hotels','Recommended Hotels in')}
+      ${section('guide-hotels','Recommended Stays in')}
       ${section('guide-stories','Travel Stories in')}
 
     </div>`
@@ -279,7 +279,7 @@ export async function renderState({slug,root,request,esc,photo}){
     const destination=window.hmTripLink(safe(h.affiliateUrl)?h.affiliateUrl:h.url,'explore')
     const partner=safe(h.affiliateUrl)||destination!==h.url
     return `<article><img src="${esc(h.image)}" alt="${esc(h.name)}" referrerpolicy="no-referrer" loading="lazy">
-      <div class="stay-meta">${h.stars?esc(h.stars)+' ★':''} ${h.tier==='Budget'?' · Budget':''}</div>
+      <div class="stay-meta">${h.propertyType?esc(h.propertyType)+(h.stars?" · ":""):""}${h.stars?esc(h.stars)+' ★':''} ${h.tier==='Budget'?' · Budget':''}</div>
       <button type="button" data-fav="${esc(h.id)}" aria-label="Favourite ${esc(h.name)}" aria-pressed="${liked}">${icon('heart')}</button>
       <h3>${esc(h.name)}</h3><details class="stay-address"><summary>${icon('pin')}${esc(h.location)} ▾</summary>${esc(h.address||h.location)}</details>
       ${h.rating!=null?`<span><strong>${esc(h.rating)}/10</strong> ${h.reviews!=null?'('+esc(h.reviews.toLocaleString('en-GB'))+' reviews)':''}</span>`:''}

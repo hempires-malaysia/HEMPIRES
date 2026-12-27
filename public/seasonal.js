@@ -63,7 +63,7 @@
      $('note').textContent='Showing '+Math.min(more,hotels.length)+' of '+hotels.length+' stays. Rates are indicative. Select your Raya dates on Trip.com to check availability and final prices.'
      for(const h of hotels.slice(0,more)){
        const u=new URL(valid(h.affiliateUrl)?h.affiliateUrl:h.url)
-       card(h.name,h.address||h.location,h.image,[h.location,h.rating?h.rating+'/10':'',h.reviews?h.reviews.toLocaleString('en-MY')+' reviews':''].filter(Boolean).join(' · '),h.priceMYR?'From '+money(h.priceMYR)+' / night':'Check rate',link('Check dates',u.href))
+       card(h.name,h.address||h.location,h.image,[h.propertyType,h.location,h.rating?h.rating+'/10':'',h.reviews?h.reviews.toLocaleString('en-MY')+' reviews':''].filter(Boolean).join(' · '),h.priceMYR?'From '+money(h.priceMYR)+' / night':'Check rate',link('Check dates',u.href))
        if(h.checked)grid.lastChild.querySelector('strong').after(node('small','Rate checked '+h.checked.slice(0,10)))
      }
      $('more').hidden=more>=hotels.length
