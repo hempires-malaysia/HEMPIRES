@@ -1203,14 +1203,21 @@ const rows=[
 // Import exactly once, preserving Studio edits and deletions on later requests.
 export async function installCatalog(db){
  const done="SELECT 1 FROM site_settings WHERE setting_key='catalog27_installed'"
- if(await db.prepare(done).first())return
+ if(await db.prepare(done).first()){
+   const marker="SELECT 1 FROM site_settings WHERE setting_key='shop27_staged'"
+   if(!await db.prepare(marker).first())await db.batch([
+    db.prepare("UPDATE products SET is_active=0 WHERE id LIKE 'my27-%' AND image_url LIKE 'https://down-my.img.susercontent.com/file/%' AND NOT EXISTS ("+marker+")"),
+    db.prepare("INSERT OR IGNORE INTO site_settings(setting_key,setting_value) VALUES('shop27_staged','true')")
+   ])
+   return
+ }
  const batch=rows.map(([id,cat,title,sub,description,price,image,link])=>({
    id:'my27-'+id.replace('.','-'),cat,title,sub,description,price,image:'https://down-my.img.susercontent.com/file/'+image,link
  }))
  const select="SELECT value->>'$.id',value->>'$.title',value->>'$.cat',value->>'$.description',value->>'$.image',value->>'$.price',value->>'$.link',1,CURRENT_TIMESTAMP"
  const from=" FROM json_each(?) WHERE NOT EXISTS ("+done+")"
  await db.batch([
-   db.prepare("INSERT INTO products(id,title,category,description,image_url,price,affiliate_url,is_active,updated_at,subcategory,currency,marketplace,is_demo,gallery_json) "+select+",value->>'$.sub','MYR','Shopee Malaysia',0,'[]'"+from).bind(JSON.stringify(batch.slice(0,60))),
+   db.prepare("INSERT INTO products(id,title,category,description,image_url,price,affiliate_url,is_active,updated_at,subcategory,currency,marketplace,is_demo,gallery_json) "+select.replace(",1,CURRENT_TIMESTAMP",",0,CURRENT_TIMESTAMP")+",value->>'$.sub','MYR','Shopee Malaysia',0,'[]'"+from).bind(JSON.stringify(batch.slice(0,60))),
    db.prepare("INSERT INTO seasonal_items(id,title,category,description,image_url,price,affiliate_url,is_active,updated_at) "+select+from).bind(JSON.stringify(batch.slice(60))),
    db.prepare("INSERT OR IGNORE INTO site_settings(setting_key,setting_value) VALUES('catalog27_installed','true')")
  ])
