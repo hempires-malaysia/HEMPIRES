@@ -559,6 +559,23 @@
       "checked": "2026-12-22T16:19:12.631Z"
     },
     {
+      "id": "21864496",
+      "name": "Cyberhotel.com KB Kelantan",
+      "location": "Kota Bharu",
+      "address": "Jalan Hilir Pasar, Bandar, 15000, Kota Bharu, Kelantan",
+      "stars": 0,
+      "rating": 7.7,
+      "reviews": 126,
+      "priceMYR": 107,
+      "tier": "Unrated",
+      "segment": "RM100–199",
+      "image": "https://ak-d.tripcdn.com/images/0221x12000kyuztss9251_R_450_450_R5.webp",
+      "url": "https://my.trip.com/hotels/kota-bharu-hotel-detail-21864496/cyberapartment-kota-bharu/",
+      "affiliateUrl": "https://my.trip.com/hotels/kota-bharu-hotel-detail-21864496/cyberapartment-kota-bharu/?Allianceid=11811934&SID=338953007&trip_sub1=explore&trip_sub3=D22734826",
+      "source": "https://my.trip.com/hotels/apartments/city/my/kota-bharu.html",
+      "checked": "2026-12-27T01:17:31.936Z"
+    },
+    {
       "id": "50788684",
       "name": "Durian Hill Villa",
       "location": "Galas",
@@ -710,6 +727,23 @@
       "affiliateUrl": "https://my.trip.com/hotels/bachok-hotel-detail-136188954/irama-inn-3-beach-resort/?Allianceid=11811934&SID=338953007&trip_sub1=explore&trip_sub3=D22734826",
       "source": "https://my.trip.com/hotels/star3/city/my/bachok.html",
       "checked": "2026-12-27T00:54:01.936Z"
+    },
+    {
+      "id": "65768393",
+      "name": "Qeyjan Hotel",
+      "location": "Limbongan",
+      "address": "PT 3065, Pasir Putih Sentral, 16800, Bandar Baru Pasir Puteh, 16800, Limbongan, Kelantan",
+      "stars": 0,
+      "rating": 7.3,
+      "reviews": 1,
+      "priceMYR": 151,
+      "tier": "Unrated",
+      "segment": "RM100–199",
+      "image": "https://dimg04.c-ctrip.com/images/0223g12000udwrvel6F3D_W_500_400_R5.webp",
+      "url": "https://my.trip.com/hotels/limbongan-hotel-detail-65768393/qeyjan-hotel/",
+      "affiliateUrl": "https://my.trip.com/hotels/limbongan-hotel-detail-65768393/qeyjan-hotel/?Allianceid=11811934&SID=338953007&trip_sub1=explore&trip_sub3=D22734826",
+      "source": "https://my.trip.com/hotels/parking/city/my/pasir-puteh.html",
+      "checked": "2026-12-27T01:16:58.167Z"
     },
     {
       "id": "98942425",
