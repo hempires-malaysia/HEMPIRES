@@ -28,3 +28,5 @@
 .price-check{font-size:13px;color:#67554b;line-height:1.5;margin:8px 0}
 
 .price-footnote{display:block;color:#67554b;font-size:12px;line-height:1.4;margin:8px 0}
+
+.trip-tools{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.trip-tools a{padding:10px 14px;border-radius:24px;background:#242424;color:white;font:600 14px Arial;text-decoration:none}.trip-tools a:first-child{background:#b94300}.trip-tools a:hover{background:#923800}

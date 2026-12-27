@@ -164,6 +164,7 @@ export async function renderState({slug,root,request,esc,photo}){
     const select=(label,values)=>values.length>1?`<select aria-label="${label}"><option value="">${label}</option>${values.map(([v,t])=>`<option value="${esc(v)}">${esc(t)}</option>`).join('')}</select>`:''
     explorer.innerHTML=`${inMap?'':'<h2>'+(key==='history'?'Related Stops':title(key))+' · '+name+'</h2>'}
 
+      ${key==='transport'?'<div class="trip-tools">'+window.hmTransport().map(([label,url])=>'<a target="_blank" rel="noopener noreferrer sponsored" href="'+esc(window.hmTripLink(url,'explore'))+'">'+label+' ↗</a>').join('')+'</div>':''}
       <div class="find-stops"><input type="search" aria-label="Find a stop" placeholder="Search names, towns or streets">
       <div class="by-kind">${select('All categories',Object.entries(kinds).filter(([k])=>items.some(x=>x.kind===k)))}</div>
       <div class="by-area">${select('All areas',areas.map(x=>[x,x]))}</div><output></output></div>
@@ -188,7 +189,7 @@ export async function renderState({slug,root,request,esc,photo}){
         <div><small>${kinds[x.kind]} · ${esc(x.area||d.name)}</small><h3>${esc(x.name)}</h3>
         ${x.addr?`<p>${esc(x.addr)}</p>`:''}
         <div class="stop-links">${x.wiki?source(x.wiki,'Read more'):''}
-        ${safe(affiliate)?`<a href="${esc(window.hmTripLink(affiliate,'explore'))}" target="_blank" rel="noopener noreferrer sponsored">Book transport ↗</a>`:''}</div>
+        ${window.hmTransport(x.name,safe(affiliate)?affiliate:'').map(([label,url])=>'<a target="_blank" rel="noopener noreferrer sponsored" href="'+esc(window.hmTripLink(url,'explore'))+'">'+label+' ↗</a>').join(' ')}</div>
         ${source(maps,transit?'Get directions ↗':'View map ↗')}</div></article>`
     }
     let hits,shown
@@ -288,7 +289,7 @@ export async function renderState({slug,root,request,esc,photo}){
   const stays=d.hotels.filter(h=>safe(h.affiliateUrl)||(safe(h.url)&&new URL(h.url).origin==='https://my.trip.com'&&new URL(h.url).pathname.includes('hotel-detail-'+h.id+'/')))
   const bar=document.createElement('div')
   bar.className='stay-filters'
-  const filters=[['tier','All categories',['4–5 stars','1–3 stars','Budget']],['segment','All prices',['Under RM100','RM100–199','RM200–349','RM350+']]]
+  const filters=[['tier','All categories',['4–5 stars','1–3 stars','Budget','Unrated']],['segment','All prices',['Under RM100','RM100–199','RM200–349','RM350+']]]
   for(const [field,label,values] of filters){
     const select=document.createElement('select')
     select.setAttribute('aria-label',label==='All prices'?'Price per night':'Hotel category')

@@ -50,10 +50,12 @@
      grid.replaceChildren()
      if(current==='Transport'){
        $('note').textContent='Check schedules and fares with the operator before travelling.'
-       card('Flights across Malaysia','Choose your departure airport and travel dates on Trip.com.',null,'Balik kampung','',link('Search flights','https://my.trip.com/flights/'))
+       for(const [label,url] of window.hmTransport())card(label,['Compare pick-up locations, rental dates and vehicle types.','Choose your departure and arrival airports.','Read the Malaysia bus guide and check routes with your operator.','Check supported routes and travel dates.','Plan a ride between your airport and accommodation.'][grid.children.length],null,'Trip.com · Malaysia','',link(label,url))
        for(const t of d.visitor.transport){
          const url=records['transport::'+t.name]?.affiliateUrl??t.affiliateUrl
-         card(t.name,'Plan your route to this transport hub.',null,d.name,'',valid(url)?link('View transport',url):link('View on Maps','https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(t.name+', '+d.name+', Malaysia'),false))
+         const [label,target]=window.hmTransport(t.name,valid(url)?url:'')[0]
+         card(t.name,'Check local connections and availability before travelling.',null,d.name,'',link(label,target))
+         grid.lastChild.append(link('View on Maps','https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(t.name+', '+d.name+', Malaysia'),false))
        }
        return
      }
