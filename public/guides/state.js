@@ -53,7 +53,7 @@ export async function renderState({slug,root,request,esc,photo}){
       <p>${esc(d.tagline)}</p></div>
     </section>
     <nav class="guide-tabs" aria-label="Explore ${name}">
-      <div class="guide-first">${['overview','history','food','guide-hotels','transport','map'].map(link).join('')}
+      <div class="guide-first">${['overview','food','guide-hotels','transport','map'].map(link).join('')}
       </div>
     </nav>
     <div class="guide-main">
@@ -62,14 +62,14 @@ export async function renderState({slug,root,request,esc,photo}){
         <aside>${stat('pin',d.territory?'Main city':'Capital',esc(d.capital))}${stat('culture','Population',d.population.toLocaleString('en-GB'),'As at '+d.year)}${stat('area','Area','≈ '+Math.round(d.area).toLocaleString('en-GB')+' km²')}</aside>
       </section>
       <section class="guide-detail" aria-live="polite" hidden></section>
-      ${section('guide-hotels','Recommended Stays in')}
+      ${section('guide-hotels','Accommodation in')}
       ${section('guide-stories','Travel Stories in')}
 
     </div>`
   root.hidden=false
   const nav=root.querySelector('.guide-tabs')
   const detail=root.querySelector('.guide-detail')
-  const kinds={architecture:'Architecture',culture:'Culture',places:'Sights',activities:'Activities',shopping:'Shopping',transport:'Transport',food:'Food'}
+  const kinds={history:'History',architecture:'Architecture',culture:'Culture',places:'Sights',activities:'Activities',shopping:'Shopping',transport:'Transport',food:'Food'}
   const params=new URLSearchParams(location.search)
   let requested=params.get('stop')
   const hotelTarget=params.get('stay')
@@ -112,7 +112,7 @@ export async function renderState({slug,root,request,esc,photo}){
   const mapPanel=document.createElement('section')
   mapPanel.className='guide-block directory map-panel'
   detail.before(mapPanel)
-  const mapLabels={places:'Places of Interest',culture:'Culture',shopping:'Shopping',food:'Food',architecture:'Architecture'}
+  const mapLabels={places:'Places of Interest',history:'History',culture:'Culture',shopping:'Shopping',food:'Food',architecture:'Architecture'}
   function showMap(current){
     mapPanel.hidden=false
     if(!mapPanel.firstElementChild){
@@ -130,22 +130,24 @@ export async function renderState({slug,root,request,esc,photo}){
     }
     mapPanel.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.guide===current)))
     detail.hidden=true
-    browse(current,true)
+    browse(current)
   }
-  function topicDetail(t){
-    detail.hidden=!t
-    if(!t)return
-    detail.innerHTML=`<img src="${image(t.image)}" alt=""><div><h2>${title(t.id)} in ${name}</h2><h3>${esc(t.heading)}</h3><p>${esc(t.text)}</p><p>${esc(t.tip)}</p><a href="#overview">‹ Back to overview</a></div>`
+  function transport(){
+    explorer.classList.remove('compact-stops')
+    explorer.hidden=false
+    const links=[['Flight','flights/'],['Rent a Car','carhire'],['Train','trains/'],['Bus','guide/transport/book-bus-tickets-online.html']]
+    explorer.innerHTML='<nav class="transport-options" aria-label="Transport on Trip.com">'+links.map(([label,path])=>
+      '<a href="'+esc(window.hmTripLink('https://my.trip.com/'+path,'explore'))+'" target="_blank" rel="noopener noreferrer sponsored">'+label+'</a>'
+    ).join('')+'</nav>'
   }
-  function browse(key,inMap=false){
-    explorer.classList.toggle('compact-stops',key!=='transport')
-
+  function browse(key){
+    explorer.classList.add('compact-stops')
     const filter=Object.hasOwn(sectionFor,key)?sectionFor[key]:null
     let items=directory.filter(x=>x.kind===key||(key==='places'&&x.kind==='activities')||
       (filter&&['places','activities','shopping'].includes(x.kind)&&filter.test(x.name)))
 
-    if(inMap){
-      const picks=key==='architecture' ? Object.values(d.mapGuide).flat().filter(x=>sectionFor.architecture.test(x.name)) : d.mapGuide[key]
+    {
+      const picks=key==='architecture' ? Object.values(d.mapGuide).flat().filter(x=>sectionFor.architecture.test(x.name)) : (d.mapGuide[key]||[])
       const entries=new Map()
       const identity=x=>x.name.toLowerCase().trim()
       for(const pick of picks){
@@ -155,42 +157,28 @@ export async function renderState({slug,root,request,esc,photo}){
       for(const x of items)if(!entries.has(identity(x)))entries.set(identity(x),x)
       items=[...entries.values()]
       const story=d.topics.find(t=>t.id===key)
-      if(story)items.splice(1,0,{kind:key,name:story.heading,story})
+      if(story)items.splice(key==='history'?0:1,0,{kind:key,name:story.heading,story})
     }
     explorer.hidden=!items.length
     explorer.replaceChildren()
     if(explorer.hidden)return
     const areas=[...new Set(items.map(x=>x.area).filter(Boolean))].sort()
     const select=(label,values)=>values.length>1?`<select aria-label="${label}"><option value="">${label}</option>${values.map(([v,t])=>`<option value="${esc(v)}">${esc(t)}</option>`).join('')}</select>`:''
-    explorer.innerHTML=`${inMap?'':'<h2>'+(key==='history'?'Related Stops':title(key))+' · '+name+'</h2>'}
-
-      ${key==='transport'?'<div class="trip-tools">'+window.hmTransport().map(([label,url])=>'<a target="_blank" rel="noopener noreferrer sponsored" href="'+esc(window.hmTripLink(url,'explore'))+'">'+label+' ↗</a>').join('')+'</div>':''}
+    explorer.innerHTML=`
       <div class="find-stops"><input type="search" aria-label="Find a stop" placeholder="Search names, towns or streets">
       <div class="by-kind">${select('All categories',Object.entries(kinds).filter(([k])=>items.some(x=>x.kind===k)))}</div>
       <div class="by-area">${select('All areas',areas.map(x=>[x,x]))}</div><output></output></div>
       <div class="stops"></div><button type="button">Show more stops</button>
 `
     const find=q=>explorer.querySelector(q),grid=find('.stops'),next=find('button')
-    function tile(x,i){
+    function tile(x){
       if(x.story)return `<article class="stop"><div class="stop-copy"><h3>${esc(x.name)}</h3><details><summary>Read More</summary><p>${esc(x.story.text)}</p><p>${esc(x.story.tip)}</p></details></div></article>`
-      const transit=x.kind==='transport'
-      const affiliate=transit&&d.visitor.transport.find(a=>a.name===x.name)?.affiliateUrl
       const query=encodeURIComponent(x.pos||[x.name,x.addr?.length<=80?x.addr:null,x.area,d.name,'Malaysia'].filter(Boolean).join(', '))
-      const maps='https://www.google.com/maps/'+(transit?'dir/?api=1&destination=':'search/?api=1&query=')+query
-      if(!transit){
+      const maps='https://www.google.com/maps/search/?api=1&query='+query
         const read=x.wiki||x.source||d.sources.tourism
         return `<article class="stop"><div class="stop-copy"><h3>${esc(x.name)}</h3>
-          ${key==='history'||key==='food'||!x.summary?'':'<p>'+esc(x.summary)+'</p>'}</div>
+          ${key==='food'||!x.summary?'':'<p>'+esc(x.summary)+'</p>'}</div>
           <div class="stop-actions">${key==='history'?source(read,'Read More'):''}${source(maps,'View Map')}</div></article>`
-      }
-      const regional=[d.hero,...d.topics.filter(t=>t.id!=='food').map(t=>t.image)]
-      const pic=x.image||(x.kind==='food'?d.topics.find(t=>t.id==='food').image:regional[i%regional.length])
-      return `<article class="stop"><div class="stop-picture"><img loading="lazy" src="${image(pic)}" alt="${x.image?esc(x.name):''}"><small>${x.image?kinds[x.kind]:name+' · Regional image'}</small></div>
-        <div><small>${kinds[x.kind]} · ${esc(x.area||d.name)}</small><h3>${esc(x.name)}</h3>
-        ${x.addr?`<p>${esc(x.addr)}</p>`:''}
-        <div class="stop-links">${x.wiki?source(x.wiki,'Read more'):''}
-        ${window.hmTransport(x.name,safe(affiliate)?affiliate:'').map(([label,url])=>'<a target="_blank" rel="noopener noreferrer sponsored" href="'+esc(window.hmTripLink(url,'explore'))+'">'+label+' ↗</a>').join(' ')}</div>
-        ${source(maps,transit?'Get directions ↗':'View map ↗')}</div></article>`
     }
     let hits,shown
     function append(){
@@ -218,14 +206,6 @@ export async function renderState({slug,root,request,esc,photo}){
       grid.replaceChildren()
       append()
     }
-    grid.addEventListener('error',e=>{
-      if(e.target.tagName==='IMG'&&!e.target.dataset.retry){
-        e.target.dataset.retry='1'
-        e.target.src=image(d.hero)
-        e.target.alt=''
-        e.target.nextElementSibling.textContent=d.name+' · Regional image'
-      }
-    },true)
     find('input').oninput=apply
     explorer.querySelectorAll('select').forEach(el=>el.onchange=apply)
     next.onclick=append
@@ -241,21 +221,19 @@ export async function renderState({slug,root,request,esc,photo}){
 
   function change(scroll){
     const hash=location.hash.slice(1)
-    const key=['places','culture','shopping','architecture','map-food'].includes(hash)?'map':hash
-    const group=hash==='map-food'?'food':['culture','shopping','architecture'].includes(hash)?hash:'places'
-    const t=d.topics.find(t=>t.id===key)
-    const listing=['food','map','transport'].includes(key)
+    const key=['history','places','culture','shopping','architecture','map-food'].includes(hash)?'map':hash
+    const group=hash==='map-food'?'food':['history','culture','shopping','architecture'].includes(hash)?hash:'places'
     const stays=key==='guide-hotels'
-
-    for(const a of nav.querySelectorAll('a'))a.setAttribute('aria-current',a.hash==='#'+(t||listing||stays?key:'overview')?'page':'false')
-    const blank=key==='food'
-    root.querySelector('.guide-overview').hidden=!!t||listing
-    for(const el of root.querySelectorAll('#guide-hotels,#guide-stories'))el.hidden=blank
+    const active=stays||['food','map','transport'].includes(key)?key:'overview'
+    for(const a of nav.querySelectorAll('a'))a.setAttribute('aria-current',a.hash==='#'+active?'page':'false')
+    root.querySelector('.guide-overview').hidden=active!=='overview'
+    root.querySelector('#guide-hotels').hidden=!stays
+    root.querySelector('#guide-stories').hidden=active!=='overview'
     mapPanel.hidden=true
     explorer.hidden=true
-    topicDetail(blank?null:t)
-    if(key==='map')showMap(group)
-    else if(!blank)browse(key)
+    explorer.replaceChildren()
+    if(active==='map')showMap(group)
+    if(active==='transport')transport()
     if(scroll)(stays?root.querySelector('#guide-hotels'):nav).scrollIntoView({block:'start'})
   }
   change(!!location.hash)
