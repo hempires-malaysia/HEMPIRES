@@ -46,6 +46,5 @@ body.refresh.shop-page #featured{padding:0;min-width:0;margin:0;width:auto}.refr
 #hero #seasonalNav:not([hidden]){display:flex;position:relative;align-items:center;isolation:isolate;overflow:hidden;border-radius:clamp(16px,2vw,35px);margin-top:16px;aspect-ratio:3.3;width:100%;color:#ffedbf;text-decoration:none;background:#123729}
 #seasonalNav img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 28%;z-index:-1}
 #seasonalNav span{margin-left:5%;font:clamp(34px,6vw,100px)/1 Georgia,serif}
-#seasonalNav span:before{display:block;content:"HEMPIRES  /  FESTIVE EDIT";font:700 clamp(9px,1vw,16px) Arial;letter-spacing:.17em;margin-bottom:10px}
 #seasonalNav span:after{content:" →";font-size:.6em}
 @media(max-width:700px){#hero #seasonalNav:not([hidden]){aspect-ratio:2;align-items:end;padding-bottom:5%}#seasonalNav img{object-position:75% center}#seasonalNav:before{position:absolute;inset:0;content:"";background:linear-gradient(transparent 36%,#082519df);z-index:-1}}
