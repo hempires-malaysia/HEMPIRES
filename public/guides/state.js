@@ -97,7 +97,7 @@ export async function renderState({slug,root,request,esc,photo}){
         item[key]=v
       }
     }
-    if(group==='hotels')d.hotels=items.filter(h=>!records['hotels:'+h.id]?.hidden)
+    if(group==='hotels')d.hotels=items.filter(h=>!(records['hotels:'+h.id]?.hidden??h.hidden))
   }
   const directory=d.directory||[]
   const sectionFor={
