@@ -46,3 +46,25 @@ body{background:#eff1f4;font-family:"DM Sans",Arial,sans-serif}
 .hm-record :is(select,textarea,input:not([type=checkbox])){width:100%;margin-top:5px;padding:8px;border:1px solid #ddd;border-radius:6px;font:inherit}
 .hm-record textarea{min-height:92px}
 .hm-record button{margin-right:6px}
+
+/* Community inbox */
+#panel-inbox [hidden]{display:none!important}
+#panel-inbox #inbox button,#review header{display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px;padding:13px;margin:7px 0;width:100%;border:1px solid #e0e4e9;border-radius:12px}
+#inbox small{grid-column:1/-1;font-size:12px;font-weight:400}
+#review header{background:#fff5ec;border-color:#ffdabd;font-size:18px}
+#review header span,#inbox button span{font-size:11px;text-transform:capitalize;background:#fff0df;color:#963b00;border-radius:18px;padding:4px 8px;font-weight:700}
+#review{line-height:1.5;color:#242931;font-size:14px;min-width:0}
+#review small{color:#59616c;font-size:12px}
+#review h4{margin:20px 0 10px;padding-left:9px;border-left:3px solid #fa6400;font-size:15px}
+#review .answer{margin:10px 0}
+#review .answer b,#review label{display:block;font-size:12px;font-weight:700;color:#484e59}
+#review .answer div,#review label input,#review label textarea{display:block;box-sizing:border-box;max-width:100%;width:100%;white-space:pre-wrap;margin:4px 0 10px;border:1px solid #dee2e7;border-radius:9px;padding:9px 11px;background:#f7f8fa;color:#191d23;font-family:inherit;font-size:14px;line-height:1.55;font-weight:400}
+#review label input,#review label textarea{background:white;border-color:#b5bbc4}
+#review .received-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+#review .received-photos img{display:block;width:100%;margin:0;border-radius:9px;aspect-ratio:4/3;object-fit:cover}
+#review details{margin:14px 0;padding:10px;border:1px solid #e0e4e9;border-radius:10px;font-size:13px}
+#review details p{margin:8px 0}
+#review summary{font-weight:700;cursor:pointer}
+#review details details{padding:7px;margin-bottom:0}
+#review>button:first-child{margin:10px 0;color:#ac4000;background:#fff2e8}
+@media(max-width:650px){.layout>aside:has(#panel-inbox:not([hidden])){overflow:auto;max-height:none}.layout:has(#panel-inbox:not([hidden])) .workspace{display:none}}

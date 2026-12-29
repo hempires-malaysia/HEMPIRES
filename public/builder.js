@@ -69,7 +69,64 @@ window.initStudio(()=>state.visual||{},v=>{change("visual",v);status("Unpublishe
 const inbox=$('inbox'),review=$('review')
 const base='/api/community-admin'
 const make=(tag,t)=>{const el=document.createElement(tag);el.textContent=t;return el}
-let channel='all'
+const formNames={story:'Travel Story',feedback:'Feedback',advertise:'Advertise'}
+function inboxDate(value){
+ if(!value||isNaN(Date.parse(value)))return value||'Not recorded'
+ return new Date(value).toLocaleString('en-MY',{dateStyle:'medium',timeStyle:'short',timeZone:'Asia/Kuala_Lumpur'})+' MYT'
+}
+function responseBox(parent,label,value){
+ const box=make('div','')
+ box.className='answer'
+ box.append(make('b',label),make('div',value||'Not provided'))
+ parent.append(box)
+}
+function showResponse(x,data){
+ const name=formNames[x.kind]||'Submission'
+ const back=make('button','← Back to inbox')
+ back.onclick=()=>{reviewToken++;review.replaceChildren();inbox.hidden=false;inbox.querySelector('.chosen')?.focus()}
+ const head=make('header','')
+ head.append(make('strong',name),make('span',x.status))
+ review.replaceChildren(back,head,make('small','Received '+inboxDate(x.created)+' · '+(x.mail==='studio'?'Studio only':'Email '+x.mail)))
+ inbox.hidden=true
+ review.append(make('h4','Contact details'))
+ for(const [key,label] of Object.entries({name:'Full Name',email:'Email Address',platform:'Social Media Platform',account:'Account / Profile'}))responseBox(review,label,data[key])
+ review.append(make('h4','Original submission'))
+ responseBox(review,'Your '+name,data.content)
+ review.append(make('h4',x.photos?'Photos ('+x.photos+')':'Photos · None attached'))
+ const gallery=make('div','')
+ gallery.className='received-photos'
+ review.append(gallery)
+ for(let i=0;i<x.photos;i++){
+  const a=make('a',''),img=make('img','')
+  img.src=base+'/'+x.id+'/photos/'+i;img.alt='Submitted photo '+(i+1);a.href=img.src;a.target='_blank';a.rel='noopener';a.append(img);gallery.append(a)
+ }
+ const consent=make('details','')
+ consent.append(make('summary','Privacy & consent'))
+ let c
+ try{c=JSON.parse(x.consent)}catch{}
+ if(Array.isArray(c?.checks)){
+  const labels={read:'Privacy Notice opened',privacy:'Privacy Notice acknowledged',publish:'Story, photos and social handle may be published',edit:'Neutral editing authorised',rights:'Photo ownership or permission confirmed',responsibility:'Accuracy and respect for others’ rights confirmed'}
+  for(const key of c.checks)consent.append(make('p','✓ '+(labels[key]||key)))
+  consent.append(make('small',(c.version||'')+' · '+inboxDate(c.time)))
+ }else consent.append(make('p',x.consent||'No consent record'))
+ review.append(consent,make('h4',x.kind==='story'?'Editorial review':'Review actions'))
+ back.scrollIntoView({block:'nearest'})
+}
+function showLog(log){
+ const history=make('details','')
+ history.append(make('summary','Review history ('+log.length+')'))
+ if(!log.length)history.append(make('p','No actions yet.'))
+ for(const row of log){
+  const entry=make('details','')
+  entry.append(make('summary','#'+row.revision+' · '+row.action+' · '+inboxDate(row.at)))
+  let edit
+  try{edit=JSON.parse(row.editorial)}catch{}
+  for(const [key,label] of Object.entries({title:'Editorial title',place:'Verified location',body:'Editorial text',pub:'Publication date'}))if(edit?.[key])responseBox(entry,label,key==='pub'?inboxDate(edit[key]):edit[key])
+  history.append(entry)
+ }
+ review.append(history)
+}
+let channel='all',reviewToken=0
 $('reloadInbox').onclick=listInbox
 async function listInbox(){
  try{
@@ -80,26 +137,26 @@ async function listInbox(){
     const btn=make('button',label+(key==='advertise'?'':' ('+all.filter(x=>key==='all'||x.kind===key).length+')'))
     btn.disabled=key==='advertise'
     btn.classList.toggle('chosen',key===channel)
-    btn.onclick=()=>{channel=key;review.replaceChildren();listInbox()}
+    btn.onclick=()=>{channel=key;reviewToken++;inbox.hidden=false;review.replaceChildren();listInbox()}
     channels.append(btn)
   }
   const items=all.filter(x=>channel==='all'||x.kind===channel)
   inbox.replaceChildren()
   if(!items.length)inbox.textContent='No submissions yet.'
   for(const x of items){
-   const btn=make('button',`${x.created.slice(0,10)} · ${x.kind} · ${x.status}`)
-   btn.onclick=()=>openReview(x.id);inbox.append(btn)
+   const btn=make('button','')
+   btn.append(make('strong',formNames[x.kind]||x.kind),make('span',x.status),make('small',inboxDate(x.created)))
+   btn.onclick=()=>{inbox.querySelector('.chosen')?.classList.remove('chosen');btn.classList.add('chosen');openReview(x.id)}
+   inbox.append(btn)
   }
  }catch(e){inbox.textContent=e.message}
 }
 async function openReview(id){
+ const token=++reviewToken
  try{
  const {item:x,log}=await request(base+'/'+encodeURIComponent(id)),data=JSON.parse(x.original)
- review.replaceChildren(make('h3',x.kind==='story'?'Travel Story':'Feedback'),make('p',x.mail==='studio'?x.status+' · Studio only':x.status+' · Email '+x.mail),make('p',[data.name,data.email,data.platform,data.account].join(' · ')),make('pre',data.content),make('small',x.consent))
- for(let i=0;i<x.photos;i++){
-  const a=make('a',''),img=make('img','')
-  img.src=base+'/'+x.id+'/photos/'+i;img.alt=`Submitted photo ${i+1}`;a.href=img.src;a.target='_blank';a.rel='noopener';a.append(img);review.append(a)
- }
+ if(token!==reviewToken)return
+ showResponse(x,data)
  const input=(name,value,type='text')=>{
   const label=make('label',name),el=make(type==='long'?'textarea':'input','')
   if(type!=='long')el.type=type
@@ -124,8 +181,8 @@ async function openReview(id){
   }
   review.append(btn)
  }
- const history=make('details','');history.append(make('summary','Review history'),make('pre',JSON.stringify(log,null,2)));review.append(history)
- }catch(e){review.textContent=e.message}
+ showLog(log)
+ }catch(e){if(token===reviewToken){review.textContent=e.message;inbox.hidden=false}}
 }
 document.querySelector('[data-panel="inbox"]').addEventListener('click',listInbox)
 const selectedSubmission=new URLSearchParams(location.search).get('submission')
