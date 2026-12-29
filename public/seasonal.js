@@ -26,7 +26,8 @@
  async function render(){
    const seq=++ticket, travel=['Transport','Accommodation'].includes(current)
    for(const b of tabs.children)b.setAttribute('aria-pressed',String(b.textContent===current))
-   $('trip').hidden=!travel
+   $('trip').hidden=current!=='Accommodation'
+   grid.classList.toggle('transport-options',current==='Transport')
    $('more').hidden=true
    $('heading').textContent=travel?current:'Raya essentials · '+current
    grid.replaceChildren()
@@ -36,6 +37,16 @@
        card(x.title,x.description,x.image_url,x.category,x.price==null?'':'From '+money(x.price),link('View on Shopee','/go/seasonal/'+encodeURIComponent(x.id)))
      }
      if(!grid.children.length)grid.textContent='More Raya picks coming soon.'
+     return
+   }
+   if(current==='Transport'){
+     $('note').textContent=''
+     for(const [label,path] of [['Rent a Car','carhire'],['Flight','flights/'],['Train/Bus','trains/']]){
+       const a=link(label,'https://my.trip.com/'+path)
+       a.className=''
+       a.textContent=label
+       grid.append(a)
+     }
      return
    }
    grid.textContent='Loading…'
@@ -48,17 +59,6 @@
      const d=guides.get(slug)
      const records=window.hmAllDesign?.()[slug]?.records||{}
      grid.replaceChildren()
-     if(current==='Transport'){
-       $('note').textContent='Check schedules and fares with the operator before travelling.'
-       for(const [label,url] of window.hmTransport())card(label,['Compare pick-up locations, rental dates and vehicle types.','Choose your departure and arrival airports.','Check supported routes and travel dates.','Plan a ride between your airport and accommodation.'][grid.children.length],null,'Trip.com · Malaysia','',link(label,url))
-       for(const t of d.visitor.transport){
-         const url=records['transport::'+t.name]?.affiliateUrl??t.affiliateUrl
-         const [label,target]=window.hmTransport(t.name,valid(url)?url:'')[0]
-         card(t.name,'Check local connections and availability before travelling.',null,d.name,'',link(label,target))
-         grid.lastChild.append(link('View on Maps','https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(t.name+', '+d.name+', Malaysia'),false))
-       }
-       return
-     }
      const hotels=d.hotels.map(h=>({...h,...records['hotels:'+h.id]})).filter(h=>!h.hidden&&(valid(h.affiliateUrl)||valid(h.url)))
      $('note').textContent='Showing '+Math.min(more,hotels.length)+' of '+hotels.length+' stays. Rates are indicative. Select your Raya dates on Trip.com to check availability and final prices.'
      for(const h of hotels.slice(0,more)){
@@ -75,7 +75,7 @@
    items=data.items
    $('campaignTitle').textContent=data.features.seasonalCampaign
    $('rayaNav').textContent=data.features.seasonalTitle
-   const groups=[...new Set(['Men','Women','Kids','House',...items.map(x=>x.category).filter(x=>!['men','women','kids','house'].includes(x.toLowerCase())),'Transport','Accommodation'])]
+   const groups=[...new Set(['Men','Women','Kids','House','Food',...items.map(x=>x.category).filter(x=>!['men','women','kids','house','food'].includes(x.toLowerCase())),'Transport','Accommodation'])]
    for(const group of groups){
      const b=node('button',group)
      b.onclick=()=>{current=group;more=6;render()}

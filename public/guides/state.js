@@ -206,7 +206,7 @@ export async function renderState({slug,root,request,esc,photo}){
       <div class="find-stops"><input type="search" aria-label="Find a stop" placeholder="Search names, towns or streets">
       <div class="by-kind">${select('All categories',Object.entries(kinds).filter(([k])=>items.some(x=>x.kind===k)))}</div>
       <div class="by-area">${select('All areas',areas.map(x=>[x,x]))}</div><output></output></div>
-      <div class="stops"></div><button type="button">Show more stops</button>
+      <div class="stops"></div><button type="button">Show More</button>
 `
     const find=q=>explorer.querySelector(q),grid=find('.stops'),next=find(':scope > button')
     function tile(x,index){
@@ -237,9 +237,10 @@ export async function renderState({slug,root,request,esc,photo}){
 
     let hits,shown
     function append(){
-      grid.insertAdjacentHTML('beforeend',hits.slice(shown,shown+12).map((x,i)=>tile(x,i+shown)).join(''))
-      shown=Math.min(hits.length,shown+12)
+      grid.insertAdjacentHTML('beforeend',hits.slice(shown,shown+(shown?hits.length:3)).map((x,i)=>tile(x,i+shown)).join(''))
+      shown=Math.min(hits.length,shown+(shown?hits.length:3))
       next.hidden=shown===hits.length
+      next.textContent='Show More'
       find('output').textContent=hits.length?shown+' of '+hits.length:'No matches'
     }
     const searchAll=document.createElement('button')
@@ -298,7 +299,7 @@ export async function renderState({slug,root,request,esc,photo}){
     function paint(all){
       box.innerHTML=items.length?items.slice(0,all?items.length:limit).map(render).join(''):empty
       button.hidden=items.length<=limit
-      button.textContent=all?'Show Less ‹':'See More ›'
+      button.textContent=all?'Show Less ‹':'Show More ›'
       button.setAttribute('aria-expanded',String(all))
       section.classList.toggle('expanded',all)
       button.onclick=()=>paint(!all)
@@ -371,5 +372,5 @@ export async function renderState({slug,root,request,esc,photo}){
       offset+=page.stories.length
     }
   }catch{empty='<p>Travel stories are temporarily unavailable.</p>'}
-  list('stories',stories.sort((a,b)=>Date.parse(b.published)-Date.parse(a.published)),1,story,empty)
+  list('stories',stories.sort((a,b)=>Date.parse(b.published)-Date.parse(a.published)),3,story,empty)
 }

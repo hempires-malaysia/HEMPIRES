@@ -56,8 +56,8 @@ body.refresh.state-view{--paper:#fffaf6;--accent:#f54a05;--gutter:clamp(16px,3.6
 .guide-list article p{margin-top:auto;padding-block:7px}
 .guide-list article p strong{font-size:1.4em}
 .guide article a{justify-content:center;padding:9px;border-radius:14px;font-weight:800}
-.guide article button{position:absolute;right:10px;top:10px;width:40px;height:40px;background:#15151577;color:white;border-radius:50%;display:grid;place-items:center}
-.guide article button[aria-pressed=true] svg{fill:var(--accent)}
+.guide #guide-hotels article button{position:absolute;right:10px;top:10px;width:40px;height:40px;background:#15151577;color:white;border-radius:50%;display:grid;place-items:center}
+.guide #guide-hotels article button[aria-pressed=true] svg{fill:var(--accent)}
 .guide-story{display:grid;grid-template-columns:32% 1fr auto;align-items:center;gap:2%;padding-right:2%}
 .guide-story>img{height:100%;width:100%;min-height:120px;max-height:210px;border-radius:var(--round)}
 .guide-story>div{padding:12px 0}
@@ -213,10 +213,10 @@ body.refresh.state-view{--paper:#fffaf6;--accent:#f54a05;--gutter:clamp(16px,3.6
  .map-choices{gap:4px 0}
  .guide-first a:nth-child(4)::before{display:none}
 }
-.guide .stop-intro{margin:16px 0 22px;max-width:80ch}
+.guide .stop-intro{margin:16px 0 22px;padding:clamp(14px,2vw,24px);background:white;border:2px solid #eedfd3;border-radius:22px}
 .guide .stop-intro h3,.guide .stop-intro p{margin:6px 0;line-height:1.5}
 .guide .stop-info{margin-top:14px;border-top:1px solid #eaded6;padding-top:4px}
-.guide .stop .stop-actions button{font:inherit;font-weight:750;font-size:14px;border:1px solid #d95519;border-radius:24px;color:#963000;background:white;min-height:44px;padding:9px 14px;cursor:pointer}
+.guide .stop .stop-actions button{position:static;width:auto;height:auto;white-space:nowrap;font:inherit;font-weight:750;font-size:14px;border:1px solid #d95519;border-radius:24px;color:#963000;background:white;min-height:44px;padding:9px 14px;cursor:pointer}
 .guide .stop .stop-actions button:is(:hover,:focus-visible,[aria-expanded=true]){background:#fff1e9}
 .guide .stop-copy{overflow-wrap:anywhere}
 @media(max-width:360px){.guide .stop .stop-actions :is(button,a){font-size:13px;padding:9px 11px}}
