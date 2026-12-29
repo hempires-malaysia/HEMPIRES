@@ -35,18 +35,7 @@
 .topline .running-calendar{font-size:12px;gap:5px;border:1px solid var(--orange);border-radius:22px;padding:8px}
 .running-calendar svg{width:16px;height:16px}
 }
-@media(max-width:560px){
-.home-page .topline{flex-wrap:nowrap;gap:clamp(4px,4vw - 9px,12px);padding-inline:clamp(8px,5vw - 8px,20px)}
-.home-page .topline .running-calendar,.home-page .topline .shareOpen,.home-page .topline .search-toggle{
-  flex:0 0 auto;min-width:44px;height:44px;justify-content:center;padding:0;border:0;color:#111;
-  flex-direction:column;gap:4px;font-size:clamp(9px,2.6vw,11px);line-height:1.2;font-weight:700
-}
-.home-page .topline .search-toggle::after{content:"Search"}
-.home-page .topline .running-calendar{margin-right:8px}
-.home-page .topline .wordmark{font-size:clamp(14px,5vw - 2px,19px)}
-.topline .running-calendar svg,.topline .shareOpen svg{width:23px;height:23px}
-}
-</style></head>
+</style><link rel="stylesheet" href="/mobile-header.css"></head>
 <body class="home-page refresh">
 
 <header class="topline">

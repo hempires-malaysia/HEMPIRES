@@ -1,0 +1,13 @@
+.topline .mobile-calendar{display:none}
+@media(max-width:560px){
+.refresh .topline{gap:clamp(4px,4vw - 9px,12px);padding-inline:clamp(8px,5vw - 8px,20px)}
+.refresh .topline .running-calendar,.refresh .topline .shareOpen,.refresh .topline .search-toggle{
+  flex:0 0 auto;min-width:44px;height:44px;justify-content:center;padding:0;border:0;color:#111;
+  flex-direction:column;gap:4px;font-size:clamp(9px,2.6vw,11px);line-height:1.2;font-weight:700
+}
+.refresh .topline .search-toggle::after{content:"Search"}
+.refresh .topline .running-calendar{display:flex;align-items:center;margin-left:auto;margin-right:8px;text-decoration:none;white-space:nowrap}
+.refresh .topline .running-calendar + .shareOpen{margin-left:0}
+.refresh .topline .wordmark{font-size:clamp(14px,5vw - 2px,19px)}
+.topline .running-calendar svg,.topline .shareOpen svg{width:23px;height:23px}
+}
