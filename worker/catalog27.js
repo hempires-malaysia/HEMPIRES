@@ -1211,18 +1211,81 @@ const rayaFood = [
  ["442355175.56006373236","Nona Mini Ketupat · 30 × 20 g","Cook the mini rice parcels and serve with rendang, satay or peanut sauce.",8.42,"sg-11134201-8262m-ml3gurmt0oapff","7AgGm476nA"],
  ["1665203938.57567416975","Kuala Cola with Himalayan Salt","Choose original or zero sugar for the drinks table. Options range from RM3.15 to RM3.51.",3.15,"my-11134207-820l7-mwvyds5gkqoj73","70MqZl7k89"]
 ]
+const raya36 = [
+["98145402.53205010906","Tunjung Woven Sampin","Choose the original wrap or instant style to match your Baju Melayu.",69,"my-11134207-820ld-mjse6eslsrnne0","5VY3IMAA1c","Men"],
+["26252969.13820213803","Andika Instant Sampin","A ready-to-wear fold for quick changes between visits.",99,"my-11134207-820l7-mj10v3ii8q2u10","5LEd63AnMb","Men"],
+["98145402.52455024136","Akar Sari Woven Sampin","Coordinate the Akar Sari design with matching family outfits.",39,"my-11134207-820lb-mjsfcc6c6tq931","5qAtgy8tLi","Men"],
+["1925746257.45871587631","Bunga Tabur Instant Songket Sampin","A scattered flower motif adds detail to a plain outfit.",38.25,"my-11134207-820lg-mveu1ksdww7e01","5frTUf9Wgh","Men"],
+["128745342.27428656050","Haera Exclusive Woven Sampin","Pair this woven songket with a solid-colour top.",74,"sg-11134201-8261w-mkyswsxkddzb91","4qIMV8ChNY","Men"],
+["432622258.47773319516","Bunga Tabur Gold or Silver Sampin","Choose a gold or silver accent against a white base.",16,"my-11134201-820l8-mwtk5ij0ixvmab","7AgHHQrRxy","Men"],
+["1009599683.27985623288","Pleated Tanjak & Sampin Set","A matching headpiece and waist wrap with pleated folds.",69.85,"id-11134201-81ztq-mrp32uvj9ma029","70Mr57s5Ix","Kids"],
+["26252969.17193533470","Andika Plus Size Instant Sampin","Check the waist measurements for this plus-size songket wrap.",165,"my-11134207-7qul5-lgvt0jhpqz1y7b","7VJ7g2qBI4","Men"],
+["692090875.14654689467","Pastel Scarf Pins","Soft colours for securing a scarf. The seller selects the mix.",7.7,"my-11134207-820lf-muyujl0v22h247","7KzhTjqod3","Women"],
+["692090875.11797614669","Supermix Stone Brooches","Small decorative pins for sharing. Check the selected pack quantity.",4.5,"00c241d5d9b994b9475da67d8c032c84","7pvy4eoucA","Women"],
+["140124834.2436136286","Arinna Mini Brooch Collection","Choose the pack size to suit a family or a group of friends.",17.5,"my-11134207-820l5-mm9tw5s223go3e","1gLKjKbcMT","Women"],
+["271200412.23071427309","Ozel G38062 Flower Brooch","A floral accent for a plain shawl or scarf.",38,"my-11134207-820lg-mknklfkt3vnl53","1W1uX1cFhS","Women"],
+["1103613367.25770076500","SV Zircon Scarf Brooch","Pin the zircon detail near the shoulder for a subtle sparkle.",17.9,"my-11134207-820l4-mjnj1o7wrl6rc3","1LiUKict2R","Women"],
+["285201327.42869623365","Travel Brooch Set with Case","Keep small safety pins together in the included travel box.",16.4,"sg-11134253-8260q-mm9714wmzci051","2VuRirYRfg","Women"],
+["1103613367.24804263408","SV Leaf Shoulder Brooch","A leaf-shaped accent to fasten a shawl at the shoulder.",52.8,"my-11134207-820le-mjy0emmrqsxw5d","2Lb1WYZ50f","Women"],
+["285201327.25451172480","SV Multicolour Crystal Pin","Pick out a colour in your scarf with this crystal detail.",27,"my-11134207-7r98y-lscfyc3wau474e","60UJtIhsMp","Women"],
+["285201327.24265876099","Teluk Belanga Single Zircon Button","One 9 mm button for a Teluk Belanga neckline.",4.95,"my-11134207-7r98w-lsapx335g5yc67","7AgHHRdR04","Men"],
+["285201327.40872208252","Round Alloy Baju Melayu Button","A round metal accent to finish the neckline.",2.5,"my-11134207-820l7-mf7rlhfnc55a5b","70Mr58e4L3","Men"],
+["285201327.29510319842","Classic Five-Piece Baju Melayu Buttons","Five coordinating buttons for a traditional Baju Melayu.",4.25,"my-11134207-7rash-m7lv7e9mqf2re3","6q3Qspehg2","Men"],
+["285201327.53163753054","SV Zircon Baju Melayu Button Set","A matching set with a zircon detail for formal visits.",26.8,"sg-11134201-825b3-mqhf3fynv1fk41","6fk0gWfL11","Men"],
+["380291630.25371201252","Pria Iman Custom Baju Melayu Buttons","Check the custom options and lead time before ordering.",30,"my-11134207-820li-mk5kzsm2e96wea","60UJtKBVuo","Men"],
+["285201327.5746044536","Five-Piece Collar and Placket Button Set","Use the matching buttons down the front of a festive shirt.",3.28,"72017c4cd34b2e7c2c32763bf45c3aef","6Ank5dAsZr","Men"],
+["285201327.5459621453","SV Jewellery Baju Melayu Buttons","A coordinated accessory for a plain Baju Melayu.",5.5,"my-11134207-23030-obj9edxdyfov64","70Mr5A7ht2","Men"],
+["155064067.4220708560","Colourful Rhinestone Baju Melayu Buttons","Match the stone colour to your sampin or shirt.",8.28,"sg-11134253-825bd-mw8ckjjkcq9s80","7AgHHT74Y5","Men"],
+["368697660.8047789584","Orient Pearl Money Envelopes","Six long envelopes measuring 7 × 15.5 cm.",8.25,"7c218bf2129bf1ce4ed0cca337976a35","6fk0gY8yZ0","House"],
+["368697660.24187763984","Eclair Rose Money Envelopes","Six rose-themed envelopes measuring 8 × 16 cm.",9.8,"id-11134207-7rasi-m1zaifwi82dl41","1LiUKlBYG1","House"],
+["368697660.22963643117","Arabesque Pearl Paper Envelopes","A six-pack with a repeating pattern on pearl paper.",15.74,"id-11134207-7r98q-lqer3581cwta61","1qekvg9eF8","House"],
+["335153727.25862946356","Ten-Slot Pull-Out Raya Envelope","A pull-out design with ten slots for a surprise gift.",3.81,"my-11134207-820lg-mwg4iiqqhde46e","1gLKjNAHa7","House"],
+["1248407813.21596540908","Raya 2027 Money Envelope Combo","Check the number of envelopes in your chosen bundle.",12.99,"my-11134207-820ld-muiwjh42pudi67","2BHbKI8NZE","House"],
+["1299458232.49369916965","Wallet & Portrait Raya Envelopes","Pick a horizontal wallet or upright portrait format.",15.5,"my-11134207-820lb-murcxi6r6qrl1d","20yB7z90uD","House"],
+["279966946.55968711997","JX Black Series Raya 2027 Envelopes","Dark envelopes with a UV finish for festive gifts.",8.8,"my-11134207-820lc-mtulnzuwavwk9f","1BP48SYBWU","House"],
+["780958875.25669253010","Raya 2027 Envelope Set","A set for organising duit raya before family visits.",8,"my-11134207-820lg-mw8c8cv79te58a","115dw9YorT","House"],
+["80523467.6447440294","Daffa Imran Crown Songkok","A crown-style adult songkok with a 3¾-inch profile.",39.9,"37136ddcd4a093f5b6f1104dd5f188fc","BWWwcbzYK","Men"],
+["80523467.6947445572","Tall Three-Crown Velvet Songkok","A tall black design with several height options.",76.7,"5c018514e6541f2becfcfd26f5b6c116","1D6kJcctJ","Men"],
+["80523467.6247441306","Flat Velvet Songkok","A low, flat top with a 3¼-inch profile.",76.7,"my-11134207-820lh-mhikvxqw91j839","W9NLEaisQ","Men"],
+["409632031.16387295033","Asagofah Black Songkok","A black sponge-style cap with decorative stitching.",8.42,"id-11134207-23020-5x4kzjfcmzmv43","115dwAGP6I","Men"],
+["257988200.2923203617","Tall Black Velvet Songkok","Compare the available heights before selecting your head size.",25.94,"my-11134207-820ld-mjr5ap98sah242","1BP48TFllL","Men"],
+["281351428.8216673263","Wadimor Black Songkok","A plain dark finish to pair with a patterned sampin.",19.25,"id-11134207-81zto-mw808zgnz95b12","1D6kKKD88","Men"],
+["254975825.7131992844","SK Songkok for Children & Adults","Match the family with sizes for children and adults.",16.2,"my-11134207-7r98z-lqd2uq536qj932","BWWwdJZnB","Kids"],
+["403064250.52514385371","Okonkwo 350 GSM Waffle Henley","A textured heavyweight shirt with a button neckline.",137.98,"sg-11134201-8259u-mqw5nlh7ym81b4","Lpx8wIwSE","Men"],
+["403064250.51668735137","Okonkwo 250 GSM Solid Henley","A solid-colour Henley for casual open houses.",115.99,"sg-11134201-825ad-mtv82as82oei46","70Mr5CKAPC","Men"],
+["403064250.50807917653","Okonkwo 290 GSM Cotton T-Shirt","A smooth cotton tee with a heavier drape.",92.58,"sg-11134201-8262y-mmexlerfo4jm7f","7AgHHVJX4F","Men"],
+["778302266.20539247224","Plain Cotton T-Shirt","A simple crew-style layer available in sizes S to XXL.",13,"my-11134207-7r98r-lwirltg8klm235","7KzhToItjI","Men"],
+["1162905265.29632132326","JDEN 320 GSM Oversized T-Shirt","A roomy unisex cotton tee with a substantial feel.",22.42,"sg-11134253-82262-mhrjfbe615hede","7VJ7g7IGOL","Men"],
+["77335637.7827082705","North Harbour Unisex Crew Neck","A round neckline for easy layering under an overshirt.",12.35,"55cfdd07cd8ff11c1101f28a0a962db6","7fcXsQHd3O","Men"],
+["138148839.47613383836","Popcloset 260 GSM Oversized Tee","A relaxed plain tee to pair with straight jeans.",29.88,"my-11134207-820lc-msz1jnjuxfrd71","8AYoTLbix3","Men"],
+["1677163681.56752887563","Relaxed Mom Fit Jeans","A relaxed denim cut for the trip back home.",22.55,"sg-11134201-822yp-mi3bj0kg7jt32d","8KsEfeb5c6","Women"],
+["1677163681.42127143901","Flared Bootcut Jeans","A wider hem leaves room for shoes or sandals.",17.91,"sg-11134201-822yl-mi19a8v2ji1177","8VBerxaSH9","Women"],
+["1519919609.43659255728","Elastic Waist Straight Jeans","An elastic waist and straight leg for long travel days.",17.74,"sg-11134201-7rdy8-mcfqd0n8mgex9b","A00SeiUkES","Women"],
+["494187952.13801099293","Light Blue Ankle Jeans","A high rise and shorter hem to show off your footwear.",39.08,"0af7fb20890005e7dc3839fc40363fd9","AAJsr1U6tV","Women"],
+["1387038014.41380991048","Lee Mid-Rise Wide Leg Jeans","A mid-rise waistband with a roomy leg.",185.3,"sg-11134201-822z9-mo6ads0js7id28","6VQaUI9Dua","Women"],
+["1648806359.55769382734","High Waist Rhinestone Jeans","Rhinestone details add shine to a simple top.",19.9,"my-11134207-820l6-muhlsv6lb94w07","6L7AHz9rFZ","Women"],
+["153752720.8152751291","Mocha High Waist Straight Jeans","A high waistband with a straight cut through the leg.",20.9,"my-11134207-820lh-mvebuengi29we0","6Ank5gAUaY","Women"],
+["1015149367.24702007592","L’Vinz L-8015 Comfort Capal","A slip-on sandal for visits and family gatherings.",29.9,"my-11134207-7r98u-lokx08rhstbic3","60UJtNB7vX","Men"],
+["1015149367.45409883121","L’Vinz L-8100 Modern Capal","A modern take on traditional footwear for Baju Melayu.",30.93,"my-11134201-820lc-mv67yrkjbcp64e","5qAth4BlGW","Men"],
+["441423094.24969336677","Malaysian-Made Capal Sandals","Locally made sandals to wear with traditional outfits.",21.9,"my-11134207-7r98r-lsxketfe7f93de","qmDjt48D5","Men"],
+["259138704.49407037436","Dana Men’s Capal","An open sandal for men to pair with a festive outfit.",31.9,"my-11134207-820lh-mvyeodzpuyo68a","Lpx8y62E0","Men"],
+["18159534.45204030634","XES BSMM21138 Capal","A Raya sandal with a low, open profile.",32.7,"my-11134207-820lc-mjd00v95jx8le3","W9NLH5Ot3","Men"],
+["441423094.25569340339","Handmade Heritage Leather Capal","A Malaysian-made leather sandal with a traditional shape.",85.9,"my-11134207-7r98y-lsxkf689iejo87","1D6kM7Ity","Men"],
+["1647380345.52915573198","Stepzy Comfort Capal","Easy slip-on footwear for moving between open houses.",45.9,"sg-11134201-8258l-mur76gli9hqdef","BWWwf6fZ1","Men"]
+]
 async function installFood(db){
- const done="SELECT 1 FROM site_settings WHERE setting_key='raya_food_34'"
+ const done="SELECT 1 FROM site_settings WHERE setting_key='raya36_installed'"
  if(await db.prepare(done).first())return
- const rows=rayaFood.map(([id,title,description,price,img,link])=>({
-   id:'food34-'+id.replace('.','-'),title,description,price,
+ const fresh=await db.prepare("SELECT 1 FROM site_settings WHERE setting_key='raya_food_34'").first()
+ const rows=(fresh?raya36:[...rayaFood,...raya36]).map(([id,title,description,price,img,link,category='Food'])=>({
+   category,id:(category==='Food'?'food34-':'raya36-')+id.replace('.','-'),title,description,price,
    image:'https://down-my.img.susercontent.com/file/'+img,link:'https://s.shopee.com.my/'+link
  }))
  await db.batch([
    db.prepare(`INSERT OR IGNORE INTO seasonal_items(id,title,category,description,image_url,price,affiliate_url,is_active,updated_at)
-    SELECT value->>'$.id',value->>'$.title','Food',value->>'$.description',value->>'$.image',value->>'$.price',value->>'$.link',1,CURRENT_TIMESTAMP
+    SELECT value->>'$.id',value->>'$.title',value->>'$.category',value->>'$.description',value->>'$.image',value->>'$.price',value->>'$.link',1,CURRENT_TIMESTAMP
     FROM json_each(?) WHERE NOT EXISTS (${done})`).bind(JSON.stringify(rows)),
-   db.prepare("INSERT OR IGNORE INTO site_settings(setting_key,setting_value) VALUES('raya_food_34','true')")
+   db.prepare("INSERT OR IGNORE INTO site_settings(setting_key,setting_value) VALUES('raya_food_34','true'),('raya36_installed','true')")
  ])
 }
 export async function installCatalog(db){
