@@ -1,3 +1,12 @@
+// Cover links added later by search, page layouts and guides, including affiliate redirects.
+document.addEventListener('click', event => {
+  const link = event.target.closest?.('a[href]:not([download])')
+  if (!link || !['https:', 'http:'].includes(link.protocol)) return
+  if (link.origin === location.origin && !link.pathname.startsWith('/go/')) return
+  link.target = '_blank'
+  link.relList.add('noopener')
+}, true)
+
 // Preserve each destination, including any booking dates or room selections.
 window.hmTripLink=(href,campaign)=>{
   let u
