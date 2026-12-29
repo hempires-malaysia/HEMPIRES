@@ -74,14 +74,24 @@ const changes = [["my27-285713283-16621842395",45.99,47.16,1],
 ["e482da67-76f5-44fe-8094-556d22f23f47",26.91,29.9,1],
 ["c826ab82-f689-477a-bd27-f51b3c4abfcb",2.32,2.37,1],
 ["4041b62c-aaba-40e2-a8bc-5061ac40dd82",35.1,49,1],
-["46a2ca91-2d2c-4fed-a734-e1cfd3dc422b",90.36,89.36,1]]
+["46a2ca91-2d2c-4fed-a734-e1cfd3dc422b",90.36,89.36,1],
+["0a81074b-8703-47e7-8013-092138b9aa9c",39.6,30.6,1],
+["c8850dd8-9c14-47f5-af8f-cf789f05af1c",12.15,38.16,1],
+["31a596e3-93f4-49d6-8022-852700729ee7",288,470.4,1],
+["be1ef687-73e1-48a4-a9d2-30d462fb347a",6.99,7.99,1],
+["81fd7887-9973-4da1-862d-a7f1595f1b4f",58,67,1],
+["d151e2c8-bd78-45bd-b6da-a7646270e57e",299,294,1],
+["8c8b3c64-07b6-4cd0-b9ea-905de31ceb77",124.3,125.4,1],
+["f42744c2-0bdc-4410-b09d-1281e1fed644",54.9,54.8,1],
+["bfadb840-5ea8-4152-b2c8-6a5c40d319d1",40,38,1]]
 export async function updatePrices(db){
- const done="SELECT 1 FROM site_settings WHERE setting_key='shop36_150'"
+ const done="SELECT 1 FROM site_settings WHERE setting_key='shop36_182'"
  if(await db.prepare(done).first())return
  await db.batch([
+   db.prepare("UPDATE products SET title='Travel Organiser Set · 6–9 Pieces' WHERE id='my27-138500883-20967476887' AND title='Travel Organiser Set · 7–10 Pieces' AND NOT EXISTS ("+done+")"),
    db.prepare(`UPDATE products SET price=j.value->>2,is_active=j.value->>3,updated_at=CURRENT_TIMESTAMP
      FROM json_each(?) AS j WHERE products.id=j.value->>0 AND products.price=j.value->>1
      AND products.is_active=1 AND NOT EXISTS (${done})`).bind(JSON.stringify(changes)),
-   db.prepare("INSERT OR IGNORE INTO site_settings(setting_key,setting_value) VALUES('shop36_150','true')")
+   db.prepare("INSERT OR IGNORE INTO site_settings(setting_key,setting_value) VALUES('shop36_182','true')")
  ])
 }
