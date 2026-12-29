@@ -608,7 +608,7 @@ export default {
       const f=safeJson(frow?.setting_value,{seasonalEnabled:false});
       const preview=url.searchParams.get("studioPreview")==="1" && await verifySession(request,env);
       if (!seasonalIsActive(f) && !preview) return json({enabled:false,items:[]},200,headers);
-      const items=env.DB?await env.DB.prepare("SELECT * FROM seasonal_items WHERE is_active=1 ORDER BY updated_at DESC LIMIT 100").all():{results:[]};
+      const items=env.DB?await env.DB.prepare("SELECT * FROM seasonal_items WHERE is_active=1 ORDER BY updated_at DESC,id").all():{results:[]};
       return json({enabled:true,features:f,items:items.results||[]},200,headers);
     }
 
