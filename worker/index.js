@@ -1,3 +1,4 @@
+import {updatePrices} from './prices36.js';
 import {installCatalog} from './catalog27.js';
 import {launch} from './raya.js';
 import {community} from './community.js';
@@ -472,7 +473,7 @@ export default {
 
     // Platform feature settings (public read, owner write)
     if (env.DB && request.method === "GET" && ["/api/features","/api/seasonal","/seasonal","/api/admin/features"].includes(path)) await launch(env.DB);
-    if (env.DB && request.method==="GET" && ["/api/products","/api/seasonal"].includes(path)) await installCatalog(env.DB);
+    if (env.DB && request.method==="GET" && ["/api/products","/api/seasonal"].includes(path)) { await installCatalog(env.DB); await updatePrices(env.DB); }
     if (path === "/api/features" && request.method === "GET") {
       const row = env.DB ? await env.DB.prepare(
         "SELECT setting_value FROM site_settings WHERE setting_key='features'"
