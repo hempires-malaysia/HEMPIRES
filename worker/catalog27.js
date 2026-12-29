@@ -1201,7 +1201,32 @@ const rows=[
  ]
 ]
 // Import exactly once, preserving Studio edits and deletions on later requests.
+const rayaFood = [
+ ["20601529.3832888352","HH Foodie Pineapple Tarts · 500 g","A jar of around 41–42 pineapple tarts with a sweet and tangy filling.",23.35,"sg-11134202-7rccg-lsvj8i5o51h0db","80FNla4Gt2"],
+ ["275595453.6355200977","Cassava Chips · Assorted Flavours","Serve these crunchy chips in small bowls for guests. Options range from RM6.99 to RM20.99. Check the pack size before ordering.",6.99,"9264bdcc8cedc92720124bbf705e5b96","8AYnxt3dY5"],
+ ["1610024316.41067121705","Rose & Lemon Rose Cordial Combo · 300 ml","Mix with chilled water and ice for two takes on a classic rose drink.",19.8,"sg-11134201-824g0-me5n2rknj0g007","8KsEAC30D8"],
+ ["67131948.54218546004","Spritzer Natural Mineral Water · 550 ml","A single bottle to chill for visitors or pack for the drive home.",2.32,"my-11134207-820li-mtouah7siscn67","8VBeMV2MsB"],
+ ["270297983.22542243860","Mentos Chewy Candy · 50 Pieces","Fill a small candy jar or divide the sweets among Raya goodie bags.",4.6,"my-11134207-7qul1-lgoxs4uprtt915","A00S9FwepU"],
+ ["368608755.42515333355","Cap Ikan Parang Crackers · 500 g","A savoury choice to serve alongside sweet kuih at an open house.",14.6,"my-11134207-820lc-mdx9sphcpa825d","60UJNvBY9v"],
+ ["442355175.56006373236","Nona Mini Ketupat · 30 × 20 g","Cook the mini rice parcels and serve with rendang, satay or peanut sauce.",8.42,"sg-11134201-8262m-ml3gurmt0oapff","7AgGm476nA"],
+ ["1665203938.57567416975","Kuala Cola with Himalayan Salt","Choose original or zero sugar for the drinks table. Options range from RM3.15 to RM3.51.",3.15,"my-11134207-820l7-mwvyds5gkqoj73","70MqZl7k89"]
+]
+async function installFood(db){
+ const done="SELECT 1 FROM site_settings WHERE setting_key='raya_food_34'"
+ if(await db.prepare(done).first())return
+ const rows=rayaFood.map(([id,title,description,price,img,link])=>({
+   id:'food34-'+id.replace('.','-'),title,description,price,
+   image:'https://down-my.img.susercontent.com/file/'+img,link:'https://s.shopee.com.my/'+link
+ }))
+ await db.batch([
+   db.prepare(`INSERT OR IGNORE INTO seasonal_items(id,title,category,description,image_url,price,affiliate_url,is_active,updated_at)
+    SELECT value->>'$.id',value->>'$.title','Food',value->>'$.description',value->>'$.image',value->>'$.price',value->>'$.link',1,CURRENT_TIMESTAMP
+    FROM json_each(?) WHERE NOT EXISTS (${done})`).bind(JSON.stringify(rows)),
+   db.prepare("INSERT OR IGNORE INTO site_settings(setting_key,setting_value) VALUES('raya_food_34','true')")
+ ])
+}
 export async function installCatalog(db){
+ await installFood(db)
  const done="SELECT 1 FROM site_settings WHERE setting_key='catalog27_installed'"
  if(await db.prepare(done).first()){
    const marker="SELECT 1 FROM site_settings WHERE setting_key='shop27_staged'"
